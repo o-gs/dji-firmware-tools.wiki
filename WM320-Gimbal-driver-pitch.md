@@ -6,7 +6,7 @@ The Gimbal Driver Pitch board contains ICs to drive the Pitch Motor.
 
 Boards for P3X start from V3. Each pitch board variant has a corresponding roll board variant.
 
-| Marking               | Product |
+| Marking               | Overview |
 | --------------------- | ---------------------- |
 | Driver Pitch V3       | Phantom 3 Pro/Adv early |
 | Driver Pitch V4       | Phantom 3 Pro/Adv update 1 |
