@@ -8,8 +8,8 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 
 | Marking               | Product |
 | --------------------- | ---------------------- |
-| Driver Pitch V2       | Phantom 2 Vision+ |
-| Driver Pitch V3       | Phantom 3 Pro/Adv early |
+| Driver Roll V2        | Phantom 2 Vision+ |
+| Driver Roll V3        | Phantom 3 Pro/Adv early |
 | P00953.04 (V4)        | Phantom 3 Pro/Adv update 1 |
 | P00953.05 (V5)        | Phantom 3 Pro/Adv update 2 |
 
