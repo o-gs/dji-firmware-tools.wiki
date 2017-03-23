@@ -7,9 +7,9 @@ Known boards of DJI products are listed below:
 | [[OFDM Receiver board|P3X OFDM Receiver board]]        | P3-35       | quadcopter body   | Phantom 3 Pro/Adv      |
 | [[VPS Module board|P3X VPS Module board]]              | P3-36       | quadcopter body   | Phantom 3 Pro/Adv      |
 | [[GPS Module board|P3X GPS Module board]]              | P3-01       | quadcopter body   | Phantom 3 Pro/Adv      |
-| [[Gimbal top board|P3X Gimbal top board]]              | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv      |
-| [[Gimbal driver roll|P3X Gimbal driver roll]]          | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv      |
-| [[Gimbal driver pitch|P3X Gimbal driver pitch]]        | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv      |
-| [[Camera sensor board|P3X Camera sensor board]]        | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv      |
+| [[Gimbal top board|WM320 Gimbal top board]]              | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv      |
+| [[Gimbal driver roll|WM320 Gimbal driver roll]]          | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv      |
+| [[Gimbal driver pitch|WM320 Gimbal driver pitch]]        | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv      |
+| [[Camera sensor board|WM320 Camera sensor board]]        | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv      |
 | [[RC Main board|GL300 Main board]]                     | P3-10       | remote controller | Phantom 3 Pro/Adv      |
 | [[RC USB board|GL300 USB board]]                       | P3-10       | remote controller | Phantom 3 Pro/Adv      |
