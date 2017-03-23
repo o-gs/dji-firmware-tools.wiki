@@ -4,19 +4,21 @@ The Gimbal Driver Roll board contains ICs to drive the Roll Motor.
 
 # Variants
 
-Boards in different Phantom products seem to differ by version name:
+Boards for P3X start from V3, as older versions were for P2V. Each roll board variant has a corresponding pitch board variant.
 
 | Marking               | Product |
 | --------------------- | ---------------------- |
 | Driver Pitch V2       | Phantom 2 Vision+ |
 | Driver Pitch V3       | Phantom 3 Pro/Adv early |
-| P00953.04 (V4)        | Phantom 3 Pro/Adv updated |
+| P00953.04 (V4)        | Phantom 3 Pro/Adv update 1 |
+| P00953.05 (V5)        | Phantom 3 Pro/Adv update 2 |
 
 # Parts
 
 | Marking               | Function | Specification |
 | --------------------- | ---------------------- | --------------- |
-| TODO  |  |  |
+| HV232Q 47M  | 3.3V CAN transciever |  |
+| ADEF 044  |  |  |
 
 # Programming
 
@@ -36,10 +38,22 @@ Bottom of the v3 board:
 
 ![P3X Gimbal driver roll v3 bottom](P3X-photos/P3X-Gimbal-driver-roll-boardv3-btm.png)
 
+Top of the v4 board:
+
+![P3X Gimbal driver roll v4 top](P3X-photos/P3X-Gimbal-driver-roll-boardv4-top.png)
+
+Bottom of the v4 board:
+
+![P3X Gimbal driver roll v4 bottom](P3X-photos/P3X-Gimbal-driver-roll-boardv4-btm.png)
+
 View on the v4 clean PCB (without components):
 
 ![P3X Gimbal driver roll pcb v4 top](P3X-photos/P3X-Gimbal-driver-roll-pcbv4-top.png)
 ![P3X Gimbal driver roll pcb v4 bottom](P3X-photos/P3X-Gimbal-driver-roll-pcbv4-btm.png)
+
+Top of the v5 board:
+
+![P3X Gimbal driver roll v5 top](P3X-photos/P3X-Gimbal-driver-roll-boardv5-top.png)
 
 # Schematics
 
