@@ -18,8 +18,7 @@ While the NEO-6Q module contains internal ROM and is programmable, there is no c
 
 # External interfaces
 
-A 5-wire connection is used to supply power to the GPS unit and provide communication with the flight controller.
-The NEO-6Q chip supports multiple output interfaces; it is unclear which is used for the communication.
+A 5-wire connection is used to supply power to the GPS unit and provide communication with the flight controller. UART 3-wire serial interface is used for the communication.
 
 # Board view
 
