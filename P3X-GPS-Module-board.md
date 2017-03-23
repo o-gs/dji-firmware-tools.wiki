@@ -16,6 +16,11 @@ Only one version of the module is known.
 
 While the NEO-6Q module contains internal ROM and is programmable, there is no capability of updating GPS firmware via P3X/P3S firmware package.
 
+# External interfaces
+
+A 5-wire connection is used to supply power to the GPS unit and provide communication with the flight controller.
+The NEO-6Q chip supports multiple output interfaces; it is unclear which is used for the communication.
+
 # Board view
 
 Top of the board, antenna visible:
