@@ -2,6 +2,10 @@
 
 The GPS module provides the Flight Controller with current GPS coordinates.
 
+# Variants
+
+Only one version of the module is known.
+
 # Parts
 
 | Marking               | Function | Specification |
