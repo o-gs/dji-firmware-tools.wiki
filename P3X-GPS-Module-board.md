@@ -12,7 +12,12 @@ Only one version of the module is known.
 | --------------------- | ---------------------- | --------------- |
 | u-blox NEO-6Q-0-0001  | stand-alone GPS receiver, 50 Channels | [Datasheet](https://www.u-blox.com/sites/default/files/products/documents/NEO-6_DataSheet_(GPS.G6-HW-09005).pdf) |
 
+# Programming
+
+While the NEO-6Q module contains internal ROM and is programmable, there is no capability of updating GPS firmware via P3X/P3S firmware package.
+
 # Board view
+
 Top of the board, antenna visible:
 
 ![GPS Module board top](P3X-photos/P3X-GPS-Module-board-top.png)
