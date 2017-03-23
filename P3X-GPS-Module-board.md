@@ -4,9 +4,9 @@ The GPS module provides the Flight Controller with current GPS coordinates.
 
 # Parts
 
-| Marking               | Function |
-| --------------------- | ---------------------- |
-| u-blox NEO-6Q-0-0001  | stand-alone GPS receiver, 50 Channels |
+| Marking               | Function | Specification |
+| --------------------- | ---------------------- | --------------- |
+| u-blox NEO-6Q-0-0001  | stand-alone GPS receiver, 50 Channels | [Datasheet](https://www.u-blox.com/sites/default/files/products/documents/NEO-6_DataSheet_(GPS.G6-HW-09005).pdf) |
 
 # Board view
 Top of the board, antenna visible:
