@@ -6,7 +6,7 @@ The Gimbal Driver Roll board contains ICs to drive the Roll Motor.
 
 Boards for P3X start from V3, as older versions were for P2V. Each roll board variant has a corresponding pitch board variant.
 
-| Marking               | Product |
+| Marking               | Overview |
 | --------------------- | ---------------------- |
 | Driver Roll V2        | Phantom 2 Vision+ |
 | Driver Roll V3        | Phantom 3 Pro/Adv early |
