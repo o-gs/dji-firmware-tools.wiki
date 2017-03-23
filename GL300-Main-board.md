@@ -1,0 +1,36 @@
+# Function
+
+The GL300 radio transmitter contains all vital elements on one board. The board is responsible of reading state of control sticks and switches, doing proper ADC conversion, then transmitting the control signal. But it also receives the Lightbridge video signal and telemetry from the drone, transcodes it and provides USB interface for reading the data and reconfiguring the drone from a mobile device.
+
+# Variants
+
+There are 3 variants of GL300 board used in P3X/P3S products, and additional variant for P4.
+
+| Marking | Overview |
+| ------- | ---------------------- |
+| GL300A  | Used in first revisions of P3X and P3S. Requires video transcoder on the USB board. |
+| GL300B  | Update for later P3X and P3S drones; video transcoding was moved to a chip within the board, and newer USB controller was used. |
+| GL300C  |  |
+| GL300E  | Used in P4P. |
+
+# Parts
+
+| Marking               | Function | Specification |
+| --------------------- | ---------------------- | --------------- |
+| TODO |  |  |
+
+# Programming
+
+TODO
+
+# External interfaces
+
+TODO
+
+# Board view
+
+TODO
+
+# Schematics
+
+No schematics available.
