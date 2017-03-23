@@ -10,9 +10,12 @@ The GPS module provides the Flight Controller with current GPS coordinates.
 
 # Board view
 Top of the board, antenna visible:
-![GPS Module board top](../P3X-photos/P3X-GPS-Module-board-top.png)
+
+![GPS Module board top](P3X-photos/P3X-GPS-Module-board-top.png)
+
 Bottom of the board, SMD components visible:
-![GPS Module board bottom](../P3X-photos/P3X-GPS-Module-board-btm.png)
+
+![GPS Module board bottom](P3X-photos/P3X-GPS-Module-board-btm.png)
 
 # Schematics
 
