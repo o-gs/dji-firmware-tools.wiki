@@ -12,4 +12,4 @@ Known boards of DJI products are listed below:
 | [[Gimbal driver pitch|WM320 Gimbal driver pitch]]        | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv      |
 | [[Camera sensor board|WM320 Camera sensor board]]        | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv      |
 | [[RC Main board|GL300 Main board]]                     | P3-10       | remote controller | Phantom 3 Pro/Adv      |
-| [[RC USB board|GL300 USB board]]                       | P3-10       | remote controller | Phantom 3 Pro/Adv      |
+| [[RC Connectors board|GL300 Connectors board]]                       | P3-10       | remote controller | Phantom 3 Pro/Adv      |
