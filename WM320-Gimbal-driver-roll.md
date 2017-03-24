@@ -26,7 +26,12 @@ TODO
 
 # External interfaces
 
-TODO
+There are two connectors on the board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| 14-pin ribbon cable con. |  |
+| 10-pin ribbon cable con. |  |
 
 # Board view
 
