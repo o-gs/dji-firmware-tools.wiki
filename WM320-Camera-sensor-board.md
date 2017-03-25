@@ -4,7 +4,12 @@ The Camera sensor board contains a 12MPx CMOS sensor.
 
 # Variants
 
-There are no known variants.
+The known variants have only minor differences.
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| P01088.06 |  |
+| P01088.07 |  |
 
 # Parts
 
@@ -14,15 +19,29 @@ There are no known variants.
 
 # Programming
 
-TODO
+No programmable components exist on the board.
 
 # External interfaces
 
-TODO
+The board contains one, 61-pin connector for elastic foam wire.
 
 # Board view
 
-No photo available.
+Top of the v6 board:
+
+![WM320 Camera sensor board v6 top](P3X-photos/WM320-Camera-sensor-boardv6-top.png)
+
+Bottom of the v6 board:
+
+![WM320 Camera sensor board v6 bottom](P3X-photos/WM320-Camera-sensor-boardv6-btm.png)
+
+Top of the v7 board:
+
+![WM320 Camera sensor board v7 top](P3X-photos/WM320-Camera-sensor-boardv7-top.png)
+
+Bottom of the v7 board:
+
+![WM320 Camera sensor board v7 bottom](P3X-photos/WM320-Camera-sensor-boardv7-btm.png)
 
 # Schematics
 
