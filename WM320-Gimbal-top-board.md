@@ -8,13 +8,22 @@ There are multiple versions of the board. For each version, there are two sub-va
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO        |  |
+| P01069.07 |  |
 
 # Parts
 
+## P01069.07 components
+
 | Marking               | Function | Specification |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| DM365ZCE30 4AAV0IW 570 GI | TMS320DM365 Digital Media System-on-Chip | [datasheet](www.ti.com/lit/pdf/SPRS457) |
+| Elpida B8132B3PB-1D-F 14360R92100 | Embedded LPDDR2 SDRAM |  |
+| Ambarella A9-A1-RH A1501 X1501-AN1 1R1 A9S75 | Ultra HD 4K Camera SoC | [datasheet](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
+| ARM1 STM32 F407IGH6 HPADU VQ KOR HP 501 |  |  |
+| ISSI 1511 IS43DP16649B-250BLI K083 8KN373000V1 CHN |  |  |
+| DSPIC33 ?128 ?C504 1502J70  |  |  |
+| DAJ T1 51X DEX3 | Marking read mistake? |  |
+| YUBI T1 48 SOOF | Marking read mistake? |  |
 
 # Programming
 
