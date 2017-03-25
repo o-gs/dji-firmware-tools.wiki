@@ -26,7 +26,17 @@ TODO
 
 # Board view
 
-No photo available.
+Top of the P3X v7 board:
+
+![WM320 Gimbal top board v7 top](P3X-photos/WM320-Gimbal-top-boardv7-top.png)
+
+Bottom of the P3X v7 board:
+
+![WM320 Gimbal top board v7 bottom](P3X-photos/WM320-Gimbal-top-boardv7-btm.png)
+
+Bottom of another P3X v7 board, with more component markings visible:
+
+![WM320 Gimbal top board v7 bottom](P3X-photos/WM320-Gimbal-top-boardv7b-top.png)
 
 # Schematics
 
