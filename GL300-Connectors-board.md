@@ -8,8 +8,8 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| P00928.03             | The version used in GL300a; contains video decoder. |
-| P01213.02             | USB connectors only version used in GL300b. |
+| P00928.03             | Version used in GL300a; contains video decoder. |
+| P01213.02             | Version used in GL300b; has USB connectors only. |
 | WM610_GRCP_INTERFACE_V2 | USB and HDMI connectors version. |
 
 # Parts
