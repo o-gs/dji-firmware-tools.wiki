@@ -8,7 +8,8 @@ There are multiple versions of the board, divided into two major lines.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO       |  |
+| P01012.07 |  |
+| P01012.09 |  |
 
 # Parts
 
@@ -26,7 +27,26 @@ TODO
 
 # Board view
 
-No photo available.
+Top of the P01012.07 board:
+
+![P3X ESC center board v7 with MC top](P3X-photos/P3X-ESC-center-boardv7-with-MC-top.png)
+
+Bottom of the P01012.07 board:
+
+![P3X ESC center board v7 with MC bottom](P3X-photos/P3X-ESC-center-boardv7-with-MC-btm.png)
+
+Top of the P01012.07 board, side views:
+
+![P3X ESC center board v7 with MC top perspective1](P3X-photos/P3X-ESC-center-boardv7-with-MC-top-per1.png)
+![P3X ESC center board v7 with MC top perspective2](P3X-photos/P3X-ESC-center-boardv7-with-MC-top-per2.png)
+
+Top of the P01012.09 board:
+
+![P3X ESC center board v9 with MC top](P3X-photos/P3X-ESC-center-boardv9-with-MC-top.png)
+
+Bottom of the P01012.09 board:
+
+![P3X ESC center board v9 with MC bottom](P3X-photos/P3X-ESC-center-boardv9-with-MC-btm.png)
 
 # Schematics
 
