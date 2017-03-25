@@ -37,28 +37,28 @@ There are two connectors on the board:
 
 Top of the v3 board:
 
-![P3X Gimbal driver roll v3 top](P3X-photos/P3X-Gimbal-driver-roll-boardv3-top.png)
+![WM320 Gimbal driver roll v3 top](P3X-photos/WM320-Gimbal-driver-roll-boardv3-top.png)
 
 Bottom of the v3 board:
 
-![P3X Gimbal driver roll v3 bottom](P3X-photos/P3X-Gimbal-driver-roll-boardv3-btm.png)
+![WM320 Gimbal driver roll v3 bottom](P3X-photos/WM320-Gimbal-driver-roll-boardv3-btm.png)
 
 Top of the v4 board:
 
-![P3X Gimbal driver roll v4 top](P3X-photos/P3X-Gimbal-driver-roll-boardv4-top.png)
+![WM320 Gimbal driver roll v4 top](P3X-photos/WM320-Gimbal-driver-roll-boardv4-top.png)
 
 Bottom of the v4 board:
 
-![P3X Gimbal driver roll v4 bottom](P3X-photos/P3X-Gimbal-driver-roll-boardv4-btm.png)
+![WM320 Gimbal driver roll v4 bottom](P3X-photos/WM320-Gimbal-driver-roll-boardv4-btm.png)
 
 View on the v4 clean PCB (without components):
 
-![P3X Gimbal driver roll pcb v4 top](P3X-photos/P3X-Gimbal-driver-roll-pcbv4-top.png)
-![P3X Gimbal driver roll pcb v4 bottom](P3X-photos/P3X-Gimbal-driver-roll-pcbv4-btm.png)
+![WM320 Gimbal driver roll pcb v4 top](P3X-photos/WM320-Gimbal-driver-roll-pcbv4-top.png)
+![WM320 Gimbal driver roll pcb v4 bottom](P3X-photos/WM320-Gimbal-driver-roll-pcbv4-btm.png)
 
 Top of the v5 board:
 
-![P3X Gimbal driver roll v5 top](P3X-photos/P3X-Gimbal-driver-roll-boardv5-top.png)
+![WM320 Gimbal driver roll v5 top](P3X-photos/WM320-Gimbal-driver-roll-boardv5-top.png)
 
 # Schematics
 

@@ -36,11 +36,15 @@ There are two connectors on the board:
 
 Top of the v4 board:
 
-![P3X Gimbal driver pitch v4 top](P3X-photos/P3X-Gimbal-driver-pitch-boardv4-top.png)
+![WM320 Gimbal driver pitch v4 top](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-top.png)
 
 Bottom of the v4 board:
 
-![P3X Gimbal driver pitch v4 bottom](P3X-photos/P3X-Gimbal-driver-pitch-boardv4-btm.png)
+![WM320 Gimbal driver pitch v4 bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-btm.png)
+
+Bottom of the v5 board:
+
+![WM320 Gimbal driver pitch v4 bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv5-btm.png)
 
 # Schematics
 
