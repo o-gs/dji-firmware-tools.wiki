@@ -46,6 +46,10 @@ Bottom of the v5 board:
 
 ![WM320 Gimbal driver pitch v4 bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv5-btm.png)
 
+Bottom of the board in unknown version, but with chip markings visible:
+
+![WM320 Gimbal driver pitch board vXa bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardvXa-btm.png)
+
 # Schematics
 
 No schematics available.
