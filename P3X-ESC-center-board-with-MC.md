@@ -13,8 +13,11 @@ There are multiple versions of the board, divided into two major lines.
 
 # Parts
 
+## P01012.07
+
 | Marking               | Function | Specification |
 | --------------------- | ---------------------- | --------------- |
+| WE 7443551920 D5604 | WE-HCI SMD Flat Wire High Current Inductor | [datasheet](https://katalog.we-online.de/pbs/datasheet/7443551920.pdf) |
 | TODO |  |  |
 
 # Programming
@@ -40,7 +43,7 @@ Top of the P01012.07 board, side views:
 ![P3X ESC center board v7 with MC top perspective1](P3X-photos/P3X-ESC-center-boardv7-with-MC-top-per1.png)
 ![P3X ESC center board v7 with MC top perspective2](P3X-photos/P3X-ESC-center-boardv7-with-MC-top-per2.png)
 
-Top of the P01012.09 board:
+Top of the P01012.09 board (crashed - with missing connector and capacitor):
 
 ![P3X ESC center board v9 with MC top](P3X-photos/P3X-ESC-center-boardv9-with-MC-top.png)
 
