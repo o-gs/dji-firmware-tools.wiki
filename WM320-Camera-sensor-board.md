@@ -23,7 +23,7 @@ No programmable components exist on the board.
 
 # External interfaces
 
-The board contains one, 61-pin connector for elastic foam wire.
+The board contains one, 61-pin connector for elastic ribbon cable.
 
 # Board view
 
