@@ -20,9 +20,10 @@ There are multiple versions of the board, divided into two major lines.
 | WE 7443551920 D5604 | WE-HCI SMD Flat Wire High Current Inductor | [datasheet](https://katalog.we-online.de/pbs/datasheet/7443551920.pdf) |
 | 54AXVTT G4 DRV8301 |  |  |
 | 6504 GA5P1P |  |  |
+| S2AJ3? X25116 | mistake in reading symbol? |  |
 | Dji ESC2-D02 G5B55AY2? 98? |  |  |
-| CAP PY 220 V TZ |  |  |
 | 585379 357 XY 434 | mistake in reading symbol? |  |
+| CAP PY 220 V TZ |  |  |
 
 # Programming
 
