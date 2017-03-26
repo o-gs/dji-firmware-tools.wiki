@@ -24,7 +24,12 @@ TODO
 
 # External interfaces
 
-TODO
+There are two connectors on the board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| 21+20 pin edge pads | The pads are soldered directly to the ESC center board, providing power and communication with the rest of the drone. |
+| 24-pin ribbon cable con. | Connector for the sensors mounted within the flight controller plastic case. |
 
 # Board view
 
