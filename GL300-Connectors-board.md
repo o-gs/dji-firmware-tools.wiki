@@ -38,7 +38,25 @@ TODO
 
 # Board view
 
-No photo available.
+Top of the P00928.03 board:
+
+![GL300 Connectors w/decoder board v3 top](P3X-photos/GL300-Connectors-dec-boardv3-top.png)
+
+Top of the P01213.02 board:
+
+![GL300 Connectors usb board v2 top](P3X-photos/GL300-Connectors-usb-boardv2-top.png)
+
+Bottom of the P01213.02 board:
+
+![GL300 Connectors usb board v2 bottom](P3X-photos/GL300-Connectors-usb-boardv2-btm.png)
+
+Top of the WM610_GRCP_INTERFACE_V2 board:
+
+![GL300 Connectors HDMI board v2 top](P3X-photos/GL300-Connectors-hdmi-boardv2-top.png)
+
+Bottom of the WM610_GRCP_INTERFACE_V2 board (note that HDMI connector is part of the plastic cover):
+
+![GL300 Connectors HDMI board v2 bottom](P3X-photos/GL300-Connectors-hdmi-boardv2-btm.png)
 
 # Schematics
 
