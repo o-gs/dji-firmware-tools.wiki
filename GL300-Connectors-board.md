@@ -14,7 +14,7 @@ There are multiple versions of the board.
 
 # Parts
 
-## Version P00928.03
+## Version P00928.03 components
 
 | Marking               | Function | Specification |
 | --------------------- | ---------------------- | --------------- |
