@@ -30,6 +30,7 @@ There are two connectors on the board:
 | --------------------- | ---------------------- |
 | 21+20 pin edge pads | The pads are soldered directly to the ESC center board, providing power and communication with the rest of the drone. |
 | 24-pin ribbon cable con. | Connector for the sensors mounted within the flight controller plastic case. |
+| Molex micro-SD card slot | For inserting the SD-card for storing flight logs. |
 
 # Board view
 
