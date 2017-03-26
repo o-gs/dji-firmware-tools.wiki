@@ -4,7 +4,11 @@ The Visual Positioning System board contains a camera and a sonar. It is able to
 
 # Variants
 
-There are no known variants.
+Only one version of the module is known.
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| P00903.T3 |  |
 
 # Parts
 
@@ -22,7 +26,21 @@ TODO
 
 # Board view
 
-No photo available.
+Top of the T3 board:
+
+![P3X VPS Module board T3 B top](P3X-photos/P3X-VPS-Module-boardt3b-top.png)
+
+Bottom of the T3 board:
+
+![P3X VPS Module board T3 B bottom](P3X-photos/P3X-VPS-Module-boardt3b-btm.png)
+
+Top of the T3 green coated board:
+
+![P3X VPS Module board T3 A top](P3X-photos/P3X-VPS-Module-boardt3a-top.png)
+
+Bottom of the T3 green coated board:
+
+![P3X VPS Module board T3 A bottom](P3X-photos/P3X-VPS-Module-boardt3a-btm.png)
 
 # Schematics
 
