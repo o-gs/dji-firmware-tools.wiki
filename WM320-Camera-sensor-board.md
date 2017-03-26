@@ -23,7 +23,11 @@ No programmable components exist on the board.
 
 # External interfaces
 
-The board contains one, 61-pin connector for elastic ribbon cable.
+The board contains one connector.
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| 61-pin ribbon cable con. | Sensor output transmitted to the Gimbal top board. |
 
 # Board view
 
