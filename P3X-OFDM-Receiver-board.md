@@ -8,7 +8,8 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO       |  |
+| P01007.08 |  |
+| P01007.14 |  |
 
 # Parts
 
@@ -26,7 +27,21 @@ TODO
 
 # Board view
 
-No photo available.
+Top of the v8 board:
+
+![P3X OFDM Receiver board v8 top](P3X-photos/P3X-OFDM-Receiver-boardv8-top.png)
+
+Bottom of the v8 board:
+
+![P3X OFDM Receiver board v8 bottom](P3X-photos/P3X-OFDM-Receiver-boardv8-btm.png)
+
+Top of the v14 board:
+
+![P3X OFDM Receiver board v14 top](P3X-photos/P3X-OFDM-Receiver-boardv14-top.png)
+
+Bottom of the v14 board:
+
+![P3X OFDM Receiver board v14 bottom](P3X-photos/P3X-OFDM-Receiver-boardv14-btm.png)
 
 # Schematics
 
