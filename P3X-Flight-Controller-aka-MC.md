@@ -28,7 +28,13 @@ TODO
 
 # Board view
 
-No photos available.
+Top of the P01006.05 board:
+
+![P3X Flight Controller aka MC board v5 top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-top.png)
+
+Bottom of the P01006.05 board:
+
+![P3X Flight Controller aka MC board v5 bottom](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-btm.png)
 
 # Schematics
 
