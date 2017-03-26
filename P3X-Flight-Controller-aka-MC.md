@@ -24,7 +24,7 @@ TODO
 
 # External interfaces
 
-There are two connectors on the board:
+Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
