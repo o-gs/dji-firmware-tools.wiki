@@ -32,7 +32,9 @@ There are multiple versions of the board.
 
 Only the versions P00928.* are programmable.
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| DM368, IS43DR, NW361 | m1300, m1301 | Video transcoding between Lightbridge compression and the compression for mobile app. |
 
 # External interfaces
 
