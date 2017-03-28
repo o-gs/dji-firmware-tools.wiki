@@ -33,19 +33,19 @@ The board contains one connector.
 
 Top of the v6 board:
 
-![WM320 Camera sensor board v6 top](P3X-photos/WM320-Camera-sensor-boardv6-top.png)
+[![WM320 Camera sensor board v6 top](P3X-photos/WM320-Camera-sensor-boardv6-top-mq.jpg)](P3X-photos/WM320-Camera-sensor-boardv6-top.png)
 
 Bottom of the v6 board:
 
-![WM320 Camera sensor board v6 bottom](P3X-photos/WM320-Camera-sensor-boardv6-btm.png)
+[![WM320 Camera sensor board v6 bottom](P3X-photos/WM320-Camera-sensor-boardv6-btm-mq.jpg)](P3X-photos/WM320-Camera-sensor-boardv6-btm.png)
 
 Top of the v7 board:
 
-![WM320 Camera sensor board v7 top](P3X-photos/WM320-Camera-sensor-boardv7-top.png)
+[![WM320 Camera sensor board v7 top](P3X-photos/WM320-Camera-sensor-boardv7-top-mq.jpg)](P3X-photos/WM320-Camera-sensor-boardv7-top.png)
 
 Bottom of the v7 board:
 
-![WM320 Camera sensor board v7 bottom](P3X-photos/WM320-Camera-sensor-boardv7-btm.png)
+[![WM320 Camera sensor board v7 bottom](P3X-photos/WM320-Camera-sensor-boardv7-btm-mq.jpg)](P3X-photos/WM320-Camera-sensor-boardv7-btm.png)
 
 # Schematics
 
