@@ -37,15 +37,15 @@ TODO
 
 Top of the 4K v7 board:
 
-![WM320 Gimbal top board v7 top](P3X-photos/WM320-Gimbal-top-boardv7-top.png)
+[![WM320 Gimbal top board v7 top](P3X-photos/WM320-Gimbal-top-boardv7-top-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv7-top.png)
 
 Bottom of the 4K v7 board:
 
-![WM320 Gimbal top board v7 bottom](P3X-photos/WM320-Gimbal-top-boardv7-btm.png)
+[![WM320 Gimbal top board v7 bottom](P3X-photos/WM320-Gimbal-top-boardv7-btm-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv7-btm.png)
 
 Top of another 4K v7 board, with more component markings visible:
 
-![WM320 Gimbal another top board v7 top](P3X-photos/WM320-Gimbal-top-boardv7b-top.png)
+[![WM320 Gimbal another top board v7 top](P3X-photos/WM320-Gimbal-top-boardv7b-top-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv7b-top.png)
 
 # Schematics
 
