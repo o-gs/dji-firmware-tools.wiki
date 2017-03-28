@@ -18,7 +18,9 @@ No programmable components exist on the compass board.
 
 # External interfaces
 
-TODO
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| 5-pin connector | Only 4 pins used; connects the compass to ESC Center Board. |
 
 # Board view
 
