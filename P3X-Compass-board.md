@@ -22,7 +22,9 @@ TODO
 
 # Board view
 
-No pictures available.
+Top of the board:
+
+[![P3X Compass board v1 top](P3X-photos/P3X-Compass-boardv1-top-mq.jpg)](P3X-photos/P3X-Compass-boardv1-top.png)
 
 # Schematics
 
