@@ -22,6 +22,10 @@ No programmable components exist on the compass board.
 | --------------------- | ---------------------- |
 | 5-pin connector | Only 4 pins used; connects the compass to ESC Center Board. |
 
+# Service interfaces
+
+No service pads exist on this board.
+
 # Board view
 
 Top of the board:
