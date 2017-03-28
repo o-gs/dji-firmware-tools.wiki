@@ -37,32 +37,32 @@ TODO
 
 Top of the P01012.07 board:
 
-![P3X ESC center board v7 with MC top](P3X-photos/P3X-ESC-center-boardv7-with-MC-top.png)
+[![P3X ESC center board v7 with MC top](P3X-photos/P3X-ESC-center-boardv7-with-MC-top-mq.jpg)](P3X-photos/P3X-ESC-center-boardv7-with-MC-top.png)
 
 Bottom of the P01012.07 board:
 
-![P3X ESC center board v7 with MC bottom](P3X-photos/P3X-ESC-center-boardv7-with-MC-btm.png)
+[![P3X ESC center board v7 with MC bottom](P3X-photos/P3X-ESC-center-boardv7-with-MC-btm-mq.jpg)](P3X-photos/P3X-ESC-center-boardv7-with-MC-btm.png)
 
 Top of the P01012.07 board, side views:
 
-![P3X ESC center board v7 with MC top perspective1](P3X-photos/P3X-ESC-center-boardv7-with-MC-top-per1.png)
-![P3X ESC center board v7 with MC top perspective2](P3X-photos/P3X-ESC-center-boardv7-with-MC-top-per2.png)
+[![P3X ESC center board v7 with MC top perspective1](P3X-photos/P3X-ESC-center-boardv7-with-MC-top-per1-mq.jpg)](P3X-photos/P3X-ESC-center-boardv7-with-MC-top-per1.png)
+[![P3X ESC center board v7 with MC top perspective2](P3X-photos/P3X-ESC-center-boardv7-with-MC-top-per2-mq.jpg)](P3X-photos/P3X-ESC-center-boardv7-with-MC-top-per2.png)
 
 Top of a P01012.09 board:
 
-![P3X ESC center board v9 with MC top](P3X-photos/P3X-ESC-center-boardv9-with-MC-top.png)
+[![P3X ESC center board v9 with MC top](P3X-photos/P3X-ESC-center-boardv9-with-MC-top-mq.jpg)](P3X-photos/P3X-ESC-center-boardv9-with-MC-top.png)
 
 Bottom of the P01012.09 board:
 
-![P3X ESC center board v9 with MC bottom](P3X-photos/P3X-ESC-center-boardv9-with-MC-btm.png)
+[![P3X ESC center board v9 with MC bottom](P3X-photos/P3X-ESC-center-boardv9-with-MC-btm-mq.jpg)](P3X-photos/P3X-ESC-center-boardv9-with-MC-btm.png)
 
 Top of a 2nd P01012.09 board (crashed - with missing connector and capacitor):
 
-![P3X ESC center 2nd board v9 with MC top](P3X-photos/P3X-ESC-center-boardv9b-with-MC-top.png)
+[![P3X ESC center 2nd board v9 with MC top](P3X-photos/P3X-ESC-center-boardv9b-with-MC-top-mq.jpg)](P3X-photos/P3X-ESC-center-boardv9b-with-MC-top.png)
 
 Bottom of the 2nd P01012.09 board:
 
-[![P3X ESC center 2nd board v9 with MC bottom](P3X-photos/P3X-ESC-center-boardv9b-with-MC-btm.png)](P3X-photos/P3X-ESC-center-boardv9b-with-MC-btm.png)
+[![P3X ESC center 2nd board v9 with MC bottom](P3X-photos/P3X-ESC-center-boardv9b-with-MC-btm-mq.jpg)](P3X-photos/P3X-ESC-center-boardv9b-with-MC-btm.png)
 
 # Schematics
 
