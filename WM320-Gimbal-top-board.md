@@ -35,7 +35,15 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| 8-pin ESC center brd. con. | Connects the gimbal to power and Flight Controller. |
+| 6-pin OFDM brd. con. | Connects the gimbal to OFDM module. |
+| 2-pin fan con. | Connects cooling fan; usually soldered in. |
+| 2-pin unknown con. | No socket soldered; unknown purpose |
+| 35-pin ribbon cable con. near screw |  |
+| 35-pin ribbon cable con. near center |  |
+| 14-pin ribbon cable con. |  |
+| micro-SD card slot |  |
+| micro-USB connector |  |
 
 # Service interfaces
 
@@ -43,7 +51,70 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| 3V3VD |  |
+| GND |  |
+| U0_T |  |
+| U0_R |  |
+| URAT2_RX |  |
+| URAT2_TX |  |
+| GND |  |
+| MCLR_N |  |
+| PGED |  |
+| PGEC |  |
+| 3.3VD |  |
+| GND |  |
+| 12V |  |
+| +5V |  |
+| VDD |  |
+| H1 |  |
+| H2 |  |
+| H3 |  |
+| MA |  |
+| MB |  |
+| MC |  |
+| A9S_3.3VD |  |
+| VDDA |  |
+| 1.8VD |  |
+| GND |  |
+| OUT6 |  |
+| OUT8 |  |
+| 1.25DDR2 |  |
+| GIMBAL |  |
+| 365 |  |
+| TDI |  |
+| TDO |  |
+| TMS |  |
+| CLK |  |
+| RST |  |
+| RSTEX |  |
+| VCC1V8 |  |
+| U3_RX |  |
+| U3_CX |  |
+| BT00 |  |
+| BT01 |  |
+| VCC3V3 |  |
+| GND |  |
+| 368_U0_RXP |  |
+| 368_U0_TXP |  |
+| 1V2 |  |
+| DP+ |  |
+| DM- |  |
+| 3.3VD |  |
+| U1_T1 |  |
+| U1_R1 |  |
+| BOOT0 |  |
+| GND |  |
+| U1RT |  |
+| U1TT |  |
+| CANH |  |
+| CANL |  |
+| SCL_DSP |  |
+| MOSI |  |
+| SWCLK |  |
+| SWDIO |  |
+| CS_DSP |  |
+| B_S |  |
+| GND |  |
 
 # Board view
 
