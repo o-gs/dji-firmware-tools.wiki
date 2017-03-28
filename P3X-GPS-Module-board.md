@@ -18,7 +18,19 @@ While the NEO-6Q module contains internal ROM and is programmable, there is no c
 
 # External interfaces
 
-A 5-wire connection is used to supply power to the GPS unit and provide communication with the flight controller. UART 3-wire serial interface is used for the communication.
+Connector on the board is:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| 5-wire connection | Used to supply power to the GPS unit and provide communication with the flight controller. UART 3-wire serial interface is used for the communication. |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
 
 # Board view
 

@@ -31,7 +31,66 @@ TODO
 
 # External interfaces
 
-TODO
+Connectors on the board are:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| M1 YW/RD/BK | Motor 1 soldering pads |
+| M2 BK/RD/YW | Motor 2 soldering pads |
+| M3 YW/RD/BK | Motor 3 soldering pads |
+| M4 BK/RD/YW | Motor 4 soldering pads |
+| M1 VCC/G/R | LED Light 1 power |
+| M2 VCC/G/R | LED Light 2 power |
+| M3 VCC/G/R | LED Light 3 power |
+| M4 VCC/G/R | LED Light 4 power |
+| VCC/GND/BAT | Battery soldering pads and 2-pin connector |
+| 3-pin USB con. | micro-USB socket connector |
+| 8-pin Gimbal con. | Gimbal top board connector |
+| 5-pin Compass con. | Compass connector; only 4 pins used |
+| 10-pin OFDM con. | OFDM Module connector; also provides VPS connection |
+| 3-pin API con. | Connector not soldered; purpose unknown |
+| 21+20 pin edge pads | The pads are soldered directly to the Flight Controller aka MC. |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| Mx TDO  | ESCx(1-4) diagnostic; unknown |
+| Mx TCK  | ESCx(1-4) diagnostic; unknown |
+| Mx TMS  | ESCx(1-4) diagnostic; unknown |
+| Mx TDI  | ESCx(1-4) diagnostic; unknown |
+| Mx 3V3  | ESCx(1-4) diagnostic; 3.3V chip power |
+| Mx GND  | ESCx(1-4) diagnostic; ground |
+| Mx I034 | ESCx(1-4) diagnostic; unknown |
+| Mx PWMx | ESCx(1-4) diagnostic; PWMx(1-4) control signal |
+| Mx RST  | ESCx(1-4) diagnostic; unknown |
+| Mx TEST | ESCx(1-4) diagnostic; unknown |
+| Mx GND  | ESCx(1-4) diagnostic; ground |
+| Mx RX   | ESCx(1-4) diagnostic; Flight controller to ESCx UART RX |
+| Mx TX   | ESCx(1-4) diagnostic; Flight controller to ESCx UART TX |
+| USB DP  | USB diagnostic; DP cable |
+| USB DM  | USB diagnostic; DM cable |
+| GIM RX3   | Gimbal diagnostic; Flight controller to Gimbal UART RX |
+| GIM TX3   | Gimbal diagnostic; Flight controller to Gimbal UART TX |
+| FRONT GND | General diagnostic; power line ground |
+| FRONT 12V | General diagnostic; power line 12V |
+| BAT RX4   | Battery diagnostic; Flight controller to Battery UART RX |
+| BAT TX4   | Battery diagnostic; Flight controller to Battery UART TX |
+| GPS RX8   | GPS diagnostic; Flight controller to GPS UART RX |
+| GPS TX8   | GPS diagnostic; Flight controller to GPS UART TX |
+| VIEW RX7  | General diagnostic; Flight controller unknown UART RX |
+| VIEW TX7  | General diagnostic; Flight controller unknown UART TX |
+| VIEW 5V   | General diagnostic; 5V power |
+| VIEW GND  | General diagnostic; ground |
+| VIEW 3V6  | General diagnostic; 3.6V chip power |
+| OFDM RX1  | OFDM diagnostic; Flight controller to OFDM UART RX |
+| OFDM TX1  | OFDM diagnostic; Flight controller to OFDM UART TX |
+| OFDM SDA3 | OFDM diagnostic; unknown |
+| OFDM SCLa | OFDM diagnostic; unknown |
+| CMPAS RX6 | Compass diagnostic; Flight controller to Compass UART RX |
+| CMPAS TX6 | Compass diagnostic; Flight controller to Compass UART TX |
 
 # Board view
 

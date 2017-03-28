@@ -23,11 +23,19 @@ No programmable components exist on the board.
 
 # External interfaces
 
-The board contains one connector.
+The board contains one connector:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | 61-pin ribbon cable con. | Sensor output transmitted to the Gimbal top board. |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
 
 # Board view
 

@@ -32,6 +32,14 @@ There are two connectors on the board:
 | 14-pin ribbon cable con. |  |
 | 10-pin ribbon cable con. |  |
 
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
 # Board view
 
 Top of the v4 board:

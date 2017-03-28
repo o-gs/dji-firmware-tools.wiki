@@ -23,7 +23,19 @@ TODO
 
 # External interfaces
 
-TODO
+Connectors on the board are:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
 
 # Board view
 

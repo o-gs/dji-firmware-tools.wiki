@@ -32,6 +32,14 @@ Connectors on the board are:
 | 24-pin ribbon cable con. | Connector for the sensors mounted within the flight controller plastic case. |
 | Molex micro-SD card slot | For inserting the SD-card for storing flight logs. |
 
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
 # Board view
 
 Top of the P01006.05 board:

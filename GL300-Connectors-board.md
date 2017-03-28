@@ -38,6 +38,8 @@ Only the versions P00928.* are programmable.
 
 # External interfaces
 
+Connectors on the board are:
+
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | USB type A rear out | Allows connection to mobile device. |
@@ -47,6 +49,15 @@ Only the versions P00928.* are programmable.
 | 32-pin ribbon cable con. |  |
 | 2x11-pin ribbon cable con. | HDMI board only; for connecting HDMI socket contained in the top of the plastic case. |
 | 4-pin rear output | HDMI board only; according to DJI, this is reserved and unused. |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| 1765_P1 |  |
+| 1765_P4 |  |
 
 # Board view
 
