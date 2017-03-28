@@ -28,19 +28,19 @@ TODO
 
 Top of the T3 board:
 
-![P3X VPS Module board T3 B top](P3X-photos/P3X-VPS-Module-boardt3b-top.png)
+[![P3X VPS Module board T3 B top](P3X-photos/P3X-VPS-Module-boardt3b-top-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt3b-top.png)
 
 Bottom of the T3 board:
 
-![P3X VPS Module board T3 B bottom](P3X-photos/P3X-VPS-Module-boardt3b-btm.png)
+[![P3X VPS Module board T3 B bottom](P3X-photos/P3X-VPS-Module-boardt3b-btm-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt3b-btm.png)
 
 Top of the T3 green coated board:
 
-![P3X VPS Module board T3 A top](P3X-photos/P3X-VPS-Module-boardt3a-top.png)
+[![P3X VPS Module board T3 A top](P3X-photos/P3X-VPS-Module-boardt3a-top-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt3a-top.png)
 
 Bottom of the T3 green coated board:
 
-![P3X VPS Module board T3 A bottom](P3X-photos/P3X-VPS-Module-boardt3a-btm.png)
+[![P3X VPS Module board T3 A bottom](P3X-photos/P3X-VPS-Module-boardt3a-btm-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt3a-btm.png)
 
 # Schematics
 
