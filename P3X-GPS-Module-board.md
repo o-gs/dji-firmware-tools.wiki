@@ -24,11 +24,11 @@ A 5-wire connection is used to supply power to the GPS unit and provide communic
 
 Top of the board, antenna visible:
 
-![GPS Module board top](P3X-photos/P3X-GPS-Module-board-top.png)
+[![GPS Module board top](P3X-photos/P3X-GPS-Module-board-top-mq.jpg)](P3X-photos/P3X-GPS-Module-board-top.png)
 
 Bottom of the board, SMD components visible:
 
-![GPS Module board bottom](P3X-photos/P3X-GPS-Module-board-btm.png)
+[![GPS Module board bottom](P3X-photos/P3X-GPS-Module-board-btm-mq.jpg)](P3X-photos/P3X-GPS-Module-board-btm.png)
 
 # Schematics
 
