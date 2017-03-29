@@ -40,13 +40,21 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of the board, antenna visible:
+Top of the v1 board, antenna visible:
 
-[![GPS Module board top](P3X-photos/P3X-GPS-Module-board-top-mq.jpg)](P3X-photos/P3X-GPS-Module-board-top.png)
+[![GPS Module board v1 top](P3X-photos/P3X-GPS-Module-boardv1-top-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv1-top.png)
 
-Bottom of the board, SMD components visible:
+Bottom of the v1 board, SMD components visible:
 
-[![GPS Module board bottom](P3X-photos/P3X-GPS-Module-board-btm-mq.jpg)](P3X-photos/P3X-GPS-Module-board-btm.png)
+[![GPS Module board v1 bottom](P3X-photos/P3X-GPS-Module-boardv1-btm-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv1-btm.png)
+
+Top of the v6 board:
+
+[![GPS Module board v6 top](P3X-photos/P3X-GPS-Module-boardv6-top-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv6-top.png)
+
+Bottom of the v6 board:
+
+[![GPS Module board v6 bottom](P3X-photos/P3X-GPS-Module-boardv6-btm-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv6-btm.png)
 
 # Schematics
 
