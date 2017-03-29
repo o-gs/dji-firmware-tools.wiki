@@ -31,7 +31,7 @@ There are two connectors on the board:
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | 14-pin FFC con. | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector |
-| 10-pin FFC con. | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector |
+| 10-pin FFC con. | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector; supplies 12V power and CAN bus connection |
 
 # Service interfaces
 
@@ -39,7 +39,21 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| PGND |  |
+| A |  |
+| B |  |
+| C |  |
+| 12V |  |
+| 5V |  |
+| 3V3 |  |
+| CAN_H |  |
+| CAN_L |  |
+| PGEC |  |
+| PGED |  |
+| CLT |  |
+| HSA1 |  |
+| HSA2 |  |
+| HSA3 |  |
 
 # Board view
 
