@@ -26,7 +26,7 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| 4-pin ribbon cable con. | [Ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector |
 
 # Service interfaces
 
