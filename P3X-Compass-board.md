@@ -20,7 +20,7 @@ No programmable components exist on the compass board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 5-pin connector | Only 4 pins used; connects the compass to ESC Center Board. |
+| 5-pin connector | Only 4 pins used; soldered [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the ESC Center Board. |
 
 # Service interfaces
 
