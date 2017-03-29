@@ -27,7 +27,8 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| CAMERA 6-pin ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the Gimbal top board |
+| CENTER 6-pin ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the ESC center board |
 
 # Service interfaces
 
