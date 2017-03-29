@@ -44,10 +44,10 @@ Connectors on the board are:
 | --------------------- | ---------------------- |
 | USB type A rear out | Allows connection to mobile device. |
 | micro-USB rear out | Allows connection to a PC. |
-| 4-pin ribbon cable con. near USB-A |  |
-| 4-pin ribbon cable con. near u-USB |  |
-| 32-pin ribbon cable con. |  |
-| 2x11-pin ribbon cable con. | HDMI board only; for connecting HDMI socket contained in the top of the plastic case. |
+| 4-pin FFC con. near USB-A | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector to the GL300 Main Board |
+| 4-pin FFC con. near u-USB | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector to the GL300 Main Board |
+| 32-pin FFC con. | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector to the GL300 Main Board |
+| 2x11-pin FFC con. | HDMI board only; for connecting HDMI socket contained in the top of the plastic case. |
 | 4-pin rear output | HDMI board only; according to DJI, this is reserved and unused. |
 
 # Service interfaces
