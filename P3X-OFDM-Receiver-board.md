@@ -13,9 +13,15 @@ There are multiple versions of the board.
 
 # Parts
 
+## Version P01007.14 components
+
 | Marking               | Function | Specification |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| STM32F 102CBU6 GH24W 93 CHN 536 |  |  |
+| ATH542 84DM Y A36XAA |  |  |
+| AEKF |  |  |
+| AEUF |  |  |
+| PA 6DA |  |  |
 
 # Programming
 
@@ -27,8 +33,8 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| CAMERA 6-pin ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the Gimbal top board |
-| CENTER 6-pin ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the ESC center board |
+| CAMERA 6-pin ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the [[Gimbal top board|WM320 Gimbal top board]] |
+| CENTER 6-pin ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the [[ESC center board|P3X ESC center board]] |
 
 # Service interfaces
 
