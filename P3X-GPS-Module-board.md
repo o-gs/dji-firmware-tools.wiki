@@ -4,7 +4,11 @@ The GPS module provides the Flight Controller with current GPS coordinates.
 
 # Variants
 
-Only one version of the module is known.
+Only one version of the module is known:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| P00857 | The only known variant. |
 
 # Parts
 
@@ -30,7 +34,9 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| bottom side upper pad |  |
+| bottom side lower pad A |  |
+| bottom side lower pad B |  |
 
 # Board view
 
