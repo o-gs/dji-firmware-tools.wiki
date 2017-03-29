@@ -35,14 +35,14 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 8-pin ESC center brd. con. | Connects the gimbal to power and Flight Controller. |
-| 6-pin OFDM brd. con. | Connects the gimbal to OFDM module. |
+| 8-pin ESC center brd. con. | [Ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector to ESC center board, which provides power and Flight Controller communication. |
+| 6-pin OFDM brd. con. | [Ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector to OFDM module, which provides interface to Lightbridge FPGA. |
 | 2-pin fan con. | Connects cooling fan; usually soldered in. |
 | 2-pin unknown con. | No socket soldered; unknown purpose |
-| 35-pin ribbon cable con. near screw |  |
-| 35-pin ribbon cable con. near center |  |
-| 14-pin ribbon cable con. |  |
-| micro-SD card slot |  |
+| 35-pin FFC con. near screw | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector to moving boards in the gimbal |
+| 35-pin FFC con. near center | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector to moving boards in the gimbal |
+| 14-pin FFC con. | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector to moving boards in the gimbal |
+| micro-SD card slot | Allows inserting SD-card connected to Ambarella chip, for storing movies and photos, but also for firmware update. |
 | micro-USB connector |  |
 
 # Service interfaces
