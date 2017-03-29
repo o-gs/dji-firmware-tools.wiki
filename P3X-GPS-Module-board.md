@@ -43,7 +43,7 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| bottom side upper pad |  |
+| bottom side upper pad | Only exists in some variants of the board. |
 | bottom side lower pad A |  |
 | bottom side lower pad B |  |
 
