@@ -27,7 +27,7 @@ The board contains one connector:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 61-pin ribbon cable con. | Sensor output transmitted to the Gimbal top board. |
+| 61-pin FFC con. | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector for sensor output transmission to the Gimbal top board. |
 
 # Service interfaces
 
