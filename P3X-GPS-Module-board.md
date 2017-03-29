@@ -4,17 +4,26 @@ The GPS module provides the Flight Controller with current GPS coordinates.
 
 # Variants
 
-Only one version of the module is known:
+There are multiple versions of the board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| P00857 | The only known variant. |
+| P00857 | Version with u-blox markings on the chip. |
+| P01100.06 | Version with Dji markings on the chip. |
 
 # Parts
+
+## Version P00857 components
 
 | Marking               | Function | Specification |
 | --------------------- | ---------------------- | --------------- |
 | u-blox NEO-6Q-0-0001  | stand-alone GPS receiver, 50 Channels | [Datasheet](https://www.u-blox.com/sites/default/files/products/documents/NEO-6_DataSheet_(GPS.G6-HW-09005).pdf) |
+
+## Version P01100.06 components
+
+| Marking               | Function | Specification |
+| --------------------- | ---------------------- | --------------- |
+| Dji GPS-M2 v1.0 1409  | GPS receiver, suspiciously similar to u-blox, but with different markings.  |  |
 
 # Programming
 
