@@ -44,10 +44,10 @@ Connectors on the board are:
 | M3 VCC/G/R | LED Light 3 power |
 | M4 VCC/G/R | LED Light 4 power |
 | VCC/GND/BAT | Battery soldering pads and 2-pin connector |
-| 3-pin USB con. | micro-USB socket connector |
-| 8-pin Gimbal con. | Gimbal top board connector |
-| 5-pin Compass con. | Compass connector; only 4 pins used |
-| 10-pin OFDM con. | OFDM Module connector; also provides VPS connection |
+| 3-pin USB con. | micro-USB socket [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector |
+| 8-pin Gimbal con. | Gimbal top board [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector |
+| 5-pin Compass con. | Compass [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector; only 4 pins used |
+| 10-pin OFDM con. | OFDM Module [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector; also provides VPS connection |
 | 3-pin API con. | Connector not soldered; purpose unknown |
 | 21+20 pin edge pads | The pads are soldered directly to the Flight Controller aka MC. |
 
