@@ -35,7 +35,19 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| VDD12 |  |
+| 3V6 |  |
+| GND |  |
+| MPU_SCK |  |
+| SDA_MPU |  |
+| CS_MPU |  |
+| VDD18 |  |
+| INCK |  |
+| 3V3MPU |  |
+| GND |  |
+| GND_E |  |
+| 15V |  |
+| GND |  |
 
 # Board view
 
