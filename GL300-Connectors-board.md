@@ -11,6 +11,7 @@ There are multiple versions of the board.
 | P00928.03             | Version used in GL300a; contains video decoder. |
 | P01213.02             | Version used in GL300b; has USB connectors only. |
 | WM610_GRCP_INTERFACE_V2 | USB and HDMI connectors version. |
+| WM610_GRCP_INTERFACE_V3 | USB and HDMI connectors minor update. |
 
 # Parts
 
@@ -80,6 +81,10 @@ Top of the WM610_GRCP_INTERFACE_V2 board:
 Bottom of the WM610_GRCP_INTERFACE_V2 board (note that HDMI connector is part of the plastic cover):
 
 [![GL300 Connectors HDMI board v2 bottom](P3X-photos/GL300-Connectors-hdmi-boardv2-btm-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-boardv2-btm.png)
+
+Top of the WM610_GRCP_INTERFACE_V3 board:
+
+[![GL300 Connectors HDMI board v3 top](P3X-photos/GL300-Connectors-hdmi-boardv3-top-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-boardv3-top.png)
 
 # Schematics
 
