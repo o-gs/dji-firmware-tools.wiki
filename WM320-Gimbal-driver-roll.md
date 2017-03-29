@@ -30,8 +30,8 @@ There are two connectors on the board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 14-pin ribbon cable con. |  |
-| 10-pin ribbon cable con. |  |
+| 14-pin FFC con. | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector |
+| 10-pin FFC con. | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector |
 
 # Service interfaces
 
