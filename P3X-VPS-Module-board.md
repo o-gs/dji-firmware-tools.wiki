@@ -34,7 +34,42 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| 3V3 |  |
+| GND |  |
+| SD_D0 |  |
+| SD_D1 |  |
+| SD_D2 |  |
+| SD_D3 |  |
+| VCC_TX30 |  |
+| GND |  |
+| ULTRA_RXD |  |
+| ULTRA_TXD |  |
+| 5V |  |
+| GND |  |
+| 3V3 |  |
+| GND |  |
+| U6_TXD |  |
+| U6_RXD |  |
+| DEBUG_TXD |  |
+| COMP_NEG(?) |  |
+| P???NG |  |
+| KA |  |
+| TICE_CLK |  |
+| TICE_CAT(?) |  |
+| VCC_AMP |  |
+| GND |  |
+| U2_TX |  |
+| U2_RX |  |
+| ART3_TX |  |
+| ART3_RX |  |
+| GND |  |
+| SWPIO |  |
+| SWLK |  |
+| PWM |  |
+| U4_RX |  |
+| U4_TX |  |
+| VAA_PIX |  |
+| IV5 |  |
 
 # Board view
 
