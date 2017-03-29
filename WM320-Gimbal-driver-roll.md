@@ -54,6 +54,7 @@ The following service pads exist on this board:
 | HSA1 |  |
 | HSA2 |  |
 | HSA3 |  |
+| GND |  |
 
 # Board view
 
