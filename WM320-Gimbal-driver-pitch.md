@@ -4,7 +4,7 @@ The Gimbal Driver Pitch board contains ICs to drive the Pitch Motor.
 
 # Variants
 
-Boards for P3X start from V3. Each pitch board variant has a corresponding roll board variant.
+Boards for P3X start from V3. Each pitch board variant has a corresponding [[roll board|WM320 Gimbal driver roll]] variant.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
@@ -34,29 +34,25 @@ There are two connectors on the board:
 
 # Service interfaces
 
-The following service pads exist on this board:
-
-| Marking               | Overview |
-| --------------------- | ---------------------- |
-| TODO |  |
+The service pads marking and placement is identical to the [[Gimbal driver roll board|WM320 Gimbal driver roll]].
 
 # Board view
 
 Top of the v4 board:
 
-![WM320 Gimbal driver pitch v4 top](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-top.png)
+[![WM320 Gimbal driver pitch v4 top](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-top.png)](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-top.png)
 
 Bottom of the v4 board:
 
-![WM320 Gimbal driver pitch v4 bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-btm.png)
+[![WM320 Gimbal driver pitch v4 bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-btm.png)](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-btm.png)
 
 Bottom of the v5 board:
 
-![WM320 Gimbal driver pitch v4 bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv5-btm.png)
+[![WM320 Gimbal driver pitch v4 bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv5-btm.png)](P3X-photos/WM320-Gimbal-driver-pitch-boardv5-btm.png)
 
 Bottom of the board in unknown version, but with chip markings visible:
 
-![WM320 Gimbal driver pitch board vXa bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardvXa-btm.png)
+[![WM320 Gimbal driver pitch board vXa bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardvXa-btm.png)](P3X-photos/WM320-Gimbal-driver-pitch-boardvXa-btm.png)
 
 # Schematics
 
