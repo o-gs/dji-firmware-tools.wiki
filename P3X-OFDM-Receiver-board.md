@@ -33,7 +33,7 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| CAMERA 6-pin ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the [[Gimbal top board|WM320 Gimbal top board]] |
+| CAMERA 6-pin 1.25mm ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the [[Gimbal top board|WM320 Gimbal top board]] |
 | CENTER 6-pin ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the [[ESC center board|P3X ESC center board]] |
 
 # Service interfaces
