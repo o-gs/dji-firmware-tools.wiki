@@ -17,7 +17,8 @@ Variants of the board itself:
 
 | Marking | Overview |
 | ------- | ---------------------- |
-| TODO |  |
+| P01298.01 |  |
+| P01298.05 |  |
 
 # Parts
 
@@ -47,7 +48,13 @@ The following service pads exist on this board:
 
 # Board view
 
-TODO
+Top of the P01298.01 board:
+
+[![GL300b Main board v1 top](P3X-photos/GL300b-Main-boardv1a-top-mq.jpg)](P3X-photos/GL300b-Main-boardv1a-top.png)
+
+Bottom of an unknown GL300B board:
+
+[![GL300b Main board vX btm](P3X-photos/GL300b-Main-boardvXa-btm-mq.jpg)](P3X-photos/GL300b-Main-boardvXa-btm.png)
 
 # Schematics
 
