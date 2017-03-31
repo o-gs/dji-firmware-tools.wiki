@@ -62,8 +62,8 @@ The following service pads exist on this board:
 | --------------------- | ---------------------- |
 | 3V3VD |  |
 | GND |  |
-| U0_T |  |
-| U0_R |  |
+| U0_T | 3.3V UART of Ambarella chip; allows access to Ambarella system console |
+| U0_R | 3.3V UART of Ambarella chip |
 | URAT2_RX |  |
 | URAT2_TX |  |
 | GND |  |
@@ -103,7 +103,7 @@ The following service pads exist on this board:
 | BT01 |  |
 | VCC3V3 |  |
 | GND |  |
-| 368_U0_RXP |  |
+| 368_U0_RXP | 3.3V UART of DM368 chip; allows access to UBoot and DaVinci Linux console |
 | 368_U0_TXP |  |
 | 1V2 |  |
 | DP+ |  |
