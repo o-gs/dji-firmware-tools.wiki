@@ -14,8 +14,8 @@ There are multiple versions of the board. For each version, there are two sub-va
 
 ## P01069.07 components
 
-| Marking               | Amnt. | Function | Specification |
-| --------------------- | ------ | --------------- | --------------- |
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ------:| --------------- | --------------- |
 | DM365ZCE30 4AAV0IW 570 GI | 1 | TMS320DM365 Digital Media System-on-Chip | [datasheet](www.ti.com/lit/pdf/SPRS457) |
 | Elpida B8132B3PB-1D-F 14360R92100 | 1 | Embedded LPDDR2 SDRAM |  |
 | Ambarella A9-A1-RH A1501 X1501-AN1 1R1 A9S75 | 1 | Ultra HD 4K Camera SoC | [datasheet](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
@@ -29,7 +29,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | 315601 K56580 | 1 | Marking read mistake? |  |
 | 25R6 | 1 | 5-leg chip |  |
 | W1A0 | 1 |  |  |
-| AEKF | 1 | 8-leg chip |  |
+| AEKF | 2 | 8-leg chip |  |
 | ADEF 089 | 3 |  |  |
 | 7604 OV5U11 | 3 |  |  |
 | T120 MhNK | 2 | Quartz oscillator |  |
