@@ -103,8 +103,8 @@ The following service pads exist on this board:
 | BT01 |  |
 | VCC3V3 |  |
 | GND |  |
-| 368_U0_RXP | 3.3V UART of DM368 chip; allows access to UBoot and DaVinci Linux console |
-| 368_U0_TXP |  |
+| 368_U0_RXP | 3.3V UART of DM36x chip; allows access to UBoot and DaVinci Linux console |
+| 368_U0_TXP | 3.3V UART of DM36x chip |
 | 1V2 |  |
 | DP+ |  |
 | DM- |  |
