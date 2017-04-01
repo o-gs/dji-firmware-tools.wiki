@@ -8,6 +8,7 @@ The known variants have only minor differences.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
+| P01088.04 |  |
 | P01088.06 |  |
 | P01088.07 |  |
 
@@ -50,6 +51,14 @@ The following service pads exist on this board:
 | GND |  |
 
 # Board view
+
+Top of the v4 board:
+
+[![WM320 Camera sensor board v4 top](P3X-photos/WM320-Camera-sensor-boardv4-top-mq.jpg)](P3X-photos/WM320-Camera-sensor-boardv4-top.png)
+
+Bottom of the v4 board:
+
+[![WM320 Camera sensor board v4 bottom](P3X-photos/WM320-Camera-sensor-boardv4-btm-mq.jpg)](P3X-photos/WM320-Camera-sensor-boardv4-btm.png)
 
 Top of the v6 board:
 
