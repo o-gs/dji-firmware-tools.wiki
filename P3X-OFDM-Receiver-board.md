@@ -48,11 +48,19 @@ The following service pads exist on this board:
 
 Top of the v8 board:
 
-[![P3X OFDM Receiver board v8 top](P3X-photos/P3X-OFDM-Receiver-boardv8-top-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv8-top.png)
+[![P3X OFDM Receiver board v8 A top](P3X-photos/P3X-OFDM-Receiver-boardv8a-top-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv8a-top.png)
 
 Bottom of the v8 board:
 
-[![P3X OFDM Receiver board v8 bottom](P3X-photos/P3X-OFDM-Receiver-boardv8-btm-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv8-btm.png)
+[![P3X OFDM Receiver board v8 A bottom](P3X-photos/P3X-OFDM-Receiver-boardv8a-btm-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv8a-btm.png)
+
+Top of a second v8 board (poor image but visible behind shielding):
+
+[![P3X OFDM Receiver board v8 B top](P3X-photos/P3X-OFDM-Receiver-boardv8b-top-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv8b-top.png)
+
+Bottom of the second v8 board:
+
+[![P3X OFDM Receiver board v8 B bottom](P3X-photos/P3X-OFDM-Receiver-boardv8b-btm-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv8b-btm.png)
 
 Top of the v14 board:
 
