@@ -26,7 +26,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | DSPIC33 ?128 ?C504 1S02J70  | 1 |  |  |
 | DAJ T1 51X DEX3 | 1 | Marking read mistake? |  |
 | YUBI T1 48 SOOF | 1 | Marking read mistake? |  |
-| MXIC X154009 HX30LF2618AC-XXI 8C149000 | 1 |  |  |
+| MXIC X154009 MX30LF2G18AC-XKI 8C149000 | 1 | 3V SLC NAND Flash memory | [description](http://www.macronix.com/en-us/products/NAND-Flash/SLC-NAND-Flash/Pages/spec.aspx?p=MX30LF2G18AC) |
 | WE245 TI 56K A9GV | 1 | Marking read mistake? |  |
 | 315601 K56580 | 1 | Marking read mistake? |  |
 | 25R6 | 1 | 5-leg chip |  |
