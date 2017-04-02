@@ -15,15 +15,15 @@ There are multiple versions of the board, divided into two major lines.
 
 ## Version P01012.07 components
 
-| Marking               | Function | Specification |
-| --------------------- | ---------------------- | --------------- |
-| WE 7443551920 D5604 | WE-HCI SMD Flat Wire High Current Inductor | [datasheet](https://katalog.we-online.de/pbs/datasheet/7443551920.pdf) |
-| 54AXVTT G4 DRV8301 |  |  |
-| 6504 GA5P1P |  |  |
-| S2AJ3? X25116 | mistake in reading symbol? |  |
-| Dji ESC2-D02 G5B55AY2? 98? |  |  |
-| 585379 357 XY 434 | mistake in reading symbol? |  |
-| CAP PY 220 V TZ |  |  |
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| WE 7443551920 D5604 | 1 | WE-HCI SMD Flat Wire High Current Inductor | [datasheet](https://katalog.we-online.de/pbs/datasheet/7443551920.pdf) |
+| 54AXVTT G4 DRV8301 | 1 |  |  |
+| 6504 GA5P1P | 1 |  |  |
+| S2AJ3? X25116 | 1 | mistake in reading symbol? |  |
+| Dji ESC2-D02 G5B55AY2? 98? | 1 |  |  |
+| 585379 357 XY 434 | 1 | mistake in reading symbol? |  |
+| CAP PY 220 V TZ | 1 |  |  |
 
 # Programming
 
