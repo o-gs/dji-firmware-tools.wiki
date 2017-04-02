@@ -22,7 +22,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | Elpida B8132B3PB-1D-F 14360R92100 | 1 | Embedded LPDDR2 SDRAM |  |
 | Ambarella A9-A1-RH A1501 X1501-AN1 1R1 A9S75 | 1 | Ultra HD 4K Camera SoC | [datasheet](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
 | ARM1 STM32 F407IGH6 HPADU VQ KOR HP 501 | 1 |  |  |
-| ISSI 1511 IS43DP16649B-250BLI K083 8KN373000V1 CHN | 1 | DDR2 SDRAM 64MB x16; used by DM365; only on 4K boards |  |
+| ISSI 1511 IS43DP16649B-250BLI K083 8KN373000V1 CHN | 1 | DDR2 SDRAM 64MB x16; used by DM365; only on 4K boards | [datasheet](https://www.issi.com/WW/pdf/43-46DR81280B-16640B.pdf) |
 | DSPIC33 ?128 ?C504 1S02J70  | 1 |  |  |
 | DAJ T1 51X DEX3 | 1 | Marking read mistake? |  |
 | YUBI T1 48 SOOF | 1 | Marking read mistake? |  |
