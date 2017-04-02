@@ -159,11 +159,11 @@ Top of another 4K P01069.07 board, with more component markings visible:
 
 Top of the 2.7K P01069.07 board:
 
-[![WM320 Gimbal top board v7 top](P3X-photos/WM320-Gimbal-top-boardv7v-top-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv7v-top.png)
+[![WM320 Gimbal top board v7 top](P3X-photos/WM320-Gimbal-top-boardv7c-top-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv7c-top.png)
 
 Bottom of the 2.7K P01069.07 board:
 
-[![WM320 Gimbal top board v7 bottom](P3X-photos/WM320-Gimbal-top-boardv7v-btm-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv7v-btm.png)
+[![WM320 Gimbal top board v7 bottom](P3X-photos/WM320-Gimbal-top-boardv7c-btm-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv7c-btm.png)
 
 # Schematics
 
