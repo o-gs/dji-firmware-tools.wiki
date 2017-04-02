@@ -22,9 +22,12 @@ Variants of the board itself:
 
 # Parts
 
-| Marking               | Function | Specification |
-| --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+## Version P01298.0? components
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| TODO |  |  |  |
+
 
 # Programming
 
