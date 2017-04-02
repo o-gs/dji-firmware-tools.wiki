@@ -8,6 +8,8 @@ There are multiple versions of the board. For each version, there are two sub-va
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
+| P01069.03 |  |
+| P01069.04 | Since this version, "Pb free" marking was moved to top side. |
 | P01069.07 |  |
 
 # Parts
@@ -126,6 +128,22 @@ The following service pads exist on this board:
 | GND |  |
 
 # Board view
+
+Top of the 4K P01069.03 board (version uncertain due to photo quality):
+
+[![WM320 Gimbal top board v3 top](P3X-photos/WM320-Gimbal-top-boardv3a-top-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv3a-top.png)
+
+Bottom of the 4K P01069.03 board:
+
+[![WM320 Gimbal top board v3 bottom](P3X-photos/WM320-Gimbal-top-boardv3a-btm-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv3a-btm.png)
+
+Top of the 2.7K P01069.04 board (version uncertain due to photo quality):
+
+[![WM320 Gimbal top board v4 top](P3X-photos/WM320-Gimbal-top-boardv4a-top-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv4a-top.png)
+
+Bottom of the 2.7K P01069.04 board:
+
+[![WM320 Gimbal top board v4 bottom](P3X-photos/WM320-Gimbal-top-boardv4a-btm-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv4a-btm.png)
 
 Top of the 4K P01069.07 board:
 
