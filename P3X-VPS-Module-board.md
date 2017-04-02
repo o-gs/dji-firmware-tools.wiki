@@ -13,9 +13,11 @@ The known variants have only minor differences.
 
 # Parts
 
-| Marking               | Function | Specification |
-| --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+## Version P00903.T3 components
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| TODO |  |  |  |
 
 # Programming
 
