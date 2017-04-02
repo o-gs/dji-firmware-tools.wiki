@@ -14,10 +14,12 @@ Boards for P3X start from V3. Each pitch board variant has a corresponding [[rol
 
 # Parts
 
-| Marking               | Function | Specification |
-| --------------------- | ---------------------- | --------------- |
-| HV232Q 4CM  | 3.3V CAN transciever |  |
-| ADEF 329  |  |  |
+## Version P009??.05 components
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| HV232Q 4CM  | 1 | 3.3V CAN transciever |  |
+| ADEF 329  | 1 |  |  |
 
 # Programming
 
