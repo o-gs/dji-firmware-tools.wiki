@@ -8,9 +8,9 @@ Only one version of the module is known.
 
 # Parts
 
-| Marking               | Function | Specification |
-| --------------------- | ---------------------- | --------------- |
-| TODO  |  |  |
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| TODO |  |  |  |
 
 # Programming
 
