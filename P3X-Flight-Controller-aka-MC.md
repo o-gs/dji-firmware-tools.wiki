@@ -14,9 +14,9 @@ There are multiple versions of the board.
 
 ## Version P01006.05 components
 
-| Marking               | Function | Specification |
-| --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| TODO |  |  |  |
 
 # Programming
 
