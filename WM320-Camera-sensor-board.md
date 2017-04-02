@@ -14,9 +14,9 @@ The known variants have only minor differences.
 
 # Parts
 
-| Marking               | Function | Specification |
-| --------------------- | ---------------------- | --------------- |
-| Sony EXMOR 1/2.3” | Camera sensor; Effective pixels: 12.4M, total pixels: 12.76M. |  |
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| Sony EXMOR 1/2.3” | 1 | Camera sensor; Effective pixels: 12.4M, total pixels: 12.76M. |  |
 
 # Programming
 
