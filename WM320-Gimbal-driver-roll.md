@@ -15,10 +15,12 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 
 # Parts
 
-| Marking               | Function | Specification |
-| --------------------- | ---------------------- | --------------- |
-| HV232Q 47M  | 3.3V CAN transciever |  |
-| ADEF 044  |  |  |
+## Version P00953.0? components
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| HV232Q 47M  | 1 | 3.3V CAN transciever |  |
+| ADEF 044  | 1 |  |  |
 
 # Programming
 
