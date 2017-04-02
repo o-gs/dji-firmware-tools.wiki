@@ -15,13 +15,13 @@ There are multiple versions of the board.
 
 ## Version P01007.14 components
 
-| Marking               | Function | Specification |
-| --------------------- | ---------------------- | --------------- |
-| STM32F 102CBU6 GH24W 93 CHN 536 |  |  |
-| ATH542 84DM Y A36XAA |  |  |
-| AEKF |  |  |
-| AEUF |  |  |
-| PA 6DA |  |  |
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| STM32F 102CBU6 GH24W 93 CHN 536 | 1 |  |  |
+| ATH542 84DM Y A36XAA | 1 |  |  |
+| AEKF | 1 |  |  |
+| AEUF | 1 |  |  |
+| PA 6DA | 1 |  |  |
 
 # Programming
 
