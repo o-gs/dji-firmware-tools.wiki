@@ -15,15 +15,15 @@ There are multiple versions of the board:
 
 ## Version P00857 components
 
-| Marking               | Function | Specification |
-| --------------------- | ---------------------- | --------------- |
-| u-blox NEO-6Q-0-0001  | stand-alone GPS receiver, 50 Channels | [Datasheet](https://www.u-blox.com/sites/default/files/products/documents/NEO-6_DataSheet_(GPS.G6-HW-09005).pdf) |
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| u-blox NEO-6Q-0-0001  | 1 | stand-alone GPS receiver, 50 Channels | [Datasheet](https://www.u-blox.com/sites/default/files/products/documents/NEO-6_DataSheet_(GPS.G6-HW-09005).pdf) |
 
 ## Version P01100.06 components
 
-| Marking               | Function | Specification |
-| --------------------- | ---------------------- | --------------- |
-| Dji GPS-M2 v1.0 1409  | GPS receiver, suspiciously similar to u-blox, but with different markings.  |  |
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| Dji GPS-M2 v1.0 1409  | 1 | GPS receiver, suspiciously similar to u-blox, but with different markings.  |  |
 
 # Programming
 
