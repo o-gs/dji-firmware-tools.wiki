@@ -36,9 +36,28 @@ Connectors on the board are:
 
 The following service pads exist on this board:
 
-| Marking               | Overview |
-| --------------------- | ---------------------- |
-| TODO |  |
+| Marking | Overview |
+| ------- | ---------------------- |
+| 5V      |  |
+| GND     |  |
+| U7_TX   |  |
+| U7_RX   |  |
+| ?V3A    |  |
+| U3_TX   |  |
+| U3_RX   |  |
+| CAN1_T  |  |
+| CAN1_R  |  |
+| GND     |  |
+| SWCLK   |  |
+| SWDIO   |  |
+| BOOT0   |  |
+| PB10    |  |
+| PB11    |  |
+| DAC_OUT |  |
+| VCC3V3  |  |
+| GND     |  |
+| VCC3V6  |  |
+| GND     |  |
 
 # Board view
 
