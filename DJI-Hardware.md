@@ -16,4 +16,4 @@ Known boards of DJI products are listed below:
 | [[RC Main board|GL300 Main board]]                       | P3-10       | remote controller | Phantom 3 Pro/Adv      |
 | [[RC Connectors board|GL300 Connectors board]]           | P3-10       | remote controller | Phantom 3 Pro/Adv      |
 | [[RC 5G8 RF board|GL300 5G8 RF board]]                   | P3-10       | remote controller | Phantom 3 Pro/Adv      |
-| [[Battery Intelligent board|P3 Battery Intelligent board]] | P3-12       | battery | Phantom 3 Pro/Adv      |
+| [[Battery Intelligent board|P3 Battery Intelligent board]] | P3-12       | battery | Phantom 3 (all)      |
