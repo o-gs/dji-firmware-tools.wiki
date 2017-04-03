@@ -8,6 +8,7 @@ There are multiple versions of the board, divided into two major lines.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
+| WM320_ESC_CENT_v4 |  |
 | P01012.07 |  |
 | P01012.09 |  |
 
@@ -93,6 +94,14 @@ The following service pads exist on this board:
 | CMPAS TX6 | Compass diagnostic; Flight controller to Compass UART TX |
 
 # Board view
+
+Top of the WM320_ESC_CENT_v4 board:
+
+[![P3X ESC center board v4 with MC top](P3X-photos/P3X-ESC-center-boardv4a-with-MC-top-mq.jpg)](P3X-photos/P3X-ESC-center-boardv4a-with-MC-top.png)
+
+Bottom of the WM320_ESC_CENT_v4 board:
+
+[![P3X ESC center board v4 with MC bottom](P3X-photos/P3X-ESC-center-boardv4a-with-MC-btm-mq.jpg)](P3X-photos/P3X-ESC-center-boardv4a-with-MC-btm.png)
 
 Top of the P01012.07 board:
 
