@@ -42,8 +42,47 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
-
+| 5V | Power |
+| GND | Ground |
+| DP |  |
+| DM |  |
+| FAN_VCC |  |
+| FAN_GND |  |
+| SWCLK |  |
+| SWDIO |  |
+| GND | Ground |
+| 5V | Power |
+| TX |  |
+| RX |  |
+| GND | Ground |
+| MOSI |  |
+| MISO |  |
+| 3V? | Power; marking behind connector |
+| CANL2 |  |
+| CANH2 |  |
+| GND | Ground |
+| SCK |  |
+| NSS |  |
+| 3V3_MCU | Power |
+| 5V | Power |
+| VDDA33_VCO1 |  |
+| IFCLK |  |
+| SLRD# |  |
+| SLWR# |  |
+| FLAGC# |  |
+| FLAGB# |  |
+| RX1 |  |
+| TX1 |  |
+| RX2 |  |
+| TX2 |  |
+| GND | Ground |
+| 1V2 | Power |
+| 1V8 | Power |
+| VCCMCU_3V3 |  |
+| CLK |  |
+| ENB |  |
+| DO |  |
+| DI |  |
 # Board view
 
 Top of the v8 board:
