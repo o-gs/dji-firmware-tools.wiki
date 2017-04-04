@@ -33,7 +33,7 @@ There are multiple versions of the board.
 
 # Programming
 
-Only the versions P00928.* are programmable.
+Only the versions P00928.* and WM610_GRCP_CORE_V* are programmable.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
@@ -55,12 +55,30 @@ Connectors on the board are:
 
 # Service interfaces
 
+## Versions WM323_INTERFACE_V* and P00928.* service pads
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+## Version P01213.* service pads
+
 The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | 1765_P1 |  |
 | 1765_P4 |  |
+
+## Version WM610_GRCP_CORE_V* service pads
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
 
 # Board view
 
