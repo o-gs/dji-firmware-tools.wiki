@@ -8,10 +8,11 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
+| WM323_INTERFACE_V2    | Version used in GL300a; contains video decoder. |
 | P00928.03             | Version used in GL300a; contains video decoder. |
 | P01213.02             | Version used in GL300b; has USB connectors only. |
-| WM610_GRCP_INTERFACE_V2 | USB and HDMI connectors version. |
-| WM610_GRCP_INTERFACE_V3 | USB and HDMI connectors minor update. |
+| WM610_GRCP_INTERFACE_V2 WM610_GRCP_CORE_V1 | USB and HDMI connectors version. |
+| WM610_GRCP_INTERFACE_V3 WM610_GRCP_CORE_V3 | USB and HDMI connectors minor update. |
 
 # Parts
 
@@ -62,6 +63,14 @@ The following service pads exist on this board:
 
 # Board view
 
+Top of the WM323_INTERFACE_V2 board:
+
+[![GL300 Connectors w/decoder board v2 top](P3X-photos/GL300a-Connectors-dec-boardv2-top-mq.jpg)](P3X-photos/GL300a-Connectors-dec-boardv2-top.png)
+
+Bottom of the WM323_INTERFACE_V2 board:
+
+[![GL300 Connectors w/decoder board v2 bottom](P3X-photos/GL300a-Connectors-dec-boardv2-btm-mq.jpg)](P3X-photos/GL300a-Connectors-dec-boardv2-btm.png)
+
 Top of the P00928.03 board:
 
 [![GL300 Connectors w/decoder board v3 top](P3X-photos/GL300-Connectors-dec-boardv3-top-mq.jpg)](P3X-photos/GL300-Connectors-dec-boardv3-top.png)
@@ -78,13 +87,29 @@ Top of the WM610_GRCP_INTERFACE_V2 board:
 
 [![GL300 Connectors HDMI board v2 top](P3X-photos/GL300-Connectors-hdmi-boardv2-top-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-boardv2-top.png)
 
-Bottom of the WM610_GRCP_INTERFACE_V2 board (note that HDMI connector is part of the plastic cover):
+Bottom of the WM610_GRCP_INTERFACE_V2 board (note that HDMI connector is separated on WM610_GRCP_CORE_V1):
 
 [![GL300 Connectors HDMI board v2 bottom](P3X-photos/GL300-Connectors-hdmi-boardv2-btm-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-boardv2-btm.png)
+
+Top of the WM610_GRCP_CORE_V1 board:
+
+[![GL300 Connectors HDMI core board v1 top](P3X-photos/GL300-Connectors-hdmi-core-boardv1-top-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-core-boardv1-top.png)
+
+Bottom of the WM610_GRCP_CORE_V1 board:
+
+[![GL300 Connectors HDMI core board v1 bottom](P3X-photos/GL300-Connectors-hdmi-core-boardv1-btm-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-core-boardv1-btm.png)
 
 Top of the WM610_GRCP_INTERFACE_V3 board:
 
 [![GL300 Connectors HDMI board v3 top](P3X-photos/GL300-Connectors-hdmi-boardv3-top-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-boardv3-top.png)
+
+Top of the WM610_GRCP_CORE_V3 board:
+
+[![GL300 Connectors HDMI core board v3 top](P3X-photos/GL300-Connectors-hdmi-core-boardv3-top-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-core-boardv3-top.png)
+
+Bottom of the WM610_GRCP_CORE_V3 board:
+
+[![GL300 Connectors HDMI core board v3 bottom](P3X-photos/GL300-Connectors-hdmi-core-boardv3-btm-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-core-boardv3-btm.png)
 
 # Schematics
 
