@@ -4,7 +4,7 @@ The GL300 radio transmitter contains all vital elements on one board. The board 
 
 # Variants
 
-There are 3 variants of GL300 controller used in P3X/P3S products, and additional variant for P4P.
+There are 3 variants of GL300 controller used in P3X/P3S products, and additional variants for P4 and Inspire.
 
 | Marking | Overview |
 | ------- | ---------------------- |
@@ -12,6 +12,7 @@ There are 3 variants of GL300 controller used in P3X/P3S products, and additiona
 | GL300B  | Update for later P3X and P3S drones; video transcoding was moved to a chip within the board, and newer USB controller was used. |
 | GL300C  | Came out with P4, but also used for new P3X and P3S drones since. |
 | GL300E  | Used in P4P. |
+| GL658B  | Used in Inspire. |
 
 Variants of the board itself:
 
