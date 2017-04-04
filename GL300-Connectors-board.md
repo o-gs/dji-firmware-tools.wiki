@@ -9,8 +9,9 @@ There are multiple versions of the board.
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | WM323_INTERFACE_V2    | Version used in GL300a; contains video decoder. |
-| P00928.03             | Version used in GL300a; contains video decoder. |
-| P01213.02             | Version used in GL300b; has USB connectors only. |
+| P00928.03             | Update of WM323_INTERFACE_V2. |
+| P01213.01             | Version used in GL300b; has USB connectors only. |
+| P01213.02             | Slight update. |
 | WM610_GRCP_INTERFACE_V2 WM610_GRCP_CORE_V1 | USB and HDMI connectors version. |
 | WM610_GRCP_INTERFACE_V3 WM610_GRCP_CORE_V3 | USB and HDMI connectors minor update. |
 
@@ -74,6 +75,14 @@ Bottom of the WM323_INTERFACE_V2 board:
 Top of the P00928.03 board:
 
 [![GL300 Connectors w/decoder board v3 top](P3X-photos/GL300-Connectors-dec-boardv3-top-mq.jpg)](P3X-photos/GL300-Connectors-dec-boardv3-top.png)
+
+Top of the P01213.01 board:
+
+[![GL300 Connectors usb board v1 top](P3X-photos/GL300b-Connectors-usb-boardv1-top-mq.jpg)](P3X-photos/GL300b-Connectors-usb-boardv1-top.png)
+
+Bottom of the P01213.01 board:
+
+[![GL300 Connectors usb board v1 bottom](P3X-photos/GL300b-Connectors-usb-boardv1-btm-mq.jpg)](P3X-photos/GL300b-Connectors-usb-boardv1-btm.png)
 
 Top of the P01213.02 board:
 
