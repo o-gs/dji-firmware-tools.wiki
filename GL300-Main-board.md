@@ -12,6 +12,7 @@ There are 3 variants of GL300 controller used in P3X/P3S products, and additiona
 | GL300B  | Update for later P3X and P3S drones; video transcoding was moved to a chip within the board, and newer USB controller was used. |
 | GL300C  | Came out with P4, but also used for new P3X and P3S drones since. |
 | GL300E  | Used in P4P. |
+| GL658A  | Used in Inspire. |
 | GL658B  | Used in Inspire. |
 
 Variants of the board itself:
@@ -52,13 +53,45 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of the P01298.01 board:
+Top of a WM610_GRCP_MAIN_V3 board from P3X:
+
+[![GL300A Main board v3 top](P3X-photos/GL300a-Main-boardv1b-top-mq.jpg)](P3X-photos/GL300a-Main-boardv1b-top.png)
+
+Bottom of the WM610_GRCP_MAIN_V3 board:
+
+[![GL300A Main board v3 btm](P3X-photos/GL300a-Main-boardv1b-btm-mq.jpg)](P3X-photos/GL300a-Main-boardv1b-btm.png)
+
+Top of a P01298.01 board:
 
 [![GL300b Main board v1 top](P3X-photos/GL300b-Main-boardv1a-top-mq.jpg)](P3X-photos/GL300b-Main-boardv1a-top.png)
 
 Bottom of an unknown GL300B board:
 
 [![GL300b Main board vX btm](P3X-photos/GL300b-Main-boardvXa-btm-mq.jpg)](P3X-photos/GL300b-Main-boardvXa-btm.png)
+
+Top of an unknown P01298.0? board from P3X:
+
+[![GL300b Main board v1 b top](P3X-photos/GL300b-Main-boardv1b-top-mq.jpg)](P3X-photos/GL300b-Main-boardv1b-top.png)
+
+Bottom of the P01298.0? board:
+
+[![GL300b Main board v1 b btm](P3X-photos/GL300b-Main-boardv1b-btm-mq.jpg)](P3X-photos/GL300b-Main-boardv1b-btm.png)
+
+Top of an unknown WM610_GRCP_MAIN_V? board from GL658a:
+
+[![GL658a Main board vX top](P3X-photos/GL658a-Main-boardv1b-top-mq.jpg)](P3X-photos/GL658a-Main-boardv1b-top.png)
+
+Bottom of the WM610_GRCP_MAIN_V? board from GL658a:
+
+[![GL658a Main board vX btm](P3X-photos/GL658a-Main-boardv1b-btm-mq.jpg)](P3X-photos/GL658a-Main-boardv1b-btm.png)
+
+Top of an unknown WM610_GRCP_MAIN_V? board from GL658b:
+
+[![GL658b Main board vX top](P3X-photos/GL658b-Main-boardv1a-top-mq.jpg)](P3X-photos/GL658b-Main-boardv1a-top.png)
+
+Bottom of the WM610_GRCP_MAIN_V? board from GL658b:
+
+[![GL658b Main board vX btm](P3X-photos/GL658b-Main-boardv1a-btm-mq.jpg)](P3X-photos/GL658b-Main-boardv1a-btm.png)
 
 # Schematics
 
