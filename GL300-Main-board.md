@@ -19,6 +19,7 @@ Variants of the board itself:
 
 | Marking | Overview |
 | ------- | ---------------------- |
+| WM610_GRCP_MAIN_V3 |  |
 | P01298.01 |  |
 | P01298.05 |  |
 
