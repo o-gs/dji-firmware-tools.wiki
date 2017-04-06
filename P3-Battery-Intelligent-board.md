@@ -20,7 +20,10 @@ There are multiple versions of the board.
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| unknown | m1100 | First battery model. |
+| unknown | m1101 | Updated battery. |
 
 # External interfaces
 
