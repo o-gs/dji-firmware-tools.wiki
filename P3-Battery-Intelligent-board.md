@@ -40,7 +40,13 @@ The following service pads exist on this board:
 
 # Board view
 
-No photos available.
+Top of the board:
+
+[![P3 Battery Intelligent board v1 top](P3X-photos/P3-Battery-Intellig-boardv1-top-mq.jpg)](P3X-photos/P3-Battery-Intellig-boardv1-top.png)
+
+Bottom of the board:
+
+[![P3 Battery Intelligent board v1 bottom](P3X-photos/P3-Battery-Intellig-boardv1-btm-mq.jpg)](P3X-photos/P3-Battery-Intellig-boardv1-btm.png)
 
 # Schematics
 
