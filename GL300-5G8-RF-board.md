@@ -40,7 +40,21 @@ The following service pads exist on this board:
 
 # Board view
 
-No photos available.
+Top of a WM610_GRCP_5G8_V1 board from GL658a:
+
+[![GL658a 5G8 rf board v1 A top](P3X-photos/GL658a-5G8-rf-boardv1a-top-mq.jpg)](P3X-photos/GL658a-5G8-rf-boardv1a-top.png)
+
+Bottom of the WM610_GRCP_5G8_V1 board from GL658a:
+
+[![GL658a 5G8 rf board v1 A bottom](P3X-photos/GL658a-5G8-rf-boardv1a-btm-mq.jpg)](P3X-photos/GL658a-5G8-rf-boardv1a-btm.png)
+
+Top of a WM610_GRCP_5G8_V1 board from GL658b:
+
+[![GL658b 5G8 rf board v1 B top](P3X-photos/GL658b-5G8-rf-boardv1b-top-mq.jpg)](P3X-photos/GL658b-5G8-rf-boardv1b-top.png)
+
+Bottom of the WM610_GRCP_5G8_V1 board from GL658b:
+
+[![GL658a 5G8 rf board v1 B bottom](P3X-photos/GL658b-5G8-rf-boardv1b-btm-mq.jpg)](P3X-photos/GL658b-5G8-rf-boardv1b-btm.png)
 
 # Schematics
 
