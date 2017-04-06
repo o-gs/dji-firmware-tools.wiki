@@ -8,11 +8,11 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| WM610_GRCP_5G8_V1 |  |
 
 # Parts
 
-## Version ? components
+## Version WM610_GRCP_5G8_V? components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
@@ -28,7 +28,7 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| 2x8pin Pin Header Con. | Interboard [Pin Header](https://en.wikipedia.org/wiki/Pin_header) connector to the Main board |
 
 # Service interfaces
 
