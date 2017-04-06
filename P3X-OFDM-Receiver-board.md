@@ -25,7 +25,10 @@ There are multiple versions of the board.
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| IG810 LB2_68013_TX ? | m1500 | Radio transmitter programming. |
+| unknown | m1900 | Lightbridge FPGA air part. |
 
 # External interfaces
 
