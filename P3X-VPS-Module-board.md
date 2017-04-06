@@ -21,7 +21,10 @@ The known variants have only minor differences.
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| unknown | m1700 | Camera positioning measurement firmware. |
+| unknown | m1701 | Sonar altitude measurement firmware. |
 
 # External interfaces
 
