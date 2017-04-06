@@ -41,10 +41,10 @@ There are multiple versions of the board. For each version, there are two sub-va
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| A9S75, EDB8132B | m0100, m0101 | Takes care of video encoding and controls firmware update process. Controls SD card slot. Consists of loader (01) and application (00).  |
+| A9S75, EDB8132B, MX30LF | m0100, m0101 | Takes care of video encoding and controls firmware update process. Controls SD card slot. Consists of loader (01) and application (00).  |
 | DM365, IS43DR, NW361 | m0800 | Secondary video encoding channel, only in P3X; prepares video for FPV transmission through Lightbridge. |
 | DSPIC33 ? | m0400 | Gimbal control. |
-| STM32 F407 | m???? |  |
+| STM32F407 | m???? |  |
 
 # External interfaces
 
