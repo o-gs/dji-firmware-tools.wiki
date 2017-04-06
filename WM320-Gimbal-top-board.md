@@ -39,7 +39,10 @@ There are multiple versions of the board. For each version, there are two sub-va
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| Ambarella A9 | m0100, m0101 | Takes care of video encoding and controls firmware update process. |
+| DM365, IS43DR, NW361 | m0800 | Secondary video encoding channel, only in P3X; prepares video for FPV transmission. |
 
 # External interfaces
 
