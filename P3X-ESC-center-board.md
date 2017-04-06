@@ -28,7 +28,10 @@ There are multiple versions of the board, divided into two major lines.
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| unknown | m1200-m1204 | Electronic speed control programming. |
+| unknown | m0305, m0306 | Flight controller (MC) programming, loader(05) and application(06). |
 
 # External interfaces
 
