@@ -20,7 +20,9 @@ There are multiple versions of the board.
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| unknown | m0305, m0306 | Flight controller (MC) programming, loader(05) and application(06). |
 
 # External interfaces
 
