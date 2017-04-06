@@ -17,7 +17,7 @@ There are multiple versions of the board.
 
 # Parts
 
-## Version P00928.03 components
+## Versions WM323_INTERFACE_V* and P00928.* components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
@@ -25,7 +25,7 @@ There are multiple versions of the board.
 | ISSI 1513 IS43DR16640B-250BLI K063 8KR254000V1 | 1 | DRAM Chip DDR2 SDRAM 1Gbit 64Mx16 |  |
 | 4XE17 NW361 5ZP5 | 1 | Micron NAND Flash |  |
 
-## Version P01213.02 components
+## Version P01213.* components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
