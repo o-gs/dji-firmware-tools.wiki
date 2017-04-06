@@ -17,7 +17,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| STM32F 102CBU6 GH24W 93 CHN 536 | 1 |  |  |
+| STM32F 102CBU6 GH24W 93 CHN 536 | 1 | Mainstream USB Access line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 48 MHz CPU, USB FS | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f102/stm32f102cb.html) |
 | ATH542 84DM Y A36XAA | 1 |  |  |
 | AEKF | 1 |  |  |
 | AEUF | 1 |  |  |
@@ -29,6 +29,7 @@ There are multiple versions of the board.
 | --------------------- | ---------------------- | --------------- |
 | IG810 LB2_68013_TX ? | m1500 | Radio transmitter programming. |
 | unknown | m1900 | Lightbridge FPGA air part. |
+| STM32F102 | m???? |  |
 
 # External interfaces
 
