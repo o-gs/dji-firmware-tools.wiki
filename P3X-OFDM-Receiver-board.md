@@ -31,7 +31,7 @@ There are multiple versions of the board.
 | IAEU6 | 1 |  |  |
 | 53 625 | 1 |  |  |
 | VS6 U | 1 |  |  |
-| CY7GB8013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 |  |  |
+| CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 | PA 5206 WNSA | 2 |  |  |
 | Artosyn AR8003 CAK841 1603 | 1 |  |  |
 | Artosyn AR8001 612P6042 | 1 |  |  |
