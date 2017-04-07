@@ -19,12 +19,12 @@ There are multiple versions of the board, divided into two major lines.
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | WE 7443551920 D5604 | 1 | WE-HCI SMD Flat Wire High Current Inductor | [datasheet](https://katalog.we-online.de/pbs/datasheet/7443551920.pdf) |
-| 54AXVTT G4 DRV8301 | 1 |  |  |
-| 6504 GA5P1P | 1 |  |  |
+| 54AXVTT G4 DRV8301 | 4 | 3-Phase Brushless Motor Pre-Driver with Dual Current Sense Amps and Buck Converter | [description](http://www.ti.com/product/DRV8301) |
+| AON 6504 GA5P1P | 6x4 | 30V N-Channel AlphaMOS | [datasheet](www.aosmd.com/pdfs/datasheet/AON6504.pdf) |
 | S2AJ3? X25116 | 1 | mistake in reading symbol? |  |
-| Dji ESC2-D02 G5B55AY2? 98? | 1 |  |  |
+| Dji ESC2-D02 G5B55AY2? 98? | 4 |  |  |
 | 585379 357 XY 434 | 1 | mistake in reading symbol? |  |
-| CAP PY 220 V TZ | 1 |  |  |
+| CAP PY 220 V TZ | 3 | electrolytic capacitor  |  |
 
 # Programming
 
