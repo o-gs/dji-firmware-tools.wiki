@@ -18,10 +18,23 @@ There are multiple versions of the board.
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | STM32F 102CBU6 GH24W 93 CHN 536 | 1 | Mainstream USB Access line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 48 MHz CPU, USB FS | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f102/stm32f102cb.html) |
-| ATH542 84DM Y A36XAA | 1 |  |  |
-| AEKF | 1 |  |  |
+| ATH542 84DM Y A36XAA | 1 | 8-pin EPPROM integrated chip |  |
+| AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
 | AEUF | 1 |  |  |
+| K7K CN | 1 |  |  |
 | PA 6DA | 1 |  |  |
+| Xlat 20.000 605E | 1 | quartz oscillator |  |
+| M9Y9975 46.5.8 | 1 | quartz oscillator? |  |
+| S 20 | 4 |  |  |
+| Xlat 24.000 68 | 1 |  |  |
+| Xlat T120 Px25 | 1 |  |  |
+| IAEU6 | 1 |  |  |
+| 53 625 | 1 |  |  |
+| VS6 U | 1 |  |  |
+| CY7GB8013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 |  |  |
+| PA 5206 WNSA | 2 |  |  |
+| Artosyn AR8003 CAK841 1603 | 1 |  |  |
+| Artosyn AR8001 612P6042 | 1 |  |  |
 
 # Programming
 
