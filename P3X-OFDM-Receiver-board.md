@@ -31,7 +31,7 @@ There are multiple versions of the board.
 | IAEU6 | 1 |  |  |
 | 53 625 | 1 |  |  |
 | VS6 U | 1 |  |  |
-| CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
+| CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 | PA 5206 WNSA | 2 |  |  |
 | Artosyn AR8003 CAK841 1603 | 1 |  |  |
 | Artosyn AR8001 612P6042 | 1 |  |  |
@@ -40,10 +40,11 @@ There are multiple versions of the board.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| IG810 LB2_68013_TX ? | m1500 | Radio transmitter programming. |
+| cy7c68013a | m1500 | Radio transmitter programming. |
 | unknown | m1900 | Lightbridge FPGA air part. |
 | STM32F102 | m???? |  |
 | unknown | m0900 | MCU 'NXP LPC1765' ? |
+
 
 # External interfaces
 
