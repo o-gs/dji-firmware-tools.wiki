@@ -22,7 +22,7 @@ There are multiple versions of the board, divided into two major lines.
 | 54AXVTT G4 DRV8301 | 4 | 3-Phase Brushless Motor Pre-Driver with Dual Current Sense Amps and Buck Converter | [description](http://www.ti.com/product/DRV8301) |
 | AON 6504 GA5P1P | 6x4 | 30V N-Channel AlphaMOS | [datasheet](www.aosmd.com/pdfs/datasheet/AON6504.pdf) |
 | S2AJ3? X25116 | 1 | mistake in reading symbol? |  |
-| Dji IESC2000 CB58APCVT 980 | 4 |  |  |
+| Dji IESC2000 CB58APCVT 980 | 4 | Electronic Speed Control MCU; suspiciously similar to TMS320F28027F | [description](http://www.ti.com/product/TMS320F28027F) |
 | 585379 357 XY 434 | 1 | mistake in reading symbol? |  |
 | CAP PY 220 V TZ | 3 | electrolytic capacitor  |  |
 
