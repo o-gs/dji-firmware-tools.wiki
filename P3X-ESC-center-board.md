@@ -6,11 +6,11 @@ The ESC center board contains all four Electronic Speed Control circuits of the 
 
 There are multiple versions of the board, divided into two major lines.
 
-| Marking               | Overview |
-| --------------------- | ---------------------- |
-| WM320_ESC_CENT_v4 |  |
-| P01012.07 |  |
-| P01012.09 |  |
+| Marking            | Overview |
+| ------------------ | ---------------------- |
+| WM320_ESC_CENT_v4  |  |
+| P01012.07          |  |
+| P01012.09          |  |
 
 # Parts
 
@@ -24,6 +24,7 @@ There are multiple versions of the board, divided into two major lines.
 | S2AJ3? X25116 | 1 | mistake in reading symbol? |  |
 | Dji IESC2000 CB58APCVT 980 | 4 | Electronic Speed Control MCU; suspiciously similar to TMS320F28027F | [description](http://www.ti.com/product/TMS320F28027F) |
 | 585379 357 XY 434 | 1 | mistake in reading symbol? |  |
+| S2Aj3 LM25116 32 | 1 | 6-42V Wide Vin, Current Mode Synchronous Buck Controller | [description](http://www.ti.com/product/LM25116) |
 | CAP PY 220 V TZ | 3 | electrolytic capacitor  |  |
 
 # Programming
