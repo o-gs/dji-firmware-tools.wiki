@@ -29,8 +29,13 @@ Variants of the board itself:
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| TODO |  |  |  |
+| Altera Cyclone | 1 | SoC FPGA with integrated transceiver; either version IV or V |  |
 
+## Version WM610_GRCP_MAIN_V* components
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| Altera Cyclone | 1 | SoC FPGA with integrated transceiver; either version IV or V |  |
 
 # Programming
 
