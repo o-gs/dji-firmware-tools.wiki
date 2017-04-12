@@ -8,10 +8,9 @@ There are multiple versions of the board, divided into two major lines.
 
 | Marking            | Overview |
 | ------------------ | ---------------------- |
-| WM320_ESC_CENT_v4  | Part P3-33, near release version |
-| P01006.05          | Part P3-33, later version for original 2312 motors |
-| P01012.07          | Part P3-96, modified version for updated 2312A motors |
-| P01012.09          |  |
+| WM320_ESC_CENT_v4  | Part P3-33, release version for original 2312 motors |
+| P01012.07          |  |
+| P01012.09          | Part P3-96, modified version for updated 2312A motors |
 
 # Parts
 
