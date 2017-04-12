@@ -1,6 +1,7 @@
 # Function
 
 Flight controller (also called Main Controller) board is soldered at the top of the ESC center board. Its CPU runs Real-Time Operating System which acquires readings from all sensors and sends control signals to motors ESC units.
+The same controller board can be mounted on P3C, P3X and P3S esc center boards.
 
 # Variants
 
@@ -16,7 +17,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| TODO |  |  |  |
+| MR65 F404E1 L1343 | 1 | IMU |  |
 
 # Programming
 
@@ -63,11 +64,11 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of the P01006.05 board:
+Top of a P01006.05 board soldered on P3X:
 
 ![P3X Flight Controller aka MC board v5 top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-top.png)
 
-Bottom of the P01006.05 board:
+Bottom of the P01006.05 board soldered on P3X:
 
 ![P3X Flight Controller aka MC board v5 bottom](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-btm.png)
 
