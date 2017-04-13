@@ -92,6 +92,10 @@ IMU board above a P01006.05 board soldered on P3C:
 
 [![P3C IMU board vX top](P3X-photos/P3C-Flight-Controller-aka-MC-IMU-boardvX-mq.jpg)](P3X-photos/P3C-Flight-Controller-aka-MC-IMU-boardvX.png)
 
+Another IMU board board from P3C:
+
+[![P3C IMU board vX instance B top](P3X-photos/P3C-Flight-Controller-aka-MC-IMU-boardvXb-mq.jpg)](P3X-photos/P3C-Flight-Controller-aka-MC-IMU-boardvXb.png)
+
 # Schematics
 
 No schematics available.
