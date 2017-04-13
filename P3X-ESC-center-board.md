@@ -134,6 +134,10 @@ Bottom of the 2nd P01012.09 board:
 
 [![P3X ESC center 2nd board v9 with MC bottom](P3X-photos/P3X-ESC-center-boardv9b-with-MC-btm-mq.jpg)](P3X-photos/P3X-ESC-center-boardv9b-with-MC-btm.png)
 
+Top of an unknown board, but with real IESC-2000 chip marking:
+
+[![P3X unknownn ESC center board with real chip marking top](P3X-photos/P3X-ESC-center-boardvX-real-chip-marking1-mq.jpg)](P3X-photos/P3X-ESC-center-boardvX-real-chip-marking1.png)
+
 # Schematics
 
 No schematics available.
