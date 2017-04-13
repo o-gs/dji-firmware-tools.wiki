@@ -30,7 +30,7 @@ There are multiple versions of the board, divided into two major lines.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| IESC2000 (TMS320F28027F) | m1200-m1204 | Electronic speed control programming. |
+| IESC2000 (TMS320F28027F) | m1200-m1203 | Electronic speed control programming. |
 
 # External interfaces
 
