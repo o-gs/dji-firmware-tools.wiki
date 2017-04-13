@@ -27,7 +27,13 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| MR65 F404E1 L1343 | 1 | IMU |  |
+| MP65 F404E1 L1343 | 1 | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit) |  |
+
+## Version P01006.0? components
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| MP65 V179C1 L1508 | 1 | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit) |  |
 
 # Programming
 
