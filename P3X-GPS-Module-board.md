@@ -1,3 +1,13 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
 # Function
 
 The GPS module provides the Flight Controller with current GPS coordinates.

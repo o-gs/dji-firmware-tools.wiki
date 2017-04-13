@@ -1,3 +1,13 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
 # Function
 
 DJI Intelligent Flight Battery for P3 is a 4480mAh, 15.2V LiPo4s battery, supporting up to 23 minutes of flight time. The battery also has built-in sensors and bright LEDs that let you know the status and remaining power.

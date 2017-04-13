@@ -1,3 +1,13 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
 # Function
 
 The Visual Positioning System board contains a camera and a sonar. It is able to stabilize position of the drone indoors and in situations where GPS isn't available. It only works at low altitudes.

@@ -1,3 +1,13 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
 # Function
 
 Flight controller (also called Main Controller) board is soldered at the top of the ESC center board. Its CPU runs Real-Time Operating System which acquires readings from all sensors and sends control signals to motors ESC units.
@@ -66,11 +76,11 @@ The following service pads exist on this board:
 
 Top of a P01006.05 board soldered on P3X:
 
-![P3X Flight Controller aka MC board v5 top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-top.png)
+[![P3X Flight Controller aka MC board v5 top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-top.png)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-top.png)
 
 Bottom of the P01006.05 board soldered on P3X:
 
-![P3X Flight Controller aka MC board v5 bottom](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-btm.png)
+[![P3X Flight Controller aka MC board v5 bottom](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-btm.png)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-btm.png)
 
 IMU board above a P01006.05 board soldered on P3C:
 
