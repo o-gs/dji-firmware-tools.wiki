@@ -21,7 +21,7 @@ There are multiple versions of the board, divided into two major lines.
 | WE 7443551920 D5604 | 1 | WE-HCI SMD Flat Wire High Current Inductor | [datasheet](https://katalog.we-online.de/pbs/datasheet/7443551920.pdf) |
 | 54AXVTT G4 DRV8301 | 4 | 3-Phase Brushless Motor Pre-Driver with Dual Current Sense Amps and Buck Converter | [description](http://www.ti.com/product/DRV8301) |
 | AON 6504 GA5P1P | 6x4 | 30V N-Channel AlphaMOS | [datasheet](www.aosmd.com/pdfs/datasheet/AON6504.pdf) |
-| Dji IESC2000 CB58APCVT 980 | 4 | Electronic Speed Control MCU; suspiciously similar to TMS320F28027F | [description](http://www.ti.com/product/TMS320F28027F) |
+| Dji IESC2000 CB58APCVT 980 | 4 | Electronic Speed Control MCU; rebranded S320 980 F28027FPTT CB49CKR0T; TMS320F28027F Piccolo Microcontroller with InstaSPIN-FOC | [description](http://www.ti.com/product/TMS320F28027F) |
 | 585379 357 XY 434 | 1 | mistake in reading symbol? |  |
 | S2AJ3 LM25116 32 | 1 | 6-42V Wide Vin, Current Mode Synchronous Buck Controller | [description](http://www.ti.com/product/LM25116) |
 | CAP PY 220 V TZ | 3 | electrolytic capacitor  |  |
@@ -30,7 +30,7 @@ There are multiple versions of the board, divided into two major lines.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| IESC2000 | m1200-m1204 | Electronic speed control programming. |
+| IESC2000 (TMS320F28027F) | m1200-m1204 | Electronic speed control programming. |
 
 # External interfaces
 
@@ -134,7 +134,7 @@ Bottom of the 2nd P01012.09 board:
 
 [![P3X ESC center 2nd board v9 with MC bottom](P3X-photos/P3X-ESC-center-boardv9b-with-MC-btm-mq.jpg)](P3X-photos/P3X-ESC-center-boardv9b-with-MC-btm.png)
 
-Top of an unknown board, but with real IESC-2000 chip marking:
+Top of an unknown board, but with real IESC2000 chip marking:
 
 [![P3X unknownn ESC center board with real chip marking top](P3X-photos/P3X-ESC-center-boardvX-real-chip-marking1-mq.jpg)](P3X-photos/P3X-ESC-center-boardvX-real-chip-marking1.png)
 
