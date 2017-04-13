@@ -4,7 +4,7 @@ Known boards of DJI products are listed below:
 | Board                                                  | Part number | Item              | Product                |
 | ------------------------------------------------------ |:-----------:| ----------------- | ---------------------- |
 | [[ESC center board|P3X ESC center board]] | P3-33 P3-96 | quadcopter body   | Phantom 3 Pro/Adv      |
-| [[Flight Controller aka MC|P3 Flight Controller aka MC]] | P3-33 P3-96 | quadcopter body   | Phantom 3 Pro/Adv      |
+| [[Flight Controller aka MC|P3 Flight Controller aka MC]] | P3-33 P3-96 | quadcopter body   | Phantom 3 (all)      |
 | [[OFDM Receiver board|P3X OFDM Receiver board]]        | P3-35       | quadcopter body   | Phantom 3 Pro/Adv      |
 | [[VPS Module board|P3X VPS Module board]]              | P3-36       | quadcopter body   | Phantom 3 Pro/Adv      |
 | [[GPS Module board|P3X GPS Module board]]              | P3-01       | quadcopter body   | Phantom 3 Pro/Adv      |
