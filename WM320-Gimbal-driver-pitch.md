@@ -29,7 +29,7 @@ Boards for P3X start from V3. Each pitch board variant has a corresponding [[rol
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | HV232Q 4CM  | 1 | 3.3V CAN transciever |  |
-| ADEF 329  | 6 | MOSFET N-Channel 20V 1.5A |  |
+| ADEF 329  | 6 | MOSFET N-Channel |  |
 
 # Programming
 
