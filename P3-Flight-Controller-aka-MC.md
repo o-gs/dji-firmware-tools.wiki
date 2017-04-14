@@ -29,7 +29,7 @@ There are multiple versions of the board.
 | --------------------- | ----:| ---------------------- | --------------- |
 | MP65 F404E1 L1343 | 1 | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6500 QFN Accelerometer gyroscope sensor | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
 | ? | 1 | Microcontroller |  |
-| ? | 1 | Barometer |  |
+| MEAS M3710J 560702 BA03 | 1 | Barometer/pressure sensor, 10-1.2BAR, QFN-8 |  |
 
 ## Version P01006.0? components
 
@@ -37,7 +37,7 @@ There are multiple versions of the board.
 | --------------------- | ----:| ---------------------- | --------------- |
 | MP65 V179C1 L1508 | 1 | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6500 QFN Accelerometer gyroscope sensor | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
 | ? | 1 | Microcontroller |  |
-| ? | 1 | Barometer |  |
+| MEAS M3710J 560702 BA03 | 1 | Barometer/pressure sensor, 10-1.2BAR, QFN-8 |  |
 
 # Programming
 
