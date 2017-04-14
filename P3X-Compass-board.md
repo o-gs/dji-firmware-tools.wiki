@@ -16,6 +16,10 @@ The 3D Compass module provides orientation data to the Flight Controller. It is 
 
 Only one version of the module is known.
 
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| P01144.01 | The only known version. |
+
 # Parts
 
 | Marking               | Amt. | Function | Specification |
@@ -38,9 +42,13 @@ No service pads exist on this board.
 
 # Board view
 
-Top of the board:
+Top of the v1 board:
 
 [![P3X Compass board v1 top](P3X-photos/P3X-Compass-boardv1-top-mq.jpg)](P3X-photos/P3X-Compass-boardv1-top.png)
+
+Bottom of the v1 board:
+
+[![P3X Compass board v1 bottom](P3X-photos/P3X-Compass-boardv1-btm-mq.jpg)](P3X-photos/P3X-Compass-boardv1-btm.png)
 
 # Schematics
 
