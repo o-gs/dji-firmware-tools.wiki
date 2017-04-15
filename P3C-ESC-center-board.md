@@ -52,7 +52,13 @@ The following service pads exist on this board:
 
 # Board view
 
-No photos available.
+Top of a P01103.06 board:
+
+[![P3C ESC center board v6 with MC top](P3X-photos/P3C-ESC-center-boardv6a-with-MC-top-mq.jpg)](P3X-photos/P3C-ESC-center-boardv6a-with-MC-top.png)
+
+Bottom of the P01103.06 board:
+
+[![P3C ESC center board v6 with MC bottom](P3X-photos/P3C-ESC-center-boardv6a-with-MC-btm-mq.jpg)](P3X-photos/P3C-ESC-center-boardv6a-with-MC-btm.png)
 
 # Schematics
 
