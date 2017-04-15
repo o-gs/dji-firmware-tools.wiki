@@ -14,7 +14,7 @@ The ESC center board contains all four Electronic Speed Control circuits of the 
 
 # Variants
 
-There are multiple versions of the board, divided into two major lines.
+There are multiple versions of the board.
 
 | Marking            | Overview |
 | ------------------ | ---------------------- |
