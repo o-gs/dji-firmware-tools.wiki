@@ -30,6 +30,8 @@ There are multiple versions of the board.
 | STM32F 102CBU6 GH24W 93 CHN 516 | 1 | Mainstream USB Access line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 48 MHz CPU, USB FS | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f102/stm32f102cb.html) |
 | ATH520 84DM Y | 1 | 8-pin EPPROM integrated chip |  |
 | 25Q064A 13E40 60 CHN 51712S | 1 | Micron Serial NOR Flash Memory; 64Mb, 1.8V, Multiple I/O, 4KB Sector Erase | [datasheet](https://www.micron.com/~/media/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_64mb_1_8v_65nm.pdf) |
+| AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
+| PA 5eD | 1 |  |  |
 
 ## Version P01007.14 components
 
