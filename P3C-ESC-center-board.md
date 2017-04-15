@@ -54,11 +54,29 @@ The following service pads exist on this board:
 
 Top of a P01103.06 board:
 
-[![P3C ESC center board v6 with MC top](P3C-photos/P3C-ESC-center-boardv6a-with-MC-top-mq.jpg)](P3C-photos/P3C-ESC-center-boardv6a-with-MC-top.png)
+[![P3C ESC center board v6 A with MC top](P3C-photos/P3C-ESC-center-boardv6a-with-MC-top-mq.jpg)](P3C-photos/P3C-ESC-center-boardv6a-with-MC-top.png)
 
 Bottom of the P01103.06 board:
 
-[![P3C ESC center board v6 with MC bottom](P3C-photos/P3C-ESC-center-boardv6a-with-MC-btm-mq.jpg)](P3C-photos/P3C-ESC-center-boardv6a-with-MC-btm.png)
+[![P3C ESC center board v6 A with MC bottom](P3C-photos/P3C-ESC-center-boardv6a-with-MC-btm-mq.jpg)](P3C-photos/P3C-ESC-center-boardv6a-with-MC-btm.png)
+
+Side view on top of a second P01103.06 board:
+
+[![P3C ESC center board v6 B with MC top perspective 1](P3C-photos/P3C-ESC-center-boardv6b-with-MC-top-pers1-mq.jpg)](P3C-photos/P3C-ESC-center-boardv6b-with-MC-top-pers1.png)
+
+[![P3C ESC center board v6 B with MC top perspective 2](P3C-photos/P3C-ESC-center-boardv6b-with-MC-top-pers2-mq.jpg)](P3C-photos/P3C-ESC-center-boardv6b-with-MC-top-pers2.png)
+
+Bottom of the P01103.06 board:
+
+[![P3C ESC center board v6 B with MC bottom](P3C-photos/P3C-ESC-center-boardv6b-with-MC-btm-mq.jpg)](P3C-photos/P3C-ESC-center-boardv6b-with-MC-btm.png)
+
+Top of a third P01103.06 board:
+
+[![P3C ESC center board v6 C with MC top](P3C-photos/P3C-ESC-center-boardv6c-with-MC-top-mq.jpg)](P3C-photos/P3C-ESC-center-boardv6c-with-MC-top.png)
+
+Bottom of the P01103.06 board:
+
+[![P3C ESC center board v6 C with MC bottom](P3C-photos/P3C-ESC-center-boardv6c-with-MC-btm-mq.jpg)](P3C-photos/P3C-ESC-center-boardv6c-with-MC-btm.png)
 
 # Schematics
 
