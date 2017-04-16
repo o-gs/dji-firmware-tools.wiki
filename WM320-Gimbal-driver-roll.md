@@ -95,11 +95,11 @@ Bottom of the Driver Roll V3 board:
 
 Top of a P00953.04 board:
 
-![WM320 Gimbal driver roll v4 top](P3X-photos/WM320-Gimbal-driver-roll-boardv4-top.png)
+[![WM320 Gimbal driver roll v4 A top](P3X-photos/WM320-Gimbal-driver-roll-boardv4a-top-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-boardv4a-top.png)
 
 Bottom of the P00953.04 board:
 
-![WM320 Gimbal driver roll v4 bottom](P3X-photos/WM320-Gimbal-driver-roll-boardv4-btm.png)
+[![WM320 Gimbal driver roll v4 A bottom](P3X-photos/WM320-Gimbal-driver-roll-boardv4a-btm-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-boardv4a-btm.png)
 
 View on the P00953.04 clean PCB (without components):
 
