@@ -70,13 +70,21 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of the v3 board:
+Top of a Driver Roll V3 board:
 
-![WM320 Gimbal driver roll v3 top](P3X-photos/WM320-Gimbal-driver-roll-boardv3-top.png)
+[![WM320 Gimbal driver roll v3 top](P3X-photos/WM320-Gimbal-driver-roll-boardv3a-top-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-boardv3a-top.png)
 
-Bottom of the v3 board:
+Bottom of the Driver Roll V3 board:
 
-![WM320 Gimbal driver roll v3 bottom](P3X-photos/WM320-Gimbal-driver-roll-boardv3-btm.png)
+[![WM320 Gimbal driver roll v3 bottom](P3X-photos/WM320-Gimbal-driver-roll-boardv3a-btm-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-boardv3a-btm.png)
+
+Top of a second Driver Roll V3 board:
+
+[![WM320 Gimbal driver roll v3 B top](P3X-photos/WM320-Gimbal-driver-roll-boardv3b-top-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-boardv3b-top.png)
+
+Bottom of the Driver Roll V3 board:
+
+[![WM320 Gimbal driver roll v3 B bottom](P3X-photos/WM320-Gimbal-driver-roll-boardv3b-btm-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-boardv3b-btm.png)
 
 Top of the v4 board:
 
