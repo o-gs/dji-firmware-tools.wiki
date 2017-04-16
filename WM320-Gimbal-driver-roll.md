@@ -20,8 +20,8 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 | --------------------- | ---------------------- |
 | Driver Roll V2        | Phantom 2 Vision+ |
 | Driver Roll V3        | Phantom 3 Pro/Adv early |
-| P00953.04 (V4)        | Phantom 3 Pro/Adv update 1 |
-| P00953.05 (V5)        | Phantom 3 Pro/Adv update 2 |
+| P00953.04             | Phantom 3 Pro/Adv update 1 |
+| P00953.05             | Phantom 3 Pro/Adv update 2 |
 
 # Parts
 
@@ -86,20 +86,21 @@ Bottom of the Driver Roll V3 board:
 
 [![WM320 Gimbal driver roll v3 B bottom](P3X-photos/WM320-Gimbal-driver-roll-boardv3b-btm-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-boardv3b-btm.png)
 
-Top of the v4 board:
+Top of a P00953.04 board:
 
 ![WM320 Gimbal driver roll v4 top](P3X-photos/WM320-Gimbal-driver-roll-boardv4-top.png)
 
-Bottom of the v4 board:
+Bottom of the P00953.04 board:
 
 ![WM320 Gimbal driver roll v4 bottom](P3X-photos/WM320-Gimbal-driver-roll-boardv4-btm.png)
 
-View on the v4 clean PCB (without components):
+View on the P00953.04 clean PCB (without components):
 
-![WM320 Gimbal driver roll pcb v4 top](P3X-photos/WM320-Gimbal-driver-roll-pcbv4-top.png)
-![WM320 Gimbal driver roll pcb v4 bottom](P3X-photos/WM320-Gimbal-driver-roll-pcbv4-btm.png)
+[![WM320 Gimbal driver roll pcb v4 top](P3X-photos/WM320-Gimbal-driver-roll-pcbv4-top-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-pcbv4-top.png)
 
-Top of the v5 board:
+[![WM320 Gimbal driver roll pcb v4 bottom](P3X-photos/WM320-Gimbal-driver-roll-pcbv4-btm-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-pcbv4-btm.png)
+
+Top of the P00953.05 board:
 
 ![WM320 Gimbal driver roll v5 top](P3X-photos/WM320-Gimbal-driver-roll-boardv5-top.png)
 
