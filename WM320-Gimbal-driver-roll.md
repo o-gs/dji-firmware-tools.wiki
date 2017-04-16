@@ -29,7 +29,7 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| HV232Q 47M  | 1 | 3.3V CAN transciever |  |
+| HV232Q 47M  | 1 | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
 | ADEF 044  | 3 |  |  |
 | 7804 | 3 | AON7804 30V Dual N-Channel MOSFET | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 
@@ -37,7 +37,8 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| HV232Q 47M  | 1 | 3.3V CAN transciever |  |
+| HV232Q 57D ABD5 G4 | 1 | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
+| DRV8313 571C AQKP | 1 | 2.5A Three Phase Brushless DC Motor Driver (PWM Ctrl) | [description](http://www.ti.com/product/DRV8313) |
 
 # Programming
 
