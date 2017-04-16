@@ -19,7 +19,7 @@ There are multiple versions of the board.
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | P01007.06 | First known version. |
-| P01007.08 |  |
+| P01007.08 | Different voltage regulator at bottom of the board. |
 | P01007.14 | Used in OFDM v2 module. |
 
 # Parts
