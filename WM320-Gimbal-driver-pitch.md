@@ -50,21 +50,21 @@ The service pads marking and placement is identical to the [[Gimbal driver roll 
 
 # Board view
 
-Top of the v4 board:
+Top of a Driver Pitch V4 board:
 
-[![WM320 Gimbal driver pitch v4 top](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-top.png)](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-top.png)
+[![WM320 Gimbal driver pitch v4 top](P3X-photos/WM320-Gimbal-driver-pitch-boardv4a-top-mq.jpg)](P3X-photos/WM320-Gimbal-driver-pitch-boardv4a-top.png)
 
-Bottom of the v4 board:
+Bottom of the Driver Pitch V4 board:
 
-[![WM320 Gimbal driver pitch v4 bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-btm.png)](P3X-photos/WM320-Gimbal-driver-pitch-boardv4-btm.png)
+[![WM320 Gimbal driver pitch v4 bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv4a-btm-mq.jpg)](P3X-photos/WM320-Gimbal-driver-pitch-boardv4a-btm.png)
 
-Bottom of the v5 board:
+Bottom of another Driver Pitch V4 board:
 
-[![WM320 Gimbal driver pitch v4 bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv5-btm.png)](P3X-photos/WM320-Gimbal-driver-pitch-boardv5-btm.png)
+[![WM320 Gimbal driver pitch v4 B bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv4b-btm-mq.jpg)](P3X-photos/WM320-Gimbal-driver-pitch-boardv4b-btm.png)
 
-Bottom of the board in unknown version, but with chip markings visible:
+Bottom of a P00954.05 board:
 
-[![WM320 Gimbal driver pitch board vXa bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardvXa-btm.png)](P3X-photos/WM320-Gimbal-driver-pitch-boardvXa-btm.png)
+[![WM320 Gimbal driver pitch v5 bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardv5-btm.png)](P3X-photos/WM320-Gimbal-driver-pitch-boardv5-btm.png)
 
 View on the P00954.05 clean PCB (without components):
 
