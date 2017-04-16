@@ -48,7 +48,13 @@ The following service pads exist on this board:
 
 # Board view
 
-No photos available.
+Top of a P01036.02 board:
+
+[![WM321 Gimbal sensor board v2 A top](P3C-photos/WM321-Camera-sensor-boardv2-top-mq.jpg)](P3C-photos/WM321-Camera-sensor-boardv2-top.png)
+
+Bottom of the P01036.02 board:
+
+[![WM321 Gimbal sensor board v2 A bottom](P3C-photos/WM321-Camera-sensor-boardv2-btm-mq.jpg)](P3C-photos/WM321-Camera-sensor-boardv2-btm.png)
 
 # Schematics
 
