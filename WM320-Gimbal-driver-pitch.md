@@ -20,11 +20,11 @@ Boards for P3X start from V3. Each pitch board variant has a corresponding [[rol
 | --------------------- | ---------------------- |
 | Driver Pitch V3       | Phantom 3 Pro/Adv early |
 | Driver Pitch V4       | Phantom 3 Pro/Adv update 1 |
-| P009??.05 (V5)        | Phantom 3 Pro/Adv update 2 |
+| P00954.05             | Phantom 3 Pro/Adv update 2 |
 
 # Parts
 
-## Version P009??.05 components
+## Version P00954.05 components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
@@ -65,6 +65,12 @@ Bottom of the v5 board:
 Bottom of the board in unknown version, but with chip markings visible:
 
 [![WM320 Gimbal driver pitch board vXa bottom](P3X-photos/WM320-Gimbal-driver-pitch-boardvXa-btm.png)](P3X-photos/WM320-Gimbal-driver-pitch-boardvXa-btm.png)
+
+View on the P00954.05 clean PCB (without components):
+
+[![WM320 Gimbal driver roll pcb v4 top](P3X-photos/WM320-Gimbal-driver-pitch-pcbv4-top-mq.jpg)](P3X-photos/WM320-Gimbal-driver-pitch-pcbv4-top.png)
+
+[![WM320 Gimbal driver roll pcb v4 bottom](P3X-photos/WM320-Gimbal-driver-pitch-pcbv4-btm-mq.jpg)](P3X-photos/WM320-Gimbal-driver-pitch-pcbv4-btm.png)
 
 # Schematics
 
