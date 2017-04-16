@@ -25,12 +25,19 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 
 # Parts
 
+## Version Driver Roll V? components
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| HV232Q 47M  | 1 | 3.3V CAN transciever |  |
+| ADEF 044  | 3 |  |  |
+| 7804 | 3 | AON7804 30V Dual N-Channel MOSFET | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
+
 ## Version P00953.0? components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | HV232Q 47M  | 1 | 3.3V CAN transciever |  |
-| ADEF 044  | 3 | MOSFET N-Channel |  |
 
 # Programming
 
