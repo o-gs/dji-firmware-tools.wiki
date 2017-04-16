@@ -52,7 +52,13 @@ The following service pads exist on this board:
 
 # Board view
 
-No photos available.
+Top of a P01117.T4 board:
+
+[![WM321 Gimbal top board v4 A top](P3C-photos/WM321-Gimbal-top-boardv4a-top-mq.jpg)](P3C-photos/WM321-Gimbal-top-boardv4a-top.png)
+
+Bottom of the P01117.T4 board:
+
+[![WM321 Gimbal top board v4 A bottom](P3C-photos/WM321-Gimbal-top-boardv4a-btm-mq.jpg)](P3C-photos/WM321-Gimbal-top-boardv4a-btm.png)
 
 # Schematics
 
