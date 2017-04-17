@@ -47,7 +47,13 @@ TODO
 
 # Board view
 
-No photos available.
+Top of a P01072.06 board:
+
+[![WM321 Gimbal driver roll v6 top](P3C-photos/WM321-Gimbal-driver-roll-boardv6a-top-mq.jpg)](P3C-photos/WM321-Gimbal-driver-roll-boardv6a-top.png)
+
+Bottom of the P01072.06 board:
+
+[![WM321 Gimbal driver roll v6 bottom](P3C-photos/WM321-Gimbal-driver-roll-boardv6a-btm-mq.jpg)](P3C-photos/WM321-Gimbal-driver-roll-boardv6a-btm.png)
 
 # Schematics
 
