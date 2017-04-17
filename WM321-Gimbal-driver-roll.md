@@ -18,6 +18,7 @@ Each pitch board variant has a corresponding [[pitch board|WM321 Gimbal driver p
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
+| P01072.05             |  |
 | P01072.06             |  |
 
 # Parts
@@ -46,6 +47,14 @@ There are two connectors on the board:
 TODO
 
 # Board view
+
+Top of a P01072.05 board:
+
+[![WM321 Gimbal driver roll v5 top](P3C-photos/WM321-Gimbal-driver-roll-boardv5a-top-mq.jpg)](P3C-photos/WM321-Gimbal-driver-roll-boardv5a-top.png)
+
+Bottom of the P01072.06 board:
+
+[![WM321 Gimbal driver roll v5 bottom](P3C-photos/WM321-Gimbal-driver-roll-boardv5a-btm-mq.jpg)](P3C-photos/WM321-Gimbal-driver-roll-boardv5a-btm.png)
 
 Top of a P01072.06 board:
 
