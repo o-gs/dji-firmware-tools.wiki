@@ -28,4 +28,5 @@ Known boards of DJI Phantom 3 Standard (P3C) and 4K (P34K) are listed below:
 | [[Gimbal driver roll|WM321 Gimbal driver roll]]        |  | gimbal w/camera   | Phantom 3 Std |
 | [[Gimbal driver pitch|WM321 Gimbal driver pitch]]      | ? | gimbal w/camera   | Phantom 3 Std |
 | [[Camera sensor board|WM321 Camera sensor board]]      | ? | gimbal w/camera   | Phantom 3 Std |
+| [[Camera encoder board|WM321 Camera encoder board]]      | ? | gimbal w/camera   | Phantom 3 Std |
 | [[Battery Intelligent board|P3 Battery Intelligent board]] | P3-12       | battery | Phantom 3 (all) |
