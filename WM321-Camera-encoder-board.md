@@ -1,0 +1,61 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
+# Function
+
+The Camera encoder board in P3C is connected to sensor board. It contains a video encoder chipset which allows writing the video and photos to a SD card.
+
+# Variants
+
+The known variants are listed below.
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| P01246.01 |  |
+
+# Parts
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| TODO | 1 |  |  |
+
+# Programming
+
+TODO
+
+# External interfaces
+
+The board contains one connector:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Board view
+
+Top of a P01246.01 board:
+
+[![WM321 Camera encoder board v1 A top](P3C-photos/WM321-Camera-encoder-boardv2a-top-mq.jpg)](P3C-photos/WM321-Camera-encoder-boardv2a-top.png)
+
+Bottom of the P01246.01 board:
+
+[![WM321 Camera encoder board v1 A bottom](P3C-photos/WM321-Camera-encoder-boardv2a-btm-mq.jpg)](P3C-photos/WM321-Camera-encoder-boardv2a-btm.png)
+
+# Schematics
+
+No schematics available.
