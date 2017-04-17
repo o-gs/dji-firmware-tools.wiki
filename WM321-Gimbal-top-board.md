@@ -60,6 +60,14 @@ Bottom of the P01117.T4 board:
 
 [![WM321 Gimbal top board v4 A bottom](P3C-photos/WM321-Gimbal-top-boardv4a-btm-mq.jpg)](P3C-photos/WM321-Gimbal-top-boardv4a-btm.png)
 
+Top of another P01117.T4 board:
+
+[![WM321 Gimbal top board v4 B top](P3C-photos/WM321-Gimbal-top-boardv4b-top-mq.jpg)](P3C-photos/WM321-Gimbal-top-boardv4b-top.png)
+
+Bottom of the P01117.T4 board:
+
+[![WM321 Gimbal top board v4 B bottom](P3C-photos/WM321-Gimbal-top-boardv4b-btm-mq.jpg)](P3C-photos/WM321-Gimbal-top-boardv4b-btm.png)
+
 # Schematics
 
 No schematics available.
