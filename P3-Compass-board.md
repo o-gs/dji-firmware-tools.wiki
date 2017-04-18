@@ -18,7 +18,8 @@ Only one version of the module is known.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| P01144.01 | The only known version. |
+| P01144.01 | The first version. |
+| P01144.02 |  |
 
 # Parts
 
@@ -42,13 +43,21 @@ No service pads exist on this board.
 
 # Board view
 
-Top of the v1 board:
+Top of a P01144.01 board from P3X:
 
 [![P3X Compass board v1 top](P3X-photos/P3X-Compass-boardv1-top-mq.jpg)](P3X-photos/P3X-Compass-boardv1-top.png)
 
-Bottom of the v1 board:
+Bottom of the P01144.01 board:
 
 [![P3X Compass board v1 bottom](P3X-photos/P3X-Compass-boardv1-btm-mq.jpg)](P3X-photos/P3X-Compass-boardv1-btm.png)
+
+Top of a P01144.02 board from P3C:
+
+[![P3C Compass board v2 top](P3X-photos/P3C-Compass-boardv2a-top-mq.jpg)](P3X-photos/P3C-Compass-boardv2a-top.png)
+
+Bottom of the P01144.02 board:
+
+[![P3C Compass board v2 bottom](P3X-photos/P3C-Compass-boardv2a-btm-mq.jpg)](P3X-photos/P3C-Compass-boardv2a-btm.png)
 
 # Schematics
 
