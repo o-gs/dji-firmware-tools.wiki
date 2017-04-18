@@ -8,7 +8,7 @@ Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed b
 | [[OFDM Receiver board|P3X OFDM Receiver board]]        | P3-35       | quadcopter body   | Phantom 3 Pro/Adv |
 | [[VPS Module board|P3X VPS Module board]]              | P3-36       | quadcopter body   | Phantom 3 Pro/Adv |
 | [[GPS Module board|P3X GPS Module board]]              | P3-01       | quadcopter body   | Phantom 3 Pro/Adv |
-| [[Compass board|P3X Compass board]]                    | P3-29       | quadcopter body   | Phantom 3 Pro/Adv |
+| [[Compass board|P3 Compass board]]                     | P3-29       | quadcopter body   | Phantom 3 (all)   |
 | [[Gimbal top board|WM320 Gimbal top board]]            | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
 | [[Gimbal driver roll|WM320 Gimbal driver roll]]        | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
 | [[Gimbal driver pitch|WM320 Gimbal driver pitch]]      | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
@@ -20,12 +20,13 @@ Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed b
 
 Known boards of DJI Phantom 3 Standard (P3C) and 4K (P34K) are listed below:
 
-| Board                                                  | Part number | Item              | Product                |
-| ------------------------------------------------------ |:-----------:| ----------------- | ---------------------- |
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[ESC center board|P3C ESC center board]]              | ? | quadcopter body   | Phantom 3 Std      |
 | [[Flight Controller aka MC|P3 Flight Controller aka MC]] | ? | quadcopter body   | Phantom 3 (all) |
+| [[Compass board|P3 Compass board]]                     | P3-29       | quadcopter body   | Phantom 3 (all)   |
 | [[Gimbal top board|WM321 Gimbal top board]]            | ? | gimbal w/camera   | Phantom 3 Std |
-| [[Gimbal driver roll|WM321 Gimbal driver roll]]        |  | gimbal w/camera   | Phantom 3 Std |
+| [[Gimbal driver roll|WM321 Gimbal driver roll]]        | ? | gimbal w/camera   | Phantom 3 Std |
 | [[Gimbal driver pitch|WM321 Gimbal driver pitch]]      | ? | gimbal w/camera   | Phantom 3 Std |
 | [[Camera sensor board|WM321 Camera sensor board]]      | ? | gimbal w/camera   | Phantom 3 Std |
 | [[Camera encoder board|WM321 Camera encoder board]]      | ? | gimbal w/camera   | Phantom 3 Std |
