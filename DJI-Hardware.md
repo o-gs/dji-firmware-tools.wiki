@@ -25,7 +25,7 @@ Known boards of DJI Phantom 3 Standard (P3C) and 4K (P34K) are listed below:
 | [[ESC center board|P3C ESC center board]]              | ? | quadcopter body   | Phantom 3 Std      |
 | [[Flight Controller aka MC|P3 Flight Controller aka MC]] | ? | quadcopter body   | Phantom 3 (all) |
 | [[Compass board|P3 Compass board]]                     | P3-29       | quadcopter body   | Phantom 3 (all)   |
-| [[Transmitter board|P3C transmitter board]             | ? | quadcopter body   | Phantom 3 Std |
+| [[Transmitter board|P3C transmitter board]]            | ? | quadcopter body   | Phantom 3 Std |
 | [[Gimbal top board|WM321 Gimbal top board]]            | ? | gimbal w/camera   | Phantom 3 Std |
 | [[Gimbal driver roll|WM321 Gimbal driver roll]]        | ? | gimbal w/camera   | Phantom 3 Std |
 | [[Gimbal driver pitch|WM321 Gimbal driver pitch]]      | ? | gimbal w/camera   | Phantom 3 Std |
