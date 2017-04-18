@@ -53,11 +53,11 @@ Bottom of the P01144.01 board:
 
 Top of a P01144.02 board from P3C:
 
-[![P3C Compass board v2 top](P3X-photos/P3C-Compass-boardv2a-top-mq.jpg)](P3X-photos/P3C-Compass-boardv2a-top.png)
+[![P3C Compass board v2 top](P3C-photos/P3C-Compass-boardv2a-top-mq.jpg)](P3C-photos/P3C-Compass-boardv2a-top.png)
 
 Bottom of the P01144.02 board:
 
-[![P3C Compass board v2 bottom](P3X-photos/P3C-Compass-boardv2a-btm-mq.jpg)](P3X-photos/P3C-Compass-boardv2a-btm.png)
+[![P3C Compass board v2 bottom](P3C-photos/P3C-Compass-boardv2a-btm-mq.jpg)](P3C-photos/P3C-Compass-boardv2a-btm.png)
 
 # Schematics
 
