@@ -18,6 +18,7 @@ There are multiple versions of the board.
 
 | Marking            | Overview |
 | ------------------ | ---------------------- |
+| P01103.05          |  |
 | P01103.06          |  |
 
 # Parts
@@ -51,6 +52,14 @@ The following service pads exist on this board:
 | TODO  |  |
 
 # Board view
+
+Top of a P01103.05 board:
+
+[![P3C ESC center board v5 A with MC top](P3C-photos/P3C-ESC-center-boardv5a-with-MC-top-mq.jpg)](P3C-photos/P3C-ESC-center-boardv5a-with-MC-top.png)
+
+Bottom of the P01103.05 board:
+
+[![P3C ESC center board v5 A with MC bottom](P3C-photos/P3C-ESC-center-boardv5a-with-MC-btm-mq.jpg)](P3C-photos/P3C-ESC-center-boardv5a-with-MC-btm.png)
 
 Top of a P01103.06 board:
 
