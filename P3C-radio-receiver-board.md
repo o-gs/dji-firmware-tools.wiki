@@ -10,7 +10,7 @@
 
 # Function
 
-The transmitter board contains radio transceiver which receives communication from the remote controller and sends back telemetry data.
+The radio receiver board contains bidirectional radio link which receives communication from the remote controller and sends back telemetry data.
 
 # Variants
 
@@ -54,11 +54,11 @@ The following service pads exist on this board:
 
 Top of a P01104.03 board:
 
-[![P3C transmitter board V3 item A top](P3C-photos/P3C-transmitter-boardv3a-top-mq.jpg)](P3C-photos/P3C-transmitter-boardv3a-top.png)
+[![P3C receiver board V3 item A top](P3C-photos/P3C-receiver-boardv3a-top-mq.jpg)](P3C-photos/P3C-receiver-boardv3a-top.png)
 
 Bottom of the P01104.03 board:
 
-[![P3C transmitter board V3 item A bottom](P3C-photos/P3C-transmitter-boardv3a-btm-mq.jpg)](P3C-photos/P3C-transmitter-boardv3a-btm.png)
+[![P3C receiver board V3 item A bottom](P3C-photos/P3C-receiver-boardv3a-btm-mq.jpg)](P3C-photos/P3C-receiver-boardv3a-btm.png)
 
 # Schematics
 
