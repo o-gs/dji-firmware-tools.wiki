@@ -58,6 +58,11 @@ Bottom of the P00995.03 board:
 
 [![GL358aW 5G8 RF board v3 A bottom](P3C-photos/GL358aW-5G8-rf-boardv3a-btm-mq.jpg)](P3C-photos/GL358aW-5G8-rf-boardv3a-btm.png)
 
+Top of a second P00995.03 board:
+
+[![GL358aW 5G8 RF board v3 B top](P3C-photos/GL358aW-5G8-rf-boardv3b-top-mq.jpg)](P3C-photos/GL358aW-5G8-rf-boardv3b-top.png)
+
+
 # Schematics
 
 No schematics available.
