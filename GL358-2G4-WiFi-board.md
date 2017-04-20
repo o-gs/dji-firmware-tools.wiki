@@ -58,6 +58,14 @@ Bottom of the P00994.04 board:
 
 [![GL358aW 2G4 RF board v4 A bottom](P3C-photos/GL358aW-2G4-rf-boardv4a-btm-mq.jpg)](P3C-photos/GL358aW-2G4-rf-boardv4a-btm.png)
 
+Top of a second P00994.04 board:
+
+[![GL358aW 2G4 RF board v4 B top](P3C-photos/GL358aW-2G4-rf-boardv4b-top-mq.jpg)](P3C-photos/GL358aW-2G4-rf-boardv4b-top.png)
+
+Bottom of the P00994.04 board:
+
+[![GL358aW 2G4 RF board v4 B bottom](P3C-photos/GL358aW-2G4-rf-boardv4b-btm-mq.jpg)](P3C-photos/GL358aW-2G4-rf-boardv4b-btm.png)
+
 # Schematics
 
 No schematics available.
