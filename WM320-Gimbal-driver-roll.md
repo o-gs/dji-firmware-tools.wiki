@@ -29,9 +29,13 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| HV232Q 47M  | 1 | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
+| HV232Q 4CM ACVS G4  | 1 | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
+| AEKF | 1 |  |  |
+| RC43 | 1 |  |  |
+| MAPB 3806 967 | 1 |  |  |
+| T120 MeMo | 1 | Quartz oscillator |  |
 | ADEF 044  | 3 |  |  |
-| 7804 | 3 | AON7804 30V Dual N-Channel MOSFET | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
+| 7804 GV5K18 | 3 | AON7804 30V Dual N-Channel MOSFET | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 
 ## Version P00953.0? components
 
@@ -39,6 +43,7 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 | --------------------- | ----:| ---------------------- | --------------- |
 | HV232Q 57D ABD5 G4 | 1 | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
 | DRV8313 571C AQKP | 1 | 2.5A Three Phase Brushless DC Motor Driver (PWM Ctrl) | [description](http://www.ti.com/product/DRV8313) |
+| T120 | 1 | Quartz oscillator |  |
 
 # Programming
 
