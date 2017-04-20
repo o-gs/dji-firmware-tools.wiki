@@ -58,6 +58,10 @@ Bottom of the P01129.05 board:
 
 [![GL358wA Main board v5 A bottom](P3C-photos/GL358wA-Main-boardv5a-btm-mq.jpg)](P3C-photos/GL358wA-Main-boardv5a-btm.png)
 
+Top of a second P01129.05 board:
+
+[![GL358wA Main board v5 B top](P3C-photos/GL358wA-Main-boardv5b-top-mq.jpg)](P3C-photos/GL358wA-Main-boardv5b-top.png)
+
 # Schematics
 
 No schematics available.
