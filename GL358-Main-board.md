@@ -18,11 +18,11 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| P01129.05 |  |
 
 # Parts
 
-## Version ? components
+## Version P01129.05 components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
@@ -50,7 +50,13 @@ The following service pads exist on this board:
 
 # Board view
 
-No photos available.
+Top of a P01129.05 board:
+
+[![GL358wA Main board v5 A top](P3C-photos/GL358wA-Main-boardv5a-top-mq.jpg)](P3C-photos/GL358wA-Main-boardv5a-top.png)
+
+Bottom of the P01129.05 board:
+
+[![GL358wA Main board v5 A bottom](P3C-photos/GL358wA-Main-boardv5a-btm-mq.jpg)](P3C-photos/GL358wA-Main-boardv5a-btm.png)
 
 # Schematics
 
