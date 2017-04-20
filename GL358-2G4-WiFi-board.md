@@ -18,11 +18,11 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| P00994.04 |  |
 
 # Parts
 
-## Version ? components
+## Version P00994.04 components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
@@ -50,7 +50,13 @@ The following service pads exist on this board:
 
 # Board view
 
-No photos available.
+Top of a P00994.04 board:
+
+[![GL358aW 2G4 RF board v4 A top](P3C-photos/GL358aW-2G4-rf-boardv4a-top-mq.jpg)](P3C-photos/GL358aW-2G4-rf-boardv4a-top.png)
+
+Bottom of the P00994.04 board:
+
+[![GL358aW 2G4 RF board v4 A bottom](P3C-photos/GL358aW-2G4-rf-boardv4a-btm-mq.jpg)](P3C-photos/GL358aW-2G4-rf-boardv4a-btm.png)
 
 # Schematics
 
