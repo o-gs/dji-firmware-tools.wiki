@@ -18,11 +18,11 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| P00995.03 |  |
 
 # Parts
 
-## Version ? components
+## Version P00995.03 components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
@@ -50,7 +50,13 @@ The following service pads exist on this board:
 
 # Board view
 
-No photos available.
+Top of a P00995.03 board:
+
+[![GL358aW 5G8 RF board v3 A top](P3C-photos/GL358aW-5G8-rf-boardv3a-top-mq.jpg)](P3C-photos/GL358aW-5G8-rf-boardv3a-top.png)
+
+Bottom of the P00995.03 board:
+
+[![GL358aW 5G8 RF board v3 A bottom](P3C-photos/GL358aW-5G8-rf-boardv3a-btm-mq.jpg)](P3C-photos/GL358aW-5G8-rf-boardv3a-btm.png)
 
 # Schematics
 
