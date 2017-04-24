@@ -30,6 +30,7 @@ Variants of the board itself:
 | Marking | Overview |
 | ------- | ---------------------- |
 | WM610_GRCP_MAIN_V3 |  |
+| P01024.07 | GL300A board. |
 | P01298.01 |  |
 | P01298.05 |  |
 
@@ -76,6 +77,14 @@ Top of a WM610_GRCP_MAIN_V3 board from P3X:
 Bottom of the WM610_GRCP_MAIN_V3 board:
 
 [![GL300A Main board v3 btm](P3X-photos/GL300a-Main-boardv1b-btm-mq.jpg)](P3X-photos/GL300a-Main-boardv1b-btm.png)
+
+Top of a P01024.07 board:
+
+[![GL300a Main board v7 top](P3X-photos/GL300a-Main-boardv7a-top-mq.jpg)](P3X-photos/GL300a-Main-boardv7a-top.png)
+
+Bottom of the P01024.07 board:
+
+[![GL300a Main board v7 bottom](P3X-photos/GL300a-Main-boardv7a-btm-mq.jpg)](P3X-photos/GL300a-Main-boardv7a-btm.png)
 
 Top of a P01298.01 board:
 
