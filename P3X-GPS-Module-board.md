@@ -18,8 +18,10 @@ There are multiple versions of the board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
+| WM320_GPS_V3_PCB | In the drone submitted for FCC certification. |
 | P00857 | Version with u-blox markings on the chip. |
 | P01100.06 | Version with Dji markings on the chip. |
+| P01100.08 | Minor update. |
 
 # Parts
 
@@ -59,21 +61,37 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of the v1 board, antenna visible:
+Top of a WM320_GPS_V3_PCB board, antenna visible:
+
+[![GPS Module board v3 top](P3X-photos/P3X-GPS-Module-boardv3-top-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv3-top.png)
+
+Bottom of the WM320_GPS_V3_PCB board, SMD components visible:
+
+[![GPS Module board v3 bottom](P3X-photos/P3X-GPS-Module-boardv3-btm-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv3-btm.png)
+
+Top of a P00857 board, antenna visible:
 
 [![GPS Module board v1 top](P3X-photos/P3X-GPS-Module-boardv1-top-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv1-top.png)
 
-Bottom of the v1 board, SMD components visible:
+Bottom of the P00857 board, SMD components visible:
 
 [![GPS Module board v1 bottom](P3X-photos/P3X-GPS-Module-boardv1-btm-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv1-btm.png)
 
-Top of the v6 board:
+Top of a P01100.06 board:
 
 [![GPS Module board v6 top](P3X-photos/P3X-GPS-Module-boardv6-top-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv6-top.png)
 
-Bottom of the v6 board:
+Bottom of the P01100.06 board:
 
 [![GPS Module board v6 bottom](P3X-photos/P3X-GPS-Module-boardv6-btm-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv6-btm.png)
+
+Top of a P01100.08 board:
+
+[![GPS Module board v8 top](P3X-photos/P3X-GPS-Module-boardv8-top-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv8-top.png)
+
+Bottom of the P01100.08 board:
+
+[![GPS Module board v8 bottom](P3X-photos/P3X-GPS-Module-boardv8-btm-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv8-btm.png)
 
 # Schematics
 
