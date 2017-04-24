@@ -35,8 +35,8 @@ There are multiple versions of the board.
 | ISSI 1513 IS43DR16640B-250BLI K063 8KR254000V1 | 1 | DRAM Chip DDR2 SDRAM 1Gbit 64Mx16 |  |
 | 4XE17 NW361 5ZP5 | 1 | Micron NAND Flash |  |
 | GL650G KJE0637 4832111 | 1 | Genesys Logic USB 2.0 STT Hub Controller | [description](http://www.genesyslogic.com/en/product_view.php?show=21) [datasheet](http://www.kean.com.au/oshw/WR703N/GL850G%20USB%20Hub%201.07.pdf) |
-| 24.000 33 BY LI | 1 | crystal oscillator |  |
-| T120 MaNO | 1 | crystal oscillator? |  |
+| 24.000 33 BY LI | 1 | crystal oscillator, 24 MHz |  |
+| T120 MaNO | 1 | crystal oscillator, 12 MHz |  |
 | B44 | 1 | SMD diode |  |
 | 5R1 | 1 | SMD resistor, 50 Ohm |  |
 
