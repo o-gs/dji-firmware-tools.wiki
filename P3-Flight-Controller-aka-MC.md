@@ -94,11 +94,11 @@ Bottom of the P01006.05 board soldered on P3X:
 
 Top of a P01006.05 board soldered on P3C:
 
-[![P3C Flight Controller aka MC board v5 top](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-top.png)](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-top.png)
+[![P3C Flight Controller aka MC board v5 top](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-top-mq.jpg)](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-top.png)
 
 Bottom of the P01006.05 board soldered on P3C:
 
-[![P3C Flight Controller aka MC board v5 bottom](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-btm.png)](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-btm.png)
+[![P3C Flight Controller aka MC board v5 bottom](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-btm-mq.jpg)](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-btm.png)
 
 IMU board above a P01006.05 board soldered on P3C:
 
