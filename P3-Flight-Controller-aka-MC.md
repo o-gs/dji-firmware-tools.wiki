@@ -28,7 +28,7 @@ There are multiple versions of the board.
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | MP65 F404E1 L1343 | 1 | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6500 QFN Accelerometer gyroscope sensor | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
-| ? | 1 | Microcontroller |  |
+| STM32F417? | 1 | Microcontroller with 32-bit ARM Cortex-M4 core at 168 MHz; model unverified - may also be NXP chip? | [description](www.st.com/en/microcontrollers/stm32f407-417.html) |
 | MEAS M3710J 560702 BA03 | 1 | Barometer/pressure sensor, 10-1.2BAR, QFN-8 |  |
 
 ## Version P01006.0? components
