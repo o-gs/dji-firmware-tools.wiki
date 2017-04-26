@@ -28,7 +28,7 @@ There are multiple versions of the board.
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | MP65 F404E1 L1343 | 1 | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6500 QFN Accelerometer gyroscope sensor | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
-| STM32F417? | 1 | Microcontroller with 32-bit ARM Cortex-M4 core at 168 MHz; model unverified - may also be NXP chip? | [description](www.st.com/en/microcontrollers/stm32f407-417.html) |
+| STM32F427IIH6 | 1 |  ARM Cortex-M4 core with DSP and FPU, 2 Mbytes Flash, 180 MHz CPU, ART Accelerator, Chrom-ART Accelerator, FMC with SDRAM | [description](http://www.st.com/en/microcontrollers/stm32f427ii.html) |
 | MEAS M3710J 560702 BA03 | 1 | Barometer/pressure sensor, 10-1.2BAR, QFN-8 |  |
 
 ## Version P01006.0? components
@@ -36,14 +36,14 @@ There are multiple versions of the board.
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | MP65 V179C1 L1508 | 1 | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6500 QFN Accelerometer gyroscope sensor | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
-| ? | 1 | Microcontroller |  |
+| STM32F427IIH6 | 1 |  ARM Cortex-M4 core with DSP and FPU, 2 Mbytes Flash, 180 MHz CPU, ART Accelerator, Chrom-ART Accelerator, FMC with SDRAM | [description](http://www.st.com/en/microcontrollers/stm32f427ii.html) |
 | MEAS M3710J 560702 BA03 | 1 | Barometer/pressure sensor, 10-1.2BAR, QFN-8 |  |
 
 # Programming
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| unknown | m0305, m0306 | Flight controller (MC) programming, loader(05) and application(06). |
+| STM32F427IIH6 | m0305, m0306 | Flight controller (MC) programming, loader(05) and application(06). |
 
 # External interfaces
 
