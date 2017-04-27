@@ -10,11 +10,11 @@
 
 # Function
 
-The top gimbal board is responsible for video processing and encoding for both SD-card output and live FPV feed. It also controls the gimbal.
+The top gimbal board is responsible for video processing and encoding for both SD-card output and live FPV feed. It also controls the gimbal, and contains yaw motor driver. Drivers for two remaining gimbal motors are placed on separate boards.
 
 # Variants
 
-There are multiple versions of the board. For each version, there are two sub-variants which differ in the amount of components mounted on the board - P3S version in which Ambarella chip controls both video channels, and P3X version which contains additional hardware compressor for FPV feed. When Ambarella chip is focused only on SD-card video output, it is able to process 4K video.
+There are multiple versions of the board. For each version, there are two sub-variants which differ in the amount of components mounted on the board - P3S version in which Ambarella chip controls both video channels, and P3X version which contains additional hardware compressor for FPV feed. When Ambarella chip is focused only on SD-card video output, it is able to process 4K video. The additional video encoder of P3X also allows greater FPV feed bit rate than a second pipeline within Ambarella chip.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
