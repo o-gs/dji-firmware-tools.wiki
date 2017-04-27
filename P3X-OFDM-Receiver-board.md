@@ -64,7 +64,7 @@ There are multiple versions of the board.
 | --------------------- | ---------------------- | --------------- |
 | cy7c68013a | m1500 | Radio transmitter programming. |
 | unknown | m1900 | Lightbridge FPGA air part. |
-| STM32F102 | m???? |  |
+| STM32F103 | m???? |  |
 | unknown | m0900 | MCU 'NXP LPC1765' ? |
 
 
