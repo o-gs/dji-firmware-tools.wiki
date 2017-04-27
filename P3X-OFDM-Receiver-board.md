@@ -33,6 +33,7 @@ There are multiple versions of the board.
 | 25Q064A 13E40 60 CHN 51712S | 1 | Micron Serial NOR Flash Memory; 64Mb, 1.8V, Multiple I/O, 4KB Sector Erase | [datasheet](https://www.micron.com/~/media/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_64mb_1_8v_65nm.pdf) |
 | AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
 | PA 5eD | 1 |  |  |
+| AD9363BBCZ? | 1 | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
 
 ## Version P01007.14 components
 
@@ -54,8 +55,8 @@ There are multiple versions of the board.
 | VS6 U | 1 |  |  |
 | CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 | PA 5206 WNSA | 2 |  |  |
-| Artosyn AR8003 CAK841 1603 | 1 |  |  |
-| Artosyn AR8001 612P6042 | 1 |  |  |
+| Artosyn AR8003 CAK841 1603 | 1 | RF transciever |  |
+| Artosyn AR8001 612P6042 | 1 | Video encoder |  |
 
 # Programming
 
