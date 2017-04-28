@@ -10,7 +10,7 @@
 
 # Function
 
-The top gimbal board is responsible for video processing and encoding for both SD-card output and live FPV feed. It also controls the gimbal, and contains yaw motor driver. Drivers for two remaining gimbal motors are placed on separate boards.
+The top gimbal board is responsible for video processing and encoding for both SD-card output and live FPV feed. It also controls the gimbal, and contains yaw motor driver. Drivers for two remaining gimbal motors are placed on separate boards. Since this is the board which contains SD-card slot, it controls firmware update process when a card with new firmware is inserted.
 
 # Variants
 
