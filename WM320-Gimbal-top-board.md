@@ -45,7 +45,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | AEKF | 2 | 8-leg chip |  |
 | ADEF 089  | 3 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 OV5U11 | 3 | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
-| T120 MhNK | 2 | Quartz oscillator |  |
+| T120 MhNK | 2 | Quartz oscillator, 12 MHz |  |
 
 # Programming
 
