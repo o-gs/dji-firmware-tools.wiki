@@ -86,27 +86,31 @@ The following service pads exist on this board:
 
 Top of a P01006.05 board soldered on P3X:
 
-[![P3X Flight Controller aka MC board v5 top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-top.png)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-top.png)
+[![P3X Flight Controller aka MC board v5 top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-top.png)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-top.png)
 
 Bottom of the P01006.05 board soldered on P3X:
 
-[![P3X Flight Controller aka MC board v5 bottom](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-btm.png)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5-btm.png)
+[![P3X Flight Controller aka MC board v5 bottom](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-btm.png)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-btm.png)
 
 Top of a P01006.05 board soldered on P3C:
 
-[![P3C Flight Controller aka MC board v5 top](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-top-mq.jpg)](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-top.png)
+[![P3C Flight Controller aka MC board v5 top](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5a-top-mq.jpg)](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5a-top.png)
 
 Bottom of the P01006.05 board soldered on P3C:
 
-[![P3C Flight Controller aka MC board v5 bottom](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-btm-mq.jpg)](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5-btm.png)
+[![P3C Flight Controller aka MC board v5 bottom](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5a-btm-mq.jpg)](P3C-photos/P3C-Flight-Controller-aka-MC-boardv5a-btm.png)
+
+Top of a P01006.05 board with black resin scrubbed out:
+
+[![P3X Flight Controller aka MC board v5 C top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5c-top.png)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5c-top.png)
 
 IMU board above a P01006.05 board soldered on P3C:
 
-[![P3C IMU board vX top](P3X-photos/P3C-Flight-Controller-aka-MC-IMU-boardvX-mq.jpg)](P3X-photos/P3C-Flight-Controller-aka-MC-IMU-boardvX.png)
+[![P3C IMU board vX top](P3C-photos/P3C-Flight-Controller-aka-MC-IMU-boardvXa-mq.jpg)](P3C-photos/P3C-Flight-Controller-aka-MC-IMU-boardvXa.png)
 
 Another IMU board board from P3C:
 
-[![P3C IMU board vX instance B top](P3X-photos/P3C-Flight-Controller-aka-MC-IMU-boardvXb-mq.jpg)](P3X-photos/P3C-Flight-Controller-aka-MC-IMU-boardvXb.png)
+[![P3C IMU board vX instance B top](P3C-photos/P3C-Flight-Controller-aka-MC-IMU-boardvXb-mq.jpg)](P3C-photos/P3C-Flight-Controller-aka-MC-IMU-boardvXb.png)
 
 # Schematics
 
