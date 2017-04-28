@@ -104,6 +104,10 @@ Top of a P01006.05 board with black resin scrubbed out:
 
 [![P3X Flight Controller aka MC board v5 C top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5c-top-mq.jpg)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5c-top.png)
 
+Top of a second P01006.05 board with black resin removed:
+
+[![P3X Flight Controller aka MC board v5 D top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5d-top-mq.jpg)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5d-top.png)
+
 IMU board above a P01006.05 board soldered on P3C:
 
 [![P3C IMU board vX top](P3C-photos/P3C-Flight-Controller-aka-MC-IMU-boardvXa-mq.jpg)](P3C-photos/P3C-Flight-Controller-aka-MC-IMU-boardvXa.png)
