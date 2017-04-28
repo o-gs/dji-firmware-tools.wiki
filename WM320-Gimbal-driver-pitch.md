@@ -29,7 +29,7 @@ Boards for P3X start from V3. Each pitch board variant has a corresponding [[rol
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | HV232Q | 1 | 3.3V CAN transciever |  |
-| ADEF 329  | 3 |  |  |
+| ADEF 329  | 3 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 | 3 | AON7804 30V Dual N-Channel MOSFET | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 
 ## Version P00954.05 components
