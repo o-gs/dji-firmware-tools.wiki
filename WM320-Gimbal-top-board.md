@@ -33,7 +33,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | Ambarella A9-A1-RH A1501 X1501-AN1 1R1 A9S75 | 1 | Ultra HD 4K Camera SoC | [datasheet](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
 | ARM1 STM32 F407IGH6 HPADU VQ KOR HP 501 | 1 | ARM-based 32-bit MCU | [description](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577/LN11) |
 | ISSI 1511 IS43DR16640B-250BLI K083 8KN373000V1 CHN | 1 | DDR2 SDRAM 64MB x16; used by DM365; only on 4K boards | [datasheet](https://www.issi.com/WW/pdf/43-46DR81280B-16640B.pdf) |
-| DSPIC33 EP128 MC504 1S02J70  | 1 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
+| DSPIC33 EP128 MC504 1S02J70  | 1 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; for yaw motor control | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
 | DAJ T1 51X DEX3 | 1 | Marking read mistake? |  |
 | YUBI T1 48 SOOF | 1 | Marking read mistake? |  |
 | MXIC X154009 MX30LF2G18AC-XKI 8C149000 | 1 | 3V SLC NAND Flash memory | [description](http://www.macronix.com/en-us/products/NAND-Flash/SLC-NAND-Flash/Pages/spec.aspx?p=MX30LF2G18AC) |
@@ -43,7 +43,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | 25R6 | 1 | 5-leg chip |  |
 | W1A0 | 1 |  |  |
 | AEKF | 2 | 8-leg chip |  |
-| ADEF 089 | 3 |  |  |
+| ADEF 089  | 3 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 OV5U11 | 3 | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 | T120 MhNK | 2 | Quartz oscillator |  |
 
