@@ -14,7 +14,7 @@ The Gimbal Driver Roll board contains ICs to drive the Roll Motor.
 
 # Variants
 
-Boards for P3X start from V3, as older versions were for P2V. Each roll board variant has a corresponding pitch board variant.
+Boards for P3X start from V3, as older versions were for P2V. Each roll board variant has a corresponding [[pitch board|WM320 Gimbal driver pitch]] variant.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
