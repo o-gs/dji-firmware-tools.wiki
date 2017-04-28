@@ -44,7 +44,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | W1A0 | 1 |  |  |
 | AEKF | 2 | 8-leg chip |  |
 | ADEF 089 | 3 |  |  |
-| 7604 OV5U11 | 3 |  |  |
+| 7804 OV5U11 | 3 | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 | T120 MhNK | 2 | Quartz oscillator |  |
 
 # Programming
