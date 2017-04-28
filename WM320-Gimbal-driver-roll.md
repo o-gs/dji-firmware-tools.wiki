@@ -34,7 +34,7 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 | RC43 | 1 |  |  |
 | MAPB 3806 967 | 1 |  |  |
 | T120 MeMo | 1 | Quartz oscillator, 12 MHz |  |
-| ADEF 044  | 3 |  |  |
+| ADEF 044  | 3 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 GV5K18 | 3 | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 
 ## Version P00953.0? components
