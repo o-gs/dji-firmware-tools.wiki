@@ -43,7 +43,7 @@ Boards for P3X start from V3. Each pitch board variant has a corresponding [[rol
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| DSPIC33 ? | n/a | Gimbal yaw control; reads yaw arm position potentiometer and supplies control signal to the motor driver circuit. Pre-programmed and not included in firmware updates. |
+| DSPIC33 ? | n/a | Gimbal pitch control; reads pitch arm position potentiometer and supplies control signal to the motor driver circuit. Pre-programmed and not included in firmware updates. |
 
 # External interfaces
 
