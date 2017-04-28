@@ -86,11 +86,11 @@ The following service pads exist on this board:
 
 Top of a P01006.05 board soldered on P3X:
 
-[![P3X Flight Controller aka MC board v5 top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-top.png)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-top.png)
+[![P3X Flight Controller aka MC board v5 top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-top-mq.jpg)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-top.png)
 
 Bottom of the P01006.05 board soldered on P3X:
 
-[![P3X Flight Controller aka MC board v5 bottom](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-btm.png)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-btm.png)
+[![P3X Flight Controller aka MC board v5 bottom](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-btm-mq.jpg)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5b-btm.png)
 
 Top of a P01006.05 board soldered on P3C:
 
@@ -102,7 +102,7 @@ Bottom of the P01006.05 board soldered on P3C:
 
 Top of a P01006.05 board with black resin scrubbed out:
 
-[![P3X Flight Controller aka MC board v5 C top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5c-top.png)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5c-top.png)
+[![P3X Flight Controller aka MC board v5 C top](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5c-top-mq.jpg)](P3X-photos/P3X-Flight-Controller-aka-MC-boardv5c-top.png)
 
 IMU board above a P01006.05 board soldered on P3C:
 
