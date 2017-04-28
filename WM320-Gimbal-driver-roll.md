@@ -48,7 +48,9 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| DSPIC33 ? | n/a | Gimbal roll control; reads roll arm position potentiometer and supplies control signal to the motor driver circuit. Pre-programmed and not included in firmware updates. |
 
 # External interfaces
 
