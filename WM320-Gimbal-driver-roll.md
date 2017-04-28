@@ -35,7 +35,7 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 | MAPB 3806 967 | 1 |  |  |
 | T120 MeMo | 1 | Quartz oscillator, 12 MHz |  |
 | ADEF 044  | 3 |  |  |
-| 7804 GV5K18 | 3 | AON7804 30V Dual N-Channel MOSFET | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
+| 7804 GV5K18 | 3 | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 
 ## Version P00953.0? components
 
