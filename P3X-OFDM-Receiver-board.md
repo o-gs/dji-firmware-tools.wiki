@@ -142,6 +142,14 @@ Bottom of the second P01007.06 board:
 
 [![P3X OFDM Receiver board v6 B bottom](P3X-photos/P3X-OFDM-Receiver-boardv6b-btm-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv6b-btm.png)
 
+Top of a third P01007.06 board (more markings visible):
+
+[![P3X OFDM Receiver board v6 C top](P3X-photos/P3X-OFDM-Receiver-boardv6c-top-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv6c-top.png)
+
+Bottom of the second P01007.06 board:
+
+[![P3X OFDM Receiver board v6 C bottom](P3X-photos/P3X-OFDM-Receiver-boardv6c-btm-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv6c-btm.png)
+
 Top of a P01007.08 board:
 
 [![P3X OFDM Receiver board v8 A top](P3X-photos/P3X-OFDM-Receiver-boardv8a-top-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv8a-top.png)
