@@ -14,7 +14,7 @@ The Gimbal Driver Roll board contains ICs to drive the Roll Motor.
 
 # Variants
 
-Each pitch board variant has a corresponding [[pitch board|WM321 Gimbal driver pitch]] variant.
+Each roll board variant has a corresponding [[pitch board|WM321 Gimbal driver pitch]] variant.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
