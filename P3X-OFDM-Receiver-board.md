@@ -29,10 +29,11 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | STM32F 103CBU6 GH24W 93 CHN 516 | 1 | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
-| ATH520 84DM Y | 1 | 8-pin SPI Serial EPPROM integrated chip |  |
+| ATH520 64DM Y | 1 | 8-pin SPI Serial EPPROM integrated chip |  |
 | 25Q064A 13E40 60 CHN 51712S | 1 | Micron Serial NOR Flash Memory; 64Mb, 1.8V, Multiple I/O, 4KB Sector Erase | [datasheet](https://www.micron.com/~/media/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_64mb_1_8v_65nm.pdf) |
 | AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
 | PA 5eD | 1 |  |  |
+| 1755 ADJ #518 0220 | 1 | 1.2A Low-Vin, Adjustable-Vout LDO Linear Regulator  | [description](http://www.analog.com/en/products/power-management/linear-regulators/adp1755.html) |
 | AD9363BBCZ? | 1 | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
 
 ## Version P01007.14 components
