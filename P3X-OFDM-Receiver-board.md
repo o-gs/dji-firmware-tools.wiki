@@ -10,17 +10,17 @@
 
 # Function
 
-The OFDM Receiver module is responsible for pairing with RC and communicating with it. It implements the Lightbridge technology, and is also a middleman between the gimbal and flight controller.
+The OFDM Receiver module is responsible for pairing with RC and communicating with it. The name comes from [Orthogonal Frequency Division Multiplexing](https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing) - which is a way of transferring broadband data. It implements the Lightbridge technology, and is also a middleman between the gimbal and flight controller.
 
 # Variants
 
-There are multiple versions of the board.
+There are multiple versions of the board, with two major lines. The older OFDM boards implement Lightbridge via Altera FPGA chip, while later boards use Artosyn SDR chips. Switching from multi-purpose chips to dedicated transceivers reduced cost and power consumption of the boards.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | P01007.06 | First known version. |
 | P01007.08 | Different voltage regulator at bottom of the board. |
-| P01007.14 | Used in OFDM v2 module. |
+| P01007.14 | Switched from FPGA to SDR; often called OFDM v2 module. |
 
 # Parts
 
@@ -146,7 +146,7 @@ Top of a third P01007.06 board (more markings visible):
 
 [![P3X OFDM Receiver board v6 C top](P3X-photos/P3X-OFDM-Receiver-boardv6c-top-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv6c-top.png)
 
-Bottom of the second P01007.06 board:
+Bottom of the third P01007.06 board:
 
 [![P3X OFDM Receiver board v6 C bottom](P3X-photos/P3X-OFDM-Receiver-boardv6c-btm-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv6c-btm.png)
 
