@@ -58,7 +58,21 @@ The following service pads exist on this board:
 
 # Board view
 
-No photos available.
+Top of an unknown WM610_GRCP_MAIN_V? board from GL658a:
+
+[![GL658a Main board vX top](P3X-photos/GL658a-Main-boardv1b-top-mq.jpg)](P3X-photos/GL658a-Main-boardv1b-top.png)
+
+Bottom of the WM610_GRCP_MAIN_V? board from GL658a:
+
+[![GL658a Main board vX btm](P3X-photos/GL658a-Main-boardv1b-btm-mq.jpg)](P3X-photos/GL658a-Main-boardv1b-btm.png)
+
+Top of an unknown WM610_GRCP_MAIN_V? board from GL658b:
+
+[![GL658b Main board vX top](P3X-photos/GL658b-Main-boardv1a-top-mq.jpg)](P3X-photos/GL658b-Main-boardv1a-top.png)
+
+Bottom of the WM610_GRCP_MAIN_V? board from GL658b:
+
+[![GL658b Main board vX btm](P3X-photos/GL658b-Main-boardv1a-btm-mq.jpg)](P3X-photos/GL658b-Main-boardv1a-btm.png)
 
 # Schematics
 
