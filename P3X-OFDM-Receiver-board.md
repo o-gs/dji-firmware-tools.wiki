@@ -44,7 +44,7 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | T120 MeLS | 1 | Quartz oscillator, 12 MHz |  |
 | 24.000 53 Rite | 1 | Quartz oscillator, 24 MHz |  |
 | ? 1C ? | 1 | unknown 16-pin chip |  |
-| Altera Cyclone | 1 | FPGA; model unknown |  |
+| Altera Cyclone V 5CEFA4U19I7 | 1 | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
 | CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 
 ## Version P01007.14 components
@@ -75,7 +75,7 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
 | cy7c68013a | m1500 | Radio transmitter programming. |
-| unknown | m1900 | Lightbridge FPGA air part. |
+| Altera Cyclone 5 E| m1900 | Lightbridge FPGA air part. |
 | STM32F103 | m???? |  |
 | unknown | m0900 | MCU 'NXP LPC1765' ? |
 
