@@ -84,25 +84,25 @@ Since this firmware is used on many various products, some of the flashing metho
 
 ## By official package in camera
 
-The official way of flashing the firmware is by inserting an SD card with firmware package file into the drone camera. The camera will extract modules from the package and distribute them to proper target components. It requires the firmware in bin form to exist in root directory of the sd card.
+The official way of flashing the firmware is by inserting an SD-card with firmware package file into the drone camera. The camera will extract modules from the package and distribute them to proper target components. It requires the firmware in bin form to exist in root directory of the SD-card.
 
 In order for the firmware to be accepted:
-- it cannot be compressed on the SD card
+- it cannot be compressed on the SD-card
 - no newer firmware should exist on the card
 - the firmware must have original file name, specific to the product
 - the firmware must match the product being updated
 - the new firmware needs to be newer than current, or current needs to allow rollback to the target version
-- if a file P3X_FW_DEBUG exists in the root directory of SD card, the version checking rules above does not apply
+- if a file P3X_FW_DEBUG exists in the root directory of SD-card, the version checking rules above does not apply
 
-After the upgrade, two logs will be created on the SD card. The more verbose log will have the hidden attribute set. It is best to check that log for a result information.
+After the upgrade, two logs will be created on the SD-card. The more verbose log will have the hidden attribute set. It is best to check that log for a result information.
 
 ## By firmware module in camera
 
-The camera can also upgrade specific modules of the drone if properly named files are found on the SD card. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer stick.
+The camera can also upgrade specific modules of the drone if properly named files are found on the SD-card. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer stick.
 
 The proper file name for P3C is "PMCAPPFw3.bin". For P3X and current firmware lower than P3X_FW_V01.05.0030, or P3S and current firmware lower than P3S_FW_V01.04.0010 the name is "MCAPPFw.bin". For newer current firmware version, the accepted file name in P3X and P3S is "PMCAPPFw3.bin".
 
-After the upgrade, log files will be created on SD card, similar to the method with package.
+After the upgrade, log files will be created on SD-card, similar to the method with package.
 
 ## By hardware programmer
 
@@ -110,6 +110,21 @@ The most independent and direct way of flashing is to connect STM STLink USB Pro
 
 # Interfaces
 
+It is possible to hook to several interfaces to monitor and influence the flight controller.
+
+## Debug serial interface
+
+Hooking a PC to the micro-USB connector in front of the drone gives access to an UART interface. Accessing this interface via terminal provides access to the flight logs in real-time. Transmission configuration is 115200 8N1. The interface also allow injecting commands to the drone, as long as they meet the binary packet format.
+
+## Inter-component serial interfaces
+
 The micro-controller uses several serial interfaces to communicate with other components. These interfaces can be easily monitored using USB UART module (also called USB to TTL converter, or FTDI adapter). The UART signal voltage needs to be 3.3V for the communication to work correctly. To connect to such interface, find corresponding RX and TX debug pads, and remember to connect ground as well. Transmission configuration is 115200 8N1.
 
+## Flight Controller Parameters API
+
 The Flight Controller also contains flight parameters array, which contains hundreds of parameters and their bounds. these flyc_params can be changed through mobile API, and bounds can be extended by modifying array within the firmware binary.
+
+## Flight logs SD-card
+
+The drone can be switched into "Flight logs mode" from a mobile application. This makes the flight controller provide access to its SD-card via the micro-USB connector on the front of the drone. The drone acts like a standard USB storage device, allowing both read and write access. The SD-card stores flight logs, but also contains information about rollback restrictions of the drone firmware.
+
