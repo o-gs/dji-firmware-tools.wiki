@@ -1,3 +1,12 @@
+### Table of Contents
+[Target](#target)  
+[Purpose](#purpose)  
+[Versions](#versions)  
+[Structure](#structure)  
+[OS and Libraries](#os-and-libraries)  
+[Flashing](#flashing)  
+[Interfaces](#interfaces)  
+
 # Target
 
 The firmware programs application part of STM32F427 micro-controller on the [[Flight Controller board|P3 Flight Controller aka MC]].
