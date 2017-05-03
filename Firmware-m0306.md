@@ -98,7 +98,7 @@ After the upgrade, two logs will be created on the SD card. The more verbose log
 
 The camera can also upgrade specific modules of the drone if properly named files are found on the SD card. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer stick.
 
-The proper file name for P3 Pro and current firmware lower than V01.05.0030 is "MCAPPFw.bin". For newer current firmware version, the accepted file name is "PMCAPPFw3.bin".
+The proper file name for P3C is "PMCAPPFw3.bin". For P3X and current firmware lower than P3X_FW_V01.05.0030, or P3S and current firmware lower than P3S_FW_V01.04.0010 the name is "MCAPPFw.bin". For newer current firmware version, the accepted file name in P3X and P3S is "PMCAPPFw3.bin".
 
 After the upgrade, log files will be created on SD card, similar to the method with package.
 
