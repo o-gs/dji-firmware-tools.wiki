@@ -82,7 +82,21 @@ No signatures of common libraries were found in the code.
 
 Since this firmware is used on many various products, some of the flashing methods may not be listed here. Some methods may also not apply to a specific platform.
 
-The official way of flashing the firmware is by inserting an SD card with firmware package file into 
+## By official package in camera
+
+The official way of flashing the firmware is by inserting an SD card with firmware package file into the drone camera. The camera will extract modules from the package and distribute them to proper target components. It requires the firmware in bin form to exist in root directory of the sd card.
+
+In order for the firmware to be accepted:
+- it cannot be compressed on the SD card
+- no newer firmware should exist on the card
+- the firmware must have original file name, specific to the product
+- the firmware must match the product being updated
+
+After the upgrade, two logs will be created on the SD card. The more verbose log will have the hidden attribute set. It is best to check that log for a result information.
+
+## By firmware file in camera
+
+The camera can also upgrade specific modules of the drone if properly named files are found on the SD card. 
 
 # Interfaces
 
