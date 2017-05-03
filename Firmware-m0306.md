@@ -108,6 +108,6 @@ The most independent and direct way of flashing is to connect STM STLink USB Pro
 
 # Interfaces
 
-The micro-controller uses several serial interfaces to communicate with other components. These interfaces can be easily monitored using USB UART module (also called USB to TTL converter, or FTDI adapter). The UART signal voltage needs to be 3.3V for the communication to work correctly.
+The micro-controller uses several serial interfaces to communicate with other components. These interfaces can be easily monitored using USB UART module (also called USB to TTL converter, or FTDI adapter). The UART signal voltage needs to be 3.3V for the communication to work correctly. To connect to such interface, find corresponding RX and TX debug pads, and remember to connect ground as well. Transmission configuration is 115200 8N1.
 
 The Flight Controller also contains flight parameters array, which contains hundreds of parameters and their bounds. these flyc_params can be changed through mobile API, and bounds can be extended by modifying array within the firmware binary.
