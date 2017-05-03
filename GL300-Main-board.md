@@ -29,7 +29,7 @@ Variants of the board itself:
 
 | Marking | Overview |
 | ------- | ---------------------- |
-| WM610_GRCP_MAIN_V3 |  |
+| WM610_GRCP_MAIN_V3 | Mostly used in GL658 Inspire controller; some evidence suggests that board was also used in early GL300A. |
 | P01024.07 | GL300A board. |
 | P01298.01 |  |
 | P01298.05 |  |
@@ -41,12 +41,6 @@ Variants of the board itself:
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | Altera Cyclone V 5CEFA4U19I7 | 1 | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
-
-## Version WM610_GRCP_MAIN_V* components
-
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| Altera Cyclone | 1 | SoC FPGA with integrated transceiver; either version IV or V |  |
 
 # Programming
 
