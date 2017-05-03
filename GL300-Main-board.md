@@ -14,7 +14,7 @@ The GL300 radio transmitter contains all vital elements on one board. The board 
 
 # Variants
 
-There are 3 variants of GL300 controller used in P3X/P3S products, and additional variants for P4 and Inspire.
+There are 3 variants of GL300 controller used in P3X/P3S products, and additional variants for P4. Very similar boards are also used in [[GL658 remote controllers|GL658 Main board]].
 
 | Marking | Overview |
 | ------- | ---------------------- |
