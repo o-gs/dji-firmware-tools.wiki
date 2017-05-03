@@ -40,7 +40,7 @@ Variants of the board itself:
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| Altera Cyclone | 1 | SoC FPGA with integrated transceiver; either version IV or V |  |
+| Altera Cyclone V 5CEFA4U19I7 | 1 | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
 
 ## Version WM610_GRCP_MAIN_V* components
 
