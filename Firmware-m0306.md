@@ -94,9 +94,17 @@ In order for the firmware to be accepted:
 
 After the upgrade, two logs will be created on the SD card. The more verbose log will have the hidden attribute set. It is best to check that log for a result information.
 
-## By firmware file in camera
+## By firmware module in camera
 
-The camera can also upgrade specific modules of the drone if properly named files are found on the SD card. 
+The camera can also upgrade specific modules of the drone if properly named files are found on the SD card. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer stick.
+
+The proper file name for P3 Pro and current firmware lower than V01.05.0030 is "MCAPPFw.bin". For newer current firmware version, the accepted file name is "PMCAPPFw3.bin".
+
+After the upgrade, log files will be created on SD card, similar to the method with package.
+
+## By hardware programmer
+
+The most independent and direct way of flashing is to connect STM STLink USB Programmer to proper pins of the Flight Controller board (SWD, SWDCLK, RES, GND, POWER), and do the flashing from PC using ST-LINK utility.
 
 # Interfaces
 
