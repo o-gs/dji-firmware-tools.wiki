@@ -1,0 +1,38 @@
+### Table of Contents
+[Target](#target)  
+[Purpose](#purpose)  
+[Versions](#versions)  
+[Structure](#structure)  
+[OS and Libraries](#os-and-libraries)  
+[Flashing](#flashing)  
+[Interfaces](#interfaces)  
+
+# Target
+
+The firmware programs application part of NXP micro-controller on the [[GL300 RC Main board|GL300 Main board]].
+
+# Purpose
+
+TODO
+
+# Versions
+
+TODO
+
+# Structure
+
+TODO
+
+# OS and Libraries
+
+The image is based on [uC/OS-III real time operating system](https://doc.micrium.com/display/osiiidoc/Preface).
+
+No signatures of common libraries were found in the code.
+
+# Flashing
+
+TODO
+
+# Interfaces
+
+TODO
