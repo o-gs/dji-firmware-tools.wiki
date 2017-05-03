@@ -36,3 +36,9 @@ Known boards of DJI Phantom 3 Standard (P3C) and 4K (P34K) are listed below:
 | [[RC 5G8 RF board|GL358 5G8 RF board]]                 | P3-74 | remote controller | Phantom 3 Std |
 | [[RC 900M RF board|GL358 900M RF board]]               | P3-75 | remote controller | Phantom 3 Std |
 | [[Battery Intelligent board|P3 Battery Intelligent board]] | P3-12       | battery | Phantom 3 (all) |
+
+Known boards of DJI Inspire 1 (WM610) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[RC Main board|GL658 Main board]]                     |             | remote controller | Inspire 1 |
