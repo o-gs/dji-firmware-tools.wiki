@@ -35,6 +35,8 @@ Variants of the board itself:
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | Altera Cyclone IV EF4CGXF27AF G CAAAF1301A KOREA | 1 | SoC FPGA with integrated transceiver |  |
+| NXP LPC1765 | 1 |  |  |
+
 
 # Programming
 
