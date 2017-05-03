@@ -8,7 +8,7 @@ The software is responsible of controlling flight - it gathers inputs from IMU, 
 
 # Versions
 
-There are two separate firmware version lines for different products, both running on the same hardware.
+There are two separate firmware version lines for different products, both running on the same hardware. One is marked 02.??.????, and the other is 03.??.????.
 
 | Marking | Packages | Overview |
 | ------- | -------- | -------- |
@@ -24,9 +24,9 @@ There are two separate firmware version lines for different products, both runni
 | 02.04.0005 | P3C_FW_V01.02.0040 P3S_FW_V01.05.0030 P3X_FW_V01.05.0030 |  |
 | 02.04.2565 | P3XW_FW_V01.01.0000 |  |
 | 02.04.2567 | P3C_FW_V01.03.0050 P3C_FW_V01.04.0050 P3S_FW_V01.06.0040 P3XW_FW_V01.02.0010 P3XW_FW_V01.03.0010 P3X_FW_V01.06.0040 WM610_FC550_FW_V01.08.00.92 WM610_FW_V01.08.00.92 |  |
-| 02.04.3328 | P3C_FW_V01.04.0060 P3C_FW_V01.04.0060 P3S_FW_V01.07.0060 P3XW_FW_V01.03.0020 P3X_FW_V01.07.0060 |  |
+| 02.04.3328 | P3C_FW_V01.04.0060 P3C_FW_V01.04.0060 P3S_FW_V01.07.0060 P3XW_FW_V01.03.0020 P3X_FW_V01.07.0060 | Unencrypted |
 | 02.04.3589 | P3C_FW_V01.05.0070 P3S_FW_V01.08.0080 P3XW_FW_V01.04.0030 P3X_FW_V01.08.0080 |  |
-| 02.04.3845 | P3C_FW_V01.05.0074 P3C_FW_V01.06.0083 P3C_FW_V01.06.0086 P3C_FW_V01.07.0082 P3C_FW_V01.07.0084 P3C_FW_V01.07.0090 P3XW_FW_V01.04.0036 P3XW_FW_V01.05.0040 |  |
+| 02.04.3845 | P3C_FW_V01.05.0074 P3C_FW_V01.06.0083 P3C_FW_V01.06.0086 P3C_FW_V01.07.0082 P3C_FW_V01.07.0084 P3C_FW_V01.07.0090 P3XW_FW_V01.04.0036 P3XW_FW_V01.05.0040 | Unencrypted |
 | 02.04.5127 | P3X_FW_V01.07.0043_beta |  |
 | 02.04.5136 | P3X_FW_V01.09.0021 |  |
 | 02.04.5138 | P3S_FW_V01.09.0060 P3X_FW_V01.09.0060 WM610_FC350Z_FW_V01.09.01.40 |  |
@@ -46,8 +46,8 @@ There are two separate firmware version lines for different products, both runni
 | 03.01.5166 | MATRICE600_FW_V01.00.00.43 |  |
 | 03.01.5243 | MATRICE600_FW_V02.00.00.21 |  |
 | 03.02.2626 | MATRICE600_FW_V01.00.00.44 |  |
-| 03.02.2652 | MATRICE600_FW_V01.00.0090 |  |
-| 03.02.2655 | MATRICE600_FW_V02.00.00.95 |  |
+| 03.02.2652 | MATRICE600_FW_V01.00.0090 | Unencrypted |
+| 03.02.2655 | MATRICE600_FW_V02.00.00.95 | Unencrypted |
 | 03.02.2814 | A3_FW_V01.04.00.00 A3_FW_V01.05.00.00 A3_FW_V01.06.00.00 |  |
 | 03.02.2854 | A3_FW_V01.06.00.01 |  |
 | 03.02.2859 | AM603_FW_V01.00.00.43 |  |
@@ -57,14 +57,14 @@ There are two separate firmware version lines for different products, both runni
 | 03.02.2880 | AM603_FW_V01.00.00.70 |  |
 | 03.02.2886 | AM603_FW_V01.00.00.80 |  |
 | 03.02.3070 | AI900_AGR_FW_V01.00.00.80 AI900_AGR_FW_V01.00.00.81 AI900_AGR_FW_V01.00.00.83 MATRICE600PRO_FW_V01.00.00.53 MATRICE600PRO_FW_V01.00.00.54 MATRICE600PRO_FW_V01.00.00.55 MATRICE600PRO_FW_V01.00.00.63 MATRICE600_FW_V01.00.00.53 MATRICE600_FW_V01.00.00.54 |  |
-| 03.02.3071 | AM603_FW_V02.00.00.12 |  |
+| 03.02.3071 | AM603_FW_V02.00.00.12 | Unencrypted |
 | 03.02.3326 | MG1S_FW_V01.00.00.02 |  |
 | 03.02.3609 | MATRICE600_FW_V01.00.00.56 |  |
 | 03.02.3616 | MATRICE600PRO_FW_V01.00.00.60 MATRICE600PRO_FW_V01.00.00.61 MATRICE600PRO_FW_V01.00.00.62 MATRICE600PRO_FW_V01.00.00.64 MATRICE600_FW_V01.00.00.60 |  |
 | 03.02.3838 | AI900_FW_V01.05.00.01 AM603_FW_V01.00.01.01 |  |
 | 03.02.4094 | A3_FW_V01.00.00.32 A3_FW_V01.06.00.10 MATRICE600PRO_FW_V01.00.00.80 MATRICE600_FW_V01.00.00.80 N3_FW_V01.00.01.01 N3_FW_V01.01.01.00 |  |
 | 10.00.0000 | A3_FW_V02.00.00.01 | Version marking doesn't look right |
-| 105.43.48898 | AI900_AGR_FW_V01.00.00.29 | Version marking doesn't look right |
+| 105.43.48898 | AI900_AGR_FW_V01.00.00.29 | Unencrypted; version marking doesn't look right |
 
 # Structure
 
