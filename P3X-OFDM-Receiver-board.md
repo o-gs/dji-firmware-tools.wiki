@@ -75,7 +75,7 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
 | cy7c68013a | m1500 | Radio transmitter programming. |
-| Altera Cyclone 5 E| m1900 | Lightbridge FPGA air part. |
+| Altera Cyclone 5 E| m1900 | Lightbridge FPGA air part; NAND flash memory stores the programming and the FPGA chip reads it during each startup. |
 | STM32F103 | m???? |  |
 | unknown | m0900 | MCU 'NXP LPC1765' ? |
 
