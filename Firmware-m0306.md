@@ -68,15 +68,21 @@ There are two separate firmware version lines for different products, both runni
 
 # Structure
 
-TODO
+Most of the published firmwares are encrypted, but there are a few versions published without encryption.
 
-# Libraries
+The unencrypted firmware is a memory image of ARM binary. During startup, it is being loaded into memory at address 0x8020000 and executed by a loader. Such memory images are usually prepared by first linking the file with all libraries, and then using ```objcopy -O binary``` to get the final file without ELF header. The ELF header can be re-created if the address and boundaries of sections are known.
 
-TODO
+# OS and Libraries
+
+The image is based on [uC/OS-III real time operating system](https://doc.micrium.com/display/osiiidoc/Preface).
+
+No signatures of common libraries were found in the code.
 
 # Flashing
 
-TODO
+Since this firmware is used on many various products, some of the flashing methods may not be listed here. Some methods may also not apply to a specific platform.
+
+The official way of flashing the firmware is by inserting an SD card with firmware package file into 
 
 # Interfaces
 
