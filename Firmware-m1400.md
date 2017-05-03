@@ -9,7 +9,7 @@
 
 # Target
 
-The firmware programs application part of NXP micro-controller on the [[GL300 RC Main board|GL300 Main board]].
+The firmware programs NXP LPC1765 micro-controller on [[GL300a RC Main board|GL300 Main board]]. Later GL300 models switched to NXP LPC1549, which has separate m1401 firmware.
 
 # Purpose
 
