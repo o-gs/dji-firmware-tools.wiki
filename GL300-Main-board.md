@@ -27,9 +27,9 @@ Variants of the board itself:
 
 | Marking | Overview |
 | ------- | ---------------------- |
-| WM610_GRCP_MAIN_V3 | Mostly used in [[GL658 Inspire controller|GL658 Main board]]; some evidence suggests that board was also used in early GL300A. |
+| WM610_GRCP_MAIN_V3 | Mostly used in [[GL658 Inspire controller|GL658 Main board]]; some evidence suggests that board was also used in early GL300A, but only this Altera V version. |
 | P01024.07 | The usual GL300A board. |
-| P01298.01 |  |
+| P01298.01 | Board introduced in GL300B, due to switch in Lightbridge implementation from FPGA to SDR chip.  |
 | P01298.05 | Used in GL300C. |
 
 # Parts
