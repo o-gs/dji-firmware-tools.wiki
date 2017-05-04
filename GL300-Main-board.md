@@ -22,26 +22,37 @@ There are 3 variants of GL300 controller used in P3X/P3S products, and additiona
 | GL300B  | Update for later P3X and P3S drones; video transcoding was moved to a chip within the board, and newer USB controller was used. |
 | GL300C  | Came out with P4, but also used for new P3X and P3S drones since. |
 | GL300E  | Used in P4P. |
-| GL658A  | Used in Inspire. |
-| GL658B  | Used in Inspire. |
 
 Variants of the board itself:
 
 | Marking | Overview |
 | ------- | ---------------------- |
 | WM610_GRCP_MAIN_V3 | Mostly used in GL658 Inspire controller; some evidence suggests that board was also used in early GL300A. |
-| P01024.07 | GL300A board. |
+| P01024.07 | The usual GL300A board. |
 | P01298.01 |  |
-| P01298.05 |  |
+| P01298.05 | Used in GL300C. |
 
 # Parts
 
-## Version P01298.0? components
+## Version P01024.0? components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | Altera Cyclone V 5CEFA4U19I7 | 1 | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
 | NXP LPC1549 | 1 |  |  |
+| CYUSB2014 | 1 | SuperSpeed USB Controller |  |
+| CW2015CWAD | 1 | power estimating |  |
+
+## Version P01298.0? components
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| Artosyn AR8003 CAF202 1542 | 1 | RF transciever |  |
+| Artosyn AR8001 549P501N | 1 | Video encoder |  |
+| NXP LPC1549JBD100 SCA352.1 30 ZSD15452A | 1 | Motion Control 32-bit Microcontroller based on ARM Cortex-M3
+ | [description](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1500-cortex-m3/motion-control-32-bit-microcontroller-based-on-arm-cortex-m3:LPC1549) |
+| CYUSB2014-BZX C 1543 A 33 PHI CYP 635498 squareC | 1 | SuperSpeed USB Controller | [description](http://www.cypress.com/part/cyusb2014-bzxc) |
+| CW2015CWAD | 1 | power estimating |  |
 
 # Programming
 
