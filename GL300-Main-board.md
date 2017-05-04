@@ -77,7 +77,7 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a WM610_GRCP_MAIN_V3 board from P3X:
+Top of a WM610_GRCP_MAIN_V3 board from early P3X:
 
 [![GL300A Main board v3 top](P3X-photos/GL300a-Main-boardv1b-top-mq.jpg)](P3X-photos/GL300a-Main-boardv1b-top.png)
 
