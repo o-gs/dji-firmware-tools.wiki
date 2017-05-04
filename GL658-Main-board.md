@@ -27,6 +27,7 @@ Variants of the board itself:
 | Marking | Overview |
 | ------- | ---------------------- |
 | WM610_GRCP_MAIN_V3 |  |
+| WM610_GRCP_MAIN_V4 |  |
 
 # Parts
 
