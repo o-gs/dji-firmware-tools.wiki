@@ -27,7 +27,7 @@ Variants of the board itself:
 
 | Marking | Overview |
 | ------- | ---------------------- |
-| WM610_GRCP_MAIN_V3 | Mostly used in GL658 Inspire controller; some evidence suggests that board was also used in early GL300A. |
+| WM610_GRCP_MAIN_V3 | Mostly used in [[GL658 Inspire controller|GL658 Main board]]; some evidence suggests that board was also used in early GL300A. |
 | P01024.07 | The usual GL300A board. |
 | P01298.01 |  |
 | P01298.05 | Used in GL300C. |
