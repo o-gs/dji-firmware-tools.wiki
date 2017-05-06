@@ -42,6 +42,8 @@ Variants of the board itself:
 | NXP LPC1549 | 1 |  |  |
 | CYUSB2014 | 1 | SuperSpeed USB Controller |  |
 | CW2015CWAD | 1 | power estimating |  |
+| C9257 TIMMW 2205 | 1 | markings read error? |  |
+| S58810 17YC1 4H1 | 1 | markings read error? |  |
 
 ## Version P01298.0? components
 
