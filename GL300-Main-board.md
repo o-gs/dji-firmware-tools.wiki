@@ -44,6 +44,7 @@ Variants of the board itself:
 | CW2015CWAD | 1 | power estimating |  |
 | C9257 TIMMW 2205 | 1 | markings read error? |  |
 | S58810 17YC1 4H1 | 1 | markings read error? |  |
+| HYDZ | 1 | Piezoelectronic Buzzer |  |
 
 ## Version P01298.0? components
 
