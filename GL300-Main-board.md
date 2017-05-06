@@ -43,7 +43,7 @@ Variants of the board itself:
 | CYUSB2014 | 1 | SuperSpeed USB Controller |  |
 | CW2015CWAD | 1 | power estimating |  |
 | C9257 TIMMW 2205 | 1 | markings read error? |  |
-| S58810 17YC1 4H1 | 1 | markings read error? |  |
+| NS S58810 17YC1 4H1 | 1 | National Semiconductor logo; markings read error? |  |
 | HYDZ | 1 | Piezoelectronic Buzzer |  |
 
 ## Version P01298.0? components
