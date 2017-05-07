@@ -9,7 +9,7 @@
 
 # Target
 
-The firmware programs NXP LPC1549 micro-controller on [[GL300c RC Main board|GL300 Main board]]. Earlier GL300 models switched to NXP LPC1765, which has separate [[m1400 firmware|Firmware m1400]].
+The firmware programs NXP LPC1549 micro-controller on [[GL300c RC Main board|GL300 Main board]]. Earlier GL300 models had NXP LPC1765 instead, which has separate [[m1400 firmware|Firmware m1400]].
 
 # Purpose
 
@@ -17,7 +17,9 @@ TODO
 
 # Versions
 
-TODO
+| Marking | Packages | Timestamp | Overview |
+| ------- | -------- | --------- | -------- |
+| TODO |  |  |  |
 
 # Structure
 
