@@ -9,7 +9,7 @@
 
 # Target
 
-The firmware programs Altera Cyclone V FPGA on [[GL300a/b RC Main board|GL300 Main board]].
+The firmware programs FPGA on [[RC Main board|GL300 Main board]].
 
 # Purpose
 
