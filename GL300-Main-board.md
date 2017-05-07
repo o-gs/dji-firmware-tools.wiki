@@ -71,7 +71,10 @@ Variants of the board itself:
 | --------------------- | ---------------------- | --------------- |
 | NXP LPC1765 | [[m1400|Firmware m1400]] | Radio controller i/o processor in GL300a/b |
 | NXP LPC1549 | [[m1401|Firmware m1401]] | Radio controller i/o processor in GL300c |
-| Altera Cyclone V | [[m2003|Firmware m2003]] | Lightbridge 2 communication FPGA hardware model |
+| FPGA | [[m2003|Firmware m2003]] | Lightbridge 2 communication FPGA hardware model |
+| FPGA | [[m2002|Firmware m2002]] | Lightbridge communication FPGA hardware model |
+| FPGA | [[m2001|Firmware m2001]] | Lightbridge communication FPGA hardware model |
+| FPGA | [[m2000|Firmware m2000]] | Lightbridge communication FPGA hardware model |
 
 # External interfaces
 
