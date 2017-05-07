@@ -17,7 +17,7 @@ TODO
 
 # Versions
 
-There are several major versions for different product families.
+There are several major versions for different product families. These firmwares are typically not encrypted.
 
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
