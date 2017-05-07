@@ -43,7 +43,7 @@ There are multiple versions of the board.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| STM32F427IIH6 | m0305, m0306 | Flight controller (MC) programming, loader(05) and application(06). |
+| STM32F427IIH6 | [[m0305|Firmware m0305]], [[m0306|Firmware m0306]] | Flight controller (MC) programming, loader(05) and application(06). |
 
 # External interfaces
 
