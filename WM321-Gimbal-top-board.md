@@ -26,7 +26,9 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| TODO | 1 |  |  |
+| STM32F407 | 1 |  |  |
+| DSPIC32 | 1 |  |  |
+| Artheros AR9342 | 1 |  |  |
 
 # Programming
 
