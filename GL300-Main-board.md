@@ -67,7 +67,11 @@ Variants of the board itself:
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| NXP LPC1765 | m1400 |  |
+| NXP LPC1549 | m1401 |  |
+| Altera Cyclone V | m???? |  |
 
 # External interfaces
 
