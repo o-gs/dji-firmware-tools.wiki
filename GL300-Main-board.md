@@ -115,10 +115,6 @@ Bottom of another unknown GL300A board:
 
 [![GL300a Main board vX C btm](P3X-photos/GL300a-Main-boardvXc-btm-mq.jpg)](P3X-photos/GL300a-Main-boardvXc-btm.png)
 
-Bottom of an unknown GL300B board (newer than P01298.01, with SDR Lightbridge):
-
-[![GL300b Main board vX btm](P3X-photos/GL300b-Main-boardvXa-btm-mq.jpg)](P3X-photos/GL300b-Main-boardvXa-btm.png)
-
 Top of an unknown P01298.0? board from P3X:
 
 [![GL300b Main board v1 b top](P3X-photos/GL300b-Main-boardv1b-top-mq.jpg)](P3X-photos/GL300b-Main-boardv1b-top.png)
@@ -138,6 +134,10 @@ Bottom of the P01298.05 board:
 Top of another P01298.05 board from P4:
 
 [![GL300c Main board v5 b top](P3X-photos/GL300c-Main-boardv5b-top-mq.jpg)](P3X-photos/GL300c-Main-boardv5b-top.png)
+
+Bottom of an unknown GL300C board:
+
+[![GL300c Main board vX btm](P3X-photos/GL300c-Main-boardvXa-btm-mq.jpg)](P3X-photos/GL300c-Main-boardvXa-btm.png)
 
 # Schematics
 
