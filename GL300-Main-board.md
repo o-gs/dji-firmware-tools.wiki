@@ -46,7 +46,15 @@ Variants of the board itself:
 | NS S58810 17YC1 4H1 | 1 | National Semiconductor logo; markings read error? |  |
 | HYDZ | 1 | Piezoelectronic Buzzer |  |
 
-## Version P01298.0? components
+## Version P01298.01 components
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| Altera Cyclone V 5CEFA4U19I7 | 1 | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
+| NXP LPC17?? | 1 | Either LPC1765 or LPC1768; Cortex-M3 microcontroller | [description-65](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1700-cortex-m3/256kb-flash-64kb-sram-usb-tfbga100-package:LPC1765) [description-68](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1700-cortex-m3/scalable-mainstream-32-bit-microcontroller-based-on-arm-cortex-m3:LPC1768) |
+| CYUSB2014 | 1 | SuperSpeed USB Controller |  |
+
+## Version P01298.05 components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
