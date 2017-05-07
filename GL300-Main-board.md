@@ -127,6 +127,18 @@ Bottom of the P01298.0? board:
 
 [![GL300b Main board v1 b btm](P3X-photos/GL300b-Main-boardv1b-btm-mq.jpg)](P3X-photos/GL300b-Main-boardv1b-btm.png)
 
+Top of a P01298.05 board from P4:
+
+[![GL300c Main board v5 a top](P3X-photos/GL300c-Main-boardv5a-top-mq.jpg)](P3X-photos/GL300c-Main-boardv5a-top.png)
+
+Bottom of the P01298.05 board:
+
+[![GL300c Main board v5 a bottom](P3X-photos/GL300c-Main-boardv5a-btm-mq.jpg)](P3X-photos/GL300c-Main-boardv5a-btm.png)
+
+Top of another P01298.05 board from P4:
+
+[![GL300c Main board v5 b top](P3X-photos/GL300c-Main-boardv5b-top-mq.jpg)](P3X-photos/GL300c-Main-boardv5b-top.png)
+
 # Schematics
 
 No schematics available.
