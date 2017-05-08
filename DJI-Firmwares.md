@@ -8,14 +8,14 @@ Known firmware modules for DJI products are listed below:
 | [[m0306|Firmware m0306]] | [[P3 Flight Controller|P3 Flight Controller aka MC]] |  |
 | [[m0400|Firmware m0400]] | [[Gimbal top board|WM320 Gimbal top board]] |  |
 | [[m0605|Firmware m0605]] |  |  |
-| [[m0800|Firmware m0800]] |  |  |
+| [[m0800|Firmware m0800]] | [[Gimbal top board|WM320 Gimbal top board]] |  |
 | [[m0900|Firmware m0900]] |  |  |
 | [[m1100|Firmware m1100]] |  |  |
 | [[m1101|Firmware m1101]] |  |  |
-| [[m1200|Firmware m1200]] |  |  |
-| [[m1201|Firmware m1200]] |  |  |
-| [[m1202|Firmware m1200]] |  |  |
-| [[m1203|Firmware m1200]] |  |  |
+| [[m1200|Firmware m1200]] | [[ESC center board|P3X ESC center board]] |  |
+| [[m1201|Firmware m1200]] | [[ESC center board|P3X ESC center board]] |  |
+| [[m1202|Firmware m1200]] | [[ESC center board|P3X ESC center board]] |  |
+| [[m1203|Firmware m1200]] | [[ESC center board|P3X ESC center board]] |  |
 | [[m1300|Firmware m1300]] |  |  |
 | [[m1301|Firmware m1301]] |  |  |
 | [[m1400|Firmware m1400]] | [[GL300 Main board]] |  |
