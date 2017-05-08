@@ -9,7 +9,7 @@
 
 # Target
 
-The firmware programs application part of Ambarella A9SE firmware on [[Gimbal top board|WM320 Gimbal top board]].
+The module programs application part of Ambarella A9SE firmware on [[Gimbal top board|WM320 Gimbal top board]].
 
 # Purpose
 
