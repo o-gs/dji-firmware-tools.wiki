@@ -13,7 +13,7 @@ The firmware programs FPGA on [[RC Main board|GL300 Main board]].
 
 # Purpose
 
-TODO
+The firmware is a synthesis of Lightbridge transmission technology and contains digital part of transmission system.
 
 # Versions
 
