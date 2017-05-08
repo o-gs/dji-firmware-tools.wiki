@@ -9,11 +9,11 @@
 
 # Target
 
-TODO
+The firmware programs loader part of STM32F427 micro-controller on the [[Flight Controller board|P3 Flight Controller aka MC]].
 
 # Purpose
 
-TODO
+Loader is responsible of verifying and starting the application part of the Flight Controller firmware. It loads the application into correct address in RAM, and starts its execution. It also contains emergency reflashing procedures, in case the application part seem invalid.
 
 # Versions
 
