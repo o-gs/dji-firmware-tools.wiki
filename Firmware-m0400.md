@@ -9,11 +9,11 @@
 
 # Target
 
-TODO
+The module programs the STM32F407 micro-controller firmware on [[Gimbal top board|WM320 Gimbal top board]].
 
 # Purpose
 
-TODO
+Gimbal control?
 
 # Versions
 
