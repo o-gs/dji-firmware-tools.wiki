@@ -9,11 +9,11 @@
 
 # Target
 
-TODO
+The firmware programs application part of Ambarella A9SE firmware on [[Gimbal top board|WM320 Gimbal top board]].
 
 # Purpose
 
-TODO
+The Ambarella firmware does RAW image processing and then encoding of the video and photos to be saved on the SD card. On P3S, this firmware contains a secondary processing pipeline which prepares low-bandwidth video stream to be sent via Lightbridge technology to the remote controller for FPV functionality.
 
 # Versions
 
