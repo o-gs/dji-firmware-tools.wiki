@@ -17,9 +17,11 @@ TODO
 
 # Versions
 
+There is only one known version of the module.
+
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
-| TODO |  |  |  |
+| 01.00.2322 | C1_FW_V01.01.0010 C1_FW_V01.01.0020 C1_FW_V01.01.0092 C1_FW_v01.01.0030 C1_FW_v01.01.0035 C1_FW_v01.01.0040 C1_FW_v01.01.0050 C1_FW_v01.01.0051 C1_FW_v01.01.0053 C1_FW_v01.01.0054 C1_FW_v01.01.0055 C1_FW_v01.01.0060 C1_FW_v01.01.0080 C1_FW_v01.01.0090 | 2016-03-29 ... 2016-12-29 |  |
 
 # Structure
 
