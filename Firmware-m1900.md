@@ -9,11 +9,11 @@
 
 # Target
 
-TODO
+The firmware programs FPGA on [[OFDM Receiver board|P3X OFDM Receiver board]].
 
 # Purpose
 
-TODO
+The firmware is a synthesis of Lightbridge transmission technology and contains digital part of transmission system.
 
 # Versions
 
@@ -21,7 +21,9 @@ There is only one known version of the module.
 
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
-| TODO |  |  |  |
+| 01.00.2107 | P3S_FW_V01.01.0008 P3S_FW_V01.01.0009 P3X_FW_V01.01.0006 P3X_FW_V01.01.0008 P3X_FW_V01.01.0009 P3X_FW_V01.01.1003 | 2015-04-30 ... 2015-05-12 |  |
+| 01.00.2144 | P3S_FW_V01.02.0007 P3S_FW_V01.02.0008 P3S_FW_V01.03.0020 P3S_FW_V01.04.0010 P3S_FW_V01.05.0030 P3S_FW_V01.06.0040 P3S_FW_V01.07.0060 P3S_FW_V01.08.0080 P3S_FW_V01.09.0060 P3S_FW_V01.10.0090 P3X_FW_V01.01.1007 P3X_FW_V01.02.0006 P3X_FW_V01.03.0020 P3X_FW_V01.04.0005 P3X_FW_V01.04.0010 P3X_FW_V01.05.0030 P3X_FW_V01.06.0040 P3X_FW_V01.07.0043_beta P3X_FW_V01.07.0060 P3X_FW_V01.08.0080 P3X_FW_V01.09.0060 P3X_FW_V01.10.0090 WM610_FC550_FW_V01.08.00.92 WM610_FW_V01.08.00.92 | 2015-06-12 ... 2016-11-07 |  |
+| 01.00.2322 | LBTX_FW_V01.01.00 LBTX_FW_V01.01.0010 LBTX_FW_V01.01.0030 LBTX_FW_V01.01.0031 LBTX_FW_V01.01.0040 LBTX_FW_V01.01.0041 | 2016-03-28 ... 2016-08-18 |  |
 
 # Structure
 
