@@ -9,7 +9,10 @@
 
 # Target
 
-TODO
+The firmwares m1200-m1203 are all copy of the same ESC firmware. Location of the chip:
+- in P3X and P3S, it programs TMS320F280 micro-controller, often rebranded as IESC2000, which is located on [[P3X ESC center board]]
+- in P3C and P3XW, it it programs micro-controller located on [[P3C ESC center board]]
+- in other products, the location is unknown
 
 # Purpose
 
