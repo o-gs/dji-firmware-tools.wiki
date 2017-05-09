@@ -21,7 +21,7 @@ There is only one known version of the module.
 
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
-| TODO |  |  |  |
+| 01.00.0001 | C1_FW_V01.01.0092  C1_FW_V01.01.0093  C1_FW_v01.01.0090 | 2016-12-06 ... 2016-12-29 |  |
 
 # Structure
 
