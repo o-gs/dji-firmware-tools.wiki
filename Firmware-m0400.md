@@ -9,7 +9,10 @@
 
 # Target
 
-The module programs the STM32F407 micro-controller firmware on [[Gimbal top board|WM320 Gimbal top board]].
+The module programs the STM32F407 micro-controller. Location of this chip:
+- in P3X and P3S, it is on [[WM320 Gimbal top board]]
+- in P3C and P3XW, it is on [[WM321 Gimbal top board]]
+- in other products, the location is unknown
 
 # Purpose
 
