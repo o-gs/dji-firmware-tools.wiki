@@ -17,7 +17,7 @@ Gimbal control?
 
 # Versions
 
-There is only one known version of the module.
+There are multiple versions, unencrypted for most products, but for P3 usually encrypted.
 
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
