@@ -17,6 +17,8 @@ TODO
 
 # Versions
 
+There are multiple versions, always unencrypted.
+
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
 | 01.02.2107 | P3S_FW_V01.02.0007 P3S_FW_V01.02.0008 P3X_FW_V01.01.1007 P3X_FW_V01.02.0006 | 2015-06-13 ... 2015-07-10 |  |
