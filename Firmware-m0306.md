@@ -9,7 +9,9 @@
 
 # Target
 
-The firmware programs application part of STM32F427 micro-controller on the [[Flight Controller board|P3 Flight Controller aka MC]].
+The firmware programs application part of STM32F427 micro-controller. Location of this chip:
+- in P3X, P3S, P3C and P3XW it is on [[P3 Flight Controller board|P3 Flight Controller aka MC]]
+- in other products, it is placed on their respective flight controller boards
 
 # Purpose
 
