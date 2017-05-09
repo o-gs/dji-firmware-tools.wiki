@@ -17,6 +17,8 @@ TODO
 
 # Versions
 
+There are multiple versions, always unencrypted.
+
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
 | 01.00.1050 | MG1SRC_FW_V01.00.00.01 | 2016-12-05 |  |
