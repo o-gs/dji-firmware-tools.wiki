@@ -17,7 +17,7 @@ The firmware is a synthesis of Lightbridge transmission technology and contains 
 
 # Versions
 
-There is only one known version of the module.
+There are multiple versions, always unencrypted.
 
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
