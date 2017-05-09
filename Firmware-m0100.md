@@ -17,7 +17,7 @@ The Ambarella firmware does RAW image processing and then encoding of the video 
 
 # Versions
 
-There is only one known version of the module.
+There are multiple versions, all unencrypted.
 
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
