@@ -17,7 +17,7 @@ Loader is responsible of verifying and starting the application part of the Flig
 
 # Versions
 
-There is only one known version of the module.
+There are multiple versions, but all encrypted.
 
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
