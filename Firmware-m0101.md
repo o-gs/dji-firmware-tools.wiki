@@ -17,7 +17,7 @@ Loader is responsible of verifying and starting the application part of the Amba
 
 # Versions
 
-There is only one known version of the module.
+There are multiple versions, all unencrypted.
 
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
