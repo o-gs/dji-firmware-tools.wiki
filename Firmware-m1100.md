@@ -17,7 +17,7 @@ TODO
 
 # Versions
 
-There is only one known version of the module.
+There are multiple versions, always unencrypted.
 
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
