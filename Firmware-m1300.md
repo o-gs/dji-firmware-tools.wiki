@@ -9,11 +9,11 @@
 
 # Target
 
-TODO
+The module programs the TMS320DM365 firmware. Location of this chip is [[GL300 Interface board]].
 
 # Purpose
 
-TODO
+The DaVinci firmware handles video transcoding between Lightbridge compression and the compression for mobile app.
 
 # Versions
 
