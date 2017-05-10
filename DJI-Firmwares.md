@@ -16,8 +16,8 @@ Known firmware modules for DJI products are listed below:
 | [[m1201|Firmware m1200]] | [[ESC center board|P3X ESC center board]] | A3_FW, AM603_FW, MATRICE100_FW, MATRICE600PRO_FW, MATRICE600_FW, MG1S_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW |
 | [[m1202|Firmware m1200]] | [[ESC center board|P3X ESC center board]] | A3_FW, AM603_FW, MATRICE100_FW, MATRICE600PRO_FW, MATRICE600_FW, MG1S_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW |
 | [[m1203|Firmware m1200]] | [[ESC center board|P3X ESC center board]] | A3_FW, AM603_FW, MATRICE100_FW, MATRICE600PRO_FW, MATRICE600_FW, MG1S_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW |
-| [[m1300|Firmware m1300]] |  | C1_FW, P3S_FW, P3XS_FW, P3X_FW |
-| [[m1301|Firmware m1301]] |  | C1_FW |
+| [[m1300|Firmware m1300]] | [[GL300 Interface board]] | C1_FW, P3S_FW, P3XS_FW, P3X_FW |
+| [[m1301|Firmware m1301]] | [[GL300 Interface board]] | C1_FW |
 | [[m1400|Firmware m1400]] | [[GL300 Main board]] | C1_FW, MG1SRC_FW, P3C_FW, P3S_FW, P3XS_FW, P3XW_FW, P3X_FW |
 | [[m1401|Firmware m1401]] | [[GL300 Main board]] | C1_FW, MG1SRC_FW |
 | [[m1500|Firmware m1500]] |  | P3S_FW, P3X_FW, WM610_FC550_FW, WM610_FW |
