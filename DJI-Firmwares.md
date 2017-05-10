@@ -20,9 +20,9 @@ Known firmware modules for DJI products are listed below:
 | [[m1301|Firmware m1301]] | [[GL300 Interface board]] | C1_FW |
 | [[m1400|Firmware m1400]] | [[GL300 Main board]] | C1_FW, MG1SRC_FW, P3C_FW, P3S_FW, P3XS_FW, P3XW_FW, P3X_FW |
 | [[m1401|Firmware m1401]] | [[GL300 Main board]] | C1_FW, MG1SRC_FW |
-| [[m1500|Firmware m1500]] |  | P3S_FW, P3X_FW, WM610_FC550_FW, WM610_FW |
-| [[m1600|Firmware m1600]] |  | C1_FW, P3S_FW, P3XS_FW, P3X_FW |
-| [[m1601|Firmware m1601]] |  | C1_FW, P3S_FW, P3XS_FW, P3X_FW |
+| [[m1500|Firmware m1500]] | [[P3X OFDM Receiver board]] | P3S_FW, P3X_FW, WM610_FC550_FW, WM610_FW |
+| [[m1600|Firmware m1600]] | [[GL300 Main board]] | C1_FW, P3S_FW, P3XS_FW, P3X_FW |
+| [[m1601|Firmware m1601]] | [[GL300 Main board]] | C1_FW, P3S_FW, P3XS_FW, P3X_FW |
 | [[m1700|Firmware m1700]] | [[VPS Module board|P3X VPS Module board]] | P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW |
 | [[m1701|Firmware m1701]] | [[VPS Module board|P3X VPS Module board]] | P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW |
 | [[m1900|Firmware m1900]] | [[OFDM Receiver board|P3X OFDM Receiver board]] | LBTX_FW, P3S_FW, P3X_FW, WM610_FC550_FW, WM610_FW |
