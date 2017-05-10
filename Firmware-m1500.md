@@ -9,7 +9,9 @@
 
 # Target
 
-TODO
+The module programs the CY7C68013A firmware. Location of this chip:
+- in P3X and P3S, it is on [[P3X OFDM Receiver board]]
+- in other products, the location is unknown
 
 # Purpose
 
