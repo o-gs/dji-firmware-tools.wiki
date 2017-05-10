@@ -10,7 +10,7 @@
 # Target
 
 The module programs unknown VPS sonar micro-controller. Location of this chip:
-- in P3X and P3S, it is on [[P3X VPS Module board]]
+- in P3X, P3S and P3XW, it is on [[P3X VPS Module board]]
 - in WM610, it is on [[WM610 VPS Module board]]
 
 # Purpose
