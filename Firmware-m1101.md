@@ -9,7 +9,9 @@
 
 # Target
 
-TODO
+The module programs battery micro-controller. Location of this chip:
+- in P3X, P3S, P3C and P3XW, it is on [[P3 Battery Intelligent board]]
+- in other products, it is also within case containing battery cells
 
 # Purpose
 
