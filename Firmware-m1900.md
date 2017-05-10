@@ -9,7 +9,9 @@
 
 # Target
 
-The firmware programs FPGA on [[OFDM Receiver board|P3X OFDM Receiver board]].
+The firmware programs Altera Cyclone V FPGA. Location of this chip:
+- in P3X and P3S, it is on [[OFDM Receiver board|P3X OFDM Receiver board]]
+- in other products, the location is unknown
 
 # Purpose
 
