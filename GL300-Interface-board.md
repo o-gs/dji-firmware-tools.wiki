@@ -52,7 +52,7 @@ Only the versions P00928.* and WM610_GRCP_CORE_V* are programmable.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| DM368, IS43DR, NW361 | m1300, m1301 | Video transcoding between Lightbridge compression and the compression for mobile app. |
+| DM368, IS43DR, NW361 | [[m1300|Firmware m1300]], [[m1301|Firmware m1301]] | Video transcoding between Lightbridge compression and the compression for mobile app. |
 
 # External interfaces
 
