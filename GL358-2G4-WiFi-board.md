@@ -26,7 +26,12 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| TODO |  |  |  |
+| Micron 5KM12 D9NLC GZPC | 1 |  |  |
+| Atheros AR9312 8B1A | 1 |  |  |
+| Winbond 25084FVSIG 1452 | 1 |  |  |
+| SiGe 2565T 510GR | 2 |  |  |
+| SKY2 5405 | 2 |  |  |
+| SKY 3348 | 2 |  |  |
 
 # Programming
 
