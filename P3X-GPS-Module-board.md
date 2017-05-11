@@ -41,6 +41,10 @@ There are multiple versions of the board:
 
 While the NEO-6Q module contains internal ROM and is programmable, there is no capability of updating GPS firmware via P3X/P3S firmware package.
 
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| NEO-6Q | n/a | GPS interface programming. |
+
 # External interfaces
 
 Connector on the board is:
