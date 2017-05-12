@@ -9,7 +9,7 @@
 
 # Target
 
-TODO
+The firmware programs unknown chip on an unknown board within the Radio Controller.
 
 # Purpose
 
