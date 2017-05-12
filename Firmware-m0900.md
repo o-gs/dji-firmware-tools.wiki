@@ -9,7 +9,10 @@
 
 # Target
 
-The firmware programs unknown chip on an unknown board (most likely OFDM) within the Drone Body.
+The firmware programs unknown chip. Location of this chip:
+- in P3X and P3S, it is on [[P3X OFDM Receiver board]]
+- in P3C and P3XW, the location is unknown
+- in other products, the location is unknown
 
 # Purpose
 
