@@ -9,11 +9,11 @@
 
 # Target
 
-TODO
+The firmware programs unknown chip on an unknown board (most likely OFDM) within the Drone Body.
 
 # Purpose
 
-TODO
+The module is a part of Lightbridge communication system, but its specific role is not known.
 
 # Versions
 
