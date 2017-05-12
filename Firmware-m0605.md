@@ -9,7 +9,7 @@
 
 # Target
 
-The firmware programs unknown chip on an unknown board within the Radio Controller.
+The firmware programs unknown chip on an unknown board within the Radio Controller. The firmware existed only in early versions of the update package, which suggests that it is only used in early versions of the RC.
 
 # Purpose
 
@@ -25,7 +25,9 @@ There is only one known version of the module.
 
 # Structure
 
-TODO
+The firmware is always unencrypted.
+
+It is very small, and most likely contains some 8051 micro-controller code.
 
 # OS and Libraries
 
