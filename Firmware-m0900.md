@@ -74,6 +74,7 @@ There are multiple versions, always unencrypted.
 
 # Structure
 
+The firmware is a memory dump of ARM binary code.
 TODO
 
 # OS and Libraries
