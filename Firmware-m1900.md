@@ -9,7 +9,7 @@
 
 # Target
 
-The firmware programs Altera Cyclone V FPGA. Location of this chip:
+The firmware programs NAND array which loads [bitstream](https://en.wikipedia.org/wiki/Bitstream) into Altera Cyclone V FPGA. Location of this chip:
 - in P3X and P3S, it is on [[OFDM Receiver board|P3X OFDM Receiver board]]
 - in other products, the location is unknown
 
@@ -29,11 +29,11 @@ There are multiple versions, always unencrypted.
 
 # Structure
 
-TODO
+The module contains the FPGA [bitstream](https://en.wikipedia.org/wiki/Bitstream) in a format proprietary to Altera FPGAs.
 
 # OS and Libraries
 
-TODO
+The module uses [IP core](https://en.wikipedia.org/wiki/Semiconductor_intellectual_property_core) integrated with [Altera Quartus](https://en.wikipedia.org/wiki/Altera_Quartus) synthesis process.
 
 # Flashing
 
