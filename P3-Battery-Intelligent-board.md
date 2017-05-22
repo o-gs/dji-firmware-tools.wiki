@@ -26,7 +26,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| TODO |  |  |  |
+| TI MSP430 |  | Most likely this is the micro-controller which drives one of the versions of the battery. |  |
 
 # Programming
 
