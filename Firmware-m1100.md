@@ -15,7 +15,7 @@ The module programs application part of battery micro-controller. Location of th
 
 # Purpose
 
-TODO
+The programming monitors the battery by reading temperature sensor and measuring cell voltages. It also remembers history of the battery, like the amount of discharges. These information are sent on request to the flight controller via serial interface.
 
 # Versions
 
