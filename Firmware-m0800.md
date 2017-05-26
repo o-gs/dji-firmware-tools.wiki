@@ -66,11 +66,11 @@ For P3X and current firmware lower than P3X_FW_V01.05.0030 the proper file name 
 
 After the upgrade, log files will be created on SD-card, similar to the method with package.
 
-## By serial port
+## By service serial port
 
 It is also possible to boot the chip into a mode which allows programming it via serial port. Since the board requires 3.3V serial interface, you will need USB to TTL converter (aka FTDI adapter) which supports this voltage.
 
-To switch the boot mode, short the Boot Select service pint to 3.3V. Connect your 3.3V serial to 368_U0_RXP, 368_U0_TXP and GND. Then, use TI utilities on connected PC to flash your new image:
+To switch the boot mode, short the Boot Select service pad to 3.3V. Connect your 3.3V TTL converter to service pads 368_U0_RXP, 368_U0_TXP and GND. Don't worry about connecting RX and TX incorrecly, switching them will not damage anything, it just won't work. Then, use TI utilities on connected PC to flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
 
 You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing.
