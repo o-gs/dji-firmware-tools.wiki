@@ -26,7 +26,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| TODO | 1 |  |  |
+| BK5811 | 1 | Low Power High Performance 5GHz GFSK Transceiver | [datasheet](https://www.hobbielektronika.hu/forum/getfile.php?id=291458) |
 
 # Programming
 
