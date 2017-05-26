@@ -140,7 +140,7 @@ The following service pads exist on this board:
 | SWCLK |  |
 | SWDIO |  |
 | CS_DSP |  |
-| B_S | (unconfirmed) DM36x boot select. The ARM can boot from either Asynchronous EMIF (OneNand/NOR) or from ARM ROM, as determined by the setting of the pin. Short it to 3.3V to allow firmware update via serial interface. |
+| B_S | (unconfirmed) DM36x boot select. The ARM can boot from either Asynchronous EMIF (OneNand/NOR) or from ARM ROM, as determined by the setting of the pin. Short it to 3.3V to allow firmware update via serial interface using TI sfh_DM36x tool. |
 | GND |  |
 
 # Board view
