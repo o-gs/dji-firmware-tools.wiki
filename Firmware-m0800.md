@@ -42,7 +42,38 @@ TODO
 
 # Flashing
 
-TODO
+Since this firmware is used on many various products, some of the flashing methods may not be listed here. Some methods may also not apply to a specific platform.
+
+## By official package in camera
+
+The official way of flashing the firmware is by inserting an SD-card with firmware package file into the drone camera. The camera will extract modules from the package and distribute them to proper target components. It requires the firmware in bin form to exist in root directory of the SD-card.
+
+In order for the firmware to be accepted:
+- it cannot be compressed on the SD-card
+- no newer firmware should exist on the card
+- the firmware must have original file name, specific to the product
+- the firmware must match the product being updated
+- the new firmware needs to be newer than current, or current needs to allow rollback to the target version
+- if a proper FW_DEBUG file (ie. P3X_FW_DEBUG for P3X and P3S) exists in the root directory of SD-card, the version checking rules above does not apply
+
+After the upgrade, two logs will be created on the SD-card. The more verbose log will have the hidden attribute set. It is best to check that log for a result information.
+
+## By firmware module in camera
+
+The camera can also upgrade specific modules of the drone if properly named files are found on the SD-card. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer stick.
+
+For P3X and current firmware lower than P3X_FW_V01.05.0030 the proper file name is "DM368Fw.bin". For newer current firmware version, the accepted file name in P3X is "PDM368Fw3.bin".
+
+After the upgrade, log files will be created on SD-card, similar to the method with package.
+
+## By serial port
+
+It is also possible to boot the chip into a mode which allows programming it via serial port. Since the board requires 3.3V serial interface, you will need USB to TTL converter (aka FTDI adapter) which supports this voltage.
+
+To switch the boot mode, short the Boot Select service pint to 3.3V. Then, use TI utilities to flash your new image:
+<pre>sfh_DM36x.exe -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
+
+You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing.
 
 # Interfaces
 
