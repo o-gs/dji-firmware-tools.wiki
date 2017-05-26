@@ -70,10 +70,12 @@ After the upgrade, log files will be created on SD-card, similar to the method w
 
 It is also possible to boot the chip into a mode which allows programming it via serial port. Since the board requires 3.3V serial interface, you will need USB to TTL converter (aka FTDI adapter) which supports this voltage.
 
-To switch the boot mode, short the Boot Select service pint to 3.3V. Then, use TI utilities to flash your new image:
-<pre>sfh_DM36x.exe -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
+To switch the boot mode, short the Boot Select service pint to 3.3V. Connect your 3.3V serial to 368_U0_RXP, 368_U0_TXP and GND. Then, use TI utilities on connected PC to flash your new image:
+<pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
 
 You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing.
+
+You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
 
 # Interfaces
 
