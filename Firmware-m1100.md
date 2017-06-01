@@ -51,4 +51,16 @@ TODO
 
 # Interfaces
 
-TODO
+The connections to other components are listed below.
+
+## Li-Po Cells interface
+
+Each Lithium-Polymer battery cell is connected to an ADC which reads voltage during operation, and provides balancing capabilities when the battery is being charged. There is also a current sensing ADC.
+
+## Serial interface to FC
+
+The battery communicates with the Flight Controller via serial interface. In P3X and P3S, it is connected to [[ESC Center Board|P3X ESC center board]]. The transmission parameters are 115200 8N1, and the messages are sent as binary packets.
+
+## Temperature sensor interface
+
+This interface isn't well known.
