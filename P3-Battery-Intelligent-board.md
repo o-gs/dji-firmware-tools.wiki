@@ -26,7 +26,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| TI MSP430 |  | Most likely this is the micro-controller which drives one of the versions of the battery. |  |
+| TI MSP430 | 1 | Most likely this is the micro-controller which drives one of the versions of the battery. |  |
 
 # Programming
 
@@ -42,7 +42,6 @@ Connectors on the board are:
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | P+/- High Current Soldering Pads | Power output wires of the battery |
-| B+/- High Current Soldering Pads | Battery cells connection |
 | B+/- High Current Soldering Pads | Battery cells connection |
 | PAD1/2 Soldering Pads | Temperature sensor connection |
 | 7-pin Balancer and UART con. | Contains connections for cells balancong, plus Rx and Tx wires for the serial communication interface connected to Flight Controller via ESC Center Board. |
