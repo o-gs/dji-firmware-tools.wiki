@@ -41,7 +41,11 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| P+/- High Current Soldering Pads | Power output wires of the battery |
+| B+/- High Current Soldering Pads | Battery cells connection |
+| B+/- High Current Soldering Pads | Battery cells connection |
+| PAD1/2 Soldering Pads | Temperature sensor connection |
+| 7-pin Balancer and UART con. | Contains connections for cells balancong, plus Rx and Tx wires for the serial communication interface connected to Flight Controller via ESC Center Board. |
 
 # Service interfaces
 
