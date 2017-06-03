@@ -18,15 +18,16 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| DJI0617 Rev 04 (2014-10-23) |  |
 
 # Parts
 
-## Version ? components
+## Version DJI0617 Rev 04 components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| TI MSP430 | 1 | Most likely this is the micro-controller which drives one of the versions of the battery. |  |
+| MSP430G2755 | 1 | Texas Instruments MSP430 MCU is used to control the battery and external interfaces. | [datasheet](http://www.ti.com/lit/ds/symlink/msp430g2755.pdf) |
+| BQ30Z55 | 1 |  | [applc.note](http://www.ti.com/lit/ug/sluu516/sluu516.pdf) |
 
 # Programming
 
