@@ -32,7 +32,7 @@ The firmware is uncompressed and unencrypted. It starts with a header recognized
 
 # OS and Libraries
 
-TODO
+No analysis of the firmware content were performed.
 
 # Flashing
 
