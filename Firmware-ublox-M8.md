@@ -9,11 +9,13 @@
 
 # Target
 
-TODO
+The firmware programs internal flash of the u-blox M8 GNSS chip. Location of this chip:
+* in P3X and P3S it is on [[GPS Module board|P3X GPS Module board]]
+* in other products, it is on their respective GPS boards
 
 # Purpose
 
-TODO
+The firmware contains configurable operation code for various Global Navigation Satellite Systems: GPS, SBAS, QZSS, GLONASS, Galileo, BeiDou. It also implements a protocol with messages for communication over serial interface. The module can also receive a firmware update via the serial interface, although DJI firmwares never use this ability.
 
 # Versions
 
