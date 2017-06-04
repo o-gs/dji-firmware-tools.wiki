@@ -42,4 +42,25 @@ The flashing requires only serial connection to the chip, and a firmware file do
 
 # Interfaces
 
-TODO
+The firmware contains two external interfaces.
+
+## GNSS radio interface
+
+The radio output is connected to a 1575MHz patch antenna, stimulated from coaxial line (though the cable is very short). The copper patch has a cut corner which makes the antenna wideband, allowing it to support many GNSS standards. The standards are implemented in software, so support of new protocols is possible via firmware update.
+
+## Serial interface with interrupt
+
+To communicate with the Flight Controller, serial interface is used. In addition to standard UART, there is an interrupt line present. The module communicates at 9600 baud after startup, but is then reconfigured to 115200 8N1.
+The following UBX messages are being used:
+
+| Message | Description |
+| ------- | ----------- |
+| NAV-SOL | Navigation Solution Information |
+| NAV-SAT | Satellite Information |
+| NAV-STATUS | Receiver Navigation Status |
+| NAV-POSLLH | Geodetic Position Solution |
+| NAV-DOP | Dilution of precision |
+| NAV-VELNED | Velocity Solution in NED |
+| NAV-TIMEUTC | UTC Time Solution |
+
+See [u-blox M8 Receiver Description Including Protocol Specification](https://www.u-blox.com/sites/default/files/products/documents/u-blox8-M8_ReceiverDescrProtSpec_(UBX-13003221)_Public.pdf) for details on the messages.
