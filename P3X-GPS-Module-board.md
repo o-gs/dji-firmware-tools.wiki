@@ -39,11 +39,12 @@ There are multiple versions of the board:
 
 # Programming
 
-While the NEO-6Q module contains internal ROM and is programmable, there is no capability of updating GPS firmware via P3X/P3S firmware package.
+The u-blox modules are programmable, but there is no capability of updating GPS firmware via P3X/P3S firmware package.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| NEO-6Q | n/a | GPS interface programming. |
+| NEO-6Q | n/a | The software computes and sends GPS coordinates according to configuration; the module contains internal ROM, factory programmed. |
+| NEO-M8N | [u-blox M8 Firmware|Firmware u-blox M8] | The software computes and sends GNSS coordinates according to configuration; module allows programming via serial interface. |
 
 # External interfaces
 
