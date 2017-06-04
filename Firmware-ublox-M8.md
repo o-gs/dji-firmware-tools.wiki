@@ -26,6 +26,8 @@ There are multiple versions released on the [u-blox site](https://www.u-blox.com
 | v2.01 | n/a | 2014-03-14 | In a significant change from previous firmware, this firmware supports parallel operation of any two of the supported GNSS systems. It also supports Chinese BeiDou system for the first time. |
 | v3.01 | n/a | 2016-01-25 | This firmware supports parallel operation of any two of the supported GNSS systems. It also supports Galileo for the first time. |
 
+All P3X and P3S drones were produced with v2.01 firmware.
+
 # Structure
 
 The firmware is uncompressed and unencrypted. It starts with a header recognized by "UBX" magic value which contains parameters for the Flash Firmware Update Tool.
