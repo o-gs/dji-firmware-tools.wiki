@@ -26,7 +26,7 @@ There are multiple versions released on the [u-blox site](https://www.u-blox.com
 
 # Structure
 
-TODO
+The firmware is uncompressed and unencrypted. It starts with a header recognized by "UBX" magic value which contains parameters for the Flash Firmware Update Tool.
 
 # OS and Libraries
 
@@ -34,7 +34,9 @@ TODO
 
 # Flashing
 
-TODO
+The firmware cannot be flashed by DJI firmware updates. It can only be flashed by Flash Firmware Update Tool provided by u-blox within the [u-center GNSS evaluation software](https://www.u-blox.com/en/product/u-center-windows).
+
+The flashing requires only serial connection to the chip, and a firmware file downloaded from u-blox website. It can be easily done with USB-to-TTL converter (aka FTDI interface) which supports 3.3V communication.
 
 # Interfaces
 
