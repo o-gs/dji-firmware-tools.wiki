@@ -44,7 +44,7 @@ The u-blox modules are programmable, but there is no capability of updating GPS 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
 | NEO-6Q | n/a | The software computes and sends GPS coordinates according to configuration; the module contains internal ROM, factory programmed. |
-| NEO-M8N | [u-blox M8 Firmware|Firmware u-blox M8] | The software computes and sends GNSS coordinates according to configuration; module allows programming via serial interface. |
+| NEO-M8N | [[u-blox M8 Firmware|Firmware u-blox M8]] | The software computes and sends GNSS coordinates according to configuration; module allows programming via serial interface. |
 
 # External interfaces
 
@@ -52,7 +52,17 @@ Connector on the board is:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 5-wire connection | Used to supply power to the GPS unit and provide communication with the flight controller. UART 3-wire serial interface is used for the communication. |
+| 5-wire 1.25mm connector | Used to supply power to the GPS unit and provide communication with the flight controller. UART 3-wire serial interface is used for the communication. |
+
+## 5-wire 1.25mm connector pinout
+
+| Pin | Color | Function |
+| --- | ----- | -------- |
+| 0 | red | +3.3V |
+| 1 | black | GND |
+| 2 | yellow | TX (3.3V) |
+| 3 | brown | RX (3.3V) |
+| 4 | orange | interrupt (5Hz) |
 
 # Service interfaces
 
