@@ -44,7 +44,7 @@ The u-blox modules are programmable, but there is no capability of updating GPS 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
 | NEO-6Q | n/a | The software computes and sends GPS coordinates according to configuration; the module contains internal ROM, factory programmed. |
-| NEO-M8N | [[u-blox M8 Firmware|Firmware u-blox M8]] | The software computes and sends GNSS coordinates according to configuration; module allows programming via serial interface. |
+| NEO-M8N | [[u-blox M8 Firmware|Firmware ublox M8]] | The software computes and sends GNSS coordinates according to configuration; module allows programming via serial interface. |
 
 # External interfaces
 
