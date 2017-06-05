@@ -27,7 +27,7 @@ There are multiple versions of the board.
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | MSP430G2755 | 1 | Texas Instruments MSP430 MCU is used to control the battery and external interfaces. | [datasheet](http://www.ti.com/lit/ds/symlink/msp430g2755.pdf) |
-| BQ30Z55 | 1 |  | [applc.note](http://www.ti.com/lit/ug/sluu516/sluu516.pdf) |
+| BQ30Z55 | 1 | Integrated 2-Series, 3-Series, and 4-Series Li-Ion or Li-Polymer Cell Battery Pack Manager and Protection | [applc.note](http://www.ti.com/lit/ug/sluu516/sluu516.pdf) |
 
 # Programming
 
