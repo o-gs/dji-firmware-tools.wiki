@@ -79,4 +79,91 @@ You can look at the [description of the flashing procedure for Lightbridge](http
 
 # Interfaces
 
+## OFDM USB interface
+
+The software sends encoded video data to USB Controller on the OFDM board, which is controlled by [[Firmware m1500]]. It provides the only interface between the camera and the Cypress USB Controller - if there is an issue in the DM368 chip or software, it will not be possible for camera to contact the USB Controller. This leads to a common issue when a firmware update cannot reach two modules:
+<pre> [timestmp]Version checking[3]...
+ [timestmp][15 00][00] device not detected.
+ [timestmp][08 00][00] device not detected.</pre>
+
+## Debug serial interface 368_U0
+
+The serial interface can be used to access shell on the DaVinci Linux.
+
+A typical boot sequence which seen be seen on the 368_U0 interface is as follows:
+
+<pre>DM36x initialization passed!
+UBL Product Vesion : -WM610-SUPER-UBL-1.0-rc0(2014-09-19)
+ UBL Version: 1.51(Sep 19 2014 - 17:22:26)
+Booting Catalog Boot Loader
+BootMode = NAND
+Starting NAND Copy...
+Valid magicnum, 0xA1ACED66, found in block 0x00000019.
+   DONE
+Jumping to entry point at 0x81080000.
+
+U-Boot Product Vesion : -WM610-Uboot-1.0-rc4(2014-08-13)
+U-Boot 2010.12-rc2-svn- (Aug 13 2014 - 10:55:23)
+Cores: ARM 486 MHz
+DDR:   360 MHz
+I2C:   ready
+DRAM:  128 MiB
+NAND:  128 MiB
+Bad block table found at page 65472, version 0x01
+Bad block table found at page 65408, version 0x01
+nand_read_bbt: Bad block at 0x000003900000
+nand_read_bbt: Bad block at 0x000003920000
+*** Warning - bad CRC, using default environment
+
+Net:   Ethernet PHY: GENERIC @ 0xff
+DaVinci-EMAC
+Press ESC to abort autoboot in 1 seconds
+
+Loading from nand0, offset 0x4a0000
+   Image Name:   Linux-2.6.32.17-davinci1
+   Created:      2014-11-27  10:20:54 UTC
+   Image Type:   ARM Linux Kernel Image (uncompressed)
+   Data Size:    4032928 Bytes = 3.8 MiB
+   Load Address: 80008000
+   Entry Point:  80008000
+## Booting kernel from Legacy Image at 80700000 ...
+   Image Name:   Linux-2.6.32.17-davinci1
+   Created:      2014-11-27  10:20:54 UTC
+   Image Type:   ARM Linux Kernel Image (uncompressed)
+   Data Size:    4032928 Bytes = 3.8 MiB
+   Load Address: 80008000
+   Entry Point:  80008000
+   Loading Kernel Image ... OK
+OK
+
+Starting kernel ...
+
+[    0.000000] Kernel Product Vesion : -WM610-Kernel-1.0-rc7(2014-11-27)
+[    0.000000] Linux version 2.6.32.17-davinci1 (root@dji) (gcc version 4.3.3 (Sourcery G++ Lite 2009q1-203) ) #5 PREEMPT Thu Nov 27 18:20:50 HKT 2014
+[    0.000000] CPU: ARM926EJ-S [41069265] revision 5 (ARMv5TEJ), cr=00053177
+[    0.000000] CPU: VIVT data cache, VIVT instruction cache
+[    0.000000] Machine: DaVinci DM36x EVM
+[    0.000000] Memory policy: ECC disabled, Data cache writeback
+[    0.000000] DaVinci dm36x_rev1.2 variant 0x8
+[    0.000000] Built 1 zonelists in Zone order, mobility grouping off.  Total pages: 12192
+[    0.000000] Kernel command line: console=ttyS0,115200n8 rw dm365_imp.oper_mode=0 video=davincifb:vid0=0,0:vid1=0,0:osd0=0,0:osd1=0,0 mem=48MB davinci_enc_mngr.ch0_output=COMPOSITE davinci_enc_mngr.ch0_mode=pal ubi.mtd=2,2048 root=ubi0:rootfs rootfstype=ubifs ip=off lpj=1077248
+[    0.000000] PID hash table entries: 256 (order: -2, 1024 bytes)
+[    0.000000] Dentry cache hash table entries: 8192 (order: 3, 32768 bytes)
+[    0.000000] Inode-cache hash table entries: 4096 (order: 2, 16384 bytes)
+[    0.000000] Memory: 48MB = 48MB total
+[    0.000000] Memory: 44448KB available (3644K code, 452K data, 116K init, 0K highmem)
+[    0.000000] SLUB: Genslabs=11, HWalign=32, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] Hierarchical RCU implementation.
+[    0.000000] NR_IRQS:245
+[    0.000000] Console: colour dummy device 80x30
+[    0.000000] Calibrating delay loop (skipped) preset value.. 215.44 BogoMIPS (lpj=1077248)
+[    0.000000] Mount-cache hash table entries: 512
+[    0.000000] CPU: Testing write buffer coherency: ok
+[    0.000000] DaVinci: 8 gpio irqs
+[    0.000000] NET: Registered protocol family 16
+[    0.090000] bio: create slab  at 0
+...</pre>
+
+## Video input interface
+
 TODO
