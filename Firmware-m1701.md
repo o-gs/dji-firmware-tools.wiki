@@ -51,7 +51,7 @@ In order for the firmware to be accepted:
 - the firmware must have original file name, specific to the product
 - the firmware must match the product being updated
 - the new firmware needs to be newer than current, or current needs to allow rollback to the target version
-- if a proper FW_DEBUG file (ie. P3X_FW_DEBUG for P3X and P3S) exists in the root directory of SD-card, the version checking rules above does not apply
+- if a proper FW_DEBUG file (ie. P3X_FW_DEBUG for P3X) exists in the root directory of SD-card, the version checking rules above does not apply
 
 After the upgrade, two logs will be created on the SD-card. The more verbose log will be in a `MISC/LOG` folder which has the hidden attribute set. It is best to check that log for a result information.
 
