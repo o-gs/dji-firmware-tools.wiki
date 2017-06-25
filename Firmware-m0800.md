@@ -34,7 +34,7 @@ There are multiple versions, encrypted, but not by the usual Dji method.
 
 # Structure
 
-TODO
+The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is not known.
 
 # OS and Libraries
 
@@ -85,6 +85,8 @@ The software sends encoded video data to USB Controller on the OFDM board, which
 <pre> [timestmp]Version checking[3]...
  [timestmp][15 00][00] device not detected.
  [timestmp][08 00][00] device not detected.</pre>
+
+Such issue is always caused by the m0800 module.
 
 ## Debug serial interface 368_U0
 
