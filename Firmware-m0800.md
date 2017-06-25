@@ -54,9 +54,9 @@ In order for the firmware to be accepted:
 - the firmware must have original file name, specific to the product
 - the firmware must match the product being updated
 - the new firmware needs to be newer than current, or current needs to allow rollback to the target version
-- if a proper FW_DEBUG file (ie. P3X_FW_DEBUG for P3X) exists in the root directory of SD-card, the version checking rules above does not apply
+- if a proper FW_DEBUG file (ie. ```P3X_FW_DEBUG``` for P3X) exists in the root directory of SD-card, the version checking rules above does not apply
 
-After the upgrade, two logs will be created on the SD-card. The more verbose log will be in a `MISC/LOG` folder which has the hidden attribute set. It is best to check that log for a result information.
+After the upgrade, two logs will be created on the SD-card. The more verbose log will be in a ```MISC/LOG``` folder which has the hidden attribute set. It is best to check that log for a result information.
 
 ## By firmware module in camera
 
@@ -70,7 +70,7 @@ After the upgrade, log files will be created on SD-card, similar to the method w
 
 It is also possible to boot the chip into a mode which allows programming it via serial port. Since the board requires 3.3V serial interface, you will need USB to TTL converter (aka FTDI adapter) which supports this voltage.
 
-To switch the boot mode, short the Boot Select service pad to 3.3V. Connect your 3.3V TTL converter to service pads 368_U0_RXP, 368_U0_TXP and GND. Don't worry about connecting RX and TX incorrecly, switching them will not damage anything, it just won't work. Then, use TI utilities on connected PC to flash your new image:
+To switch the boot mode, short the Boot Select service pad to 3.3V. Connect your 3.3V TTL converter to service pads 368_U0_RXP, 368_U0_TXP and GND. Don't worry about connecting RX and TX incorrectly, switching them will not damage anything, it just won't work. Then, use TI utilities on connected PC to flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
 
 You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing.
