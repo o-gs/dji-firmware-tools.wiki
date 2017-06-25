@@ -38,7 +38,7 @@ TODO
 
 # OS and Libraries
 
-TODO
+The firmware consists of U-Boot boot loader and DaVinci Linux as OS.
 
 # Flashing
 
@@ -163,6 +163,8 @@ Starting kernel ...
 [    0.000000] NET: Registered protocol family 16
 [    0.090000] bio: create slab  at 0
 ...</pre>
+
+Transmission configuration is 115200 8N1.
 
 ## Video input interface
 
