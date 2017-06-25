@@ -50,7 +50,9 @@ There are several major versions for different product families. These firmwares
 
 # Structure
 
-TODO
+All the published versions are without encryption.
+
+The unencrypted firmware is a memory image of ARM binary. During startup, it is being loaded into memory at address 0x0a000 and executed by a loader. Such memory images are usually prepared by first linking the file with all libraries, and then using ```objcopy -O binary``` to get the final file without ELF header. The ELF header can be re-created if the address and boundaries of sections are known.
 
 # OS and Libraries
 
