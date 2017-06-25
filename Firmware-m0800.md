@@ -60,7 +60,7 @@ After the upgrade, two logs will be created on the SD-card. The more verbose log
 
 ## By firmware module in camera
 
-The camera can also upgrade specific modules of the drone if properly named files are found on the SD-card. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer stick.
+The camera can also upgrade specific modules of the drone if properly named files are found on the SD-card. The firmware module file needs to be unencrypted - flashing a dji-encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer stick. Note that this applies to Dji encryption - the firmware can be OpenSSL-salted, as dealing with this is implemented on a different level.
 
 For P3X and current firmware lower than P3X_FW_V01.05.0030 the proper file name is "DM368Fw.bin". For newer current firmware version, the accepted file name in P3X is "PDM368Fw3.bin".
 
