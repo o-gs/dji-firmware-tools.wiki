@@ -10,7 +10,7 @@
 
 # Function
 
-The board contains 900MHz Radio Frequency components for communications between the drone and the remote controller. It is separated from the main board to reduce interference and allow separate shielding for the high frequency components. This also allows easy switch to a 5G8 version of the module.
+The board contains 900MHz Radio Frequency components for communications between the drone and the remote controller. It is separated from the main board to reduce interference and allow separate shielding for the high frequency components. This also allows easy switch to a [[5G8 version|GL358 5G8 RF board]] of the module.
 
 # Variants
 
