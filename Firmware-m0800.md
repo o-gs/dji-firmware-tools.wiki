@@ -90,9 +90,9 @@ Such issue is always caused by the m0800 module.
 
 ## Debug serial interface 368_U0
 
-The serial interface can be used to access shell on the DaVinci Linux.
+The serial interface can be used to access shell on the DaVinci Linux. It allows both input and output.
 
-A typical boot sequence which seen be seen on the 368_U0 interface is as follows:
+A typical boot sequence which can be seen on the 368_U0 interface is as follows:
 
 <pre>DM36x initialization passed!
 UBL Product Vesion : -WM610-SUPER-UBL-1.0-rc0(2014-09-19)
