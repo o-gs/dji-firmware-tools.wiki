@@ -35,7 +35,7 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | PA 5QA | 1 |  |  |
 | 1755 ADJ #518 0220 | 1 | 1.2A Low-Vin, Adjustable-Vout LDO Linear Regulator  | [description](http://www.analog.com/en/products/power-management/linear-regulators/adp1755.html) |
 | AD9363 BBCZ #1518 3144402.1 Singapore | 1 | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
-| VUBI TI 54 SI8F | 3 |  | 16-pin chip |
+| VUBI TI 54 SI8F | 3 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter In 3x3 QFN Package | [description](http://www.ti.com/product/TLV62130) |
 | Z2003 KA1614 CL012 | 2 |  |  |
 | 9037 6620 | 2 |  |  |
 | S 20 | 4 |  |  |
