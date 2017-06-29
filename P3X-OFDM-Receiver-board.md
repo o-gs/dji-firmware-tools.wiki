@@ -54,7 +54,7 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | STM32F 103CBU6 GH24W 93 CHN 536 | 1 | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
 | ATH542 64DM Y A3GXAA | 1 | 8-pin SPI Serial EPPROM integrated chip |  |
 | AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
-| AEUF | 1 |  |  |
+| AEUF | 1 | Step-Down Converter |  |
 | K7K CN | 1 |  |  |
 | PA 6DA | 1 |  |  |
 | Xlat 20.000 605E | 1 | quartz oscillator, 20 MHz |  |
