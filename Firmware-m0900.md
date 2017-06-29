@@ -16,7 +16,7 @@ The firmware programs unknown chip. Location of this chip:
 
 # Purpose
 
-The module is a part of Lightbridge communication system, but its specific role is not known.
+The module is a MCU of Lightbridge communication system. It configures and drives both the FPGA array and RF transciever used for Lightbridge states encoding and transmission.
 
 # Versions
 
