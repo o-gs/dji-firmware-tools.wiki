@@ -19,12 +19,14 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | P01007.06 | First known version. |
-| P01007.08 | Different voltage regulator at bottom of the board. |
+| P01007.08 | Switched to different voltage regulators. |
 | P01007.14 | Switched from FPGA to SDR; often called OFDM v2 module. |
 
 # Parts
 
-## Version P01007.08 components
+## Version P01007.06 components
+
+Full list of known components is presented in the table.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
@@ -47,14 +49,23 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | Altera Cyclone V 5CEFA4U19I7 | 1 | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C; Lightbridge digital part | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
 | CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 
+## Version P01007.08 components
+
+The part list is almost identical to P01007.08. The changes are TLV62130RGTR regulators which have been replaced. Only new components will be provided in the table.
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
+| IAEU6 | 2 | Step-Down Converter |  |
+
 ## Version P01007.14 components
+
+Full list of known components is presented in the table.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
 | STM32F 103CBU6 GH24W 93 CHN 536 | 1 | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
 | ATH542 64DM Y A3GXAA | 1 | 8-pin SPI Serial EPPROM integrated chip; FPGA bitstream storage |  |
 | AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
-| AEUF | 1 | Step-Down Converter |  |
 | K7K CN | 1 |  |  |
 | PA 6DA | 1 |  |  |
 | Xlat 20.000 605E | 1 | quartz oscillator, 20 MHz |  |
@@ -62,7 +73,7 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | S 20 | 4 |  |  |
 | Xlat 24.000 68 | 1 | quartz oscillator, 24 MHz |  |
 | Xlat T120 Px25 | 1 | quartz oscillator, 12 MHz |  |
-| IAEU6 | 1 |  |  |
+| IAEU6 | 2 | Step-Down Converter |  |
 | 53 625 | 1 |  |  |
 | VS6 U | 1 |  |  |
 | CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
@@ -75,7 +86,7 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
 | cy7c68013a | [[m1500|Firmware m1500]] | Provides communication with camera module, including video transmission. |
-| Altera Cyclone 5 E| [[m1900|Firmware m1900]] | Lightbridge FPGA air part; NAND flash memory stores the programming and the FPGA chip reads it during each startup. |
+| Altera Cyclone 5 E + ATH542 | [[m1900|Firmware m1900]] | Lightbridge FPGA air part; NAND flash memory stores the programming and the FPGA chip reads it during each startup. |
 | STM32F103 | [[m0900|Firmware m0900]] | Lightbridge MCU; configures and drives FPGA and transciever. |
 
 # External interfaces
