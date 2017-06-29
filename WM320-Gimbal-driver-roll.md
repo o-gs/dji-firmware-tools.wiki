@@ -36,7 +36,7 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 | T120 MeMo | 1 | Quartz oscillator, 12 MHz |  |
 | ADEF 044  | 3 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 GV5K18 | 3 | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
-| DSPIC33 EP128 MC504 ? | 1 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; motor control MCU | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
+| DSPIC33 EP32 MC504 15095 | 1 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; 44/VTLA package; motor control MCU | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP32MC504) |
 
 ## Version P00953.0? components
 
