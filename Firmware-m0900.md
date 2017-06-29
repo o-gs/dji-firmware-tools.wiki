@@ -9,7 +9,7 @@
 
 # Target
 
-The firmware programs STM32F103 Lightbridge MCU. Location of this chip:
+The firmware programs STM32F103 micro-controller. Location of this chip:
 - in P3X and P3S, it is on [[P3X OFDM Receiver board]]
 - in P3C and P3XW, the location is unknown
 - in other products, the location is unknown
