@@ -14,7 +14,7 @@ The firmware programs NAND array which loads [bitstream](https://en.wikipedia.or
 
 # Purpose
 
-TODO
+The firmware is a synthesis of Lightbridge transmission technology and contains digital part of transmission system.
 
 # Versions
 
