@@ -102,6 +102,14 @@ Bottom of the Driver Roll V3 board:
 
 [![WM320 Gimbal driver roll v3 B bottom](P3X-photos/WM320-Gimbal-driver-roll-boardv3b-btm-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-boardv3b-btm.png)
 
+Top of a third Driver Roll V3 board:
+
+[![WM320 Gimbal driver roll v3 C top](P3X-photos/WM320-Gimbal-driver-roll-boardv3c-top-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-boardv3c-top.png)
+
+Bottom of the third Driver Roll V3 board:
+
+[![WM320 Gimbal driver roll v3 C bottom](P3X-photos/WM320-Gimbal-driver-roll-boardv3c-btm-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-boardv3c-btm.png)
+
 Top of a P00953.04 board:
 
 [![WM320 Gimbal driver roll v4 A top](P3X-photos/WM320-Gimbal-driver-roll-boardv4a-top-mq.jpg)](P3X-photos/WM320-Gimbal-driver-roll-boardv4a-top.png)
