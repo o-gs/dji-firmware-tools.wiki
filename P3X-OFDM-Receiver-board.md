@@ -162,6 +162,14 @@ Bottom of the third P01007.06 board:
 
 [![P3X OFDM Receiver board v6 C bottom](P3X-photos/P3X-OFDM-Receiver-boardv6c-btm-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv6c-btm.png)
 
+Top of a fourth P01007.06 board (FPGA marking visible):
+
+[![P3X OFDM Receiver board v6 D top](P3X-photos/P3X-OFDM-Receiver-boardv6d-top-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv6d-top.png)
+
+Bottom of the fourth P01007.06 board:
+
+[![P3X OFDM Receiver board v6 D bottom](P3X-photos/P3X-OFDM-Receiver-boardv6d-btm-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv6d-btm.png)
+
 Top of a P01007.08 board:
 
 [![P3X OFDM Receiver board v8 A top](P3X-photos/P3X-OFDM-Receiver-boardv8a-top-mq.jpg)](P3X-photos/P3X-OFDM-Receiver-boardv8a-top.png)
