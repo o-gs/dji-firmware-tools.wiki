@@ -28,13 +28,13 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| STM32F 103CBU6 GH24W 93 CHN 516 | 1 | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
-| ATH520 64DM Y | 1 | 8-pin SPI Serial EPPROM integrated chip |  |
+| STM32F 103CBU6 GH24W 93 CHN 516 | 1 | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
+| ATH520 64DM Y | 1 | 8-pin SPI Serial EPPROM integrated chip; FPGA bitstream storage |  |
 | 25Q064A 13E40 60 CHN 51712S | 1 | Micron Serial NOR Flash Memory; 64Mb, 1.8V, Multiple I/O, 4KB Sector Erase | [datasheet](https://www.micron.com/~/media/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_64mb_1_8v_65nm.pdf) |
 | AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
 | PA 5QA | 1 |  |  |
-| 1755 ADJ #518 0220 | 1 | 1.2A Low-Vin, Adjustable-Vout LDO Linear Regulator  | [description](http://www.analog.com/en/products/power-management/linear-regulators/adp1755.html) |
-| AD9363 BBCZ #1518 3144402.1 Singapore | 1 | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
+| 1755 ADJ #518 0220 | 1 | 1.2A Low-Vin, Adjustable-Vout LDO Linear Regulator | [description](http://www.analog.com/en/products/power-management/linear-regulators/adp1755.html) |
+| AD9363 BBCZ #1518 3144402.1 Singapore | 1 | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF part | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
 | VUBI TI 54 SI8F | 3 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter In 3x3 QFN Package | [description](http://www.ti.com/product/TLV62130) |
 | 22003 KA1614 CL012 | 2 | Avago MGA-22003 2.3-2.7 GHz 3x3mm WiMAX and WiFi Power Amplifier | [description](https://www.broadcom.com/products/wireless/amplifiers/wifi/mga-22003) |
 | 9037 6620 | 2 |  |  |
@@ -44,15 +44,15 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | TK2S 519 | 1 | Quartz oscillator? |  |
 | T120 MeLS | 1 | Quartz oscillator, 12 MHz |  |
 | 24.000 53 Rite | 1 | Quartz oscillator, 24 MHz |  |
-| Altera Cyclone V 5CEFA4U19I7 | 1 | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
-| CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
+| Altera Cyclone V 5CEFA4U19I7 | 1 | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C; Lightbridge digital part | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
+| CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 
 ## Version P01007.14 components
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| STM32F 103CBU6 GH24W 93 CHN 536 | 1 | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
-| ATH542 64DM Y A3GXAA | 1 | 8-pin SPI Serial EPPROM integrated chip |  |
+| STM32F 103CBU6 GH24W 93 CHN 536 | 1 | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
+| ATH542 64DM Y A3GXAA | 1 | 8-pin SPI Serial EPPROM integrated chip; FPGA bitstream storage |  |
 | AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
 | AEUF | 1 | Step-Down Converter |  |
 | K7K CN | 1 |  |  |
@@ -65,7 +65,7 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 | IAEU6 | 1 |  |  |
 | 53 625 | 1 |  |  |
 | VS6 U | 1 |  |  |
-| CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
+| CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 | PA 5206 WNSA | 2 |  |  |
 | Artosyn AR8003 CAK841 1603 | 1 | RF transciever |  |
 | Artosyn AR8001 612P6042 | 1 | Video encoder |  |
@@ -74,11 +74,9 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| cy7c68013a | [[m1500|Firmware m1500]] | Radio transmitter programming. |
+| cy7c68013a | [[m1500|Firmware m1500]] | Provides communication with camera module, including video transmission. |
 | Altera Cyclone 5 E| [[m1900|Firmware m1900]] | Lightbridge FPGA air part; NAND flash memory stores the programming and the FPGA chip reads it during each startup. |
-| STM32F103 | m???? |  |
-| unknown | [[m0900|Firmware m0900]] | MCU 'NXP LPC1765' ? |
-
+| STM32F103 | [[m0900|Firmware m0900]] | Lightbridge MCU; configures and drives FPGA and transciever. |
 
 # External interfaces
 
