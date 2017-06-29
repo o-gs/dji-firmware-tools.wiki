@@ -31,7 +31,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | DM365ZCE30 4AAV0IW 570 GI | 1 | TMS320DM365 Digital Media System-on-Chip; only on 4K boards | [datasheet](www.ti.com/lit/pdf/SPRS457) |
 | Elpida B8132B3PB-1D-F 14360R92100 | 1 | Embedded LPDDR2 SDRAM | [description](https://www.micron.com/parts/dram/mobile-ddr2-sdram/edb8132b3pb-1d-f) |
 | Ambarella A9-A1-RH A1501 X1501-AN1 1R1 A9S75 | 1 | Ultra HD 4K Camera SoC | [datasheet](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
-| ARM1 STM32 F407IGH6 HPADU VQ KOR HP 501 | 1 | ARM-based 32-bit MCU | [description](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577/LN11) |
+| ARM1 STM32 F407IGH6 HPADU VQ KOR HP 501 | 1 | ARM-based 32-bit MCU; for gimbal master control | [description](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577/LN11) |
 | ISSI 1511 IS43DR16640B-250BLI K083 8KN373000V1 CHN | 1 | DDR2 SDRAM 64MB x16; used by DM365; only on 4K boards | [datasheet](https://www.issi.com/WW/pdf/43-46DR81280B-16640B.pdf) |
 | DSPIC33 EP128 MC504 1S02J70  | 1 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; for yaw motor control | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
 | DAJ T1 51X DEX3 | 1 | Marking read mistake? |  |
@@ -54,7 +54,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | A9S75, EDB8132B, MX30LF | [[m0100|Firmware m0100]], [[m0101|Firmware m0101]] | Takes care of video encoding and controls firmware update process. Controls SD card slot. Consists of loader (01) and application (00).  |
 | DM365, IS43DR, NW361 | [[m0800|Firmware m0800]] | Secondary video encoding channel, only in P3X; prepares video for FPV transmission through Lightbridge. |
 | DSPIC33 | [[gimbal arm Firmware|Firmware DSPIC33 gimbal arm]] | Gimbal yaw control; reads yaw arm position [potentiometer](https://en.wikipedia.org/wiki/Potentiometer) and supplies control signal to the motor driver circuit. Pre-programmed and not included in firmware updates. |
-| STM32F407 | [[m0400|Firmware m0400]] | Gimbal control; provides gimbal arm microcontrollers with proper signals to ensure stabilization and responsiveness to user commands. |
+| STM32F407 | [[m0400|Firmware m0400]] | Gimbal master control; provides gimbal arm microcontrollers with proper signals to ensure stabilization and responsiveness to user commands. |
 
 # External interfaces
 
