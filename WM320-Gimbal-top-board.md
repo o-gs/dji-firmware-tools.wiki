@@ -53,8 +53,8 @@ There are multiple versions of the board. For each version, there are two sub-va
 | --------------------- | ---------------------- | --------------- |
 | A9S75, EDB8132B, MX30LF | [[m0100|Firmware m0100]], [[m0101|Firmware m0101]] | Takes care of video encoding and controls firmware update process. Controls SD card slot. Consists of loader (01) and application (00).  |
 | DM365, IS43DR, NW361 | [[m0800|Firmware m0800]] | Secondary video encoding channel, only in P3X; prepares video for FPV transmission through Lightbridge. |
-| DSPIC33 ? | n/a | Gimbal yaw control; reads yaw arm position potentiometer and supplies control signal to the motor driver circuit. Pre-programmed and not included in firmware updates. |
-| STM32F407 | [[m0400|Firmware m0400]] | Purpose uncertain; gimbal control? |
+| DSPIC33 | [[gimbal arm Firmware|Firmware DSPIC33 gimbal arm]] | Gimbal yaw control; reads yaw arm position [potentiometer](https://en.wikipedia.org/wiki/Potentiometer) and supplies control signal to the motor driver circuit. Pre-programmed and not included in firmware updates. |
+| STM32F407 | [[m0400|Firmware m0400]] | Gimbal control; provides gimbal arm microcontrollers with proper signals to ensure stabilization and responsiveness to user commands. |
 
 # External interfaces
 
