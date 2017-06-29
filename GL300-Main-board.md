@@ -96,11 +96,11 @@ The following service pads exist on this board:
 
 Top of a WM610_GRCP_MAIN_V3 board from early P3X:
 
-[![GL300A Main board v3 top](P3X-photos/GL300a-Main-boardv1b-top-mq.jpg)](P3X-photos/GL300a-Main-boardv1b-top.png)
+[![GL300a Main board v3 top](P3X-photos/GL300a-Main-boardv1b-top-mq.jpg)](P3X-photos/GL300a-Main-boardv1b-top.png)
 
 Bottom of the WM610_GRCP_MAIN_V3 board:
 
-[![GL300A Main board v3 btm](P3X-photos/GL300a-Main-boardv1b-btm-mq.jpg)](P3X-photos/GL300a-Main-boardv1b-btm.png)
+[![GL300a Main board v3 btm](P3X-photos/GL300a-Main-boardv1b-btm-mq.jpg)](P3X-photos/GL300a-Main-boardv1b-btm.png)
 
 Top of a P01024.07 board:
 
@@ -112,6 +112,14 @@ Bottom of the P01024.07 board:
 
 Top of a P01298.01 board:
 
+[![GL300b Main board v3 top](P3X-photos/GL300b-Main-boardv1c-top-mq.jpg)](P3X-photos/GL300b-Main-boardv1c-top.png)
+
+Bottom of the P01298.01 board:
+
+[![GL300b Main board v3 bottom](P3X-photos/GL300b-Main-boardv1c-btm-mq.jpg)](P3X-photos/GL300b-Main-boardv1c-btm.png)
+
+Top of another P01298.01 board:
+
 [![GL300b Main board v1 top](P3X-photos/GL300b-Main-boardv1a-top-mq.jpg)](P3X-photos/GL300b-Main-boardv1a-top.png)
 
 Bottom of an unknown GL300A board:
@@ -122,11 +130,11 @@ Bottom of another unknown GL300A board:
 
 [![GL300a Main board vX C btm](P3X-photos/GL300a-Main-boardvXc-btm-mq.jpg)](P3X-photos/GL300a-Main-boardvXc-btm.png)
 
-Top of an unknown P01298.0? board from P3X:
+Top of an unknown P01298.0? (<05) board from P3X:
 
 [![GL300b Main board v1 b top](P3X-photos/GL300b-Main-boardv1b-top-mq.jpg)](P3X-photos/GL300b-Main-boardv1b-top.png)
 
-Bottom of the P01298.0? board:
+Bottom of the unknown P01298.0? board:
 
 [![GL300b Main board v1 b btm](P3X-photos/GL300b-Main-boardv1b-btm-mq.jpg)](P3X-photos/GL300b-Main-boardv1b-btm.png)
 
