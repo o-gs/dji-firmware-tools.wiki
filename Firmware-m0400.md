@@ -16,7 +16,7 @@ The module programs the STM32F407 micro-controller. Location of this chip:
 
 # Purpose
 
-Gimbal control. The programming is responsible of getting data from sensor and user commands from the internal bus, then using this information to properly drive three gimbal arms: yaw, roll and pitch. Each of these arms contains its own microcontroller, connected to gimbal control via serial interface. The arm controllers are sharing status information using the same serial interface.
+Gimbal master control. The programming is responsible of getting data from sensor and user commands from the internal bus, then using this information to properly drive three gimbal arms: yaw, roll and pitch. Each of these arms contains its own micro-controller, connected to gimbal master control via serial interface. The arm controllers are sharing status information using the same serial interface.
 
 # Versions
 
