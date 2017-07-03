@@ -105,4 +105,36 @@ TODO
 
 # Interfaces
 
+## Debug serial interface U0
+
+The serial interface can be used to access shell on the Ambarella Linux. It allows both input and output.
+
+A typical boot sequence which can be seen on the Amba U0 interface is as follows:
+
+<pre>---------------------------------------------
+    Cortex Boot-Up Success
+
+Cortex freq: 504000000
+ARM    freq: 132000000
+DDR    freq: 528000000
+Core   freq: 216000000
+iDSP   freq: 264000000
+AXI    freq: 168000000
+AHB    freq: 108000000
+APB    freq: 54000000
+UART   freq: 1846153
+SD0    freq: 15428571
+SD1    freq: 15428571
+---------------------------------------------
+
+Start WDT timer OK.
+Magic: 0x5acad81e 0x5acad81e 0x5acad81e
+System COLD boot.
+Continue to booting up ......
+...</pre>
+
+Transmission configuration is 115200 8N1.
+
+## Video input interface
+
 TODO
