@@ -13,7 +13,7 @@ The module programs the TMS320DM365 firmware. Location of this chip is [[GL300 I
 
 # Purpose
 
-The DaVinci firmware handles video transcoding between Lightbridge compression and the compression for mobile app.
+The DaVinci firmware handles video transcoding between Lightbridge compression and the compression for mobile app. In the boards with HDMI output, it also prepares the uncompressed video signal for that output.
 
 # Versions
 
@@ -33,15 +33,38 @@ There are multiple versions, always unencrypted.
 
 # Structure
 
-TODO
+The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is not known.
 
 # OS and Libraries
 
-TODO
+The firmware consists of U-Boot boot loader and DaVinci Linux as OS.
 
 # Flashing
 
-TODO
+Here are the known ways to flash the U-Boot bootloader and DaVinci Linux. Some of the flashing methods may not be listed here.
+
+## By official package in camera
+
+The official way of flashing the firmware is by selecting upgrade (or downgrade) in the mobile app. The app will download the firmware, extract modules from the package and distribute them to proper target components. In older versions of the firmware, it was also possible to update by inserting a flash drive containing new firmware to the USB port.
+
+## By service serial port
+
+It is also possible to boot the chip into a mode which allows programming it via serial port. Since the board requires 3.3V serial interface, you will need USB to TTL converter (aka FTDI adapter) which supports this voltage.
+
+To switch the boot mode, short the Boot Select service pad to 3.3V. Connect your 3.3V TTL converter to service pads 368_RX, 368_TX and GND. Don't worry about connecting RX and TX incorrectly, switching them will not damage anything, it just won't work. Then, use TI utilities on connected PC to flash your new image:
+<pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
+
+You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing.
+
+You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
+
+This method is based on [Serial Boot and Flash Loading Utility](http://processors.wiki.ti.com/index.php/Serial_Boot_and_Flash_Loading_Utility) provided by Texas Instruments.
+
+## By chip maker method
+
+Texas Instruments maintains an extensive Wiki with information about ways of [Writing Image to NAND Flash](http://processors.wiki.ti.com/index.php/Writing_Kernel_Image_to_NAND_Flash) for their processors.
+
+What they propose as primary method is to update the firmware via Ethernet controller by using U-Boot boot loader functionalities. The wiki also discusses flashing the U-Boot itself, and contains links to descriptions of other flashing methods.
 
 # Interfaces
 
