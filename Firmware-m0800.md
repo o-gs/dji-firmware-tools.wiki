@@ -77,6 +77,14 @@ You will need the unencrypted images of TI DaVinci Linux and the U-boot bootload
 
 You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
 
+This method is based on [Serial Boot and Flash Loading Utility](http://processors.wiki.ti.com/index.php/Serial_Boot_and_Flash_Loading_Utility) provided by Texas Instruments.
+
+## By chip maker method
+
+Texas Instruments maintains an extensive Wiki with information about ways of [Writing Image to NAND Flash](http://processors.wiki.ti.com/index.php/Writing_Kernel_Image_to_NAND_Flash) for their processors.
+
+What they propose as primary method is to update the firmware via Ethernet controller by using U-Boot boot loader functionalities. The wiki also discusses flashing the U-Boot itself, and contains links to descriptions of other flashing methods.
+
 # Interfaces
 
 ## OFDM USB interface
