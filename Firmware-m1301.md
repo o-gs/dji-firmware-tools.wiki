@@ -35,15 +35,15 @@ There are multiple versions, always unencrypted.
 
 # Structure
 
-TODO
+The structure is the same as for [[module m1300|Firmware m1300]].
 
 # OS and Libraries
 
-TODO
+The software is based on the same solutions as [[module m1300|Firmware m1300]].
 
 # Flashing
 
-TODO
+The flashing techniques from [[module m1300|Firmware m1300]] apply to this module as well.
 
 # Interfaces
 
