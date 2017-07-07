@@ -39,6 +39,8 @@ There are multiple versions, encrypted, but not by the usual Dji method.
 The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is "Dji123456". Here is an example decryption command:
 <pre>openssl des3 -d -k Dji123456 -in P3X_FW_V01.11.0020_mi15.bin  -out P3X_FW_V01.11.0020_mi15_decrypted.tar.gz</pre>
 
+In order to use the decrypted images ```dji/data/*.img``` with sfh_DM36x or other chip manufacturers tools, first 0x800 bytes of the files have to be removed.
+
 # OS and Libraries
 
 The firmware consists of U-Boot boot loader and DaVinci Linux as OS.
