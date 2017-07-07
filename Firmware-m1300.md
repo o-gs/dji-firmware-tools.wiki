@@ -33,7 +33,8 @@ There are multiple versions, always unencrypted.
 
 # Structure
 
-The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is not known.
+The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is "Dji123456". Here is an example decryption command:
+<pre>openssl des3 -d -k Dji123456 -in C1_FW_V01.06.0000_mi00.bin -out C1_FW_V01.06.0000_mi00_decrypted.tar.gz</pre>
 
 # OS and Libraries
 
