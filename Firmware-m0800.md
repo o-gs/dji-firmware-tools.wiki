@@ -13,6 +13,8 @@ The module programs the TMS320DM365 firmware. Location of this chip:
 - in P3X, it is on [[WM320 Gimbal top board]]
 - in OSMO, the location is unknown
 
+Complementary DM36x chip exists within the Remote Controller; the ground part is programmed by module [[m1300|Firmware m1300]] or [[m1301|Firmware m1301]] depending on RC version.
+
 # Purpose
 
 Since the camera requires full capabilities of the Ambarella chip for transcoding 4K video, the secondary video encoding channel (for FPV) is processed by a separate hardware. The firmware contains video encoder which prepares video for FPV transmission through Lightbridge. This also allows higher bitrates of FPV transmission than the ones P3S can achieve via shared Ambarella processing.
@@ -34,7 +36,8 @@ There are multiple versions, encrypted, but not by the usual Dji method.
 
 # Structure
 
-The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is not known.
+The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is "Dji123456". Here is an example decryption command:
+<pre>openssl des3 -d -k Dji123456 -in P3X_FW_V01.11.0020_mi15.bin  -out P3X_FW_V01.11.0020_mi15_decrypted.tar.gz</pre>
 
 # OS and Libraries
 
