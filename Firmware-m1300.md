@@ -38,6 +38,8 @@ There are multiple versions, always unencrypted.
 The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is "Dji123456". Here is an example decryption command:
 <pre>openssl des3 -d -k Dji123456 -in C1_FW_V01.06.0000_mi00.bin -out C1_FW_V01.06.0000_mi00_decrypted.tar.gz</pre>
 
+In order to use the decrypted images ```dji/data/*.img``` with sfh_DM36x or other chip manufacturers tools, first 0x800 bytes of the files have to be removed.
+
 # OS and Libraries
 
 The firmware consists of U-Boot boot loader and DaVinci Linux as OS.
