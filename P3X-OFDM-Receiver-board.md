@@ -104,18 +104,18 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 5V | Power |
-| GND | Ground |
-| DP |  |
-| DM |  |
-| FAN_VCC |  |
-| FAN_GND |  |
+| 6V | CENTER con. power |
+| GND | CENTER con. ground |
+| DP | CAMERA con. USB-DP |
+| DM | CAMERA con. USB-DM |
+| FAN_VCC | Cooling fan con. |
+| FAN_GND | Cooling fan con. |
 | SWCLK |  |
 | SWDIO |  |
 | GND | Ground |
 | 5V | Power |
-| TX |  |
-| RX |  |
+| TX | CENTER con. FC serial transmit |
+| RX | CENTER con. FC serial receive |
 | GND | Ground |
 | MOSI |  |
 | MISO |  |
