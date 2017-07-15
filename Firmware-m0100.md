@@ -147,4 +147,37 @@ There are probably other methods of flashing provided by Ambarella. This subject
 
 # Interfaces
 
-TODO
+## SD-card interface
+
+The interface can be used to write videos and photos, but also to update firmware in the whole drone.
+
+## Debug serial interface U0
+
+The serial interface can be used to access the Ambarella ```sys``` component.
+
+A typical boot sequence which can be seen on the U0 interface is as follows:
+
+<pre>Start WDT timer OK.
+Magic: 0x87651234 0x4 0x789aedcf
+System WARM boot.
+Detecting done ......
+[00000002][CA9_0] [DJI] Start WDT of 20 seconds for boot up......
+[00000002][CA9_0] [Version 1.0.11824], May 29 2015, 18:59:46
+[00000002][CA9_0] [DJI] SD Updater Version [v01.22.4095] Build Oct  9 2015 14:32:09
+[00000502][CA9_0] [DJI] Stop WDT.
+[00000502][CA9_0] [DJI] Firmware updating......
+[00000502][CA9_0] Card In Slot.
+[00000803][CA9_0] SD clock source, frequency = 216000000
+[00000803][CA9_0] SDCalcClk for SD card initiation:: Actual Clk = 140625, pCLK = 128
+[00000822][CA9_0] start to check media
+[00000829][CA9_0] AmbaSD_InitCard - SD_CARD OK
+</pre>
+
+## Video sensor input interface
+
+The interface reads data from the CMOS sensor for processing within the Ambarella chip.
+
+## Video stream output
+
+The interface exports video stream for FPV transmission.
+It was suggested that in P3X, Ambarella sends video to DaVinci compressor via Ethernet.
