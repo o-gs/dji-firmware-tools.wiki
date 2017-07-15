@@ -96,6 +96,8 @@ There are multiple versions, all unencrypted.
 
 It is the largest firmware module in related products. It is never encrypted.
 
+The Ambarella A9 SoC consists of two ARM processors and a DSP. The firmware module contains programming for all these components.
+
 The unencrypted firmware is an Ambarella firmware container, and it contains several partitions. In case of P3X, the partitions are as follows:
 * ```sys``` - System Software - contains a memory image of ARM (Cortex A9) binary. During startup, it is being loaded into memory at address 0x8020000 and executed by a loader. Such memory images are usually prepared by first linking the file with all libraries, and then using ```objcopy -O binary``` to get the final file without ELF header. The ELF header can be re-created if the address and boundaries of sections are known.
 * ```dsp_fw``` - DSP uCode - Contains programming for the internal [Digital Signal Processor](https://en.wikipedia.org/wiki/Digital_signal_processor) within the Ambarella chip.
