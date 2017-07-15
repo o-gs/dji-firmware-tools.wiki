@@ -97,20 +97,20 @@ There are multiple versions, all unencrypted.
 It is the largest firmware module in related products. It is never encrypted.
 
 The unencrypted firmware is an Ambarella firmware container, and it contains several partitions. In case of P3X, the partitions are as follows:
-* sys - System Software - contains a memory image of ARM (Cortex A9) binary. During startup, it is being loaded into memory at address 0x8020000 and executed by a loader. Such memory images are usually prepared by first linking the file with all libraries, and then using ```objcopy -O binary``` to get the final file without ELF header. The ELF header can be re-created if the address and boundaries of sections are known.
-* dsp_fw - DSP uCode - Contains programming for the internal [Digital Signal Processor](https://en.wikipedia.org/wiki/Digital_signal_processor) within the Ambarella chip.
-* rom_fw - System ROM Data - Contains files in Ambarella ROM FS partition format. This is Ambarella proprietary format, with resemblance to TAR format rather than any file system. The partition contains binary configuration files, which can be used to configure video filtering and adjustments.
-* lnx - Linux Kernel - Linux boot partition containing the kernel.
-* rfs - Linux Root FS - Contains a disk image in UBI FS partition format. [Unsorted Block Image File System](https://en.wikipedia.org/wiki/UBIFS) is specifically designed for NAND flash memory, and can be mounted using NAND simulation. 
+* ```sys``` - System Software - contains a memory image of ARM (Cortex A9) binary. During startup, it is being loaded into memory at address 0x8020000 and executed by a loader. Such memory images are usually prepared by first linking the file with all libraries, and then using ```objcopy -O binary``` to get the final file without ELF header. The ELF header can be re-created if the address and boundaries of sections are known.
+* ```dsp_fw``` - DSP uCode - Contains programming for the internal [Digital Signal Processor](https://en.wikipedia.org/wiki/Digital_signal_processor) within the Ambarella chip.
+* ```rom_fw``` - System ROM Data - Contains files in Ambarella ROM FS partition format. This is Ambarella proprietary format, with resemblance to TAR format rather than any file system. The partition contains binary configuration files, which can be used to configure video filtering and adjustments.
+* ```lnx``` - Linux Kernel - Linux boot partition containing the kernel.
+* ```rfs``` - Linux Root FS - Contains a disk image in UBI FS partition format. [Unsorted Block Image File System](https://en.wikipedia.org/wiki/UBIFS) is specifically designed for NAND flash memory, and can be mounted using NAND simulation. 
 
 Examples for each of these partiton, and their creation method, is included in Ambarella SDK.
 
 # OS and Libraries
 
 Different partitons of the Ambarella firmware are based on different OSes and technologies:
-* lnx, rfs - These partitions make up the Linux part of the firmware. In most cameras based on Ambarella A9, it is used to control the internal LCD display, switch options and show preview. It is a simple Linux distribution provided within Ambarella SDK.
-* sys - The ARM binary within this image uses [ThreadX RTOS](https://en.wikipedia.org/wiki/ThreadX). It is responsible of writing data to SD card, it also controls firmware updates in case a new firmware is found on the card during startup.
-* dsp_fw - The DSP binary format is not known in detail.
+* ```lnx```, ```rfs``` - These partitions make up the Linux part of the firmware. In most cameras based on Ambarella A9, it is used to control the internal LCD display, switch options and show preview. It is a simple Linux distribution provided within Ambarella SDK.
+* ```sys``` - The ARM binary within this image uses [ThreadX RTOS](https://en.wikipedia.org/wiki/ThreadX). It is responsible of writing data to SD card, it also controls firmware updates in case a new firmware is found on the card during startup.
+* ```dsp_fw``` - The DSP binary format is not known in detail.
 
 # Flashing
 
