@@ -11,7 +11,7 @@
 
 The module programs application part of Ambarella A9SE firmware. Location of this chip:
 - in P3X and P3S, it is on [[WM320 Gimbal top board]]
-- in P3C and P3XW, it is on [[WM321 Gimbal top board]]
+- in P3C and P3XW, it is on [[WM321 Camera encoder board]]
 - in WM610, the location is unknown
 - in OSMO, the location is unknown
 
