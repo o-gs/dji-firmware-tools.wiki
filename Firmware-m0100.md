@@ -103,9 +103,14 @@ The unencrypted firmware is an Ambarella firmware container, and it contains sev
 * lnx - Linux Kernel - Linux boot partition containing the kernel.
 * rfs - Linux Root FS - Contains a disk image in UBI FS partition format. [Unsorted Block Image File System](https://en.wikipedia.org/wiki/UBIFS) is specifically designed for NAND flash memory, and can be mounted using NAND simulation. 
 
+Examples for each of these partiton, and their creation method, is included in Ambarella SDK.
+
 # OS and Libraries
 
-TODO
+Different partitons of the Ambarella firmware are based on different OSes and technologies:
+* lnx, rfs - These partitions make up the Linux part of the firmware. In most cameras based on Ambarella A9, it is used to control the internal LCD display, switch options and show preview. It is a simple Linux distribution provided within Ambarella SDK.
+* sys - The ARM binary within this image uses [ThreadX RTOS](https://en.wikipedia.org/wiki/ThreadX). It is responsible of writing data to SD card, it also controls firmware updates in case a new firmware is found on the card during startup.
+* dsp_fw - The DSP binary format is not known in detail.
 
 # Flashing
 
