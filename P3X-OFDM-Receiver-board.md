@@ -39,8 +39,8 @@ Full list of known components is presented in the table.
 | AD9363 BBCZ #1518 3144402.1 Singapore | 1 | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF part | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
 | VUBI TI 54 SI8F | 3 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter In 3x3 QFN Package | [description](http://www.ti.com/product/TLV62130) |
 | 22003 KA1614 CL012 | 2 | Avago MGA-22003 2.3-2.7 GHz 3x3mm WiMAX and WiFi Power Amplifier | [description](https://www.broadcom.com/products/wireless/amplifiers/wifi/mga-22003) |
-| 9037 6620 | 2 |  |  |
-| S 20 | 4 |  |  |
+| 9037 6620 | 2 | TriQuint TQP3M9037 Ultra Low Noise, High Linearity LNA | [datasheet](http://www.qorvo.com/products/d/da005549) |
+| S 20 | 4 | Power switch |  |
 | 302AMIL 59400M 1519 | 1 |  |  |
 | AC | 1 | diode? |  |
 | TK2S 519 | 1 | Quartz oscillator? |  |
