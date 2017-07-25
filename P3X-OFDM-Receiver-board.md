@@ -40,7 +40,7 @@ Full list of known components is presented in the table.
 | VUBI TI 54 SI8F | 3 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter In 3x3 QFN Package | [description](http://www.ti.com/product/TLV62130) |
 | 22003 KA1614 CL012 | 2 | Avago MGA-22003 2.3-2.7 GHz 3x3mm WiMAX and WiFi Power Amplifier | [description](https://www.broadcom.com/products/wireless/amplifiers/wifi/mga-22003) |
 | 9037 6620 | 2 | TriQuint TQP3M9037 Ultra Low Noise, High Linearity LNA | [datasheet](http://www.qorvo.com/products/d/da005549) |
-| S 20 | 4 | Power switch |  |
+| S 20 | 4 | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
 | 302AMIL 59400M 1519 | 1 |  |  |
 | AC | 1 | diode? |  |
 | TK2S 519 | 1 | Quartz oscillator? |  |
@@ -67,10 +67,10 @@ Full list of known components is presented in the table.
 | ATH542 64DM Y A3GXAA | 1 | 8-pin SPI Serial EPPROM integrated chip; FPGA bitstream storage |  |
 | AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
 | K7K CN | 1 |  |  |
-| PA 6DA | 1 |  |  |
+| PA 6DA | 1 | Step-Down Converter? |  |
 | Xlat 20.000 605E | 1 | quartz oscillator, 20 MHz |  |
 | M9Y9975 46.5.8 | 1 | quartz oscillator? |  |
-| S 20 | 4 |  |  |
+| S 20 | 4 | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
 | Xlat 24.000 68 | 1 | quartz oscillator, 24 MHz |  |
 | Xlat T120 Px25 | 1 | quartz oscillator, 12 MHz |  |
 | IAEU6 | 2 | Step-Down Converter |  |
