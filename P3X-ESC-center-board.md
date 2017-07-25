@@ -36,6 +36,7 @@ There are multiple versions of the board, divided into two major lines.
 | S2AJ3 LM25116 32 | 1 | 6-42V Wide Vin, Current Mode Synchronous Buck Controller | [description](http://www.ti.com/product/LM25116) |
 | CAP PY 220 V TZ | 3 | electrolytic capacitor  |  |
 | W1A 53 | 4 | PMST3904 NPN switching transistor; used for LED driving |  |
+| 312FV | 4 | 8-legged chip |  |
 
 # Programming
 
