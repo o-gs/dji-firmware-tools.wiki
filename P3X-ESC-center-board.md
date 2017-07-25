@@ -37,7 +37,9 @@ There are multiple versions of the board, divided into two major lines.
 | CAP PY 220 V TZ | 3 | electrolytic capacitor  |  |
 | W1A 53 | 4 | PMST3904 NPN switching transistor; used for LED driving |  |
 | 312FV | 4 | 8-legged chip |  |
-| 5431 TI 56A | 2 | 5.5V to 23V Input, 3A, 500kHz Step-Down Converter | [description](http://www.ti.com/product/TPS5431) |
+| 54531 TI 56A | 2 | TPS54531 3.5V to 28V Input, 5A, 570kHz Step-Down Converter with Eco-mode | [description](http://www.ti.com/product/TPS54531) |
+| 56A3F7U LM25116 MH | 1 | LM25116 6-42V Wide Vin, Current Mode Synchronous Buck Controller | [description](http://www.ti.com/product/LM25116) |
+| 7804 GV5V1E | 1 | 8-legged chip; two transistors for LM25116? |  |
 
 # Programming
 
