@@ -26,7 +26,10 @@ The known variants have only minor differences.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| Sony EXMOR 1/2.3” | 1 | Camera sensor; Effective pixels: 12.4M, total pixels: 12.76M. |  |
+| Sony EXMOR 1/2.3” | 1 | Camera sensor; Effective pixels: 12.4M, total pixels: 12.76M. The model is most likely IMX078CQK. |  |
+| VUBI TI 53 | 1 |  |  |
+| BZN TI P 4910 | 1 |  |  |
+| M160A 1511I 549AF | 1 |  |  |
 
 # Programming
 
