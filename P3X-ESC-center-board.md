@@ -37,6 +37,7 @@ There are multiple versions of the board, divided into two major lines.
 | CAP PY 220 V TZ | 3 | electrolytic capacitor  |  |
 | W1A 53 | 4 | PMST3904 NPN switching transistor; used for LED driving |  |
 | 312FV | 4 | 8-legged chip |  |
+| 5431 TI 56A | 2 | 5.5V to 23V Input, 3A, 500kHz Step-Down Converter | [description](http://www.ti.com/product/TPS5431) |
 
 # Programming
 
