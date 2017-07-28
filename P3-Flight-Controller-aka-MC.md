@@ -31,6 +31,7 @@ There are multiple versions of the board.
 | STM32F427IIH6 HPAAT VG KOR HP 528 | 1 |  ARM Cortex-M4 core with DSP and FPU, 2 Mbytes Flash, 180 MHz CPU, ART Accelerator, Chrom-ART Accelerator, FMC with SDRAM | [description](http://www.st.com/en/microcontrollers/stm32f427ii.html) |
 | MEAS M3710J 560702 BA03 | 1 | Barometer/pressure sensor, 10-1.2BAR, QFN-8 |  |
 | PA 5fA | 1 |  |  |
+| RC09 | 1 | SOT-5 |  |
 
 ## Version P01006.0? components
 
