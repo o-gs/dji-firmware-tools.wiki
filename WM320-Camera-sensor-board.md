@@ -55,7 +55,7 @@ The following service pads exist on this board:
 | MPU_SCK |  |
 | SDA_MPU |  |
 | CS_MPU |  |
-| VDD18 |  |
+| VDD18 | 1.8V power for CMOS image sensor. |
 | INCK |  |
 | 3V3MPU |  |
 | GND |  |
