@@ -154,4 +154,6 @@ Top of an unknown board, but with real IESC2000 chip marking:
 
 # Schematics
 
-No schematics available.
+The following schematics were made by enthusiasts:
+* [Phantom 3 Pro Overview (simplified schematic) - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_overview/phantom_3_pro_overview.pdf)
+* [Phantom 3 ESC Center Board Schematic - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_esc_center_board/phantom_3_pro_esc_center_board.pdf)
