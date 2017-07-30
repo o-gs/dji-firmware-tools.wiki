@@ -183,4 +183,5 @@ Bottom of the 2.7K P01069.07 board:
 
 # Schematics
 
-No schematics available.
+The following schematics were made by enthusiasts:
+* [Phantom 3 Pro Overview (simplified schematic) - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_overview/phantom_3_pro_overview.pdf)
