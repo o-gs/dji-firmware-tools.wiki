@@ -84,4 +84,5 @@ View on the P00954.05 clean PCB (without components):
 
 # Schematics
 
-No schematics available.
+The following schematics were made by enthusiasts:
+* [Phantom 3 Pro Overview (simplified schematic) - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_overview/phantom_3_pro_overview.pdf)
