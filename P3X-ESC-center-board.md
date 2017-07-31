@@ -78,7 +78,7 @@ The following service pads exist on this board:
 | Mx TCK  | ESCx(1-4) diagnostic; unknown |
 | Mx TMS  | ESCx(1-4) diagnostic; unknown |
 | Mx TDI  | ESCx(1-4) diagnostic; unknown |
-| Mx 3V3  | ESCx(1-4) diagnostic; 3.3V chip power |
+| Mx 3V3  | ESCx(1-4) diagnostic; 3.3V chip power for ESC MCU |
 | Mx GND  | ESCx(1-4) diagnostic; ground |
 | Mx I034 | ESCx(1-4) diagnostic; unknown |
 | Mx PWMx | ESCx(1-4) diagnostic; PWMx(1-4) control signal |
@@ -92,7 +92,7 @@ The following service pads exist on this board:
 | GIM RX3   | Gimbal diagnostic; Flight controller to Gimbal UART RX |
 | GIM TX3   | Gimbal diagnostic; Flight controller to Gimbal UART TX |
 | FRONT GND | General diagnostic; power line ground |
-| FRONT 12V | General diagnostic; power line 12V |
+| FRONT 12V | General diagnostic; power line 12V for gimbal connector |
 | BAT RX4   | Battery diagnostic; Flight controller to Battery UART RX |
 | BAT TX4   | Battery diagnostic; Flight controller to Battery UART TX |
 | GPS RX8   | GPS diagnostic; Flight controller to GPS UART RX |
