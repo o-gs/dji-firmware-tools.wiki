@@ -67,7 +67,7 @@ The following service pads exist on this board:
 | GND     |  |
 | U7_TX   |  |
 | U7_RX   |  |
-| ?V3A    |  |
+| 3V3A    |  |
 | U3_TX   |  |
 | U3_RX   |  |
 | CAN1_T  |  |
