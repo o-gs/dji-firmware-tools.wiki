@@ -32,7 +32,7 @@ There are multiple versions of the board, divided into two major lines.
 | 54AXVTT G4 DRV8301 | 4 | 3-Phase Brushless Motor Pre-Driver with Dual Current Sense Amps and Buck Converter | [description](http://www.ti.com/product/DRV8301) |
 | AON 6504 GA5P1P | 6x4 | 30V N-Channel AlphaMOS | [datasheet](www.aosmd.com/pdfs/datasheet/AON6504.pdf) |
 | Dji IESC2000 CB58APCVT 980 | 4 | Electronic Speed Control MCU; rebranded S320 980 F28027FPTT CB49CKR0T; TMS320F28027F Piccolo Microcontroller with InstaSPIN-FOC | [description](http://www.ti.com/product/TMS320F28027F) |
-| 585379 357 XY 434 | 1 | mistake in reading symbol? |  |
+| 585379 357 XY 434 | 1 | 8-legged chip; two transistors for LM25116? |  |
 | S2AJ3 LM25116 32 / 56A3F7U LM25116 MH | 1 | LM25116 6-42V Wide Vin, Current Mode Synchronous Buck Controller; used to prepare 12V line | [description](http://www.ti.com/product/LM25116) |
 | CAP PY 220 V TZ | 3 | electrolytic capacitor  |  |
 | W1A 53 | 4 | PMST3904 NPN switching transistor; used for LED driving |  |
