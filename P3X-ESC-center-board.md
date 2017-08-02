@@ -38,6 +38,11 @@ There are multiple versions of the board, divided into two major lines.
 | W1A 53 | 4 | PMST3904 NPN switching transistor; used for LED driving |  |
 | 312FV | 4 | 8-legged chip |  |
 | 54531 TI 56A | 2 | TPS54531 3.5V to 28V Input, 5A, 570kHz Step-Down Converter with Eco-mode; used to prepare 5V and 3V8 lines | [description](http://www.ti.com/product/TPS54531) |
+
+## Version P01012.09 components
+
+| Marking               | Amt. | Function | Specification |
+| --------------------- | ----:| ---------------------- | --------------- |
 | 7804 GV5V1E | 1 | 8-legged chip; two transistors for LM25116? |  |
 
 # Programming
