@@ -64,6 +64,10 @@ Bottom of the P01036.02 board:
 
 [![WM321 Gimbal sensor board v2 B bottom](P3C-photos/WM321-Camera-sensor-boardv2b-btm-mq.jpg)](P3C-photos/WM321-Camera-sensor-boardv2b-btm.png)
 
+Bottom of an unknown board, presumably newer than P01036.02:
+
+[![WM321 Gimbal sensor board v3 A bottom](P3C-photos/WM321-Camera-sensor-boardv3a-btm-mq.jpg)](P3C-photos/WM321-Camera-sensor-boardv3a-btm.png)
+
 # Schematics
 
 No schematics available.
