@@ -19,6 +19,7 @@ The known variants are listed below.
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | P01246.01 |  |
+| P01246.03 |  |
 
 # Parts
 
@@ -55,6 +56,14 @@ Top of a P01246.01 board:
 Bottom of the P01246.01 board:
 
 [![WM321 Camera encoder board v1 A bottom](P3C-photos/WM321-Camera-encoder-boardv2a-btm-mq.jpg)](P3C-photos/WM321-Camera-encoder-boardv2a-btm.png)
+
+Top of a P01246.03 board:
+
+[![WM321 Camera encoder board v3 A top](P3C-photos/WM321-Camera-encoder-boardv3a-top-mq.jpg)](P3C-photos/WM321-Camera-encoder-boardv3a-top.png)
+
+Bottom of the P01246.03 board:
+
+[![WM321 Camera encoder board v3 A bottom](P3C-photos/WM321-Camera-encoder-boardv3a-btm-mq.jpg)](P3C-photos/WM321-Camera-encoder-boardv3a-btm.png)
 
 # Schematics
 
