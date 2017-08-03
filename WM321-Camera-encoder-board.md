@@ -18,8 +18,8 @@ The known variants are listed below.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| P01246.01 |  |
-| P01246.03 |  |
+| P01246.01 | First version. |
+| P01426.03 | Minor changes only. |
 
 # Parts
 
