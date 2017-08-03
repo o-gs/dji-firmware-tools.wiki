@@ -10,7 +10,7 @@
 
 # Function
 
-The Camera encoder board in P3C is connected to sensor board. It contains a video encoder chipset which allows writing the video and photos to a SD card.
+The Camera encoder board in P3C is connected to [[sensor board|WM321 Camera sensor board]]. It contains a video encoder chipset which processes two video streams: one allows writing the video and photos to a SD card, and second is sent to [[gimbal top board|WM321 Gimbal top board]] for wireless FPV transmission.
 
 # Variants
 
