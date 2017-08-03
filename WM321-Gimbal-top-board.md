@@ -10,7 +10,7 @@
 
 # Function
 
-The top gimbal board is responsible for processing, encoding and transmitting video for live FPV feed. It also controls the gimbal.
+The top gimbal board is responsible for transmitting video for live FPV feed, which was previously prepared and compressed by [[Camera encoder board|WM321 Camera encoder board]]. It also controls the gimbal.
 
 # Variants
 
