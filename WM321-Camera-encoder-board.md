@@ -25,7 +25,8 @@ The known variants are listed below.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| TODO | 1 |  |  |
+| Ambarella A9-A1-RH A1502 X1502-AN1 1R1 A9S15 | 1 | Ultra HD 4K Camera SoC | [datasheet](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
+| VUBI T1 54 S23F | 1 | TLV62130RGT - 3-17V 3A Step-Down Converter in 16-pin 3x3mm QFN Package | [description](http://www.ti.com/product/TLV62130) |
 
 # Programming
 
