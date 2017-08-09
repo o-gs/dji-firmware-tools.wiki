@@ -27,7 +27,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| TODO | 1 |  |  |
+| PA 5TD | 1 | TPS7A16 Mini Buck Converter in 3x3mm WSON package; used to power uC and SD card slot; not sure if this is the TI chip or equivalent | [description](http://www.ti.com/product/TPS7A16) |
 
 # Programming
 
