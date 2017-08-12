@@ -65,25 +65,25 @@ The following service pads exist on this board:
 
 | Marking | Overview |
 | ------- | ---------------------- |
-| 5V      |  |
+| 5V      | Stabilized 5V from regulator on ESC Center board. |
 | GND     |  |
-| U7_TX   |  |
-| U7_RX   |  |
-| 3V3A    |  |
-| U3_TX   |  |
-| U3_RX   |  |
-| CAN1_T  |  |
-| CAN1_R  |  |
+| U7_TX   | Serial interface for API connector on ESC Center Board, transmit line. |
+| U7_RX   | Serial interface for API connector on ESC Center Board, receive line. |
+| 3V3A    | Stabilized 3.3V from on-board RC09 regulator. |
+| U3_TX   | Serial interface for ESC communication, transmit line. |
+| U3_RX   | Serial interface for ESC communication, receive line. |
+| CAN1_T  | CAN interface, transmit line. |
+| CAN1_R  | CAN interface, receive line. |
 | GND     |  |
 | SWCLK   |  |
 | SWDIO   |  |
-| BOOT0   |  |
+| BOOT0   | The BOOT0 pin of the MCU. This allows booting from system memory, and re-programming STM32F427 through serial interface. |
 | PB10    |  |
 | PB11    |  |
 | DAC_OUT |  |
-| VCC3V3  |  |
+| VCC3V3  | Stabilized 3.3V from on-board TPS7A16 regulator. |
 | GND     |  |
-| VCC3V6  |  |
+| VCC3V6  | Stabilized 3.6V from regulator on ESC Center board. |
 | GND     |  |
 
 # Board view
