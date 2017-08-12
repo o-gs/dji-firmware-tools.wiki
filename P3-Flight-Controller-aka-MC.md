@@ -66,7 +66,7 @@ The following service pads exist on this board:
 | Marking | Overview |
 | ------- | ---------------------- |
 | 5V      | Stabilized 5V from regulator on ESC Center board. |
-| GND     |  |
+| GND     | Ground for 5V line (common with other grounds). |
 | U7_TX   | Serial interface for API connector on ESC Center Board, transmit line. |
 | U7_RX   | Serial interface for API connector on ESC Center Board, receive line. |
 | 3V3A    | Stabilized 3.3V from on-board RC09 regulator. |
@@ -82,9 +82,9 @@ The following service pads exist on this board:
 | PB11    |  |
 | DAC_OUT |  |
 | VCC3V3  | Stabilized 3.3V from on-board TPS7A16 regulator. |
-| GND     |  |
+| GND     | Ground for 3.3V line (common with other grounds). |
 | VCC3V6  | Stabilized 3.6V from regulator on ESC Center board. |
-| GND     |  |
+| GND     | Ground for 3.6V line (common with other grounds). |
 
 # Board view
 
