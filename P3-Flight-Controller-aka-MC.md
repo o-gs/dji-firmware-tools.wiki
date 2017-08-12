@@ -32,6 +32,7 @@ There are multiple versions of the board.
 | MEAS M3710J 560702 BA03 | 1 | Barometer/pressure sensor, 10-1.2BAR, QFN-8 |  |
 | PA 5fA | 1 | TPS7A16 Mini Buck Converter in 3x3mm WSON package; used to power uC and SD card slot; not sure if this is the TI chip or equivalent | [description](http://www.ti.com/product/TPS7A16) |
 | RC09 | 1 | Buck Converter in SOT-5 package |  |
+| 3E AH C | 1 | 8-legged chip; marking read error |  |
 
 ## Version P01006.0? components
 
