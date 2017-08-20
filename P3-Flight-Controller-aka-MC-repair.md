@@ -1,6 +1,8 @@
 ### Table of Contents
 [Introduction](#introduction)  
 [Symptoms](#symptoms)  
+[Common repair steps](#common-repair-steps)  
+[Specific repair steps](#specific-repair-steps)  
 
 # Introduction
 
