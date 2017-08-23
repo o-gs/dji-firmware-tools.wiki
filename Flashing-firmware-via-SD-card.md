@@ -32,7 +32,40 @@ After the upgrade, log files will be created on SD-card, similar to the method w
 
 If the current firmware in the camera is old enough, file names from the following table are used for each module.
 
-TODO
+| module | file name |
+| ------ | --------- |
+| [[m0100|Firmware m0100]] | FC300XFw.bin |
+| [[m0101|Firmware m0101]] | CAMLDRFw.bin |
+| m0102 | CAMBSTFw.bin |
+| m0104 | CAMBCPUFw.bin |
+| m0105 | CAMLCPUFw.bin |
+| [[m0306|Firmware m0306]] | MCAPPFw.bin |
+| [[m0305|Firmware m0305]] | MCLDRFw.bin |
+| [[m0400|Firmware m0400]] | GIMBALFw.bin |
+| [[m0500|Firmware m0500]] | CENTERFw.bin |
+| [[m0700|Firmware m0700]] | WIFIFw.bin |
+| [[m0800|Firmware m0800]] | DM368Fw.bin |
+| [[m0900|Firmware m0900]] | 1765Fw.bin |
+| [[m1100|Firmware m1100]] | BATTERYFw.bin |
+| [[m1101|Firmware m1101]] | BATTERY2Fw.bin |
+| [[m1200|Firmware m1200]] | ESCFw.bin |
+| [[m1201|Firmware m1200]] | ESCFw_updated.bin |
+| [[m1202|Firmware m1200]] | ESCFw_updated_updated.bin |
+| [[m1203|Firmware m1200]] | ESCFw_updated_updated_updated.bin |
+| [[m1500|Firmware m1500]] | 68013Fw.bin |
+| [[m1700|Firmware m1700]] | MVOM4Fw.bin |
+| [[m1701|Firmware m1701]] | MVOM0Fw.bin |
+| [[m1900|Firmware m1900]] | FPGAFw.bin |
+| m3002 | TEST3Fw.bin |
+| m3003 | TEST4Fw.bin |
+| m3004 | TEST5Fw.bin |
+| m3005 | TEST6Fw.bin |
+| m3006 | TEST7Fw.bin |
+| m3007 | TEST8Fw.bin |
+| m3100 | TEST9Fw.bin |
+| m3101 | TEST10Fw.bin |
+| m3102 | TEST11Fw.bin |
+| m3103 | TEST12Fw.bin |
 
 The following current firmware versions qualify as the old firmware:
 * P3C firmware lower than P3C_FW_V01.00.0020
@@ -40,6 +73,8 @@ The following current firmware versions qualify as the old firmware:
 * P3X firmware lower than P3X_FW_V01.05.0030
 
 ### Updated Phantom 3 firmware module names
+
+If the camera firmware version is greater or equal to the versions above, the following names apply.
 
 | module | file name |
 | ------ | --------- |
