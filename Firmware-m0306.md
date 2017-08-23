@@ -95,13 +95,13 @@ Since this firmware is used on many various products, some of the flashing metho
 
 ## By official package in camera
 
-This method requires a working communication between the camera module and Flight Controller.
+This method requires a working communication between the camera module and Flight Controller. Ambarella FW within camera and FC bootloader must be in working order.
 
 See [[Flashing firmware via SD-card by official package in camera|Flashing-firmware-via-SD-card#by-official-package-in-camera]] for details.
 
 ## By firmware module in camera
 
-This method requires a working communication between the camera module and Flight Controller. It also works properly only if the new firmware is unencrypted.
+This method requires a working communication between the camera module and Flight Controller. Ambarella FW within camera and FC bootloader must be in working order. It also works properly only if the new firmware is unencrypted.
 
 See [[Flashing firmware via SD-card by firmware module in camera|Flashing-firmware-via-SD-card#by-firmware-module-in-camera]] for details.
 
