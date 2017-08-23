@@ -1,0 +1,83 @@
+# Overview
+
+A commonly used way of upgrading DJI products, especially older ones, is by inserting SD-card with the new firmware. This page will explain the procedure.
+
+# Flashing the drone
+
+While using the SD-card is the simplest way to flash a new firmware, it is usable mostly in cases where the drone works properly before update. If the drone cannot properly communicate with some of its modules, they will not be affected by the update. This means if a module stopped working after an update, further updates will not affect it in any way (it is still possible that the module works properly, just using its older firmware - in that case a downgrade of the whole drone could bring it back to life, by downgrading all other modules to the version which can communicate with the problematic module).
+
+The flashing methods are as follows.
+
+## By official package in camera
+
+The official way of flashing the firmware is by inserting an SD-card with firmware package file into the drone camera. The camera will extract modules from the package and distribute them to proper target components. It requires the firmware in bin form to exist in root directory of the SD-card.
+
+In order for the firmware to be accepted:
+- it cannot be compressed on the SD-card
+- no newer firmware should exist on the card
+- the firmware must have original file name, specific to the product
+- the firmware must match the product being updated
+- the new firmware needs to be newer than current, or current needs to allow rollback to the target version
+- if a proper FW_DEBUG file (ie. ```P3X_FW_DEBUG``` for P3X) exists in the root directory of SD-card, the version checking rules above does not apply
+
+After the upgrade, two logs will be created on the SD-card. The more verbose log will be in a ```MISC/LOG``` folder which has the hidden attribute set. It is best to check that log for a result information.
+
+## By firmware module in camera
+
+The camera can also upgrade specific modules of the drone if properly named files are found on the SD-card. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer.
+
+After the upgrade, log files will be created on SD-card, similar to the method with package.
+
+### Old Phantom 3 firmware module names
+
+If the current firmware in the camera is old enough, file names from the following table are used for each module.
+
+TODO
+
+The following current firmware versions qualify as the old firmware:
+* P3C firmware lower than P3C_FW_V01.00.0020
+* P3S firmware lower than P3S_FW_V01.04.0010
+* P3X firmware lower than P3X_FW_V01.05.0030
+
+### Updated Phantom 3 firmware module names
+
+| module | file name |
+| ------ | --------- |
+| m0100 | PFC300XFw3.bin |
+| m1200 | PESC0Fw3.bin |
+| m1201 | PESC1Fw3.bin |
+| m1202 | PESC2Fw3.bin |
+| m1203 | PESC3Fw3.bin |
+| m0306 | PMCAPPFw3.bin |
+| m0305 | PMCLDRFw3.bin |
+| m1700 | PMVOM4Fw3.bin |
+| m1701 | PMVOM0Fw3.bin |
+| m0500 | PCENTERFw3.bin |
+| m0900 | P1765Fw3.bin |
+| m1900 | PFPGAFw3.bin |
+| m1500 | P68013Fw3.bin |
+| m0800 | PDM368Fw3.bin |
+| m0400 | PGIMBALFw3.bin |
+| m1100 | PBATTERYFw3.bin |
+| m0101 | PCAMLDRFw3.bin |
+| m0102 | PCAMBSTFw3.bin |
+| m0104 | PCAMBCPUFw3.bin |
+| m0105 | PCAMLCPUFw3.bin |
+| m0700 | PWIFIFw3.bin |
+| m1101 | PBATTERY2Fw3.bin |
+| m3002 | PTEST3Fw3.bin |
+| m3003 | PTEST4Fw3.bin |
+| m3004 | PTEST5Fw3.bin |
+| m3005 | PTEST6Fw3.bin |
+| m3006 | PTEST7Fw3.bin |
+| m3007 | PTEST8Fw3.bin |
+| m3100 | PTEST9Fw3.bin |
+| m3101 | PTEST10Fw3.bin |
+| m3102 | PTEST11Fw3.bin |
+| m3103 | PTEST12Fw3.bin |
+
+# Flashing the remote controller
+
+In some cases, it is also possible to flash RC firmware by inserting card reader to the USB slot at back of it.
+
+TODO
