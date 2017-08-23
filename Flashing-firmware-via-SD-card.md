@@ -44,27 +44,27 @@ The following current firmware versions qualify as the old firmware:
 | module | file name |
 | ------ | --------- |
 | [[m0100|Firmware m0100]] | PFC300XFw3.bin |
+| [[m0101|Firmware m0101]] | PCAMLDRFw3.bin |
+| m0102 | PCAMBSTFw3.bin |
+| m0104 | PCAMBCPUFw3.bin |
+| m0105 | PCAMLCPUFw3.bin |
+| [[m0306|Firmware m0306]] | PMCAPPFw3.bin |
+| [[m0305|Firmware m0305]] | PMCLDRFw3.bin |
+| [[m0400|Firmware m0400]] | PGIMBALFw3.bin |
+| [[m0500|Firmware m0500]] | PCENTERFw3.bin |
+| [[m0700|Firmware m0700]] | PWIFIFw3.bin |
+| [[m0800|Firmware m0800]] | PDM368Fw3.bin |
+| [[m0900|Firmware m0900]] | P1765Fw3.bin |
+| [[m1100|Firmware m1100]] | PBATTERYFw3.bin |
+| [[m1101|Firmware m1101]] | PBATTERY2Fw3.bin |
 | [[m1200|Firmware m1200]] | PESC0Fw3.bin |
 | [[m1201|Firmware m1200]] | PESC1Fw3.bin |
 | [[m1202|Firmware m1200]] | PESC2Fw3.bin |
 | [[m1203|Firmware m1200]] | PESC3Fw3.bin |
-| [[m0306|Firmware m0306]] | PMCAPPFw3.bin |
-| [[m0305|Firmware m0305]] | PMCLDRFw3.bin |
+| [[m1500|Firmware m1500]] | P68013Fw3.bin |
 | [[m1700|Firmware m1700]] | PMVOM4Fw3.bin |
 | [[m1701|Firmware m1701]] | PMVOM0Fw3.bin |
-| [[m0500|Firmware m0500]] | PCENTERFw3.bin |
-| [[m0900|Firmware m0900]] | P1765Fw3.bin |
 | [[m1900|Firmware m1900]] | PFPGAFw3.bin |
-| [[m1500|Firmware m1500]] | P68013Fw3.bin |
-| [[m0800|Firmware m0800]] | PDM368Fw3.bin |
-| [[m0400|Firmware m0400]] | PGIMBALFw3.bin |
-| [[m1100|Firmware m1100]] | PBATTERYFw3.bin |
-| [[m0101|Firmware m0101]] | PCAMLDRFw3.bin |
-| [[m0102|Firmware m0102]] | PCAMBSTFw3.bin |
-| [[m0104|Firmware m0104]] | PCAMBCPUFw3.bin |
-| [[m0105|Firmware m0105]] | PCAMLCPUFw3.bin |
-| [[m0700|Firmware m0700]] | PWIFIFw3.bin |
-| [[m1101|Firmware m1101]] | PBATTERY2Fw3.bin |
 | m3002 | PTEST3Fw3.bin |
 | m3003 | PTEST4Fw3.bin |
 | m3004 | PTEST5Fw3.bin |
