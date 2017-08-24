@@ -50,7 +50,7 @@ The firmware consists of U-Boot boot loader and DaVinci Linux as OS.
 
 Here are the known ways to flash the U-Boot bootloader and DaVinci Linux. Some of the flashing methods may not be listed here.
 
-## By official package in camera
+## By official package through mobile app
 
 The official way of flashing the firmware is by selecting upgrade (or downgrade) in the mobile app. The app will download the firmware, extract modules from the package and distribute them to proper target components. In older versions of the firmware, it was also possible to update by inserting a flash drive containing new firmware to the USB port.
 
