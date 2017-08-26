@@ -143,7 +143,7 @@ The SD-card connected to Ambarella chip has several uses:
 * can [[update firmware of the whole drone or separate modules|Flashing-firmware-via-SD-card]]
 * stores camera related logs (firmware update log and camera shell log)
 
-Camera shell log can be enabled by creating an empty file "0x40003000.dji" on the sd-card root. The result will be creation of "CameraLogCur.log" in the hidden ```MISC``` folder, which will look similar to the log shown below:
+Ambarella ```sys``` component shell log can be enabled by creating an empty file "0x40003000.dji" on the sd-card root. The result will be creation of "CameraLogCur.log" in the hidden ```MISC``` folder, which will look similar to the log shown below:
 <pre>*****************************************************************
 *                                                               *
 *                        AmbaShell ;)                           *
@@ -219,7 +219,7 @@ a:\> [00000013][CA9_0] DRAM Clk 396000000
 
 ## Debug serial interface U0
 
-The serial interface can be used to access the Ambarella ```sys``` component.
+The serial interface can be used to access the Ambarella ```sys``` component shell.
 
 A typical boot sequence which can be seen on the U0 interface is as follows:
 
