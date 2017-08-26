@@ -12,6 +12,8 @@ The flashing methods are as follows.
 
 The official way of flashing the firmware is by inserting an SD-card with firmware package file into the drone camera. The camera will extract modules from the package and distribute them to proper target components. It requires the firmware in bin form to exist in root directory of the SD-card.
 
+### Requirements checklist
+
 In order for the firmware to be accepted:
 - it cannot be compressed on the SD-card
 - no newer firmware should exist on the card
@@ -20,13 +22,13 @@ In order for the firmware to be accepted:
 - the new firmware needs to be newer than current, or current needs to allow rollback to the target version
 - if a proper FW_DEBUG file (ie. ```P3X_FW_DEBUG``` for P3X) exists in the root directory of SD-card, the version checking rules above does not apply
 
+### Log file
+
 After the upgrade, two logs will be created on the SD-card. The more verbose log will be in a ```MISC/LOG``` folder which has the hidden attribute set. It is best to check that log for a result information.
 
 ## By firmware module in camera
 
 The camera can also upgrade specific modules of the drone if properly named files are found on the SD-card. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer.
-
-After the upgrade, log files will be created on SD-card, similar to the method with package.
 
 ### Old Phantom 3 firmware module names
 
@@ -110,6 +112,10 @@ If the camera firmware version is greater or equal to the versions above, the fo
 | m3101 | PTEST10Fw3.bin |
 | m3102 | PTEST11Fw3.bin |
 | m3103 | PTEST12Fw3.bin |
+
+### Log file
+
+After the upgrade, log files will be created on SD-card, similar to the method with package.
 
 # Flashing the remote controller
 
