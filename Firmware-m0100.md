@@ -239,6 +239,8 @@ Detecting done ......
 [00000829][CA9_0] AmbaSD_InitCard - SD_CARD OK
 </pre>
 
+Transmission configuration is 115200 8N1.
+
 ## Linux console via ETH
 
 To access Ambarella Linux console in P3X, you can attach to [[Firmware m0800]] Debug serial interface, and from there connect to Ambarella via internal Ethernet.
