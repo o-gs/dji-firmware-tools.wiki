@@ -138,7 +138,84 @@ There are probably other methods of flashing provided by Ambarella. This subject
 
 ## SD-card interface
 
-The interface can be used to write videos and photos, but also to update firmware in the whole drone.
+The SD-card connected to Ambarella chip has several uses:
+* can store videos and photos recorded by the camera
+* can [[update firmware of the whole drone or separate modules|Flashing-firmware-via-SD-card]]
+* stores camera related logs (firmware update log and camera shell log)
+
+Camera shell log can be enabled by creating an empty file "0x40003000.dji" on the sd-card root. The result will be creation of "CameraLogCur.log" in the hidden ```MISC``` folder, which will look similar to the log shown below:
+<pre>*****************************************************************
+*                                                               *
+*                        AmbaShell ;)                           *
+*                                                               *
+*****************************************************************
+
+
+Type 'help' for help
+
+a:\> [00000013][CA9_0] DRAM Clk 396000000
+[00000013][CA9_0] IDSP Clk 264000000
+[00000013][CA9_0] Core Clk 288000000
+[00000013][CA9_0] DjiInitStage[L244]: ===========================  DJI stage 0 start  ===========================
+
+[00000013][CA9_0] *********** RESET REASON ***********
+[00000013][CA9_0] 0: Power off reset.
+[00000013][CA9_0] 1: Power off reset.
+[00000013][CA9_0] 2: Power off reset.
+[00000013][CA9_0] 3: Power off reset.
+[00000013][CA9_0] 4: Power off reset.
+[00000013][CA9_0] ************************************
+[00000013][CA9_0] DjiLogInit[L127]: DJI log init start.
+[00004111][CA9_0] DjiTaskCreate[L142]: success to create DjiWriteLogToSd task, ExclusionMap = 0x00000000
+[00004111][CA9_0] DjiLog2SdDetectProc[L222]: DjiLog2SdDetectProc: detect log record config file enable sd record log
+
+[00004111][CA9_0] DjiLog2SdDetectProc[L243]: saving elog@0x3ff041b4,524288 to C:\elog_0
+
+
+[00004927][CA9_0] 
+---- Anti flicker : 60Hz. ----
+
+[00010598][CA9_0] ***[DJI_IPC] IPC_Rpc_Ctrl_Svc[L756]: recv msg(1)
+[00010598][CA9_0] [DJI_MCCTRL] MCCTRL_RpcCtrlSvc[L1305]: Recive Linux Bootup Ack
+[00010627][CA9_0] ***[DJI_IPC] IPC_Rpmsg_Alloc[L545]: IPC RPMsg Channel(dji_test, 0x85cdd60) Create Success
+[00010669][CA9_0] ***[DJI_IPC] IPC_Rpmsg_Alloc[L545]: IPC RPMsg Channel(dji_usr, 0x8666860) Create Success
+[00010737][CA9_0] ***[DJI_IPC] IPC_Rpmsg_Alloc[L545]: IPC RPMsg Channel(dji_drv, 0x8666900) Create Success
+[00010737][CA9_0] ***[DJI_IPC] DjiIpcAlloc[L1257]: dji ipc alloc Pid[21760] to channel[0] success
+[00010737][CA9_0] ***[DJI_IPC] DjiIpcAlloc[L1257]: dji ipc alloc Pid[21761] to channel[1] success
+[00010737][CA9_0] ***[DJI_IPC] DjiIpcAlloc[L1257]: dji ipc alloc Pid[21762] to channel[2] success
+[00010737][CA9_0] ***[DJI_IPC] DjiIpcAlloc[L1257]: dji ipc alloc Pid[21766] to channel[3] success
+[00010737][CA9_0] ***[DJI_IPC] DjiIpcAlloc[L1257]: dji ipc alloc Pid[21763] to channel[4] success
+[00010737][CA9_0] ***[DJI_IPC] DjiIpcAlloc[L1257]: dji ipc alloc Pid[21764] to channel[5] success
+[00010737][CA9_0] ***[DJI_IPC] DjiIpcAlloc[L1257]: dji ipc alloc Pid[21765] to channel[6] success
+[00010737][CA9_0] [DJI_MCCTRL] MCCTRL_PostLinuxReady[L1291]: Call Linux Bootup recall function
+[00010737][CA9_0] ***[DJI_IPC] DjiIpcAttach[L1133]: dji ipc Pid[21764] to channel 5 attach success
+[00010737][CA9_0] [DJI_MCCTRL] MCCTRL_Init[L174]: McCtrl Init Success!
+[00010737][CA9_0] ***[DJI_IPC] DjiIpcAttach[L1133]: dji ipc Pid[21762] to channel 2 attach success
+[00010738][CA9_0] DjiTaskCreate[L142]: success to create DjiRlvMgr task, ExclusionMap = 0x00000000
+[00010738][CA9_0] ===[DJI_RLV] RLV_TaskCreate[L1381]: success
+[00010738][CA9_0] [DJI_MCCTRL] MCCTRL_BandWidthAlloc[L931]: alloc band width sub part(0), 100/100 of G
+[00010738][CA9_0] ===[DJI_RLV] RLV_ChangeBitrate[L750]: Change RLV Bitrate to 2000 kbps
+[00010738][CA9_0] ===[DJI_AVENC] AVENC_VideoChangeBitRate[L1611]: change video(1)'s bitrate to 2000 kbps
+[00010738][CA9_0] ===[DJI_RLV] RLV_Init[L1463]: RLV Init Success!
+[00010738][CA9_0] ***[DJI_IPC] DjiIpcAttach[L1133]: dji ipc Pid[21765] to channel 6 attach success
+[00010738][CA9_0] DjiTaskCreate[L142]: success to create DjiTransSrv task, ExclusionMap = 0x00000000
+[00010738][CA9_0] [DJI_MCCTRL] MCCTRL_BandWidthAlloc[L931]: alloc band width sub part(1), 100/100 of NonG
+[00010738][CA9_0] ===[DJI_RLV] RLV_ChangeBitrate[L750]: Change RLV Bitrate to 2000 kbps
+[00010738][CA9_0] ===[DJI_AVENC] AVENC_VideoChangeBitRate[L1611]: change video(1)'s bitrate to 2000 kbps
+[00010738][CA9_0] [DJI_TRANS] TRANSSRV_SetLinkBandWidth[L2138]: Band Width 31 control to 29 KB/s
+[00010738][CA9_0] [DJI_TRANS] TRANSSRV_Init[L5636]: Trans Init Success
+[00010738][CA9_0] ***[DJI_IPC] DjiIpcAttach[L1133]: dji ipc Pid[21763] to channel 4 attach success
+[00010738][CA9_0] [DJI_MCCTRL] MCCTRL_SendInitInfo[L626]: Send Init Info to Linux
+[00010738][CA9_0] ===[DJI_RLV] RLV_ManagerTaskEntry[L1257]: Rlv Manager Task Entry
+[00010739][CA9_0] [DJI_TRANS] TRANSSRV_MainTaskEntry[L5312]: Trans Wait Flag: 0x0000003b
+[00010740][CA9_0] DjiBootUpLinuxInit[L619]: Linux Boot Time[7230ms]
+
+[00010740][CA9_0] DjiInitStage[L262]: ===========================  DJI stage 3 end    ===========================
+
+[00010740][CA9_0] DjiSysBootUpTaskEntry[L530]: [DJI system boot up] Done.
+
+[00010740][CA9_0] DjiBoardCheckInit[L1532]: Dji Board Check Init Begin
+[00010742][CA9_0] DjiMsgPktAssemble[L856]: DjiMsgPktAssemble: Invalid SOF! SOF[0x00]</pre>
 
 ## Debug serial interface U0
 
