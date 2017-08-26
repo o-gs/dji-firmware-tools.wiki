@@ -15,7 +15,7 @@ The firmware has 3 variants, of which each programs specific DSPIC33 microcontro
 
 # Purpose
 
-The firmware is responsinle of controlling a single arm of the gimbal. It reads arm position [potentiometer](https://en.wikipedia.org/wiki/Potentiometer) and receives commands from the gimbal control MCU. Based on this data it supplies control signal to the arm motor driver circuit.
+The firmware is responsible of controlling a single arm of the gimbal. It reads arm position [potentiometer](https://en.wikipedia.org/wiki/Potentiometer) and receives commands from the gimbal control MCU. Based on this data it supplies control signal to the arm motor driver circuit.
 
 # Versions
 
