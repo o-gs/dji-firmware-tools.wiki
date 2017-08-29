@@ -22,6 +22,14 @@ In order for the firmware to be accepted:
 - the new firmware needs to be newer than current, or current needs to allow rollback to the target version
 - if a proper FW_DEBUG file (ie. ```P3X_FW_DEBUG``` for P3X) exists in the root directory of SD-card, the version checking rules above does not apply
 
+### Using FW_DEBUG file
+
+If the SD-card contains a file named ```<PTF>_FW_DEBUG```, where ```<PTF>``` is a short code name of the drone, then firmware package file on SD-card will be used to update the drone even if its version is lower or equal the current version. Any checks whether downgrade is allowed are skipped, and firmware modules are flashed to appropriate components.
+
+Content of the FW_DEBUG file does not matter, only its name is relevant. Platform code names include ```P3C```, ```P3S``` and ```P3X```.
+
+Be careful while using this file, and remember to remove it just after use.
+
 ### Log file
 
 After the upgrade, two logs will be created on the SD-card. The more verbose log will be in a ```MISC/LOG``` folder which has the hidden attribute set. It is best to check that log for a result information.
