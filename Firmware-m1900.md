@@ -37,7 +37,24 @@ The module uses [IP core](https://en.wikipedia.org/wiki/Semiconductor_intellectu
 
 # Flashing
 
-TODO
+Below are the known methods to program the serial flash chip.
+
+## By official package in camera
+
+This method requires a working communication between the OFDM board and Camera Top board. Ambarella FW and OFDM MCU must be in working order.
+
+See [[Flashing firmware via SD-card by official package in camera|Flashing-firmware-via-SD-card#by-official-package-in-camera]] for details.
+
+## By firmware module in camera
+
+This method requires a working communication between the OFDM board and Camera Top board. Ambarella FW and OFDM MCU must be in working order.
+The firmware module file needs to be unencrypted - flashing a dji-encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer stick.
+
+See [[Flashing firmware via SD-card by firmware module in camera|Flashing-firmware-via-SD-card#by-firmware-module-in-camera]] for details.
+
+## By hardware programmer
+
+It is possible to buy a programmer for serial flash chips with a clamp which can be put on the IC without de-soldering it.
 
 # Interfaces
 
