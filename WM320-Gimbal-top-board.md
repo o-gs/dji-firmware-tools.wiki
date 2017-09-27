@@ -90,8 +90,8 @@ The following service pads exist on this board:
 | PGED |  |
 | PGEC |  |
 | 3.3VD |  |
-| GND |  |
-| 12V |  |
+| GND | Ground, supplied from ESC Center board. |
+| 12V | Regulated 12V power, supplied from ESC Center board. |
 | +5V |  |
 | VDD |  |
 | H1 |  |
@@ -118,8 +118,8 @@ The following service pads exist on this board:
 | VCC1V8 |  |
 | U3_RX |  |
 | U3_CX |  |
-| BT00 |  |
-| BT01 |  |
+| BT00 | DM36x chip BOOT0 pin; used for invoking bootloader |
+| BT01 | DM36x chip BOOT1 pin; used for invoking bootloader |
 | VCC3V3 |  |
 | GND |  |
 | 368_U0_RXP | 3.3V UART of DM36x chip; allows access to UBoot and DaVinci Linux console |
