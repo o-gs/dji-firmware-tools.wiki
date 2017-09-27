@@ -70,7 +70,7 @@ It is also possible to boot the chip into a mode which allows programming it via
 
 To switch the boot mode, short the BT01 and BT02 service pads to 3.3V. Connect your 3.3V TTL converter to service pads 368_U0_RXP, 368_U0_TXP and GND. Don't worry about connecting RX and TX incorrectly, switching them will not damage anything, it just won't work. Use TI utilities on connected PC to try flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
-If you typed the correct port name, and BT0x pads are shorted properly, you should see ```Target: BOOTME``` message. You may to press Ctrl+C to get back to a prompt, and then run the command again. The second time it will work, resulting in message ```Target: DONE Target: DONE Operation completed successfully.```.
+If you typed the correct port name, and BT0x pads are shorted properly, you should see ```Target: BOOTME``` message. You have to press Ctrl+C to get back to a prompt, and then run the command again. The second time it will work, resulting in message ```Target: DONE Target: DONE Operation completed successfully.```.
 
 You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing.
 
