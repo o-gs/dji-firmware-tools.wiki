@@ -68,7 +68,7 @@ See [[Flashing firmware via SD-card by firmware module in camera|Flashing-firmwa
 
 It is also possible to boot the chip into a mode which allows programming it via serial port. Since the board requires 3.3V serial interface, you will need USB to TTL converter (aka FTDI adapter) which supports this voltage.
 
-To switch the boot mode, short the BT01 and BT02 service pads to 3.3V. Connect your 3.3V TTL converter to service pads 368_U0_RXP, 368_U0_TXP and GND. Don't worry about connecting RX and TX incorrectly, switching them will not damage anything, it just won't work. Use TI utilities on connected PC to try flash your new image:
+To switch the boot mode, short the BT00 and BT01 service pads to 3.3V. Connect your 3.3V TTL converter to service pads 368_U0_RXP, 368_U0_TXP and GND. Don't worry about connecting RX and TX incorrectly, switching them will not damage anything, it just won't work. Use TI utilities on connected PC to try flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
 If you typed the correct port name, and BT0x pads are shorted properly, you should see ```Target: BOOTME``` message. You have to press Ctrl+C to get back to a prompt, and then run the command again. The second time it will work, resulting in message ```Target: DONE Target: DONE Operation completed successfully.```.
 
