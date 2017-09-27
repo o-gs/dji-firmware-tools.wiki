@@ -118,7 +118,7 @@ The following service pads exist on this board:
 | VCC1V8 |  |
 | U3_RX |  |
 | U3_CX |  |
-| BT00 | DM36x chip BOOT0 pin; used for invoking bootloader |
+| BT00 | DM36x chip BOOT0 select pin. The ARM can boot from either Asynchronous EMIF (OneNand/NOR) or from ARM ROM, as determined by the setting of the pin. |
 | BT01 | DM36x chip BOOT1 pin; used for invoking bootloader |
 | VCC3V3 |  |
 | GND |  |
@@ -141,7 +141,7 @@ The following service pads exist on this board:
 | SWCLK |  |
 | SWDIO |  |
 | CS_DSP |  |
-| B_S | (unconfirmed) DM36x boot select. The ARM can boot from either Asynchronous EMIF (OneNand/NOR) or from ARM ROM, as determined by the setting of the pin. Short it to 3.3V to allow firmware update via serial interface using TI sfh_DM36x tool. |
+| B_S |  |
 | GND |  |
 
 # Board view
