@@ -90,6 +90,13 @@ Connectors on the board are:
 
 # Service interfaces
 
+Some of RC button combinations have special functions:
+
+| Combination           | Overview |
+| --------------------- | ---------------------- |
+| when RC is off, hold: C1, C2, Vid Record, Cam Settings Dial buttons simultaneously, while turning it on | Failsafe firmware update mode? |
+| when RC is on, hold: C1, C2, Shutter buttons simultaneously, while turning it off | Restore factory settings? |
+
 The following service pads exist on this board:
 
 | Marking               | Overview |
