@@ -28,7 +28,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ------:| --------------- | --------------- |
-| DM365ZCE30 4AAV0IW 570 GI | 1 | TMS320DM365 Digital Media System-on-Chip; only on 4K boards | [datasheet](http://www.ti.com/lit/pdf/SPRS457) |
+| DM365ZCE30 4AAV0IW 570 GI | 1 | TMS320DM365 Digital Media System-on-Chip; only on 4K boards | [description](http://www.ti.com/product/TMS320DM365) [datasheet](http://www.ti.com/lit/pdf/SPRS457) |
 | Elpida B8132B3PB-1D-F 14360R92100 | 1 | Embedded LPDDR2 SDRAM | [description](https://www.micron.com/parts/dram/mobile-ddr2-sdram/edb8132b3pb-1d-f) |
 | Ambarella A9-A1-RH A1501 X1501-AN1 1R1 A9S75 | 1 | Ultra HD 4K Camera SoC | [brief](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
 | ARM1 STM32 F407IGH6 HPADU VQ KOR HP 501 | 1 | ARM-based 32-bit MCU; for gimbal master control | [description](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577/LN11) |
