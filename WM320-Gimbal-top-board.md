@@ -34,10 +34,11 @@ There are multiple versions of the board. For each version, there are two sub-va
 | ARM1 STM32 F407IGH6 HPADU VQ KOR HP 501 | 1 | ARM-based 32-bit MCU; for gimbal master control | [description](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577/LN11) |
 | ISSI 1511 IS43DR16640B-250BLI K083 8KN373000V1 CHN | 1 | DDR2 SDRAM 64MB x16; used by DM365; only on 4K boards | [datasheet](https://www.issi.com/WW/pdf/43-46DR81280B-16640B.pdf) |
 | DSPIC33 EP128 MC504 1S02J70  | 1 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; for yaw motor control | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
-| DAJ T1 51X DEX3 | 1 | Marking read mistake? |  |
-| VUBI T1 48 SOOF | 1 | TLV62130RGT - 3-17V 3A Step-Down Converter in 16-pin 3x3mm QFN Package | [description](http://www.ti.com/product/TLV62130) |
+| DAJ TI 51X DEX3 | 1 | TI Step-Down Converter |  |
+| VUBI TI 48 SOOF | 2 | TLV62130RGT - 3-17V 3A Step-Down Converter in 16-pin 3x3mm QFN Package | [description](http://www.ti.com/product/TLV62130) |
 | MXIC X154009 MX30LF2G18AC-XKI 8C149000 | 1 | 3V SLC NAND Flash memory | [description](http://www.macronix.com/en-us/products/NAND-Flash/SLC-NAND-Flash/Pages/spec.aspx?p=MX30LF2G18AC) |
-| NW361 ? | 1 | Micron NAND Flash?; only on 4K boards |  |
+| 4YE12 NQ283 | 1 | Micron NAND Flash; MX30LF replacement |  |
+| 4UF12 NW361 | 1 | Micron NAND Flash; only on 4K boards |  |
 | WE245 TI 56K A9GV | 1 | Marking read mistake? |  |
 | 315601 K56580 | 1 | Marking read mistake? |  |
 | 25R6 | 1 | 5-leg chip |  |
