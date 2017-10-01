@@ -39,7 +39,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | MXIC X154009 MX30LF2G18AC-XKI 8C149000 | 1 | 3V SLC NAND Flash memory | [description](http://www.macronix.com/en-us/products/NAND-Flash/SLC-NAND-Flash/Pages/spec.aspx?p=MX30LF2G18AC) |
 | 4YE12 NQ283 | 1 | Micron MT29F2G08ABAEAH4 NAND Flash; MX30LF replacement on some boards | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f2g08abaeah4-it) |
 | 4UF12 NW361 | 1 | Micron MT29F1G08ABAEAH4 NAND Flash; only on 4K boards | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f1g08abaeah4-it) |
-| 5AAL2VU 26480CF | 1 | TI LM26480QSQX-CF Step-down converter | [description](http://www.ti.com/product/LM26480-Q1) |
+| 5AAL2VU 26480CF | 1 | TI LM26480QSQX-CF Dual High-Current Step-Down DC/DC and Dual Linear Regulators | [description](http://www.ti.com/product/LM26480-Q1) |
 | WE245 TI 56K A9GV | 1 | Marking read mistake? |  |
 | 315601 K56580 | 1 | Marking read mistake? |  |
 | 25R6 | 1 | 5-leg chip |  |
