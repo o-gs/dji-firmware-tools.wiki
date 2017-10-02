@@ -41,7 +41,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | 4UF12 NW361 | 1 | Micron MT29F1G08ABAEAH4 NAND Flash; only on 4K boards | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f1g08abaeah4-it) |
 | 5AAL2VU 26480CF | 1 | TI LM26480QSQX-CF Dual High-Current Step-Down DC/DC and Dual Linear Regulators | [description](http://www.ti.com/product/LM26480-Q1) |
 | WE245 TI 56K A9GV | 1 | SN74AVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs | [description](http://www.ti.com/product/SN74AVC8T245) |
-| 315601 K56580 | 1 | Marking read mistake? |  |
+| 316BCG M48845 | 1 | MLX90316 Triaxis rotary position sensor | [decription](https://www.melexis.com/en/product/MLX90316/Absolute-Rotary-Position-Sensor-IC) |
 | 25R6 | 1 | 5-leg chip |  |
 | W1A0 | 1 |  |  |
 | AEKF | 2 | 8-leg chip |  |
