@@ -45,7 +45,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | OFW | 2 | TI TS3USB221A-Q1 480 Mbps 1:2 Multiplexer/Demultiplexer Switch, UQFN-10 package | [description](http://www.ti.com/product/TS3USB221A-Q1) |
 | W1A 52 | 1 | PMBT3904 NPN switching transistor; SOT23 package | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | 25R6 | 1 | 5-leg chip |  |
-| R18 | 1 | 5-leg chip |  |
+| R18 | 1 | Low Dropout Linear Voltage regulator, SOT-25 package; produced by several manufacturers, ie. UTC UR132, ON NCP585 | [UTC description](http://utc-ic.com/2011/0902/UR132.html) [ON description](http://www.onsemi.com/PowerSolutions/product.do?id=NCP585) |
 | ? | 1 | 5-leg chip |  |
 | ? | 1 | 6-leg chip |  |
 | D 5A AK | 1 | 8-leg chip |  |
