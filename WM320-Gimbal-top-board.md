@@ -43,7 +43,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | WE245 TI 56K A9GV | 1 | SN74AVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs | [description](http://www.ti.com/product/SN74AVC8T245) |
 | 316BCG M48845 | 1 | MLX90316 Triaxis rotary position sensor | [decription](https://www.melexis.com/en/product/MLX90316/Absolute-Rotary-Position-Sensor-IC) |
 | 25R6 | 1 | 5-leg chip |  |
-| W1A0 | 1 |  |  |
+| W1A 52 | 2 | PMBT3904 NPN switching transistor; SOT23 | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | AEKF | 2 | 8-leg chip |  |
 | ADEF 089  | 3 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 OV5U11 | 3 | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
