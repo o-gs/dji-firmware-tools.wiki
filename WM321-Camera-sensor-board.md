@@ -28,6 +28,7 @@ The known variants are listed below.
 | WE245 TI 54K A0JP | 1 | SN74AVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs | [description](http://www.ti.com/product/SN74AVC8T245) |
 | 25R2 | 2 | 5-leg chip |  |
 | CEG 401 CKE9 | 1 |  |  |
+| M160A 15191 607AA | 1 |  |  |
 
 # Programming
 
