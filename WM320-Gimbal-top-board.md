@@ -202,6 +202,7 @@ Bottom of the 2.7K P01069.07 board:
 
 The following schematics were made by enthusiasts:
 * [Phantom 3 Pro Overview (simplified schematic) - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_overview/phantom_3_pro_overview.pdf)
+* [Phantom 3 Pro Gimbal Top Board Schematic - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_gimbal_top_board/phantom_3_pro_gimbal_top_board.pdf)
 
 The following application examples closely match the on-board circuits:
 * [Powering the TMS320DM365 using the TPS650061](http://www.ti.com/analog/docs/litabsmultiplefilelist.tsp?literatureNumber=slva517&docCategoryId=1&familyId=689)
