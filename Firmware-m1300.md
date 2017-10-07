@@ -36,7 +36,7 @@ There are multiple versions, always unencrypted.
 # Structure
 
 The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is "Dji123456". Here is an example decryption command:
-<pre>openssl des3 -d -k Dji123456 -in C1_FW_V01.06.0000_mi00.bin -out C1_FW_V01.06.0000_mi00_decrypted.tar.gz</pre>
+<pre>openssl des3 -d -k Dji123456 -in C1_FW_V01.06.0000_m1300.bin -out C1_FW_V01.06.0000_m1300_decrypted.tar.gz</pre>
 
 Unencrypted firmware is a TAR GZip archive containing some Linux tools, boot configuration and kernel modules. It also contains partition images which can be flashed.
 
