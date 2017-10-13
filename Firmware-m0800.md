@@ -176,6 +176,10 @@ Starting kernel ...
 
 Transmission configuration is 115200 8N1.
 
+### Troubleshooting 368_U0 connection
+
+If you can't see any message, it is possible that the DaVinci chip cannot boot from NAND memory. To be sure, short BT00 and BT01 to 3.3V - this will cause it boot from internal ROM, and you should see continuous stream of "BOOTME" messages at serial console. If you can't see these, either your FTDI setup does not work or your DaVinci chip is dead.
+
 ## Video input interface
 
 TODO
