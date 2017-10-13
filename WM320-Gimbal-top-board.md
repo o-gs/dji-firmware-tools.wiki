@@ -49,7 +49,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | ? | 1 | 5-leg chip |  |
 | ? | 1 | 6-leg chip |  |
 | D 5A AK | 1 | 8-leg chip |  |
-| AEKF | 2 | 8-leg chip |  |
+| AEKF | 2 | MAX3051EKA+T IC TXRX CAN 1MBPS; SOT-23-8 package |  |
 | ADEF 089  | 3 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 OV5U11 | 3 | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 | T120 MhNK | 2 | Quartz oscillator, 12 MHz |  |
