@@ -43,8 +43,8 @@ There are multiple versions of the board. For each version, there are two sub-va
 | WE245 TI 56K A9GV | 1 | SN74AVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs | [description](http://www.ti.com/product/SN74AVC8T245) |
 | 316BCG M48845 | 1 | MLX90316 Triaxis rotary position sensor | [decription](https://www.melexis.com/en/product/MLX90316/Absolute-Rotary-Position-Sensor-IC) |
 | OFW | 2 | TI TS3USB221A-Q1 480 Mbps 1:2 Multiplexer/Demultiplexer Switch, UQFN-10 package | [description](http://www.ti.com/product/TS3USB221A-Q1) |
-| W1A 52 | 1 | PMBT3904 NPN switching transistor; SOT23 package | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
-| 25R6 | 1 | 5-leg chip |  |
+| W1A 52 | 1 | PMBT3904 NPN switching transistor; SOT-23 package | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
+| 25R6 | 1 | 5-leg chip; SOT-23-5 package |  |
 | R18 | 1 | Low Dropout Linear Voltage regulator, SOT-25 package; produced by several manufacturers, ie. UTC UR132, ON NCP585 | [UTC&nbsp;description](http://utc-ic.com/2011/0902/UR132.html) [ON&nbsp;description](http://www.onsemi.com/PowerSolutions/product.do?id=NCP585) |
 | ? | 1 | 5-leg chip |  |
 | ? | 1 | 6-leg chip |  |
