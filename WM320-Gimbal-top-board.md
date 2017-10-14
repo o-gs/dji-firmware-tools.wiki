@@ -33,7 +33,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | Ambarella A9-A1-RH A1501 X1501-AN1 1R1 A9S75 | 1 | Ultra HD 4K Camera SoC | [brief](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
 | ARM1 STM32 F407IGH6 HPADU VQ KOR HP 501 | 1 | ARM-based 32-bit MCU; for gimbal master control | [description](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577/LN11) |
 | ISSI 1511 IS43DR16640B-250BLI K083 8KN373000V1 CHN | 1 | DDR2 SDRAM 64MB x16; used by DM365; only on 4K boards | [datasheet](https://www.issi.com/WW/pdf/43-46DR81280B-16640B.pdf) |
-| DSPIC33 EP128 MC504 1S02J70  | 1 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; for yaw motor control | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
+| DSPIC33 EP128 MC504 1S02J70  | 1 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; VTLA-44 package; for yaw motor control | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
 | DAJ TI 51X DEX3 | 1 | TI TPS650061RUKR 2.25MHz Step-Down Converter with Dual LDOs & SVS Power Management | [description](http://www.ti.com/product/TPS650061) |
 | VUBI TI 48 SOOF | 2 | TI TLV62130RGT - 3-17V 3A Step-Down Converter in 16-pin 3x3mm QFN Package | [description](http://www.ti.com/product/TLV62130) |
 | MXIC X154009 MX30LF2G18AC-XKI 8C149000 | 1 | 3V SLC NAND Flash memory | [description](http://www.macronix.com/en-us/products/NAND-Flash/SLC-NAND-Flash/Pages/spec.aspx?p=MX30LF2G18AC) |
