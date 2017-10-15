@@ -43,7 +43,7 @@ Boards for P3X start from V3. Each pitch board variant has a corresponding [[rol
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| DSPIC33 | [[gimbal arm Firmware|Firmware DSPIC33 gimbal arm]] | Gimbal pitch control; reads pitch arm position [potentiometer](https://en.wikipedia.org/wiki/Potentiometer) and supplies control signal to the motor driver circuit. Pre-programmed and not included in firmware updates. |
+| DSPIC33 | [[gimbal arm Firmware\|Firmware DSPIC33 gimbal arm]] | Gimbal pitch control; reads pitch arm position [potentiometer](https://en.wikipedia.org/wiki/Potentiometer) and supplies control signal to the motor driver circuit. Pre-programmed and not included in firmware updates. |
 
 # External interfaces
 

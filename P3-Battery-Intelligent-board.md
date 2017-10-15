@@ -33,8 +33,8 @@ There are multiple versions of the board.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| unknown | [[m1100|Firmware m1100]] | First battery model. |
-| unknown | [[m1101|Firmware m1101]] | Updated battery. |
+| unknown | [[m1100\|Firmware m1100]] | First battery model. |
+| unknown | [[m1101\|Firmware m1101]] | Updated battery. |
 
 # External interfaces
 

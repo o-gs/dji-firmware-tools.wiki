@@ -27,7 +27,7 @@ Variants of the board itself:
 
 | Marking | Overview |
 | ------- | ---------------------- |
-| WM610_GRCP_MAIN_V3 | Mostly used in [[GL658 Inspire controller|GL658 Main board]]; some evidence suggests that board was also used in early GL300A, but only this Altera V version. |
+| WM610_GRCP_MAIN_V3 | Mostly used in [[GL658 Inspire controller\|GL658 Main board]]; some evidence suggests that board was also used in early GL300A, but only this Altera V version. |
 | P01024.07 | The usual GL300A board. |
 | P01298.01 | Board used in GL300B, USB controller has changed and power estimation hardware was added.  |
 | P01298.05 | Board introduced in GL300C, but also found in newer GL300B. A switch in Lightbridge implementation was made from FPGA to SDR chip, and NXP micro-controller was switched to lower model. Since 3 BGA chips were replaced by LQFP packages, this version should be much easier to repair at home. |
@@ -73,12 +73,12 @@ Variants of the board itself:
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| NXP LPC1765 | [[m1400|Firmware m1400]] | Radio controller i/o processor in GL300a/b |
-| NXP LPC1549 | [[m1401|Firmware m1401]] | Radio controller i/o processor in GL300c |
-| FPGA | [[m2003|Firmware m2003]] | Lightbridge 2 communication FPGA hardware model |
-| FPGA | [[m2002|Firmware m2002]] | Lightbridge communication FPGA hardware model |
-| FPGA | [[m2001|Firmware m2001]] | Lightbridge communication FPGA hardware model |
-| FPGA | [[m2000|Firmware m2000]] | Lightbridge communication FPGA hardware model |
+| NXP LPC1765 | [[m1400\|Firmware m1400]] | Radio controller i/o processor in GL300a/b |
+| NXP LPC1549 | [[m1401\|Firmware m1401]] | Radio controller i/o processor in GL300c |
+| FPGA | [[m2003\|Firmware m2003]] | Lightbridge 2 communication FPGA hardware model |
+| FPGA | [[m2002\|Firmware m2002]] | Lightbridge communication FPGA hardware model |
+| FPGA | [[m2001\|Firmware m2001]] | Lightbridge communication FPGA hardware model |
+| FPGA | [[m2000\|Firmware m2000]] | Lightbridge communication FPGA hardware model |
 
 # External interfaces
 

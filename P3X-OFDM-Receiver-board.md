@@ -85,9 +85,9 @@ Full list of known components is presented in the table.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| cy7c68013a | [[m1500|Firmware m1500]] | Provides communication with camera module, including video transmission. |
-| Altera Cyclone 5 E + ATH542 | [[m1900|Firmware m1900]] | Lightbridge FPGA air part; NAND flash memory stores the programming and the FPGA chip reads it during each startup. |
-| STM32F103 | [[m0900|Firmware m0900]] | Lightbridge MCU; configures and drives FPGA and transciever. |
+| cy7c68013a | [[m1500\|Firmware m1500]] | Provides communication with camera module, including video transmission. |
+| Altera Cyclone 5 E + ATH542 | [[m1900\|Firmware m1900]] | Lightbridge FPGA air part; NAND flash memory stores the programming and the FPGA chip reads it during each startup. |
+| STM32F103 | [[m0900\|Firmware m0900]] | Lightbridge MCU; configures and drives FPGA and transciever. |
 
 # External interfaces
 
@@ -95,8 +95,8 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| CAMERA 6-pin 1.25mm ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the [[Gimbal top board|WM320 Gimbal top board]] |
-| CENTER 6-pin ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the [[ESC center board|P3X ESC center board]] |
+| CAMERA 6-pin 1.25mm ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the [[Gimbal top board\|WM320 Gimbal top board]] |
+| CENTER 6-pin ribbon cable con. | [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) to the [[ESC center board\|P3X ESC center board]] |
 
 # Service interfaces
 

@@ -33,8 +33,8 @@ The known variants have only minor differences.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| unknown | [[m1700|Firmware m1700]] | Camera positioning measurement firmware. |
-| unknown | [[m1701|Firmware m1701]] | Sonar altitude measurement firmware. |
+| unknown | [[m1700\|Firmware m1700]] | Camera positioning measurement firmware. |
+| unknown | [[m1701\|Firmware m1701]] | Sonar altitude measurement firmware. |
 
 # External interfaces
 
