@@ -3,42 +3,42 @@ Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed b
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
-| [[ESC center board|P3X ESC center board]]              | P3-33 P3-96 | quadcopter body   | Phantom 3 Pro/Adv |
-| [[Flight Controller aka MC|P3 Flight Controller aka MC]] | P3-33 P3-96 | quadcopter body   | Phantom 3 (all) |
-| [[OFDM Receiver board|P3X OFDM Receiver board]]        | P3-35       | quadcopter body   | Phantom 3 Pro/Adv |
-| [[VPS Module board|P3X VPS Module board]]              | P3-36       | quadcopter body   | Phantom 3 Pro/Adv |
-| [[GPS Module board|P3X GPS Module board]]              | P3-01       | quadcopter body   | Phantom 3 Pro/Adv |
-| [[Compass board|P3 Compass board]]                     | P3-29       | quadcopter body   | Phantom 3 (all)   |
-| [[Gimbal top board|WM320 Gimbal top board]]            | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
-| [[Gimbal driver roll|WM320 Gimbal driver roll]]        | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
-| [[Gimbal driver pitch|WM320 Gimbal driver pitch]]      | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
-| [[Camera sensor board|WM320 Camera sensor board]]      | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
-| [[RC Main board|GL300 Main board]]                     | P3-10       | remote controller | Phantom 3 Pro/Adv |
-| [[RC Interface board|GL300 Interface board]]           | P3-10       | remote controller | Phantom 3 Pro/Adv |
-| [[RC 5G8 RF board|GL300 5G8 RF board]]                 | P3-10       | remote controller | Phantom 3 Pro/Adv |
-| [[Battery Intelligent board|P3 Battery Intelligent board]] | P3-12   | battery           | Phantom 3 (all)   |
+| [[ESC center board\|P3X ESC center board]]              | P3-33 P3-96 | quadcopter body   | Phantom 3 Pro/Adv |
+| [[Flight Controller aka MC\|P3 Flight Controller aka MC]] | P3-33 P3-96 | quadcopter body   | Phantom 3 (all) |
+| [[OFDM Receiver board\|P3X OFDM Receiver board]]        | P3-35       | quadcopter body   | Phantom 3 Pro/Adv |
+| [[VPS Module board\|P3X VPS Module board]]              | P3-36       | quadcopter body   | Phantom 3 Pro/Adv |
+| [[GPS Module board\|P3X GPS Module board]]              | P3-01       | quadcopter body   | Phantom 3 Pro/Adv |
+| [[Compass board\|P3 Compass board]]                     | P3-29       | quadcopter body   | Phantom 3 (all)   |
+| [[Gimbal top board\|WM320 Gimbal top board]]            | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
+| [[Gimbal driver roll\|WM320 Gimbal driver roll]]        | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
+| [[Gimbal driver pitch\|WM320 Gimbal driver pitch]]      | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
+| [[Camera sensor board\|WM320 Camera sensor board]]      | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
+| [[RC Main board\|GL300 Main board]]                     | P3-10       | remote controller | Phantom 3 Pro/Adv |
+| [[RC Interface board\|GL300 Interface board]]           | P3-10       | remote controller | Phantom 3 Pro/Adv |
+| [[RC 5G8 RF board\|GL300 5G8 RF board]]                 | P3-10       | remote controller | Phantom 3 Pro/Adv |
+| [[Battery Intelligent board\|P3 Battery Intelligent board]] | P3-12   | battery           | Phantom 3 (all)   |
 
 Known boards of DJI Phantom 3 Standard (P3C) and 4K (P34K) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
-| [[ESC center board|P3C ESC center board]]              | P3-76 | quadcopter body   | Phantom 3 Std      |
-| [[Flight Controller aka MC|P3 Flight Controller aka MC]] | P3-76 | quadcopter body   | Phantom 3 (all) |
-| [[Radio receiver board|P3C radio receiver board]]      | P3-76 | quadcopter body   | Phantom 3 Std |
-| [[Compass board|P3 Compass board]]                     | P3-29       | quadcopter body   | Phantom 3 (all)   |
-| [[Gimbal top board|WM321 Gimbal top board]]            | P3-73 | gimbal w/camera   | Phantom 3 Std |
-| [[Gimbal driver roll|WM321 Gimbal driver roll]]        | P3-73 | gimbal w/camera   | Phantom 3 Std |
-| [[Gimbal driver pitch|WM321 Gimbal driver pitch]]      | P3-73 | gimbal w/camera   | Phantom 3 Std |
-| [[Camera sensor board|WM321 Camera sensor board]]      | P3-73 | gimbal w/camera   | Phantom 3 Std |
-| [[Camera encoder board|WM321 Camera encoder board]]    | P3-73 | gimbal w/camera   | Phantom 3 Std |
-| [[RC Main board|GL358 Main board]]                     | P3-74 P3-75 | remote controller | Phantom 3 Std |
-| [[RC 2G4 WiFi board|GL358 2G4 WiFi board]]             | P3-74 P3-75 | remote controller | Phantom 3 Std |
-| [[RC 5G8 RF board|GL358 5G8 RF board]]                 | P3-74 | remote controller | Phantom 3 Std |
-| [[RC 900M RF board|GL358 900M RF board]]               | P3-75 | remote controller | Phantom 3 Std |
-| [[Battery Intelligent board|P3 Battery Intelligent board]] | P3-12       | battery | Phantom 3 (all) |
+| [[ESC center board\|P3C ESC center board]]              | P3-76 | quadcopter body   | Phantom 3 Std      |
+| [[Flight Controller aka MC\|P3 Flight Controller aka MC]] | P3-76 | quadcopter body   | Phantom 3 (all) |
+| [[Radio receiver board\|P3C radio receiver board]]      | P3-76 | quadcopter body   | Phantom 3 Std |
+| [[Compass board\|P3 Compass board]]                     | P3-29       | quadcopter body   | Phantom 3 (all)   |
+| [[Gimbal top board\|WM321 Gimbal top board]]            | P3-73 | gimbal w/camera   | Phantom 3 Std |
+| [[Gimbal driver roll\|WM321 Gimbal driver roll]]        | P3-73 | gimbal w/camera   | Phantom 3 Std |
+| [[Gimbal driver pitch\|WM321 Gimbal driver pitch]]      | P3-73 | gimbal w/camera   | Phantom 3 Std |
+| [[Camera sensor board\|WM321 Camera sensor board]]      | P3-73 | gimbal w/camera   | Phantom 3 Std |
+| [[Camera encoder board\|WM321 Camera encoder board]]    | P3-73 | gimbal w/camera   | Phantom 3 Std |
+| [[RC Main board\|GL358 Main board]]                     | P3-74 P3-75 | remote controller | Phantom 3 Std |
+| [[RC 2G4 WiFi board\|GL358 2G4 WiFi board]]             | P3-74 P3-75 | remote controller | Phantom 3 Std |
+| [[RC 5G8 RF board\|GL358 5G8 RF board]]                 | P3-74 | remote controller | Phantom 3 Std |
+| [[RC 900M RF board\|GL358 900M RF board]]               | P3-75 | remote controller | Phantom 3 Std |
+| [[Battery Intelligent board\|P3 Battery Intelligent board]] | P3-12       | battery | Phantom 3 (all) |
 
 Known boards of DJI Inspire 1 (WM610) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
-| [[RC Main board|GL658 Main board]]                     |             | remote controller | Inspire 1 |
+| [[RC Main board\|GL658 Main board]]                     |             | remote controller | Inspire 1 |
