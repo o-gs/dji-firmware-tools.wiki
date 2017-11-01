@@ -169,20 +169,41 @@ First, initiate the transfer on DaVinci side:
 Then, use proper function in your terminal to select the target file. The transfer will last some time. After it finishes, you will see:
 <pre>xyzModem - CRC mode, 1(SOH)/3971(STX)/0(CAN) packets, 4 retries
 ## Total Size      = 0x003e09c0 = 4065728 Bytes
-Dji-Pro #<pre>
+Dji-Pro #</pre>
 
 #### Loading kernel via USB stick
 
-<pre>usb start
-usb storage
-fatload usb 0 0x80008000 uImage</pre>
+This is the method I'd suggest. It is fast and reliable. It was tested with 2GB sd-card formatted to FAT32 and inserted into USB Card Reader.
+
+Copy the kernel image on your USB stick, and put it into USB slot of your board. Then, execute the following:
+
+<pre>Dji-Pro # usb start
+Dji-Pro # usb storage</pre>
+
+The second command isn't really needed, but it will show you your USB device, so that you know it is functioning. Now, start the loading process:
+
+<pre>Dji-Pro # fatload usb 0 0x80008000 uImage</pre>
+
+On success, you should see something like:
+
+<pre>reading uImage
+.
+4065728 bytes read
+Dji-Pro #</pre>
 
 #### Flashing the kernel from DRAM
 
-<pre>Dji-Pro # nand erase 0x04a0000 0x500000 ## <-- DO NOT MAKE ANY MISTAKE
-Dji-Pro # nand write 0x80008000 0x04a0000 [file_size_in_hex]</pre>
+Be careful, you are now going to make changes to your NAND memory.
 
+To write Primary Kernel, execute the following commands:
+<pre>Dji-Pro # nand erase 0x04a0000 0x460000
+Dji-Pro # nand write 0x80008000 0x04a0000 0x460000</pre>
 
+In case you are writing Recovery Kernel, run the commands below instead:
+<pre>Dji-Pro # nand erase 0x0900000 0x460000
+Dji-Pro # nand write 0x80008000 0x0900000 0x460000</pre>
+
+Do NOT write the same kernel image over the two locations! Having different kernels is beneficial.
 
 ## By chip maker method
 
