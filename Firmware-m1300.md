@@ -221,7 +221,7 @@ nand write 0x80008000 0x0d60000 0xa0000</pre>
 
 ### Flashing Root Filesystem
 
-The Ubi File System is able to correct its errors and mark would-be bad sectors in advance, so it is unusual for it to get corrupted. It is very unusual if it got damaged. It is also the hardest component to recover. Do not flash the UbiFS unless error messages explicitly say it is damaged!
+The Ubi File System is able to correct its errors and mark would-be bad sectors in advance, so it is unusual for it to get corrupted. It is also the hardest component to recover. Do not flash the UbiFS unless error messages explicitly say it is damaged!
 
 The UbiFS partitions cannot be just written by ```nand write``` as all the others, because it contains EC blocks supported by NAND hardware. Writing them this way would make them possible to read only once, after that EC block would be damaged.
 
