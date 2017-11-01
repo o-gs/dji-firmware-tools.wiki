@@ -205,6 +205,60 @@ Dji-Pro # nand write 0x80008000 0x0900000 0x460000</pre>
 
 Do NOT write the same kernel image over the two locations! Having different kernels is beneficial.
 
+### Flashing encrypted partition
+
+If the encrypted partition gets damaged, Linux will stop booting - kernel module responsible for encryption will freeze. If this happens, you may want to reflash this partition. Get the image (TODO: link).
+
+Note: this partition is different for every board; do not reflash it unless you are having issues you know are related to it!
+
+The procedure is almost the same as for flashing kernel, so it will not be explained in detail. Commands:
+<pre>mw.b 0x80008000 0xFF 0xa0000
+usb start
+usb storage
+fatload usb 0 0x80008000 dm365_secret.bin
+nand erase 0x0d60000 0xa0000
+nand write 0x80008000 0x0d60000 0xa0000</pre>
+
+### Flashing Root Filesystem
+
+The Ubi File System is able to correct its errors and mark would-be bad sectors in advance, so it is unusual for it to get corrupted. It is very unusual if it got damaged. It is also the hardest component to recover. Do not flash the UbiFS unless error messages explicitly say it is damaged!
+
+The UbiFS partitions cannot be just written by ```nand write``` as all the others, because it contains EC blocks supported by NAND hardware. Writing them this way would make them possible to read only once, after that EC block would be damaged.
+
+While u-boot has UbiFS support, it is unfinished in the old version provided in firmwares. Do not use it - it will damage your UbiFS even further.
+
+The only viable option is to flash the new UbiFS image from Linux. To run Linux independently of the UbiFS Root Filesystem, will need another root - Recovery Root Filesystem. It needs to be as small as possible, but still have all the tools required to work with UBI partitions. You can get it (TODO: link).
+
+Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice our primary kernel. To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
+<pre>mw.b 0x82000000 0xFF 0x400000
+usb start
+usb storage
+fatload usb 0 0x82000000 dm365_recovery_rootfs.bin
+nand erase 0x04a0000 0x400000
+nand write 0x82000000 0x04a0000 0x400000</pre>
+
+Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel partition for Root Filesystem location.
+
+To do that, boot to u-boot Console and execute:
+
+<pre>env set bootargs 'console=ttyS0,115200n8 rw dm365_imp.oper_mode=0 video=davincifb:vid0=0,10K:vid1=0,10K:osd0=1920x1080X16,8100K mem=96MB davinci_enc_mngr.ch0_output=COMPOSITE loglevel=8 davinci_enc_mngr.ch0_mode=pal root=/dev/mtdblock1 rootfstype=cramfs ip=off lpj=1077248'
+nboot 80700000 0 900000
+bootm 80700000</pre>
+
+When the Linux is started, you can format the UbiFS partition with new image:
+
+<pre>cd /tmp; mkdir sdcard
+mount /dev/sda sdcard
+ubiformat /dev/mtd2 --sub-page-size=512 --vid-hdr-offset=2048 -f sdcard/dm365_root_ubifs.ubi</pre>
+
+To check whether the filesystem is functional, try:
+
+<pre>ubiattach -m 2 --vid-hdr-offset=2048</pre>
+
+If this resulted in details on file system blocks and no error information, UbiFS is restored! Now, booting from Recovery Kernel should work without using our Recovery Root Filesystem. Restart the board; since the Primary Kernel does not contain a valid Kernel, u-boot will boot Recovery kernel automatically.
+
+If the Linux system boots properly, we can restore the Primary Kernel to finish the process. Follow the instructions above to do that.
+
 ## By chip maker method
 
 Texas Instruments maintains an extensive Wiki with information about ways of [Writing Image to NAND Flash](http://processors.wiki.ti.com/index.php/Writing_Kernel_Image_to_NAND_Flash) for their processors.
