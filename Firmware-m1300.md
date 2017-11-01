@@ -141,7 +141,48 @@ Starting kernel ...
 [    0.000000] CPU: ARM926EJ-S [41069265] revision 5 (ARMv5TEJ), cr=00053177
 </pre>
 
-To reflash the kernel, you need to press the "ESC" key just when your board gets power, so that you end up in u-boot console.
+Usually you will want to flash the primary kernel,  ```uImage```, which you can get from any firmware update. But if your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. Get it (TODO: provide link).
+
+#### Preparations
+
+To reflash the kernel, you need to press the ```ESC``` key just when your board gets power, so that you end up in u-boot console. Next press ```Enter``` to get rid of any additional ```ESC```s left in input buffer:
+<pre>Press ESC to abort autoboot in 1 seconds
+Dji-Pro #
+Unknown command '' - try 'help'
+Dji-Pro # </pre>
+
+Now, you need to load a new kernel image to DRAM, and from there, flash it to NAND memory.
+
+Let's start by cleaning a portion of DRAM which we will use:
+<pre>Dji-Pro # mw.b 0x80008000 0xFF 0x460000</pre>
+
+Now we need to put our kernel image into that location. There are two ways:
+
+#### Loading kernel via serial using ModemY
+
+The transfer over serial is very slow and cumbersome. It requires compatible terminal client. On Windows, you can use [ExtraPuTTY](http://www.extraputty.com/). On Linux, [Minicom](https://en.wikipedia.org/wiki/Minicom) can support it.
+
+First, initiate the transfer on DaVinci side:
+<pre>Dji-Pro # loady 0x80008000 115200
+## Ready for binary (ymodem) download to 0x80008000 at 115200 bps...</pre>
+
+Then, use proper function in your terminal to select the target file. The transfer will last some time. After it finishes, you will see:
+<pre>xyzModem - CRC mode, 1(SOH)/3971(STX)/0(CAN) packets, 4 retries
+## Total Size      = 0x003e09c0 = 4065728 Bytes
+Dji-Pro #<pre>
+
+#### Loading kernel via USB stick
+
+<pre>usb start
+usb storage
+fatload usb 0 0x80008000 uImage</pre>
+
+#### Flashing the kernel from DRAM
+
+<pre>Dji-Pro # nand erase 0x04a0000 0x500000 ## <-- DO NOT MAKE ANY MISTAKE
+Dji-Pro # nand write 0x80008000 0x04a0000 [file_size_in_hex]</pre>
+
+
 
 ## By chip maker method
 
