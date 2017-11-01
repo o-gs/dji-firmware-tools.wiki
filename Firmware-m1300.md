@@ -147,7 +147,7 @@ Starting kernel ...
 [    0.000000] CPU: ARM926EJ-S [41069265] revision 5 (ARMv5TEJ), cr=00053177
 </pre>
 
-Usually you will want to flash the primary kernel,  ```uImage```, which you can get from any firmware update. But if your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. Get it (TODO: provide link).
+Usually you will want to flash the primary kernel,  ```uImage```, which you can get from any firmware update. But if your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. Get it [here](https://mega.nz/#!sFdgABAa!Jgf20CbfdOfuxZDieGJMs0sm6BDR0bJEzy0nK0RkUPo).
 
 #### Preparations
 
@@ -213,7 +213,7 @@ Do NOT write the same kernel image over the two locations! Having different kern
 
 ### Flashing encrypted partition
 
-If the encrypted partition gets damaged, Linux will stop booting - kernel module responsible for encryption will freeze. If this happens, you may want to reflash this partition. Get the image (TODO: link).
+If the encrypted partition gets damaged, Linux will stop booting - kernel module responsible for encryption will freeze. If this happens, you may want to reflash this partition. Get the image [here](https://mega.nz/#!gYVjmCiS!wBBv7BxFnLZbPJydxl0MTZVVVDb9yt91EzeYcLrmdBs).
 
 Note: this partition is different for every board; do not reflash it unless you are having issues you know are related to it!
 
@@ -233,7 +233,9 @@ The UbiFS partitions cannot be just written by ```nand write``` as all the other
 
 While u-boot has UbiFS support, it is unfinished in the old version provided in firmwares. Do not use it - it will damage your UbiFS even further.
 
-The only viable option is to flash the new UbiFS image from Linux. To run Linux independently of the UbiFS Root Filesystem, will need another root - Recovery Root Filesystem. It needs to be as small as possible, but still have all the tools required to work with UBI partitions. You can get it (TODO: link).
+The only viable option is to flash the new UbiFS image from Linux. To run Linux independently of the UbiFS Root Filesystem, will need another root - Recovery Root Filesystem. It needs to be as small as possible, but still have all the tools required to work with UBI partitions. You can get it [here](https://mega.nz/#!JdcWkSjI!zDNwM8kDAb3DEfHnj5ehAdZJiFezTByeadWnvHKC_1k).
+
+You will also need a valid Root Filesystem image, like [this one](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
 
 Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice our primary kernel. To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
 <pre>mw.b 0x82000000 0xFF 0x400000
