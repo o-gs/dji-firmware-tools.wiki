@@ -70,13 +70,22 @@ Here are the known ways to flash the U-Boot bootloader and DaVinci Linux. Some o
 
 ## By official package through mobile app
 
-The official way of flashing the firmware is by selecting upgrade (or downgrade) in the mobile app. The app will download the firmware, extract modules from the package and distribute them to proper target components. In older versions of the firmware, it was also possible to update by inserting a flash drive containing new firmware to the USB port.
+The official way of flashing the firmware is by selecting upgrade (or downgrade) in the mobile app. The app will download the firmware, extract modules from the package and distribute them to proper target components. In older versions of the firmware, it was also possible to update by inserting a flash drive containing new firmware to the USB port. In order to use this method, the DaVinci Linux system has to be functional. This means boot loader must work, at least one kernel image must work, UbiFS must be a valid root file system and encrypted partition must have valid data.
 
 ## By service serial port
 
 It is also possible to boot the chip into a mode which allows programming it via serial port. Since the board requires 3.3V serial interface, you will need USB to TTL converter (aka FTDI adapter) which supports this voltage.
 
-To switch the boot mode, short the Boot Select service pad to 3.3V. Connect your 3.3V TTL converter to service pads 368_RX, 368_TX and GND. Don't worry about connecting RX and TX incorrectly, switching them will not damage anything, it just won't work. Then, use TI utilities on connected PC to flash your new image:
+Connect your 3.3V TTL converter to service pads. Don't worry about connecting RX and TX incorrectly, switching them will not damage anything, it just won't work. The pad names depend on the board you have:
+
+* in GL300a board, the names are UART_RX, UART_TX and GND.
+* in HDMI board, the names are 368_RX, 368_TX and GND.
+
+### Flashing u-boot by serial port
+
+If after tapping to the serial interface, you see no message, or booting does not get to loading kernel, the you should reflash u-boot images. To do that, you should boot the chip into a mode which allows programming it via serial port.
+
+To switch the boot mode, short the Boot Select service pad to 3.3V. Then, use TI utilities on connected PC to flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
 
 You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing.
@@ -84,6 +93,55 @@ You will need the unencrypted images of TI DaVinci Linux and the U-boot bootload
 You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
 
 This method is based on [Serial Boot and Flash Loading Utility](http://processors.wiki.ti.com/index.php/Serial_Boot_and_Flash_Loading_Utility) provided by Texas Instruments.
+
+### Flashing kernel
+
+If at the serial interface you see kernel boot error, or Recovery Kernel is booted, or kernel stops booting - you should reflash the kernel image. For example, this is how booting Recovery Kernel looks like:
+<pre>U-Boot Product Vesion : DJI-DEC-Uboot-1.0-rc0(2015-11-02)
+U-Boot 2010.12-rc2-svn3214-Dji (Nov 02 2015 - 19:39:56)
+Cores: ARM 486 MHz
+DDR:   360 MHz
+I2C:   ready
+DRAM:  128 MiB
+NAND:  128 MiB
+Bad block table found at page 65472, version 0x01
+Bad block table found at page 65408, version 0x01
+*** Warning - bad CRC, using default environment
+.
+Net:   Ethernet PHY: GENERIC @ 0xff
+DaVinci-EMAC
+Press ESC to abort autoboot in 1 seconds
+.
+Loading from nand0, offset 0x4a0000
+** Unknown image type
+Wrong Image Format for bootm command
+ERROR: can't get kernel image!
+.
+Loading from nand0, offset 0x900000
+   Image Name:   Linux-2.6.32.17-davinci1
+   Created:      2015-02-12   3:09:59 UTC
+   Image Type:   ARM Linux Kernel Image (uncompressed)
+   Data Size:    3665856 Bytes = 3.5 MiB
+   Load Address: 80008000
+   Entry Point:  80008000
+## Booting kernel from Legacy Image at 80700000 ...
+   Image Name:   Linux-2.6.32.17-davinci1
+   Created:      2015-02-12   3:09:59 UTC
+   Image Type:   ARM Linux Kernel Image (uncompressed)
+   Data Size:    3665856 Bytes = 3.5 MiB
+   Load Address: 80008000
+   Entry Point:  80008000
+   Loading Kernel Image ... OK
+OK
+.
+Starting kernel ...
+.
+[    0.000000] Kernel Product Vesion : DJI-GRC-Kernel-1.0-rc8(2014-11-21)
+[    0.000000] Linux version 2.6.32.17-davinci1 (u@dji) (gcc version 4.3.3 (Sourcery G++ Lite 2009q1-203) ) #1 PREEMPT Thu Feb 12 11:09:57 HKT 2015
+[    0.000000] CPU: ARM926EJ-S [41069265] revision 5 (ARMv5TEJ), cr=00053177
+</pre>
+
+To reflash the kernel, you need to press the "ESC" key just when your board gets power, so that you end up in u-boot console.
 
 ## By chip maker method
 
