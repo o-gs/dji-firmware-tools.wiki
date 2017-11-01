@@ -58,6 +58,12 @@ The files included in firmware update are written in appropriate places of the 1
 | 0e00000 | Root Filesystem | ubifs-partition.ubi; Linux Root Filesystem, using UbiFS; contains kernel modules, tools and applications |
 | 7f00000 | End of flash | also end of Root Filesystem partition |
 
+This memory map corresponds to the u-boot environment configuration which can be set and the displayed with the following commands:
+
+<pre>env set mtdids 'nand0=davinci_nand.0'
+env set mtdparts 'mtdparts=davinci_nand.0:4736k(bootloader)ro,4480k(kernel),4480k(kernel_recv),640k(secret),114m(filesystem)'
+mtdparts</pre>
+
 # OS and Libraries
 
 The firmware consists of U-Boot boot loader and DaVinci Linux as OS.
