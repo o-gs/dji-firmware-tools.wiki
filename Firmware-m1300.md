@@ -13,6 +13,8 @@ The module programs the TMS320DM365 firmware. Location of this chip is [[GL300 I
 
 Complementary DM36x chip exists within the drone gimbal; the air part is programmed by module [[m0800|Firmware m0800]].
 
+The firmware is used on all boards with HDMI output, and on GL300a boards even if no HDMI output is present. Other RC models have the DM365 chip removed, so the firmware is not used.
+
 # Purpose
 
 The DaVinci firmware handles video transcoding between Lightbridge compression and the compression for mobile app. In the boards with HDMI output, it also prepares the uncompressed video signal for that output.
@@ -38,15 +40,29 @@ There are multiple versions, always unencrypted.
 The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is "Dji123456". Here is an example decryption command:
 <pre>openssl des3 -d -k Dji123456 -in C1_FW_V01.06.0000_m1300.bin -out C1_FW_V01.06.0000_m1300_decrypted.tar.gz</pre>
 
-Unencrypted firmware is a TAR GZip archive containing some Linux tools, boot configuration and kernel modules. It also contains partition images which can be flashed.
+Unencrypted firmware is a TAR GZip archive containing some Linux tools compiled for ARM, boot configuration and kernel modules. It also contains partition images which can be flashed.
 
-In order to use the decrypted images ```dji/data/*.img``` with sfh_DM36x or other chip manufacturers tools, first 0x800 bytes of the files have to be removed, ie.:
+In order to use the decrypted bootloader images ```dji/data/*.img``` with sfh_DM36x or other chip manufacturers tools, first 0x800 bytes of the files have to be removed, ie.:
 <pre>dd if=dji/data/u-boot.img of=u-boot_prop.img bs=2048 skip=1
 dd if=dji/data/ubl1.img of=ubl1_prop.img bs=2048 skip=1</pre>
+
+The files included in firmware update are written in appropriate places of the 128MB NAND flash memory. Map of the flash memory is as follows:
+
+| Offset | Description | Content |
+| ------ | ------- | ------- |
+| 0020000 | U-boot init | ubl?.img, a copy every 0x20000 bytes; initial startup code for u-boot |
+| 0320000 | U-boot app | u-boot.img, a copy every 0x60000 bytes; main part of the u-boot bootloader |
+| 04a0000 | Primary kernel | uImage; the Linux Kernel normally used for booting |
+| 0900000 | Recovery kernel | uImage_recovery, not included in FW updates; the Linux Kernel which is used when primary kernel gets corrupted |
+| 0d60000 | Encrypted data | Hardware-encrypted partition |
+| 0e00000 | Root Filesystem | ubifs-partition.ubi; Linux Root Filesystem, using UbiFS; contains kernel modules, tools and applications |
+| 7f00000 | End of flash | also end of Root Filesystem partition |
 
 # OS and Libraries
 
 The firmware consists of U-Boot boot loader and DaVinci Linux as OS.
+
+Additional Kernel Modules and User Mode Applications are providing communication to Cypress USB Controller and video transcode functions.
 
 # Flashing
 
