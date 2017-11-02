@@ -89,7 +89,9 @@ Connect your 3.3V TTL converter to service pads. Don't worry about connecting RX
 
 ### Flashing u-boot by serial port
 
-If after tapping to the serial interface, you see no message, or booting does not get to loading kernel, the you should reflash u-boot images. To do that, you should boot the chip into a mode which allows programming it via serial port.
+If after tapping to the serial interface, you see no message, or booting does not get to loading kernel, then you should reflash u-boot images. When u-boot is good, it will display the message ```Loading from nand0, offset 0x??????```.
+
+To reflash u-boot, you should boot the chip into a mode which allows programming it via serial port.
 
 To switch the boot mode, short the Boot Select service pad to 3.3V. Then, use TI utilities on connected PC to flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
