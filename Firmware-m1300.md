@@ -9,11 +9,11 @@
 
 # Target
 
-The module programs the TMS320DM365 firmware. Location of this chip is [[GL300 Interface board]].
+The module programs the TMS320DM368 firmware. Location of this chip is [[GL300 Interface board]].
 
 Complementary DM36x chip exists within the drone gimbal; the air part is programmed by module [[m0800|Firmware m0800]].
 
-The firmware is used on all boards with HDMI output, and on GL300a boards even if no HDMI output is present. Other RC models have the DM365 chip removed, so the firmware is not used.
+The firmware is used on all boards with HDMI output, and on GL300a boards even if no HDMI output is present. Other RC models have the DM368 chip removed, so the firmware is not used.
 
 # Purpose
 
