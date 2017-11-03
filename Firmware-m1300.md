@@ -237,7 +237,7 @@ While u-boot has UbiFS support, it is unfinished in the old version provided in 
 
 The only viable option is to flash the new UbiFS image from Linux. To run Linux independently of the UbiFS Root Filesystem, will need another root - Recovery Root Filesystem. It needs to be as small as possible, but still have all the tools required to work with UBI partitions. You can get it [here](https://mega.nz/#!JdcWkSjI!zDNwM8kDAb3DEfHnj5ehAdZJiFezTByeadWnvHKC_1k).
 
-You will also need a valid Root Filesystem image, like [this one](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
+You will also need a valid UbiFS Root Filesystem image, like [this one](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
 
 Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice our primary kernel. To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
 <pre>mw.b 0x82000000 0xFF 0x400000
@@ -276,5 +276,15 @@ Texas Instruments maintains an extensive Wiki with information about ways of [Wr
 What they propose as primary method is to update the firmware via Ethernet controller by using U-Boot boot loader functionalities. The wiki also discusses flashing the U-Boot itself, and contains links to descriptions of other flashing methods.
 
 # Interfaces
+
+## Data input USB interface
+
+The DaVinci Linux kernel loads additional modules which provide communication to CY7C68013 module on the [[GL300 Main board]]. Video stream is transmitted from there.
+
+## External USB interface
+
+The external USB connector is managed by the DM368 chip. It is normally used to connect mobile device, but if USB stick is connected, it also becomes available in Linux. Old firmwares allowed to update RC firmware via this interface; this function was later disabled, to keep consistency with GL300b and later, where such capability is not possible.
+
+
 
 TODO
