@@ -367,4 +367,4 @@ Starting kernel ...
 [    0.090000] bio: create slab  at 0
 ...</pre>
 
-Transmission configuration is 115200 8N1.
+Transmission configuration is 115200 8N1. It uses 3.3V logic.
