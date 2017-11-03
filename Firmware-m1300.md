@@ -368,3 +368,7 @@ Starting kernel ...
 ...</pre>
 
 Transmission configuration is 115200 8N1. It uses 3.3V logic.
+
+### Troubleshooting serial connection
+
+If you can't see any message, it is possible that the DaVinci chip cannot boot from NAND memory. To be sure, short the Boot Select service pad to 3.3V - this will cause it boot from internal ROM, and you should see continuous stream of "BOOTME" messages at serial console. If you can't see these, either your FTDI setup does not work or your DaVinci chip is dead.
