@@ -174,12 +174,14 @@ Starting kernel ...
 [    0.090000] bio: create slab  at 0
 ...</pre>
 
-Transmission configuration is 115200 8N1.
+Transmission configuration is 115200 8N1. It uses 3.3V logic.
 
 ### Troubleshooting 368_U0 connection
 
 If you can't see any message, it is possible that the DaVinci chip cannot boot from NAND memory. To be sure, short BT00 and BT01 to 3.3V - this will cause it boot from internal ROM, and you should see continuous stream of "BOOTME" messages at serial console. If you can't see these, either your FTDI setup does not work or your DaVinci chip is dead.
 
 ## Video input interface
+
+The DaVinci chip receives video from Ambarella SoC.
 
 TODO
