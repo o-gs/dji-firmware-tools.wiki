@@ -66,18 +66,7 @@ See [[Flashing firmware via SD-card by firmware module in camera|Flashing-firmwa
 
 ## By service serial port
 
-It is also possible to boot the chip into a mode which allows programming it via serial port. Since the board requires 3.3V serial interface, you will need USB to TTL converter (aka FTDI adapter) which supports this voltage.
-
-To switch the boot mode, short the BT00 and BT01 service pads to 3.3V. Connect your 3.3V TTL converter to service pads 368_U0_RXP, 368_U0_TXP and GND. Don't worry about connecting RX and TX incorrectly, switching them will not damage anything, it just won't work. Use TI utilities on connected PC to try flash your new image:
-<pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
-If you typed the correct port name, and BT0x pads are shorted properly, you should see ```Target: BOOTME``` message. You have to press Ctrl+C to get back to a prompt, and then run the command again. The second time it will work, resulting in message ```Target: DONE Target: DONE Operation completed successfully.```.
-
-You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing.
-
-You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
-There is also a P3P-specific tutorial created by SunsetCatcher; you should be able to find [links to his ph3pns.zip archive on PhantomPilots](https://phantompilots.com/threads/no-image-transmission-signal-p3p.116019/).
-
-This method is based on [Serial Boot and Flash Loading Utility](http://processors.wiki.ti.com/index.php/Serial_Boot_and_Flash_Loading_Utility) provided by Texas Instruments.
+This is a very reliable method of fixing a board with damaged firmware. Requires removing target board from the device and basic soldering skill. It is explained in detail on the page [[Flashing firmware on DaVinci media processors]].
 
 ## By chip maker method
 
