@@ -162,7 +162,7 @@ If the encrypted partition gets damaged, Linux will stop booting - kernel module
 
 Note: this partition is different for every specific board instance; do not reflash it unless you are having issues you know are related to it!
 
-The procedure is almost the same as for flashing kernel, so it will not be explained in detail. Commands:
+The procedure is almost the same as for [flashing kernel](#Flashing_kernel), so it will not be explained in detail. Commands:
 <pre>mw.b 0x80008000 0xFF 0xa0000
 usb start
 usb storage
@@ -213,4 +213,4 @@ To check whether the filesystem is functional, try:
 
 If this resulted in details on file system blocks and no error information, UbiFS is restored! Now, booting from Recovery Kernel should work without using our Recovery Root Filesystem. Restart the board; since the Primary Kernel does not contain a valid Kernel, u-boot will boot Recovery kernel automatically.
 
-If the Linux system boots properly, we can restore the Primary Kernel to finish the process. Follow the instructions above to do that.
+If the Linux system boots properly, we can restore the Primary Kernel to finish the process. Follow the [instructions above](#Flashing_kernel) to do that.
