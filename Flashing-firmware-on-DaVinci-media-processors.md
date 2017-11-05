@@ -8,8 +8,8 @@ It is possible to boot the chip into a mode which allows programming it via seri
 
 Connect your 3.3V TTL converter to service pads. While this depends on markings of specific TTL converter, usually RX should be connected to TX and vice versa. Don't worry about connecting RX and TX incorrectly, switching them will not damage anything, it just won't work. The pad names depend on the board you have:
 
-* in GL300a board (WM323_INTERFACE_V2 or P00928.??), the names are ```UART_RX```, ```UART_TX``` and ```GND```.
-* in HDMI board, the names are ```368_RX```, ```368_TX``` and ```GND```.
+* for GL300a board (WM323_INTERFACE_V2 or P00928.??), the names are ```UART_RX```, ```UART_TX``` and ```GND```.
+* for HDMI board, the names are ```368_RX```, ```368_TX``` and ```GND```.
 
 If your TTL converter has a 5V power output, you may also choose to power your board from it, completely disconnecting it from aircraft. Be careful with that - connecting power from the drone and from TTL at the same time may overheat and damage some of the components. If you want to work on your board disconnected, connect power to a service pad marked ```5V```.
 
@@ -19,7 +19,13 @@ If after tapping to the serial interface, you see no message, or booting does no
 
 To reflash u-boot, you should boot the chip into a mode which allows programming it via serial port.
 
-To switch the boot mode, short the Boot Select service pad to ```3.3V```. Then, use TI utilities on connected PC to flash your new image:
+To switch the boot mode, short the Boot Select service pad to ```3.3V```. Marking of Boot Select pad depends on board:
+
+* in GL300a board (WM323_INTERFACE_V2 or P00928.??), the name is ```BTSELV```
+* in HDMI board, the name is ```BTSEL```
+* for [[WM320 Gimbal top board]] you have to short two pads - ```BT00``` and ```BT01```
+
+After the pad is connected, use TI utilities on connected PC to flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
 
 You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing - files ```ubl1.img``` and ```u-boot.img```. Depending on the board you're fixing, these are stored in appropriate modules within firmware update:
@@ -77,13 +83,17 @@ Starting kernel ...
 [    0.000000] Kernel Product Vesion : DJI-GRC-Kernel-1.0-rc8(2014-11-21)
 [    0.000000] Linux version 2.6.32.17-davinci1 (u@dji) (gcc version 4.3.3 (Sourcery G++ Lite 2009q1-203) ) #1 PREEMPT Thu Feb 12 11:09:57 HKT 2015
 [    0.000000] CPU: ARM926EJ-S [41069265] revision 5 (ARMv5TEJ), cr=00053177
+...
 </pre>
 
-Usually you will want to flash the primary kernel,  ```uImage```, which you can get from any firmware update. But if your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. Get it [here](https://mega.nz/#!sFdgABAa!Jgf20CbfdOfuxZDieGJMs0sm6BDR0bJEzy0nK0RkUPo).
+Usually you will want to flash the primary kernel,  ```uImage```, which you can get from any firmware update (see chapter about flashing bootloader for firmware module marking). But if your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. It is not a part of firmware update, so you need to find a proper image:
+
+* for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!sFdgABAa!Jgf20CbfdOfuxZDieGJMs0sm6BDR0bJEzy0nK0RkUPo).
+* for other boards, you're on your own
 
 #### Preparations
 
-To reflash the kernel, you need to press the ```ESC``` key just when your board gets power, so that you end up in u-boot console. Next press ```Enter``` to get rid of any additional ```ESC```s left in input buffer:
+To reflash the kernel, you need to press the ```ESC``` key just when your board gets power, so that you end up in u-boot console. Next press ```Enter``` to get rid of any additional ```ESC``` stokes left in input buffer:
 <pre>Press ESC to abort autoboot in 1 seconds
 Dji-Pro #
 Unknown command '' - try 'help'
@@ -131,7 +141,7 @@ Dji-Pro #</pre>
 
 #### Flashing the kernel from DRAM
 
-Be careful, you are now going to make changes to your NAND memory.
+Be careful, you are now going to make changes to your NAND memory. Do not lose or add any zeros in the offsets.
 
 To write Primary Kernel, execute the following commands:
 <pre>Dji-Pro # nand erase 0x04a0000 0x460000
@@ -145,9 +155,12 @@ Do NOT write the same kernel image over the two locations! Having different kern
 
 ### Flashing encrypted partition
 
-If the encrypted partition gets damaged, Linux will stop booting - kernel module responsible for encryption will freeze. If this happens, you may want to reflash this partition. Get the image [here](https://mega.nz/#!gYVjmCiS!wBBv7BxFnLZbPJydxl0MTZVVVDb9yt91EzeYcLrmdBs).
+If the encrypted partition gets damaged, Linux will stop booting - kernel module responsible for encryption will freeze. If this happens, you may want to reflash this partition. It is not a part of firmware update, so you need to find a proper image:
 
-Note: this partition is different for every board; do not reflash it unless you are having issues you know are related to it!
+* for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!gYVjmCiS!wBBv7BxFnLZbPJydxl0MTZVVVDb9yt91EzeYcLrmdBs).
+* for other boards, you're on your own - but the image above will probably work
+
+Note: this partition is different for every specific board instance; do not reflash it unless you are having issues you know are related to it!
 
 The procedure is almost the same as for flashing kernel, so it will not be explained in detail. Commands:
 <pre>mw.b 0x80008000 0xFF 0xa0000
@@ -167,7 +180,10 @@ While u-boot has UbiFS support, it is unfinished in the old version provided in 
 
 The only viable option is to flash the new UbiFS image from Linux. To run Linux independently of the UbiFS Root Filesystem, will need another root - Recovery Root Filesystem. It needs to be as small as possible, but still have all the tools required to work with UBI partitions. You can get it [here](https://mega.nz/#!JdcWkSjI!zDNwM8kDAb3DEfHnj5ehAdZJiFezTByeadWnvHKC_1k).
 
-You will also need a valid UbiFS Root Filesystem image, like [this one](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
+You will also need a valid UbiFS Root Filesystem image. It is not a part of firmware update, so you need to find a proper image:
+
+* for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
+* for other boards, you're on your own
 
 Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice our primary kernel. To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
 <pre>mw.b 0x82000000 0xFF 0x400000
