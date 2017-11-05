@@ -80,7 +80,7 @@ The official way of flashing the firmware is by selecting upgrade (or downgrade)
 
 ## By service serial port
 
-This is a very reliable method of fixing a board with damaged firmware. Requires disassembling the device and basic soldering skill. It is explained in detail on the page [[Flashing firmware on DaVinci media processors]].
+This is a very reliable method of fixing a board with damaged firmware. Requires removing target board from the device and basic soldering skill. It is explained in detail on the page [[Flashing firmware on DaVinci media processors]].
 
 ## By chip maker method
 
