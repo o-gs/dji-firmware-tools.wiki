@@ -15,9 +15,9 @@ If your TTL converter has a 5V power output, you may also choose to power your b
 
 ### Flashing u-boot by serial port
 
-If after tapping to the serial interface, you see no message, or booting does not get to loading kernel, then you should reflash u-boot images. When u-boot is good, it will display the message ```Loading from nand0, offset 0x??????```.
+If after tapping to the serial interface, you see no message, or booting does not get to loading kernel, then you should re-flash u-boot images. When u-boot is good, it will display the message ```Loading from nand0, offset 0x??????```.
 
-To reflash u-boot, you should boot the chip into a mode which allows programming it via serial port.
+To re-flash u-boot, you should boot the chip into a mode which allows programming it via serial port.
 
 To switch the boot mode, short the Boot Select service pad to ```3.3V```. Marking of Boot Select pad depends on board:
 
@@ -28,6 +28,8 @@ To switch the boot mode, short the Boot Select service pad to ```3.3V```. Markin
 After the pad is connected, use TI utilities on connected PC to flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
 
+If you typed the correct port name, and service pads are shorted properly, you should see ```Target: BOOTME``` message. You have to press Ctrl+C to get back to a prompt, and then run the command again. The second time it will work, resulting in message ```Target: DONE Target: DONE Operation completed successfully.```.
+
 You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing - files ```ubl1.img``` and ```u-boot.img```. Depending on the board you're fixing, these are stored in appropriate modules within firmware update:
 
 * for GL300a board (WM323_INTERFACE_V2 or P00928.??) and HDMI board, the module is [[m1300|Firmware m1300]]
@@ -35,6 +37,7 @@ You will need the unencrypted images of TI DaVinci Linux and the U-boot bootload
 * for [[WM320 Gimbal top board]], the module is [[m0800|Firmware m0800]]
 
 You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
+There is also a P3P-specific tutorial for Gimbal Top board, created by SunsetCatcher; you should be able to find [links to his ph3pns.zip archive on PhantomPilots](https://phantompilots.com/threads/no-image-transmission-signal-p3p.116019/).
 
 This method is based on [Serial Boot and Flash Loading Utility](http://processors.wiki.ti.com/index.php/Serial_Boot_and_Flash_Loading_Utility) provided by Texas Instruments.
 
