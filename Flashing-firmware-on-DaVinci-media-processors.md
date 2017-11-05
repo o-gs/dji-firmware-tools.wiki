@@ -121,7 +121,7 @@ Dji-Pro #</pre>
 
 #### Loading kernel via USB stick
 
-This is the method I'd suggest. It is fast and reliable. It was tested with 2GB sd-card formatted to FAT32 and inserted into USB Card Reader.
+This is the method I'd suggest. It is fast and reliable, but it works only for boards where USB connector is linked to the DaVinci chip. On some boards, the USB output comes from Ambarella - it is not possible to use this method in such case. It was tested with 2GB sd-card formatted to FAT32 and inserted into USB Card Reader.
 
 Copy the kernel image on your USB stick, and put it into USB slot of your board. Then, execute the following:
 
@@ -180,7 +180,7 @@ While u-boot has UbiFS support, it is unfinished in the old version provided in 
 
 The only viable option is to flash the new UbiFS image from Linux. To run Linux independently of the UbiFS Root Filesystem, will need another root - Recovery Root Filesystem. It needs to be as small as possible, but still have all the tools required to work with UBI partitions. You can get it [here](https://mega.nz/#!JdcWkSjI!zDNwM8kDAb3DEfHnj5ehAdZJiFezTByeadWnvHKC_1k).
 
-You will also need a valid UbiFS Root Filesystem image. It is not a part of firmware update, so you need to find a proper image:
+You will also need a valid UbiFS Root Filesystem image. It is not a part of firmware update, so you need to find one:
 
 * for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
 * for other boards, you're on your own
@@ -201,7 +201,7 @@ To do that, boot to u-boot Console and execute:
 nboot 80700000 0 900000
 bootm 80700000</pre>
 
-When the Linux is started, you can format the UbiFS partition with new image:
+When the Linux is started, you can format the UbiFS partition with new image. The commands below assume that UbiFS partition is visible as ```mtd2``` - make sure it is the case before executing the commands:
 
 <pre>cd /tmp; mkdir sdcard
 mount /dev/sda sdcard
