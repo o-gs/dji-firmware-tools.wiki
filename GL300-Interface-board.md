@@ -24,7 +24,7 @@ There are multiple versions of the board.
 | P01213.02             | Slight update. |
 | WM610_GRCP_INTERFACE_V2 WM610_GRCP_CORE_V1 | USB and HDMI connectors plus CAN out version. |
 | WM610_GRCP_INTERFACE_V3 WM610_GRCP_CORE_V3 | USB and HDMI connectors plus CAN out, minor update. |
-| WM610_GRCP_INTERFACE_V3 WM610_GRCP_MF1368_V1 | USB and HDMI connectors plus CAN out. |
+| WM610_GRCP_INTERFACE_V3 WM610_GRCP_MFI368_V1 | USB and HDMI connectors plus CAN out. |
 | P01389.02 | USB and HDMI connectors plus SDI out version. |
 
 # Parts
@@ -159,6 +159,14 @@ Top of the WM610_GRCP_CORE_V3 board:
 Bottom of the WM610_GRCP_CORE_V3 board:
 
 [![GL300 Connectors HDMI core board v3 bottom](P3X-photos/GL300-Connectors-hdmi-core-boardv3-btm-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-core-boardv3-btm.png)
+
+Top of the WM610_GRCP_MFI368_V1 board:
+
+[![GL300 Connectors HDMI mfi368 board v1 top](P3X-photos/GL300-Connectors-hdmi-mfi368-boardv1-top-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-mfi368-boardv1-top.png)
+
+Bottom of the WM610_GRCP_MFI368_V1 board:
+
+[![GL300 Connectors HDMI mfi368 board v1 bottom](P3X-photos/GL300-Connectors-hdmi-mfi368-boardv1-btm-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-mfi368-boardv1-btm.png)
 
 # Schematics
 
