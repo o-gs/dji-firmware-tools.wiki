@@ -109,7 +109,11 @@ Bottom of the WM323_INTERFACE_V2 board:
 
 Top of the P00928.03 board:
 
-[![GL300 Connectors w/decoder board v3 top](P3X-photos/GL300-Connectors-dec-boardv3-top-mq.jpg)](P3X-photos/GL300-Connectors-dec-boardv3-top.png)
+[![GL300 Connectors w/decoder board v3 top](P3X-photos/GL300a-Connectors-dec-boardv3-top-mq.jpg)](P3X-photos/GL300a-Connectors-dec-boardv3-top.png)
+
+Bottom of the P00928.03 board:
+
+[![GL300 Connectors w/decoder board v3 bottom](P3X-photos/GL300a-Connectors-dec-boardv3-btm-mq.jpg)](P3X-photos/GL300a-Connectors-dec-boardv3-btm.png)
 
 Top of the P01213.01 board:
 
