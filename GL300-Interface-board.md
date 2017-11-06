@@ -24,7 +24,8 @@ There are multiple versions of the board.
 | P01213.02             | Slight update. |
 | WM610_GRCP_INTERFACE_V2 WM610_GRCP_CORE_V1 | USB and HDMI connectors plus CAN out version. |
 | WM610_GRCP_INTERFACE_V3 WM610_GRCP_CORE_V3 | USB and HDMI connectors plus CAN out, minor update. |
-| P01389.02 WM610_GRCP_MF1368_V1 | USB and HDMI connectors plus SDI out version. |
+| WM610_GRCP_INTERFACE_V3 WM610_GRCP_MF1368_V1 | USB and HDMI connectors plus CAN out. |
+| P01389.02 | USB and HDMI connectors plus SDI out version. |
 
 # Parts
 
