@@ -18,12 +18,13 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| WM323_INTERFACE_V2    | Version used in GL300a; contains video decoder. |
+| WM323_INTERFACE_V2    | Version used in GL300a; contains video decoder, but no HDMI out. |
 | P00928.03             | Update of WM323_INTERFACE_V2. |
-| P01213.01             | Version used in GL300b; has USB connectors only. |
+| P01213.01             | Version used in GL300b; no video decoder; has USB connectors only. |
 | P01213.02             | Slight update. |
-| WM610_GRCP_INTERFACE_V2 WM610_GRCP_CORE_V1 | USB and HDMI connectors version. |
-| WM610_GRCP_INTERFACE_V3 WM610_GRCP_CORE_V3 | USB and HDMI connectors minor update. |
+| WM610_GRCP_INTERFACE_V2 WM610_GRCP_CORE_V1 | USB and HDMI connectors plus CAN out version. |
+| WM610_GRCP_INTERFACE_V3 WM610_GRCP_CORE_V3 | USB and HDMI connectors plus CAN out, minor update. |
+| P01389.02 WM610_GRCP_MF1368_V1 | USB and HDMI connectors plus SDI out version. |
 
 # Parts
 
