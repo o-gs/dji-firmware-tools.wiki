@@ -168,6 +168,14 @@ Bottom of the WM610_GRCP_MFI368_V1 board:
 
 [![GL300 Connectors HDMI mfi368 board v1 bottom](P3X-photos/GL300-Connectors-hdmi-mfi368-boardv1-btm-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-mfi368-boardv1-btm.png)
 
+Top of the P01389.02 board:
+
+[![GL300 Connectors HDMI with SDI board v2 top](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-top-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-top.png)
+
+Bottom of the P01389.02 board:
+
+[![GL300 Connectors HDMI with SDI board v2 bottom](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-btm-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-btm.png)
+
 # Schematics
 
 No schematics available.
