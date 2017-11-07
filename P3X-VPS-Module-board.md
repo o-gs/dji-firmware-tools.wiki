@@ -27,7 +27,17 @@ The known variants have only minor differences.
 
 | Marking               | Amt. | Function | Specification |
 | --------------------- | ----:| ---------------------- | --------------- |
-| TODO |  |  |  |
+| KJE C6 | 2 |  |  |
+| LFW 55 | 2 |  |  |
+| BR4 | 4 |  |  |
+| C65 | 1 |  |  |
+| 3PEAK TP2274 KAEh | 1 |  |  |
+| M058ZDN 524AD 2521B033 | 1 |  |  |
+| ARM2 STM23F 407TGHb 78AEF VQ PHI | 1 |  |  |
+| T120 MfNA | 1 |  |  |
+| INVENSENSE MPU-6050 D4F971L81 EL T530 E | 1 |  |  |
+| CYY TYF 5327 | 1 |  |  |
+| W1A 55 | 1 |  |  |
 
 # Programming
 
