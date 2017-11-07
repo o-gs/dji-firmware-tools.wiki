@@ -89,7 +89,7 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of the T2 board:
+Top of a T2 board:
 
 [![P3X VPS Module board T2 A top](P3X-photos/P3X-VPS-Module-boardt2a-top-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt2a-top.png)
 
@@ -97,7 +97,7 @@ Bottom of the T2 board:
 
 [![P3X VPS Module board T2 A bottom](P3X-photos/P3X-VPS-Module-boardt2a-btm-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt2a-btm.png)
 
-Top of the T3 board:
+Top of a T3 board:
 
 [![P3X VPS Module board T3 B top](P3X-photos/P3X-VPS-Module-boardt3b-top-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt3b-top.png)
 
@@ -105,7 +105,15 @@ Bottom of the T3 board:
 
 [![P3X VPS Module board T3 B bottom](P3X-photos/P3X-VPS-Module-boardt3b-btm-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt3b-btm.png)
 
-Top of the T3 green coated board:
+Top of another T3 board:
+
+[![P3X VPS Module board T3 C top](P3X-photos/P3X-VPS-Module-boardt3c-top-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt3c-top.png)
+
+Bottom of the T3 board:
+
+[![P3X VPS Module board T3 C bottom](P3X-photos/P3X-VPS-Module-boardt3c-btm-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt3c-btm.png)
+
+Top of a T3 green coated board:
 
 [![P3X VPS Module board T3 A top](P3X-photos/P3X-VPS-Module-boardt3a-top-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt3a-top.png)
 
