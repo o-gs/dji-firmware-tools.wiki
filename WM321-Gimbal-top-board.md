@@ -70,6 +70,10 @@ Bottom of the P01117.T4 board:
 
 [![WM321 Gimbal top board v4 B bottom](P3C-photos/WM321-Gimbal-top-boardv4b-btm-mq.jpg)](P3C-photos/WM321-Gimbal-top-boardv4b-btm.png)
 
+Bottom of an unknown P01117 board, with gimbal arm circuit changed:
+
+[![WM321 Gimbal top board vX bottom](P3C-photos/WM321-Gimbal-top-boardvXa-btm-mq.jpg)](P3C-photos/WM321-Gimbal-top-boardvXa-btm.png)
+
 # Schematics
 
 No schematics available.
