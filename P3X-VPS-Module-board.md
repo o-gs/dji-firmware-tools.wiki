@@ -60,7 +60,7 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 3V3 |  |
+| 3V3 | Power supply 3.3V. |
 | GND |  |
 | SD_D0 |  |
 | SD_D1 |  |
@@ -70,32 +70,32 @@ The following service pads exist on this board:
 | GND |  |
 | ULTRA_RXD |  |
 | ULTRA_TXD |  |
-| 5V |  |
+| 5V | Input power supply 5V. |
 | GND |  |
 | 3V3 |  |
 | GND |  |
-| U6_TXD |  |
-| U6_RXD |  |
+| U6_TXD | UART interface 6, transmit. |
+| U6_RXD | UART interface 6, receive. |
 | DEBUG_TXD |  |
-| COMP_NEG(?) |  |
-| P???NG |  |
+| COMP_NEG |  |
+| POT_R6 |  |
 | KA |  |
 | TICE_CLK |  |
-| TICE_CAT(?) |  |
+| TICE_DAT |  |
 | VCC_AMP |  |
 | GND |  |
-| U2_TX |  |
-| U2_RX |  |
+| U2_TX | UART interface 2, transmit. |
+| U2_RX | UART interface 2, receive. |
 | ART3_TX |  |
 | ART3_RX |  |
 | GND |  |
 | SWPIO |  |
 | SWLK |  |
 | PWM |  |
-| U4_RX |  |
-| U4_TX |  |
+| U4_RX | UART interface 4, receive. |
+| U4_TX | UART interface 4, transmit. |
 | VAA_PIX |  |
-| IV5 |  |
+| 1V5 | Power supply 1.5V. |
 
 # Board view
 
