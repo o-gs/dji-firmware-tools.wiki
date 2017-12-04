@@ -147,8 +147,8 @@ The following service pads exist on this board:
 | CANL |  |
 | SCL_DSP |  |
 | MOSI |  |
-| SWCLK |  |
-| SWDIO |  |
+| SWCLK | Serial Wire Debug Clock |
+| SWDIO | Serial Wire Debug I/O |
 | CS_DSP |  |
 | B_S |  |
 | GND |  |
