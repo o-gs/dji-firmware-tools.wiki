@@ -143,8 +143,8 @@ The following service pads exist on this board:
 | GND |  |
 | U1RT |  |
 | U1TT |  |
-| CANH |  |
-| CANL |  |
+| CANH | CAN bus Hi wire |
+| CANL | CAN bus Lo wire |
 | SCL_DSP |  |
 | MOSI |  |
 | SWCLK | Serial Wire Debug Clock |
