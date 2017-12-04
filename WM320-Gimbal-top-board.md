@@ -118,11 +118,11 @@ The following service pads exist on this board:
 | 1.25DDR2 |  |
 | GIMBAL |  |
 | 365 |  |
-| TDI |  |
-| TDO |  |
-| TMS |  |
-| CLK |  |
-| RST |  |
+| TDI | JTAG Test Data In |
+| TDO | JTAG Test Data Out |
+| TMS | JTAG Test Mode Select |
+| CLK | JTAG Test Clock |
+| RST | JTAG Test Reset |
 | RSTEX |  |
 | VCC1V8 |  |
 | U3_RX |  |
