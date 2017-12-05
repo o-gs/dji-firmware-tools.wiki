@@ -15,9 +15,9 @@ If your TTL converter has a 5V power output, you may also choose to power your b
 
 ### Flashing u-boot by serial port
 
-If after tapping to the serial interface, you see no message, or booting does not get to loading kernel, then you should re-flash u-boot images. When u-boot is good, it will display the message ```Loading from nand0, offset 0x??????```.
+If after tapping to the serial interface, you see no message, or booting does not get to loading kernel, then you should re-flash [u-boot](https://en.wikipedia.org/wiki/Das_U-Boot) images. When u-boot is good, it will display the message ```Loading from nand0, offset 0x??????```.
 
-To re-flash u-boot, you should boot the chip into a mode which allows programming it via serial port.
+To re-flash [u-boot](https://en.wikipedia.org/wiki/Das_U-Boot), you should boot the chip into a mode which allows programming it via serial port.
 
 To switch the boot mode, short the Boot Select service pad to ```3.3V```. Marking of Boot Select pad depends on board:
 
