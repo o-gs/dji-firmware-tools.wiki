@@ -139,7 +139,14 @@ Dji-Pro #</pre>
 This is the method I'd suggest. It is fast and reliable, especially for boards which by design have USB connector linked to the DaVinci chip. On some boards, the USB output comes from Ambarella - in such case, using the DaVinci USB requires manually soldering a female USB connector to proper pins. The method was tested with 2GB sd-card formatted to FAT32 and inserted into USB Card Reader. Some USB sticks were not detected by the DM36x USB controller - it is best to try a few of them.
 
 If your board does not have USB connector to DaVinci, you'll have to solder it:
-* for [[Gimbal top board|WM320 Gimbal top board]], use two pins (pin1 and pin2) of the connector which goes to OFDM for USB ```DM+``` and ```DM-```. The power pin of your female USB connector should go to 5V supply, and ground pin to a ground associated to the 5V supply you used.
+* for [[Gimbal top board|WM320 Gimbal top board]], use two pins (pin1 and pin2) of the connector which goes to OFDM for USB ```DM+``` and ```DM-```. The power pin of your female USB connector should go to 5V supply, and ground pin to a ground associated to the 5V supply you used. Pin map using standard USB wire colors:
+| wire | solder point |
+| --- | --- |
+| red | 5V service pad |
+| black | GND service pad |
+| green | Gimbal-to-OFDM ribbon cable pin1 |
+| white | Gimbal-to-OFDM ribbon cable pin2 |
+ 
 * for other boards, find the proper place where DM36x USB output is
 
 Copy the kernel image on your USB stick, and put it into USB slot of your board. Then, execute the following:
