@@ -145,8 +145,8 @@ If your board does not have USB connector to DaVinci, you'll have to solder it:
 | --- | --- | --- |
 | Vbus | red | 5V service pad |
 | GND | black | GND service pad |
-| Data+ | green | Gimbal-to-OFDM ribbon cable pin1 |
-| Data- | white | Gimbal-to-OFDM ribbon cable pin2 |
+| DM+ | green | Gimbal-to-OFDM ribbon cable pin1 |
+| DM- | white | Gimbal-to-OFDM ribbon cable pin2 |
  
 * for other boards, find the proper place where DM36x USB output is
 
