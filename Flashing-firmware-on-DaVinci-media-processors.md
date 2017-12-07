@@ -136,7 +136,7 @@ Dji-Pro #</pre>
 
 #### Loading kernel via USB stick
 
-This is the method I'd suggest. It is fast and reliable, but it works only for boards where USB connector is linked to the DaVinci chip. On some boards, the USB output comes from Ambarella - it is not possible to use this method in such case. It was tested with 2GB sd-card formatted to FAT32 and inserted into USB Card Reader.
+This is the method I'd suggest. It is fast and reliable, especially for boards which by design have USB connector connected to the DaVinci chip. On some boards, the USB output comes from Ambarella - in such case, using the USB requires manually soldering a female USB connector to proper pins. The method was tested with 2GB sd-card formatted to FAT32 and inserted into USB Card Reader. Some USB sticks were not detected by the DM36x USB controller - it is best to try a few of them.
 
 Copy the kernel image on your USB stick, and put it into USB slot of your board. Then, execute the following:
 
