@@ -1,10 +1,10 @@
 ### Table of Contents
 [Overview](#overview)  
 [Flashing via serial port](#flashing-via-serial-port)  
-[Flashing u-boot by serial port](#flashing-u-boot-by-serial-port)  
-[Flashing kernel](#flashing-kernel)  
-[Flashing encrypted partition](#flashing-encrypted-partition)  
-[Flashing Root Filesystem](#flashing-root-filesystem)  
+&nbsp; [Flashing u-boot by serial port](#flashing-u-boot-by-serial-port)  
+&nbsp; [Flashing kernel](#flashing-kernel)  
+&nbsp; [Flashing encrypted partition](#flashing-encrypted-partition)  
+&nbsp; [Flashing Root Filesystem](#flashing-root-filesystem)  
 
 # Overview
 
