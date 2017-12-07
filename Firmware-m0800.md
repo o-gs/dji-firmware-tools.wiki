@@ -82,7 +82,7 @@ See [[Flashing firmware via SD-card by official package in camera|Flashing-firmw
 
 ## By firmware module in camera
 
-This method requires a working communication between the chips on camera module. Ambarella FW and DM365 bootloader must be in working order.
+This method requires a working communication between the chips on camera module. Ambarella FW and DM365 Linux must be in working order.
 The firmware module file needs to be unencrypted - otherwise the update will fail. Note that this applies to Dji package encryption - the firmware can be OpenSSL-salted, as dealing with this is implemented on a different level.
 
 See [[Flashing firmware via SD-card by firmware module in camera|Flashing-firmware-via-SD-card#by-firmware-module-in-camera]] for details.
