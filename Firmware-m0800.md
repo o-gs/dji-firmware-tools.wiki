@@ -51,7 +51,17 @@ Note that instead of one ```ubl1``` image, there are 3 variants. The specific va
 * DM368 can go up to 432MHz
 * DM368E has the max frequency of 486MHz
 
-The files included in firmware update are written in appropriate places of the 128MB NAND flash memory.
+The files included in firmware update are written in appropriate places of the 128MB NAND flash memory. Map of the flash memory is as follows:
+
+| Offset | Description | Content |
+| ------ | ------- | ------- |
+| 0020000 | U-boot init | ubl?.img, a copy every 0x20000 bytes; initial startup code for u-boot |
+| 0320000 | U-boot app | u-boot.img, a copy every 0x60000 bytes; main part of the u-boot bootloader |
+| 04a0000 | Primary kernel | uImage; the Linux Kernel normally used for booting |
+| 0900000 | Recovery kernel | uImage_recovery, not included in FW updates; the Linux Kernel which is used when primary kernel gets corrupted |
+| 0d60000 | Encrypted data | Hardware-encrypted partition |
+| 0e00000 | Root Filesystem | ubifs-partition.ubi; Linux Root Filesystem, using UbiFS; contains kernel modules, tools and applications |
+| 7f00000 | End of flash | also end of Root Filesystem partition |
 
 # OS and Libraries
 
