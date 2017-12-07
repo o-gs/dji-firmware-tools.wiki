@@ -41,7 +41,12 @@ The module is encrypted using [OpenSSL salted format](http://justsolve.archivete
 
 Unencrypted firmware is a TAR GZip archive containing some Linux tools, boot configuration and kernel modules. It also contains partition images which can be flashed.
 
-In order to use the decrypted images ```dji/data/*.img``` with sfh_DM36x or other chip manufacturers tools, first 0x800 bytes of the files have to be removed.
+In order to use the decrypted bootloader images ```dji/data/*.img``` with sfh_DM36x or other chip manufacturers tools, first 0x800 bytes of the files have to be removed, ie.:
+<pre>dd if=dji/data/u-boot.img of=u-boot_prop.img bs=2048 skip=1
+dd if=dji/data/ubl_297m_1.img of=ubl_297m_1_prop.img bs=2048 skip=1
+dd if=dji/data/ubl_432m_1.img of=ubl_432m_1_prop.img bs=2048 skip=1
+dd if=dji/data/ubl_486m_1.img of=ubl_486m_1_prop.img bs=2048 skip=1</pre>
+Note that instead of one ```ubl1``` image, there are 3 variants. The specific variant to use depends on the board type you have.
 
 # OS and Libraries
 
