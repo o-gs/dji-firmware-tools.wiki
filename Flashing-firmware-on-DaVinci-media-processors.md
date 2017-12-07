@@ -170,7 +170,9 @@ Do NOT write the same kernel image over the two locations! Having different kern
 
 ### Flashing encrypted partition
 
-If the encrypted partition gets damaged, Linux will stop booting - kernel module responsible for encryption will freeze. If this happens, you may want to reflash this partition. It is not a part of firmware update, so you need to find a proper image:
+If the encrypted partition gets damaged, Linux will stop booting - kernel module responsible for encryption will freeze. In such case, the system freezes soon after the message:
+<pre>encrypt device:at88 found</pre>
+If this happens, you may want to reflash this partition. It is not a part of firmware update, so you need to find a proper image:
 
 * for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!gYVjmCiS!wBBv7BxFnLZbPJydxl0MTZVVVDb9yt91EzeYcLrmdBs).
 * for other boards, you're on your own - but the image above will probably work
