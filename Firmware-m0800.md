@@ -57,6 +57,7 @@ The files included in firmware update are written in appropriate places of the 1
 | ------ | ------- | ------- |
 | 0020000 | U-boot init | ubl?.img, a copy every 0x20000 bytes; initial startup code for u-boot |
 | 0320000 | U-boot app | u-boot.img, a copy every 0x60000 bytes; main part of the u-boot bootloader |
+| 0420000 | U-boot env | environment variables for the u-boot bootloader; usually not set |
 | 04a0000 | Primary kernel | uImage; the Linux Kernel normally used for booting |
 | 0900000 | Recovery kernel | uImage_recovery, not included in FW updates; the Linux Kernel which is used when primary kernel gets corrupted |
 | 0d60000 | Encrypted data | Hardware-encrypted partition |
