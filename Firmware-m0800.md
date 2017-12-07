@@ -46,7 +46,9 @@ In order to use the decrypted bootloader images ```dji/data/*.img``` with sfh_DM
 dd if=dji/data/ubl_297m_1.img of=ubl_297m_1_prop.img bs=2048 skip=1
 dd if=dji/data/ubl_432m_1.img of=ubl_432m_1_prop.img bs=2048 skip=1
 dd if=dji/data/ubl_486m_1.img of=ubl_486m_1_prop.img bs=2048 skip=1</pre>
-Note that instead of one ```ubl1``` image, there are 3 variants. The specific variant to use depends on the board type you have.
+Note that instead of one ```ubl1``` image, there are 3 variants. The specific variant to use depends on the board variant (CPU frequency) you have. To see how the ```ubl1``` image is selected, look at ```dji/etc/updatefinish``` script.
+
+The files included in firmware update are written in appropriate places of the 128MB NAND flash memory.
 
 # OS and Libraries
 
