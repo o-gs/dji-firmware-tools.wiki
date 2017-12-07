@@ -1,3 +1,11 @@
+### Table of Contents
+[Overview](Overview)
+[Flashing via serial port](Flashing via serial port)
+[Flashing u-boot by serial port](Flashing u-boot by serial port)
+[Flashing kernel](Flashing kernel)
+[Flashing encrypted partition](Flashing encrypted partition)
+[Flashing Root Filesystem](Flashing Root Filesystem)
+
 # Overview
 
 Several DJI products use DM3xx family DaVinci media processors from Texas Instruments. Since the NAND memory chips which DJI uses to store their firmware can often stop working or lose data after several months without powering on, there is sometimes a need to re-flash part of the firmware, or even replace the chip and re-flash all partitions of the firmware. This page will explain the procedure.
