@@ -57,6 +57,8 @@ The files included in firmware update are written in appropriate places of the 1
 
 The firmware consists of U-Boot boot loader and DaVinci Linux as OS.
 
+The DaVinci Linux kernel has additional modules compiled into it, and can use some additional non-standard ```.ko``` modules. These include Atmel AT88 cryptoflash support, and Cypress USB controller driver.
+
 # Flashing
 
 Since this firmware is used on many various products, some of the flashing methods may not be listed here. Some methods may also not apply to a specific platform.
