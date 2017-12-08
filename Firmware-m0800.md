@@ -115,8 +115,8 @@ The serial interface can be used to access shell on the DaVinci Linux. It allows
 A typical boot sequence which can be seen on the 368_U0 interface is as follows:
 
 <pre>DM36x initialization passed!
-UBL Product Vesion : -WM610-SUPER-UBL-1.0-rc0(2014-09-19)
- UBL Version: 1.51(Sep 19 2014 - 17:22:26)
+UBL Product Vesion : DJI-297M-UBL-1.0-rc0(2015-10-30)
+Dji UBL Version: 1.51(Nov  2 2015 - 15:45:39)
 Booting Catalog Boot Loader
 BootMode = NAND
 Starting NAND Copy...
@@ -124,17 +124,16 @@ Valid magicnum, 0xA1ACED66, found in block 0x00000019.
    DONE
 Jumping to entry point at 0x81080000.
 
-U-Boot Product Vesion : -WM610-Uboot-1.0-rc4(2014-08-13)
-U-Boot 2010.12-rc2-svn- (Aug 13 2014 - 10:55:23)
-Cores: ARM 486 MHz
-DDR:   360 MHz
+U-Boot Product Vesion : DJI-ENC-Uboot-1.0-rc0(2015-11-02)
+U-Boot 2010.12-rc2-svn3205-Dji (Nov 02 2015 - 19:07:26)
+Cores: ARM 297 MHz
+DDR:   270 MHz
 I2C:   ready
 DRAM:  128 MiB
 NAND:  128 MiB
+MMC:   davinci: 0
 Bad block table found at page 65472, version 0x01
 Bad block table found at page 65408, version 0x01
-nand_read_bbt: Bad block at 0x000003900000
-nand_read_bbt: Bad block at 0x000003920000
 *** Warning - bad CRC, using default environment
 
 Net:   Ethernet PHY: GENERIC @ 0xff
@@ -143,16 +142,16 @@ Press ESC to abort autoboot in 1 seconds
 
 Loading from nand0, offset 0x4a0000
    Image Name:   Linux-2.6.32.17-davinci1
-   Created:      2014-11-27  10:20:54 UTC
+   Created:      2015-11-02   7:28:36 UTC
    Image Type:   ARM Linux Kernel Image (uncompressed)
-   Data Size:    4032928 Bytes = 3.8 MiB
+   Data Size:    4050848 Bytes = 3.9 MiB
    Load Address: 80008000
    Entry Point:  80008000
 ## Booting kernel from Legacy Image at 80700000 ...
    Image Name:   Linux-2.6.32.17-davinci1
-   Created:      2014-11-27  10:20:54 UTC
+   Created:      2015-11-02   7:28:36 UTC
    Image Type:   ARM Linux Kernel Image (uncompressed)
-   Data Size:    4032928 Bytes = 3.8 MiB
+   Data Size:    4050848 Bytes = 3.9 MiB
    Load Address: 80008000
    Entry Point:  80008000
    Loading Kernel Image ... OK
@@ -160,8 +159,8 @@ OK
 
 Starting kernel ...
 
-[    0.000000] Kernel Product Vesion : -WM610-Kernel-1.0-rc7(2014-11-27)
-[    0.000000] Linux version 2.6.32.17-davinci1 (root@dji) (gcc version 4.3.3 (Sourcery G++ Lite 2009q1-203) ) #5 PREEMPT Thu Nov 27 18:20:50 HKT 2014
+[    0.000000] Kernel Product Vesion : DJI-WIFI-WM610-Kernel-1.0-rc4(Nov  2 2015-15:24:51)
+[    0.000000] Linux version 2.6.32.17-davinci1 (root@xueb-VirtualBox) (gcc version 4.3.3 (Sourcery G++ Lite 2009q1-203) ) #1 PREEMPT Mon Nov 2 15:28:34 CST 2015
 [    0.000000] CPU: ARM926EJ-S [41069265] revision 5 (ARMv5TEJ), cr=00053177
 [    0.000000] CPU: VIVT data cache, VIVT instruction cache
 [    0.000000] Machine: DaVinci DM36x EVM
@@ -173,7 +172,7 @@ Starting kernel ...
 [    0.000000] Dentry cache hash table entries: 8192 (order: 3, 32768 bytes)
 [    0.000000] Inode-cache hash table entries: 4096 (order: 2, 16384 bytes)
 [    0.000000] Memory: 48MB = 48MB total
-[    0.000000] Memory: 44448KB available (3644K code, 452K data, 116K init, 0K highmem)
+[    0.000000] Memory: 44432KB available (3652K code, 453K data, 120K init, 0K highmem)
 [    0.000000] SLUB: Genslabs=11, HWalign=32, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
 [    0.000000] Hierarchical RCU implementation.
 [    0.000000] NR_IRQS:245
@@ -183,7 +182,8 @@ Starting kernel ...
 [    0.000000] CPU: Testing write buffer coherency: ok
 [    0.000000] DaVinci: 8 gpio irqs
 [    0.000000] NET: Registered protocol family 16
-[    0.090000] bio: create slab  at 0
+[    0.130000] bio: create slab <bio-0> at 0
+[    0.140000] DM365 IPIPE initialized in Continuous mode
 ...</pre>
 
 Transmission configuration is 115200 8N1. It uses 3.3V logic.
