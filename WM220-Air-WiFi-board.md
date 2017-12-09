@@ -44,11 +44,15 @@ No service pads exist on this board.
 
 Top of a P01841.04 board:
 
-[![WM220 Compass board v1 top](WM220-photos/WM220-Air-WiFi-boardv4a-top-mq.jpg)](WM220-photos/WM220-Air-WiFi-boardv4a-top.png)
+[![WM220 Compass board v4 A top](WM220-photos/WM220-Air-WiFi-boardv4a-top-mq.jpg)](WM220-photos/WM220-Air-WiFi-boardv4a-top.png)
 
 Bottom of a P01841.04 board:
 
-[![WM220 Compass board v1 bottom](WM220-photos/WM220-Air-WiFi-boardv4a-btm-mq.jpg)](WM220-photos/WM220-Air-WiFi-boardv4a-btm.png)
+[![WM220 Compass board v4 A bottom](WM220-photos/WM220-Air-WiFi-boardv4a-btm-mq.jpg)](WM220-photos/WM220-Air-WiFi-boardv4a-btm.png)
+
+Top of another P01841.04 board, with shielding removed:
+
+[![WM220 Compass board v4 B top](WM220-photos/WM220-Air-WiFi-boardv4b-top-mq.jpg)](WM220-photos/WM220-Air-WiFi-boardv4b-top.png)
 
 # Schematics
 
