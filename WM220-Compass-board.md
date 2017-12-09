@@ -44,11 +44,11 @@ No service pads exist on this board.
 
 Top of a P02049.04 board:
 
-[![P3X Compass board v1 top](WM220-photos/WM220-Compass-boardv4a-top-mq.jpg)](WM220-photos/WM220-Compass-boardv4a-top.png)
+[![WM220 Compass board v1 top](WM220-photos/WM220-Compass-boardv4a-top-mq.jpg)](WM220-photos/WM220-Compass-boardv4a-top.png)
 
 Top of a second P02049.04 board:
 
-[![P3X Compass board v1 top](WM220-photos/WM220-Compass-boardv4b-top-mq.jpg)](WM220-photos/WM220-Compass-boardv4b-top.png)
+[![WM220 Compass board v1 top](WM220-photos/WM220-Compass-boardv4b-top-mq.jpg)](WM220-photos/WM220-Compass-boardv4b-top.png)
 
 # Schematics
 
