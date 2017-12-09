@@ -48,3 +48,4 @@ Known boards of DJI Mavic (WM220) are listed below:
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[Compass board\|WM220 Compass board]]                 |             | quadcopter body | Mavic Pro |
+| [[Air WiFi board\|WM220 Air WiFi board]]               |             | quadcopter body | Mavic Pro |
