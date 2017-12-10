@@ -28,7 +28,9 @@ Only one version of the module is known.
 
 # Programming
 
-No programmable components exist on the compass board.
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| TODO |  |  |
 
 # External interfaces
 
@@ -38,7 +40,11 @@ No programmable components exist on the compass board.
 
 # Service interfaces
 
-No service pads exist on this board.
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO  |  |
 
 # Board view
 
