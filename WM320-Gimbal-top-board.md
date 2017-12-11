@@ -133,9 +133,9 @@ The following service pads exist on this board:
 | GND |  |
 | 368_U0_RXP | 3.3V UART of DM36x chip; allows access to UBoot and DaVinci Linux console |
 | 368_U0_TXP | 3.3V UART of DM36x chip |
-| 1V2 |  |
-| DP+ |  |
-| DM- |  |
+| 1V2 | 1.2V power for the DM365 media processor (only in Ph3 Pro) |
+| DP+ | USB multiplexer port 1 D+ line |
+| DM- | USB multiplexer port 1 D- line |
 | 3.3VD |  |
 | U1_T1 |  |
 | U1_R1 |  |
