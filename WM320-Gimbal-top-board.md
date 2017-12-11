@@ -124,7 +124,7 @@ The following service pads exist on this board:
 | CLK | JTAG Test Clock |
 | RST | JTAG Test Reset |
 | RSTEX |  |
-| VCC1V8 |  |
+| VCC1V8 | 1.8V power for the DM365 media processor (only in Ph3 Pro) |
 | U3_RX |  |
 | U3_CX |  |
 | BT00 | DM36x chip BOOT0 select pin. The ARM can boot from either Asynchronous EMIF (OneNand/NOR) or from ARM ROM, as determined by the setting of the pin. |
