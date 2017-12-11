@@ -101,7 +101,7 @@ The following service pads exist on this board:
 | 3.3VD |  |
 | GND | Ground, supplied from ESC Center board. |
 | 12V | Regulated 12V power, supplied from ESC Center board. |
-| +5V |  |
+| +5V | Main power line for the board, created from the 12V input by a switching regulator. |
 | VDD |  |
 | H1 |  |
 | H2 |  |
