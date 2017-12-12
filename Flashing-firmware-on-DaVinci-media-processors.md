@@ -233,9 +233,9 @@ fatload usb 0 0x82000000 dm365_recovery_rootfs.bin
 nand erase 0x04a0000 0x400000
 nand write 0x82000000 0x04a0000 0x400000</pre>
 
-Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel partition for Root Filesystem location.
+If you don't understand the above commands, read [flashing kernel](#Flashing_kernel) section for an explanation.
 
-To do that, boot to u-boot Console and execute:
+Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel partition for Root Filesystem location. But if started normally, the u-boot will set the kernel parameters so that they point to original Root Filesystem. To change the Root Filesystem location in kernel parameters and start the kernel, boot to u-boot Console and execute:
 
 <pre>env set bootargs 'console=ttyS0,115200n8 rw dm365_imp.oper_mode=0 video=davincifb:vid0=0,10K:vid1=0,10K:osd0=1920x1080X16,8100K mem=96MB davinci_enc_mngr.ch0_output=COMPOSITE loglevel=8 davinci_enc_mngr.ch0_mode=pal root=/dev/mtdblock1 rootfstype=cramfs ip=off lpj=1077248'
 nboot 80700000 0 900000
