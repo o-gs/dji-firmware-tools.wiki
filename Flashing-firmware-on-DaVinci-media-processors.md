@@ -21,7 +21,7 @@ Connect your 3.3V TTL converter to service pads. While this depends on markings 
 
 If your TTL converter has a 5V power output, you may also choose to power your board from it, completely disconnecting it from aircraft. Be careful with that - connecting power from the drone and from TTL at the same time may overheat and damage some of the components. If you want to work on your board disconnected, connect power to a service pad marked ```5V```. The board will draw up to 700mA of current (over 1000 mA if it also contains Ambarella) - connecting it to low-power USB will cause random resets and transmission errors.
 
-### Flashing u-boot by serial port
+## Flashing u-boot by serial port
 
 If after tapping to the serial interface, you see no message, or booting does not get to loading kernel, then you should re-flash [u-boot](https://en.wikipedia.org/wiki/Das_U-Boot) images. When u-boot is good, it will display the message ```Loading from nand0, offset 0x??????```.
 
@@ -49,7 +49,7 @@ There is also a P3P-specific tutorial for Gimbal Top board, created by SunsetCat
 
 This method is based on [Serial Boot and Flash Loading Utility](http://processors.wiki.ti.com/index.php/Serial_Boot_and_Flash_Loading_Utility) provided by Texas Instruments.
 
-### Flashing kernel
+## Flashing kernel
 
 If at the serial interface you see kernel boot error, or Recovery Kernel is booted, or kernel stops booting - you should reflash the kernel image. For example, this is how booting Recovery Kernel looks like:
 <pre>U-Boot Product Vesion : DJI-DEC-Uboot-1.0-rc0(2015-11-02)
@@ -191,7 +191,7 @@ Dji-Pro # nand write 0x80008000 0x0900000 0x460000</pre>
 
 Do NOT write the same kernel image over the two locations! Having different kernels is beneficial.
 
-### Flashing encrypted partition
+## Flashing encrypted partition
 
 If the encrypted partition gets damaged, Linux will stop booting - kernel module responsible for encryption will freeze. In such case, the system freezes soon after the message:
 <pre>encrypt device:at88 found</pre>
@@ -202,7 +202,7 @@ If this happens, you may want to reflash this partition. It is not a part of fir
 
 Note: this partition is different for every specific board instance; do not reflash it unless you are having issues you know are related to it!
 
-The procedure is almost the same as for [flashing kernel](#Flashing_kernel), so it will not be explained in detail. Commands:
+The procedure is almost the same as for [flashing kernel](#flashing_kernel), so it will not be explained in detail. Commands:
 <pre>mw.b 0x80008000 0xFF 0xa0000
 usb start
 usb storage
@@ -210,7 +210,7 @@ fatload usb 0 0x80008000 dm365_secret.bin
 nand erase 0x0d60000 0xa0000
 nand write 0x80008000 0x0d60000 0xa0000</pre>
 
-### Flashing Root Filesystem
+## Flashing Root Filesystem
 
 The Ubi File System is able to correct its errors and mark would-be bad sectors in advance, so it is unusual for it to get corrupted. It is also the hardest component to recover. Do not flash the UbiFS unless error messages explicitly say it is damaged!
 
@@ -233,7 +233,7 @@ fatload usb 0 0x82000000 dm365_recovery_rootfs.bin
 nand erase 0x04a0000 0x400000
 nand write 0x82000000 0x04a0000 0x400000</pre>
 
-If you don't understand the above commands, read [flashing kernel](#Flashing_kernel) section for an explanation.
+If you don't understand the above commands, read [flashing kernel](#flashing_kernel) section for an explanation.
 
 Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel partition for Root Filesystem location. But if started normally, the u-boot will set the kernel parameters so that they point to original Root Filesystem. To change the Root Filesystem location in kernel parameters and start the kernel, boot to u-boot Console and execute:
 
@@ -253,4 +253,4 @@ To check whether the filesystem is functional, try:
 
 If this resulted in details on file system blocks and no error information, UbiFS is restored! Now, booting from Recovery Kernel should work without using our Recovery Root Filesystem. Restart the board; since the Primary Kernel does not contain a valid Kernel, u-boot will boot Recovery kernel automatically.
 
-If the Linux system boots properly, we can restore the Primary Kernel to finish the process. Follow the [instructions above](#Flashing_kernel) to do that.
+If the Linux system boots properly, we can restore the Primary Kernel to finish the process. Follow the [instructions above](#flashing_kernel) to do that.
