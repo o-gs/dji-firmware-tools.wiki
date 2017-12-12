@@ -114,7 +114,7 @@ Usually you will want to flash the primary kernel,  ```uImage```, which you can 
 * for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!sFdgABAa!Jgf20CbfdOfuxZDieGJMs0sm6BDR0bJEzy0nK0RkUPo).
 * for other boards, you're on your own
 
-#### Preparations
+### Preparations
 
 To reflash the kernel, you need to press the ```ESC``` key just when your board gets power, so that you end up in u-boot console. Next press ```Enter``` to get rid of any additional ```ESC``` stokes left in input buffer:
 <pre>Press ESC to abort autoboot in 1 seconds
@@ -129,7 +129,7 @@ Let's start by cleaning a portion of DRAM which we will use:
 
 Now we need to put our kernel image into that location. There are two ways:
 
-#### Loading kernel via serial using ModemY
+### Loading kernel via serial using ModemY
 
 The transfer over serial is very slow and cumbersome. It requires compatible terminal client. On Windows, you can use [ExtraPuTTY](http://www.extraputty.com/). On Linux, [Minicom](https://en.wikipedia.org/wiki/Minicom) can support it.
 
@@ -142,7 +142,7 @@ Then, use proper function in your terminal to select the target file. The transf
 ## Total Size      = 0x003e09c0 = 4065728 Bytes
 Dji-Pro #</pre>
 
-#### Loading kernel via USB stick
+### Loading kernel via USB stick
 
 This is the method I'd suggest. It is fast and reliable, especially for boards which by design have USB connector linked to the DaVinci chip. On some boards, the USB output comes from Ambarella - in such case, using the DaVinci USB requires manually soldering a female USB connector to proper pins. The method was tested with 2GB sd-card formatted to FAT32 and inserted into USB Card Reader. Some USB sticks were not detected by the DM3xx USB controller - it is best to try a few of them.
 
@@ -177,7 +177,7 @@ On success, you should see something like:
 4065728 bytes read
 Dji-Pro #</pre>
 
-#### Flashing the kernel from DRAM
+### Flashing the kernel from DRAM
 
 Be careful, you are now going to make changes to your NAND memory. Do not lose or add any zeros in the offsets.
 
@@ -202,7 +202,7 @@ If this happens, you may want to reflash this partition. It is not a part of fir
 
 Note: this partition is different for every specific board instance; do not reflash it unless you are having issues you know are related to it!
 
-The procedure is almost the same as for [flashing kernel](#flashing_kernel), so it will not be explained in detail. Commands:
+The procedure is almost the same as for [flashing kernel](#flashing-kernel), so it will not be explained in detail. Commands:
 <pre>mw.b 0x80008000 0xFF 0xa0000
 usb start
 usb storage
@@ -233,7 +233,7 @@ fatload usb 0 0x82000000 dm365_recovery_rootfs.bin
 nand erase 0x04a0000 0x400000
 nand write 0x82000000 0x04a0000 0x400000</pre>
 
-If you don't understand the above commands, read [flashing kernel](#flashing_kernel) section for an explanation.
+If you don't understand the above commands, read [flashing kernel](#flashing-kernel) section for an explanation.
 
 Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel partition for Root Filesystem location. But if started normally, the u-boot will set the kernel parameters so that they point to original Root Filesystem. To change the Root Filesystem location in kernel parameters and start the kernel, boot to u-boot Console and execute:
 
@@ -253,4 +253,4 @@ To check whether the filesystem is functional, try:
 
 If this resulted in details on file system blocks and no error information, UbiFS is restored! Now, booting from Recovery Kernel should work without using our Recovery Root Filesystem. Restart the board; since the Primary Kernel does not contain a valid Kernel, u-boot will boot Recovery kernel automatically.
 
-If the Linux system boots properly, we can restore the Primary Kernel to finish the process. Follow the [instructions above](#flashing_kernel) to do that.
+If the Linux system boots properly, we can restore the Primary Kernel to finish the process. Follow the [instructions above](#flashing-kernel) to do that.
