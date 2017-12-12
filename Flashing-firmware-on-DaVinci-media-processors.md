@@ -137,14 +137,14 @@ First, initiate the transfer on DaVinci side:
 <pre>Dji-Pro # loady 0x80008000 115200
 ## Ready for binary (ymodem) download to 0x80008000 at 115200 bps...</pre>
 
-Then, use proper function in your terminal to select the target file. The transfer will last some time. After it finishes, you will see:
+Then, use proper function in your terminal to select the target file. The transfer will last some time - for 4MB kernel, it should take around 13 minutes. After it finishes, you will see:
 <pre>xyzModem - CRC mode, 1(SOH)/3971(STX)/0(CAN) packets, 4 retries
 ## Total Size      = 0x003e09c0 = 4065728 Bytes
 Dji-Pro #</pre>
 
 #### Loading kernel via USB stick
 
-This is the method I'd suggest. It is fast and reliable, especially for boards which by design have USB connector linked to the DaVinci chip. On some boards, the USB output comes from Ambarella - in such case, using the DaVinci USB requires manually soldering a female USB connector to proper pins. The method was tested with 2GB sd-card formatted to FAT32 and inserted into USB Card Reader. Some USB sticks were not detected by the DM36x USB controller - it is best to try a few of them.
+This is the method I'd suggest. It is fast and reliable, especially for boards which by design have USB connector linked to the DaVinci chip. On some boards, the USB output comes from Ambarella - in such case, using the DaVinci USB requires manually soldering a female USB connector to proper pins. The method was tested with 2GB sd-card formatted to FAT32 and inserted into USB Card Reader. Some USB sticks were not detected by the DM3xx USB controller - it is best to try a few of them.
 
 If your board does not have USB connector to DaVinci, you'll have to solder it:
 
@@ -157,7 +157,7 @@ If your board does not have USB connector to DaVinci, you'll have to solder it:
 | D+ | green | Gimbal-to-OFDM ribbon cable pin1 |
 | D- | white | Gimbal-to-OFDM ribbon cable pin2 |
 
-&nbsp; In some of the gimbal boards, USB is controlled by GPIO pin of the DM3xx chip; if ```usb start``` shows no information about USB device connected, then it may be required to switch the proper GPIO pin by software. It is not fully known how to do this, or which of GPIO pins is used. If USB just doesn't want to work on your board, use serial transfer instead.
+In some of the gimbal boards, USB is controlled by GPIO pin of the DM3xx chip; if ```usb start``` shows no information about USB device connected, then it may be required to switch the proper GPIO pin by software. It is not fully known how to do this, or which of GPIO pins is used. If USB just doesn't want to work on your board, use serial transfer instead.
 
 * for other boards, find the proper place where DM36x USB output is
 
