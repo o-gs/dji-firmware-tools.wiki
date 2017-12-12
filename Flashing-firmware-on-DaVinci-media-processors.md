@@ -233,7 +233,7 @@ fatload usb 0 0x82000000 dm365_recovery_rootfs.bin
 nand erase 0x04a0000 0x400000
 nand write 0x82000000 0x04a0000 0x400000</pre>
 
-If you don't understand the above commands, read [flashing kernel](#flashing-kernel) section for an explanation.
+If you don't understand the above commands, or want to use serial instead of USB, read [flashing kernel](#flashing-kernel) section.
 
 Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel partition for Root Filesystem location. But if started normally, the u-boot will set the kernel parameters so that they point to original Root Filesystem. To change the Root Filesystem location in kernel parameters and start the kernel, boot to u-boot Console and execute:
 
@@ -246,6 +246,8 @@ When the Linux is started, you can format the UbiFS partition with new image. Th
 <pre>cd /tmp; mkdir sdcard
 mount /dev/sda sdcard
 ubiformat /dev/mtd2 --sub-page-size=512 --vid-hdr-offset=2048 -f sdcard/dm365_root_ubifs.ubi</pre>
+
+If you do not have USB connector to read the image from, you will have to go more complicated path - format UbiFS partition and transfer files to it using ```lrz``` tool to receve ymodem transmission.
 
 To check whether the filesystem is functional, try:
 
