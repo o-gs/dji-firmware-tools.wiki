@@ -45,7 +45,7 @@ You will need the unencrypted images of TI DaVinci Linux and the U-boot bootload
 * for [[WM320 Gimbal top board]], the module is [[m0800|Firmware m0800]]
 
 You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
-There is also a P3P-specific tutorial for Gimbal Top board, created by SunsetCatcher; you should be able to find [links to his ph3pns.zip archive on PhantomPilots](https://phantompilots.com/threads/no-image-transmission-signal-p3p.116019/).
+There is also a P3X-specific tutorial for Gimbal Top board, created by SunsetCatcher; you should be able to find [links to his ph3pns.zip archive on PhantomPilots](https://phantompilots.com/threads/no-image-transmission-signal-p3p.116019/).
 
 This method is based on [Serial Boot and Flash Loading Utility](http://processors.wiki.ti.com/index.php/Serial_Boot_and_Flash_Loading_Utility) provided by Texas Instruments.
 
@@ -112,6 +112,7 @@ Dji-Pro #
 Usually you will want to flash the primary kernel,  ```uImage```, which you can get from any firmware update (see chapter about flashing bootloader for firmware module marking). But if your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. It is not a part of firmware update, so you need to find a proper image:
 
 * for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!sFdgABAa!Jgf20CbfdOfuxZDieGJMs0sm6BDR0bJEzy0nK0RkUPo).
+* for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!AJ1VyazJ!mVk6sNHxU24idvPQLQsqT5J7kcpnV5Vicy2JUpUBYXI).
 * for other boards, you're on your own
 
 ### Preparations
@@ -198,7 +199,8 @@ If the encrypted partition gets damaged, Linux will stop booting - kernel module
 If this happens, you may want to reflash this partition. It is not a part of firmware update, so you need to find a proper image:
 
 * for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!gYVjmCiS!wBBv7BxFnLZbPJydxl0MTZVVVDb9yt91EzeYcLrmdBs).
-* for other boards, you're on your own - but the image above will probably work
+* for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!tUk2AKQb!QVoxl1NmoqGLr3EVJ8pdVF-A54g36rVXHkSobNxHcPE).
+* for other boards, you're on your own - but one of the images above will probably work
 
 Note: this partition is different for every specific board instance; do not reflash it unless you are having issues you know are related to it!
 
