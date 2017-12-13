@@ -225,6 +225,7 @@ The only viable option is to flash the new UbiFS image from Linux. To run Linux 
 You will also need a valid UbiFS Root Filesystem image. It is not a part of firmware update, so you need to find one:
 
 * for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
+* for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!IAUVFIoD!UcisgZCMx-m9E8G1PX_5wetzlDtzNE_nQivByMwop5w).
 * for other boards, you're on your own
 
 Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice our primary kernel. To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
