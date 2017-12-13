@@ -250,7 +250,7 @@ When the Linux is started, you can format the UbiFS partition with new image. Th
 mount /dev/sda sdcard
 ubiformat /dev/mtd2 --sub-page-size=512 --vid-hdr-offset=2048 -f sdcard/dm365_root_ubifs.ubi</pre>
 
-If you do not have USB connector to read the image from, you will have to go more complicated path - format UbiFS partition and transfer files to it using ```lrz``` tool to receive ymodem transmission.
+If you do not have USB connector to read the image from, you can use ramdisk (```/tmp```) to temporarily store an image transferred by serial. In such case, you can use ```lrz``` tool available in the Recovery Root Filesystem to receive ymodem transmission.
 
 To check whether the filesystem is functional, try:
 
