@@ -34,7 +34,7 @@ Full list of known components is presented in the table.
 | ATH520 64DM Y | 1 | 8-pin SPI Serial EPPROM integrated chip; FPGA bitstream storage |  |
 | 25Q064A 13E40 60 CHN 51712S | 1 | Micron Serial NOR Flash Memory; 64Mb, 1.8V, Multiple I/O, 4KB Sector Erase | [datasheet](https://www.micron.com/~/media/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_64mb_1_8v_65nm.pdf) |
 | AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
-| PA 5QA | 1 | Mini Linear Regultor in 3x3mm UDFN/WSON package; part used is DI AP7361ADJ, but it could also be TI TPS7A16; used to power uC and SD card slot; not sure if this is the TI chip or equivalent | [DI datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI description](http://www.ti.com/product/TPS7A16) |
+| PA 5QA | 1 | Mini Linear Regultor in 3x3mm UDFN/WSON package; part used is DI AP7361ADJ, but it could also be TI TPS7A16 | [DI datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI description](http://www.ti.com/product/TPS7A16) |
 | 1755 ADJ #518 0220 | 1 | 1.2A Low-Vin, Adjustable-Vout LDO Linear Regulator | [description](http://www.analog.com/en/products/power-management/linear-regulators/adp1755.html) |
 | AD9363 BBCZ #1518 3144402.1 Singapore | 1 | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF part | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
 | VUBI TI 54 SI8F | 3 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter In 3x3 QFN Package | [description](http://www.ti.com/product/TLV62130) |
