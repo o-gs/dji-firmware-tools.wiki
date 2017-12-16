@@ -130,9 +130,17 @@ This method requires the current ```sys``` partition firmware be in working orde
 
 See [[Flashing firmware via SD-card by firmware module in camera|Flashing-firmware-via-SD-card#by-firmware-module-in-camera]] for details.
 
+## By USB boot
+
+Within "Ambarella A7L System Hardware" specification document, there is a description of boot methods in chapter "Power-On Configuration". One of the boot methods is "USB boot". This method is selected by setting bit pair ```VD1_OUT[10,16]``` to 0x0, from its original value 0x2 which indicates NAND boot.
+
+It is speculated that Ambarella A9 contains equivalent boot method, and the input which allows boot from USB is exposed as one of service pads.
+
+A drive image required to boot Ambarella chip from USB can be generated using "Ambarella SDK".
+
 ## By chip maker method
 
-There are probably other methods of flashing provided by Ambarella. This subject was not pursued, so the methods are not known.
+There are probably other methods of flashing provided by Ambarella. Since technical documentation of Ambarella A9 is not available online, the methods are not known.
 
 # Interfaces
 
