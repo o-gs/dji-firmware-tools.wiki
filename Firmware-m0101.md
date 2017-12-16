@@ -101,7 +101,7 @@ TODO
 
 # Flashing
 
-Check the page about [[module m0100|Firmware m0100]] for discussion about flashing methods.
+Check the page about [[module m0100|Firmware m0100]] for discussion of flashing methods.
 
 # Interfaces
 
