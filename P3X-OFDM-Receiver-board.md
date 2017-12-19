@@ -117,14 +117,14 @@ The following service pads exist on this board:
 | TX | CENTER con. FC serial transmit |
 | RX | CENTER con. FC serial receive |
 | GND | Ground |
-| MOSI |  |
-| MISO |  |
+| MOSI | SPI Master Output Slave Input line |
+| MISO | SPI Master Input Slave Output line |
 | 3V? | Power; marking behind connector |
 | CANL2 |  |
 | CANH2 |  |
 | GND | Ground |
-| SCK |  |
-| NSS |  |
+| SCK | SPI Clock line |
+| NSS | SPI Slave Select line |
 | 3V3_MCU | Power |
 | 5V | Power |
 | VDDA33_VCO1 |  |
