@@ -194,4 +194,4 @@ If you can't see any message, it is possible that the DaVinci chip cannot boot f
 
 ## Video input interface
 
-The DaVinci chip receives video from Ambarella SoC. The video is transmitted as HDMI YUV signal to DaVinci HDMI input.
+The DaVinci chip receives video from [[Ambarella SoC|Firmware m0100]]. The video is transmitted as HDMI YUV signal to DaVinci HDMI input.
