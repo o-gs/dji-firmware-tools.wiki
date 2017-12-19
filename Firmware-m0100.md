@@ -260,4 +260,6 @@ The interface reads data from the CMOS sensor for processing within the Ambarell
 ## Video stream output
 
 The interface exports video stream for FPV transmission.
-It was suggested that in P3X, Ambarella sends video to DaVinci compressor via Ethernet.
+* In P3X, Ambarella sends video to [[DaVinci media processor|Firmware m0800]] on the same board via HDMI output.
+* In P3S, video is encoded within Ambarella and sent to [[OFDM Receiver board|P3X OFDM Receiver board]] via USB.
+* In P3C, video is encoded within Ambarella and sent to [[Gimbal Top board|WM321 Gimbal top board]].
