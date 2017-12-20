@@ -105,4 +105,14 @@ The most independent and direct way of flashing is to connect STM STLink USB Pro
 
 # Interfaces
 
-TODO
+## Flight Controller interface
+
+The module communicates to [[Flight Controller m0306|Firmware m0306]] through ribbon cable connected to [[ESC center board|P3X ESC center board]]. The communication uses one of UART interfaces of the micro-controller (either USART1, USART2 or USART3). Transmission parameters are 256000 8N1. The packets sent through the link are in DUPC binary format.
+
+## Transciever interface
+
+The module uses SPI to talk with radio transciever. It can support both AD9363 and AR8003, as those two chips have identical interfaces (with only minimal difference in some register addresses). The transmission parameters are in conformance with AD9363 specification.
+
+## FPGA interface
+
+The module can communicate to FPGA part of the radio channel, by means unknown.
