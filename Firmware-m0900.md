@@ -115,4 +115,4 @@ The module uses SPI to talk with radio transciever. It can support both AD9363 a
 
 ## FPGA interface
 
-The module can communicate to FPGA part of the radio channel, by means unknown.
+The module can communicate to FPGA part of the radio channel (Altera Cyclone or AR8001 equivalent), by means unknown.
