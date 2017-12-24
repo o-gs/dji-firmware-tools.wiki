@@ -32,9 +32,9 @@ There are multiple versions of the board. For each version, there are two sub-va
 | Elpida B8132B3PB-1D-F 14360R92100 | 1 | 168-ball 12×12 FBGA | Embedded LPDDR2 SDRAM | [description](https://www.micron.com/parts/dram/mobile-ddr2-sdram/edb8132b3pb-1d-f) |
 | Ambarella A9-A1-RH A1501 X1501-AN1 1R1 A9S75 | 1 | BGA | Ultra HD 4K Camera SoC | [brief](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
 | ARM1 STM32 F407IGH6 HPADU VQ KOR HP 501 | 1 | 201-ball 10x10 UFBGA176+25 | ARM-based 32-bit MCU; for gimbal master control | [description](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577/LN11) |
-| ISSI 1511 IS43DR16640B-250BLI K083 8KN373000V1 CHN | 1 | DDR2 SDRAM 64MB x16; used by DM365; only on 4K boards | [datasheet](https://www.issi.com/WW/pdf/43-46DR81280B-16640B.pdf) |
-| Nanya 1541 NT5TU64M16HG 532037WOF | 1 |  | DDR2 SDRAM 64MB x16; IS43DR replacement on some boards; only on 4K boards |  |
-| DSPIC33 EP128 MC504 1S02J70  | 1 | VTLA-44 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; for yaw motor control | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
+| ISSI 1511 IS43DR16640B-250BLI K083 8KN373000V1 CHN | 1 | 84-ball 8x12.5 TW-BGA | DDR2 SDRAM 64MB x16; used by DM365; only on 4K boards | [datasheet](https://www.issi.com/WW/pdf/43-46DR81280B-16640B.pdf) |
+| Nanya 1541 NT5TU64M16HG 532037WOF | 1 | 84-ball 8x12.5 TW-BGA | DDR2 SDRAM 64MB x16; IS43DR replacement on some boards; only on 4K boards |  |
+| DSPIC33 EP128 MC504 1S02J70  | 1 | 44-lead 6x6 QFN-S/VTLA-44 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; for yaw motor control | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
 | DAJ TI 51X DEX3 | 1 |  | TI TPS650061RUKR 2.25MHz Step-Down Converter with Dual LDOs & SVS Power Management | [description](http://www.ti.com/product/TPS650061) |
 | VUBI TI 48 SOOF | 2 | 16-pin 3x3 QFN-4444 | TI TLV62130RGT - 3-17V 3A Step-Down Converter | [description](http://www.ti.com/product/TLV62130) |
 | MXIC X154009 MX30LF2G18AC-XKI 8C149000 | 1 |  | 3V SLC NAND Flash memory | [description](http://www.macronix.com/en-us/products/NAND-Flash/SLC-NAND-Flash/Pages/spec.aspx?p=MX30LF2G18AC) |
@@ -43,7 +43,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | 5AAL2VU 26480CF | 1 |  | TI LM26480QSQX-CF Dual High-Current Step-Down DC/DC and Dual Linear Regulators | [description](http://www.ti.com/product/LM26480-Q1) |
 | WE245 TI 56K A9GV | 1 |  | SN74AVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs | [description](http://www.ti.com/product/SN74AVC8T245) |
 | 316BCG M48845 | 1 |  | MLX90316 Triaxis rotary position sensor | [decription](https://www.melexis.com/en/product/MLX90316/Absolute-Rotary-Position-Sensor-IC) |
-| OFW | 2 | 10-pin 2x1.5 UQFN-4141 | TI TS3USB221A-Q1 480 Mbps 1:2 Multiplexer/Demultiplexer Switch | [description](http://www.ti.com/product/TS3USB221A-Q1) |
+| OFW | 2 | 10-lead 2x1.5 UQFN-4141 | TI TS3USB221A-Q1 480 Mbps 1:2 Multiplexer/Demultiplexer Switch | [description](http://www.ti.com/product/TS3USB221A-Q1) |
 | W1A 52 | 1 | 5-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | 25R6 | 1 | 5-pin SOT-23 |  |  |
 | R18 | 1 | 5-pin SOT-25 | Low Dropout Linear Voltage regulator; produced by several manufacturers, ie. UTC UR132, ON NCP585 | [UTC&nbsp;description](http://utc-ic.com/2011/0902/UR132.html) [ON&nbsp;description](http://www.onsemi.com/PowerSolutions/product.do?id=NCP585) |
