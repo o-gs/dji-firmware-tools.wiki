@@ -35,22 +35,22 @@ There are multiple versions of the board. For each version, there are two sub-va
 | ISSI 1511 IS43DR16640B-250BLI K083 8KN373000V1 CHN | 1 | 84-ball 8x12.5 TW-BGA | DDR2 SDRAM 64MB x16; used by DM365; only on 4K boards | [datasheet](https://www.issi.com/WW/pdf/43-46DR81280B-16640B.pdf) |
 | Nanya 1541 NT5TU64M16HG 532037WOF | 1 | 84-ball 8x12.5 TW-BGA | DDR2 SDRAM 64MB x16; IS43DR replacement on some boards; only on 4K boards |  |
 | DSPIC33 EP128 MC504 1S02J70  | 1 | 44-lead 6x6 QFN-S/VTLA-44 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; for yaw motor control | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
-| DAJ TI 51X DEX3 | 1 |  | TI TPS650061RUKR 2.25MHz Step-Down Converter with Dual LDOs & SVS Power Management | [description](http://www.ti.com/product/TPS650061) |
+| DAJ TI 51X DEX3 | 1 | 20-pin 3x3 WQFN-5555 | TI TPS650061RUKR 2.25MHz Step-Down Converter with Dual LDOs & SVS Power Management | [description](http://www.ti.com/product/TPS650061) |
 | VUBI TI 48 SOOF | 2 | 16-pin 3x3 QFN-4444 | TI TLV62130RGT - 3-17V 3A Step-Down Converter | [description](http://www.ti.com/product/TLV62130) |
-| MXIC X154009 MX30LF2G18AC-XKI 8C149000 | 1 |  | 3V SLC NAND Flash memory | [description](http://www.macronix.com/en-us/products/NAND-Flash/SLC-NAND-Flash/Pages/spec.aspx?p=MX30LF2G18AC) |
-| 4YE12 NQ283 | 1 |  | Micron MT29F2G08ABAEAH4 NAND Flash; MX30LF replacement on some boards | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f2g08abaeah4-it) |
-| 4UF12 NW361 | 1 |  | Micron MT29F1G08ABAEAH4 NAND Flash; only on 4K boards | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f1g08abaeah4-aitx) |
-| 5AAL2VU 26480CF | 1 |  | TI LM26480QSQX-CF Dual High-Current Step-Down DC/DC and Dual Linear Regulators | [description](http://www.ti.com/product/LM26480-Q1) |
+| MXIC X154009 MX30LF2G18AC-XKI 8C149000 | 1 | 63-ball 11x9 VFBGA | 3V SLC NAND Flash memory | [description](http://www.macronix.com/en-us/products/NAND-Flash/SLC-NAND-Flash/Pages/spec.aspx?p=MX30LF2G18AC) |
+| 4YE12 NQ283 | 1 | 63-ball 11x9 VFBGA | Micron MT29F2G08ABAEAH4 NAND Flash; MX30LF replacement on some boards | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f2g08abaeah4-it) |
+| 4UF12 NW361 | 1 | 63-ball 11x9 VFBGA | Micron MT29F1G08ABAEAH4 NAND Flash; only on 4K boards | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f1g08abaeah4-aitx) |
+| 5AAL2VU 26480CF | 1 | 24-lead 4x4 WQFN | TI LM26480QSQX-CF Dual High-Current Step-Down DC/DC and Dual Linear Regulators | [description](http://www.ti.com/product/LM26480-Q1) |
 | WE245 TI 56K A9GV | 1 |  | SN74AVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs | [description](http://www.ti.com/product/SN74AVC8T245) |
 | 316BCG M48845 | 1 |  | MLX90316 Triaxis rotary position sensor | [decription](https://www.melexis.com/en/product/MLX90316/Absolute-Rotary-Position-Sensor-IC) |
 | OFW | 2 | 10-lead 2x1.5 UQFN-4141 | TI TS3USB221A-Q1 480 Mbps 1:2 Multiplexer/Demultiplexer Switch | [description](http://www.ti.com/product/TS3USB221A-Q1) |
-| W1A 52 | 1 | 5-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
-| 25R6 | 1 | 5-pin SOT-23 |  |  |
+| W1A 52 | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
+| 25R6 | 1 | 3-pin SOT-23 |  |  |
 | R18 | 1 | 5-pin SOT-25 | Low Dropout Linear Voltage regulator; produced by several manufacturers, ie. UTC UR132, ON NCP585 | [UTC&nbsp;description](http://utc-ic.com/2011/0902/UR132.html) [ON&nbsp;description](http://www.onsemi.com/PowerSolutions/product.do?id=NCP585) |
 | ? | 1 | 5-pin |  |  |
 | ? | 1 | 6-pin |  |  |
 | D 5A AK | 1 | 8-pin |  |  |
-| AEKF | 2 | 8-pin SOT-23 | MAX3051EKA+T IC TXRX CAN 1MBPS |  |
+| AEKF | 2 | 5-pin SOT-23 | MAX3051EKA+T IC TXRX CAN 1MBPS |  |
 | ADEF 089  | 3 |  | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 OV5U11 | 3 |  | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 | T120 MhNK | 2 |  | Quartz oscillator, 12 MHz |  |
