@@ -30,6 +30,8 @@ The known variants have only minor differences.
 | VUBI TI 53 | 1 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter In 3x3 QFN Package | [description](http://www.ti.com/product/TLV62130)|
 | BZN TI P 4910 | 1 |  |  |
 | M160A 1511I 549AF | 1 |  |  |
+| R18 | 1 |  |  |
+| RC43 | 1 |  |  |
 
 # Programming
 
