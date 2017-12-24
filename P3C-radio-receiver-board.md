@@ -24,9 +24,9 @@ There are multiple versions of the board.
 
 ## Version P01104.03 components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| BK5811 | 1 | Low Power High Performance 5GHz GFSK Transceiver | [datasheet](https://www.hobbielektronika.hu/forum/getfile.php?id=291458) |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| BK5811 | 1 |  | Low Power High Performance 5GHz GFSK Transceiver | [datasheet](https://www.hobbielektronika.hu/forum/getfile.php?id=291458) |
 
 # Programming
 

@@ -36,38 +36,38 @@ Variants of the board itself:
 
 ## Version P01024.0? components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| Altera Cyclone V 5CEFA4U19I7 | 1 | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
-| NXP LPC1765 | 1 | Either LPC1765 or LPC1768; Cortex-M3 microcontroller | [description](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1700-cortex-m3/256kb-flash-64kb-sram-usb-tfbga100-package:LPC1765) |
-| CY7C68013 | 1 | High-Speed USB Peripheral Controller |  |
-| C9257 TI144W 2265 | 1 | markings read error? |  |
-| NS S58810 17YC1 4H1 | 1 | National Semiconductor logo; markings read error? |  |
-| HYDZ | 1 | Piezoelectronic Buzzer |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| Altera Cyclone V 5CEFA4U19I7 | 1 |  | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
+| NXP LPC1765 | 1 |  | Either LPC1765 or LPC1768; Cortex-M3 microcontroller | [description](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1700-cortex-m3/256kb-flash-64kb-sram-usb-tfbga100-package:LPC1765) |
+| CY7C68013 | 1 |  | High-Speed USB Peripheral Controller |  |
+| C9257 TI144W 2265 | 1 |  | markings read error? |  |
+| NS S58810 17YC1 4H1 | 1 |  | National Semiconductor logo; markings read error? |  |
+| HYDZ | 1 |  | Piezoelectronic Buzzer |  |
 
 ## Version P01298.01 components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| Altera Cyclone V 5CEFA4U19I7 | 1 | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
-| NXP LPC1765FET100 8AK902.1 09 ZSD1513A | 1 | Cortex-M3 microcontroller | [description](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1700-cortex-m3/256kb-flash-64kb-sram-usb-tfbga100-package:LPC1765) |
-| CYUSB2014-BZX C 1525 A 33 PHI CYP 620145 | 1 | SuperSpeed USB Controller | [description](http://www.cypress.com/part/cyusb2014-bzxc) |
-| Analog Devices AD9363 B8CZ | 1 | RF Agile Transceiver | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
-| S86C M55 | 1 |  |  |
-| AEUF | 4 |  |  |
-| HYDZ | 1 | Piezoelectronic Buzzer |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| Altera Cyclone V 5CEFA4U19I7 | 1 |  | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
+| NXP LPC1765FET100 8AK902.1 09 ZSD1513A | 1 |  | Cortex-M3 microcontroller | [description](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1700-cortex-m3/256kb-flash-64kb-sram-usb-tfbga100-package:LPC1765) |
+| CYUSB2014-BZX C 1525 A 33 PHI CYP 620145 | 1 |  | SuperSpeed USB Controller | [description](http://www.cypress.com/part/cyusb2014-bzxc) |
+| Analog Devices AD9363 B8CZ | 1 |  | RF Agile Transceiver | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
+| S86C M55 | 1 |  |  |  |
+| AEUF | 4 |  |  |  |
+| HYDZ | 1 |  | Piezoelectronic Buzzer |  |
 
 ## Version P01298.05 components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| Artosyn AR8003 CAF202 1542 | 1 | RF transciever |  |
-| Artosyn AR8001 549P501N | 1 | Video encoder |  |
-| NXP LPC1549JBD100 SCA352.1 30 ZSD15452A | 1 | Motion Control 32-bit Microcontroller based on ARM Cortex-M3 | [description](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1500-cortex-m3/motion-control-32-bit-microcontroller-based-on-arm-cortex-m3:LPC1549) |
-| CYUSB2014-BZX C 1543 A 33 PHI CYP 635498 squareC | 1 | SuperSpeed USB Controller | [description](http://www.cypress.com/part/cyusb2014-bzxc) |
-| CW2015CWAD | 1 | power estimating | [description](http://www.cellwise-semi.com/en/ProductView.asp?ID=154) |
-| S86C M57 | 1 |  |  |
-| AEUF | 1 |  |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| Artosyn AR8003 CAF202 1542 | 1 |  | RF transciever |  |
+| Artosyn AR8001 549P501N | 1 |  | Video encoder |  |
+| NXP LPC1549JBD100 SCA352.1 30 ZSD15452A | 1 |  | Motion Control 32-bit Microcontroller based on ARM Cortex-M3 | [description](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1500-cortex-m3/motion-control-32-bit-microcontroller-based-on-arm-cortex-m3:LPC1549) |
+| CYUSB2014-BZX C 1543 A 33 PHI CYP 635498 squareC | 1 |  | SuperSpeed USB Controller | [description](http://www.cypress.com/part/cyusb2014-bzxc) |
+| CW2015CWAD | 1 |  | power estimating | [description](http://www.cellwise-semi.com/en/ProductView.asp?ID=154) |
+| S86C M57 | 1 |  |  |  |
+| AEUF | 1 |  |  |  |
 
 # Programming
 

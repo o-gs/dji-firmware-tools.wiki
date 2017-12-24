@@ -24,9 +24,9 @@ There are multiple versions of the board.
 
 ## Version WM610_GRCP_5G8_V? components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| TODO |  |  |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | --------------- |
+| TODO |  |  |  |  |
 
 # Programming
 

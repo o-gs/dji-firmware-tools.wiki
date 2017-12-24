@@ -24,9 +24,9 @@ Each pitch board variant has a corresponding [[roll board|WM321 Gimbal driver ro
 
 ## Version P01073.0? components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-|  TODO | 1 |  |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+|  TODO | 1 |  |  |  |
 
 # Programming
 

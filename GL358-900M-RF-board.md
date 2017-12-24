@@ -24,9 +24,9 @@ There are multiple versions of the board.
 
 ## Version ? components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| TI CC1120 | 1 | High Performance RF Transceiver for Narrowband Systems. Chip model not confirmed. | [description](http://www.ti.com/product/CC1120) |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| TI CC1120 | 1 |  | High Performance RF Transceiver for Narrowband Systems. Chip model not confirmed. | [description](http://www.ti.com/product/CC1120) |
 
 # Programming
 

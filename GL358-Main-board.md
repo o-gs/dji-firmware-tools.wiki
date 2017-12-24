@@ -24,13 +24,13 @@ There are multiple versions of the board.
 
 ## Version P01129.05 components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| 510FH9U LMV61 4MT |  |  |  |
-| STM32F072CBU6 GH260 8U CHN 508 A7 |  |  |  |
-| SBV TI 4CF S3M |  |  |  |
-| PAP TI A8 Z60W |  |  |  |
-| 9016CS3 AD3R6M |  |  |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| 510FH9U LMV61 4MT |  |  |  |  |
+| STM32F072CBU6 GH260 8U CHN 508 A7 |  |  |  |  |
+| SBV TI 4CF S3M |  |  |  |  |
+| PAP TI A8 Z60W |  |  |  |  |
+| 9016CS3 AD3R6M |  |  |  |  |
 
 # Programming
 

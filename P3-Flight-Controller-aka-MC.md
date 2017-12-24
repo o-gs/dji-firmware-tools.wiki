@@ -25,23 +25,23 @@ There are multiple versions of the board.
 
 ## Version P01006.05 components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| MP65 F404E1 L1343 | 1 | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6500 QFN Accelerometer gyroscope sensor | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
-| STM32F427IIH6 HPAAT VG KOR HP 528 | 1 |  ARM Cortex-M4 core with DSP and FPU, 2 Mbytes Flash, 180 MHz CPU, ART Accelerator, Chrom-ART Accelerator, FMC with SDRAM | [description](http://www.st.com/en/microcontrollers/stm32f427ii.html) |
-| MEAS M3710J 560702 BA03 | 1 | Barometer/pressure sensor, 10-1.2BAR, QFN-8 | [datasheet](http://www.farnell.com/datasheets/1756127.pdf) |
-| PA 5fA | 1 | Mini Linear Regultor in 3x3mm UDFN/WSON package; part used is DI AP7361ADJ, but it could also be TI TPS7A16; used to power uC and SD card slot | [DI datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI description](http://www.ti.com/product/TPS7A16) |
-| RC09 | 1 | Buck Converter in SOT-5 package |  |
-| 3E AH C | 1 | 8-legged chip; marking read error |  |
-| VS6 | 1 | Unknown SOT-3 package; part of IMU circuit |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| MP65 F404E1 L1343 | 1 |  | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6500 QFN Accelerometer gyroscope sensor | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
+| STM32F427IIH6 HPAAT VG KOR HP 528 | 1 |  | ARM Cortex-M4 core with DSP and FPU, 2 Mbytes Flash, 180 MHz CPU, ART Accelerator, Chrom-ART Accelerator, FMC with SDRAM | [description](http://www.st.com/en/microcontrollers/stm32f427ii.html) |
+| MEAS M3710J 560702 BA03 | 1 |  | Barometer/pressure sensor, 10-1.2BAR, QFN-8 | [datasheet](http://www.farnell.com/datasheets/1756127.pdf) |
+| PA 5fA | 1 |  | Mini Linear Regultor in 3x3mm UDFN/WSON package; part used is DI AP7361ADJ, but it could also be TI TPS7A16; used to power uC and SD card slot | [DI datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI description](http://www.ti.com/product/TPS7A16) |
+| RC09 | 1 |  | Buck Converter in SOT-5 package |  |
+| 3E AH C | 1 |  | 8-legged chip; marking read error |  |
+| VS6 | 1 |  | Unknown SOT-3 package; part of IMU circuit |  |
 
 ## Version P01006.0? components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| MP65 V179C1 L1508 | 1 | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6500 QFN Accelerometer gyroscope sensor | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
-| STM32F427IIH6 | 1 |  ARM Cortex-M4 core with DSP and FPU, 2 Mbytes Flash, 180 MHz CPU, ART Accelerator, Chrom-ART Accelerator, FMC with SDRAM | [description](http://www.st.com/en/microcontrollers/stm32f427ii.html) |
-| MEAS M3710J 560702 BA03 | 1 | TE Connectivity MS5607 Barometer/pressure sensor, 10-1.2BAR, QFN-8 | [description](http://www.te.com/usa-en/product-CAT-BLPS0035.html) |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| MP65 V179C1 L1508 | 1 |  | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6500 QFN Accelerometer gyroscope sensor | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
+| STM32F427IIH6 | 1 |  | ARM Cortex-M4 core with DSP and FPU, 2 Mbytes Flash, 180 MHz CPU, ART Accelerator, Chrom-ART Accelerator, FMC with SDRAM | [description](http://www.st.com/en/microcontrollers/stm32f427ii.html) |
+| MEAS M3710J 560702 BA03 | 1 |  | TE Connectivity MS5607 Barometer/pressure sensor, 10-1.2BAR, QFN-8 | [description](http://www.te.com/usa-en/product-CAT-BLPS0035.html) |
 
 ## Component level repair
 

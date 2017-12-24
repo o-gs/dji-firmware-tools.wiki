@@ -25,9 +25,9 @@ There are multiple versions of the board.
 
 ## Version P01103.06 components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| PA 5TD | 1 | TPS7A16 Mini Buck Converter in 3x3mm WSON package; used to power uC and SD card slot; not sure if this is the TI chip or equivalent | [description](http://www.ti.com/product/TPS7A16) |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| PA 5TD | 1 |  | TPS7A16 Mini Buck Converter in 3x3mm WSON package; used to power uC and SD card slot; not sure if this is the TI chip or equivalent | [description](http://www.ti.com/product/TPS7A16) |
 
 # Programming
 

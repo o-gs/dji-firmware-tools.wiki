@@ -24,11 +24,11 @@ There are multiple versions of the board.
 
 ## Version P01117.T4 components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| STM32F407 | 1 |  |  |
-| DSPIC32 | 1 |  |  |
-| Artheros AR9342 | 1 |  |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| STM32F407 | 1 |  |  |  |
+| DSPIC32 | 1 |  |  |  |
+| Artheros AR9342 | 1 |  |  |  |
 
 # Programming
 

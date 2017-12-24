@@ -22,9 +22,9 @@ Only one version of the module is known.
 
 # Parts
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| TODO |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| TODO |  |  |  |  |
 
 # Programming
 

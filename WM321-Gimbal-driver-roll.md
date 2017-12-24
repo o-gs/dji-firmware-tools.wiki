@@ -25,9 +25,9 @@ Each roll board variant has a corresponding [[pitch board|WM321 Gimbal driver pi
 
 ## Version P01072.0? components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-|  TODO | 1 |  |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+|  TODO | 1 |  |  |  |
 
 # Programming
 

@@ -27,24 +27,24 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 
 ## Version Driver Roll V? components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| HV232Q 4CM ACVS G4  | 1 | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
-| AEKF | 1 |  |  |
-| RC43 | 1 |  |  |
-| MPFA 3606 967 | 1 |  |  |
-| T120 MeMo | 1 | Quartz oscillator, 12 MHz |  |
-| ADEF 044  | 3 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
-| 7804 GV5K18 | 3 | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
-| DSPIC33 EP32 MC504 15095 | 1 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; 44/VTLA package; motor control MCU | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP32MC504) |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| HV232Q 4CM ACVS G4  | 1 |  | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
+| AEKF | 1 |  |  |  |
+| RC43 | 1 |  |  |  |
+| MPFA 3606 967 | 1 |  |  |  |
+| T120 MeMo | 1 |  | Quartz oscillator, 12 MHz |  |
+| ADEF 044  | 3 |  | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
+| 7804 GV5K18 | 3 |  | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
+| DSPIC33 EP32 MC504 15095 | 1 |  | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; 44/VTLA package; motor control MCU | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP32MC504) |
 
 ## Version P00953.0? components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| HV232Q 57D ABD5 G4 | 1 | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
-| DRV8313 571C AQKP | 1 | 2.5A Three Phase Brushless DC Motor Driver (PWM Ctrl) | [description](http://www.ti.com/product/DRV8313) |
-| T120 | 1 | Quartz oscillator, 12 MHz |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| HV232Q 57D ABD5 G4 | 1 |  | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
+| DRV8313 571C AQKP | 1 |  | 2.5A Three Phase Brushless DC Motor Driver (PWM Ctrl) | [description](http://www.ti.com/product/DRV8313) |
+| T120 | 1 |  | Quartz oscillator, 12 MHz |  |
 
 # Programming
 

@@ -28,58 +28,58 @@ There are multiple versions of the board, with two major lines. The older OFDM b
 
 Full list of known components is presented in the table.
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| STM32F 103CBU6 GH24W 93 CHN 516 | 1 | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
-| ATH520 64DM Y | 1 | 8-pin SPI Serial EPPROM integrated chip; FPGA bitstream storage |  |
-| 25Q064A 13E40 60 CHN 51712S | 1 | Micron Serial NOR Flash Memory; 64Mb, 1.8V, Multiple I/O, 4KB Sector Erase | [datasheet](https://www.micron.com/~/media/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_64mb_1_8v_65nm.pdf) |
-| AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
-| PA 5QA | 1 | Mini Linear Regultor in 3x3mm UDFN/WSON package; part used is DI AP7361ADJ, but it could also be TI TPS7A16 | [DI datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI description](http://www.ti.com/product/TPS7A16) |
-| 1755 ADJ #518 0220 | 1 | 1.2A Low-Vin, Adjustable-Vout LDO Linear Regulator | [description](http://www.analog.com/en/products/power-management/linear-regulators/adp1755.html) |
-| AD9363 BBCZ #1518 3144402.1 Singapore | 1 | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF part | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
-| VUBI TI 54 SI8F | 3 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter In 3x3 QFN Package | [description](http://www.ti.com/product/TLV62130) |
-| 22003 KA1614 CL012 | 2 | Avago MGA-22003 2.3-2.7 GHz 3x3mm WiMAX and WiFi Power Amplifier | [description](https://www.broadcom.com/products/wireless/amplifiers/wifi/mga-22003) |
-| 9037 6620 | 2 | TriQuint TQP3M9037 Ultra Low Noise, High Linearity LNA | [datasheet](http://www.qorvo.com/products/d/da005549) |
-| S 20 | 4 | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
-| 302AMIL 59400M 1519 | 1 |  |  |
-| AC | 1 | diode? |  |
-| TK2S 519 | 1 | Quartz oscillator? |  |
-| T120 MeLS | 1 | Quartz oscillator, 12 MHz |  |
-| 24.000 53 Rite | 1 | Quartz oscillator, 24 MHz |  |
-| Altera Cyclone V 5CEFA4U19I7 | 1 | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C; Lightbridge digital part | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
-| CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| STM32F 103CBU6 GH24W 93 CHN 516 | 1 |  | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
+| ATH520 64DM Y | 1 | 8-pin | SPI Serial EPPROM integrated chip; FPGA bitstream storage |  |
+| 25Q064A 13E40 60 CHN 51712S | 1 |  | Micron Serial NOR Flash Memory; 64Mb, 1.8V, Multiple I/O, 4KB Sector Erase | [datasheet](https://www.micron.com/~/media/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_64mb_1_8v_65nm.pdf) |
+| AEKF | 1 |  | Maxim MAX3051EKA-T CAN Transceiver |  |
+| PA 5QA | 1 |  | Mini Linear Regultor in 3x3mm UDFN/WSON package; part used is DI AP7361ADJ, but it could also be TI TPS7A16 | [DI datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI description](http://www.ti.com/product/TPS7A16) |
+| 1755 ADJ #518 0220 | 1 |  | 1.2A Low-Vin, Adjustable-Vout LDO Linear Regulator | [description](http://www.analog.com/en/products/power-management/linear-regulators/adp1755.html) |
+| AD9363 BBCZ #1518 3144402.1 Singapore | 1 |  | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF part | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
+| VUBI TI 54 SI8F | 3 |  | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter In 3x3 QFN Package | [description](http://www.ti.com/product/TLV62130) |
+| 22003 KA1614 CL012 | 2 |  | Avago MGA-22003 2.3-2.7 GHz 3x3mm WiMAX and WiFi Power Amplifier | [description](https://www.broadcom.com/products/wireless/amplifiers/wifi/mga-22003) |
+| 9037 6620 | 2 |  | TriQuint TQP3M9037 Ultra Low Noise, High Linearity LNA | [datasheet](http://www.qorvo.com/products/d/da005549) |
+| S 20 | 4 |  | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
+| 302AMIL 59400M 1519 | 1 |  |  |  |
+| AC | 1 |  | diode? |  |
+| TK2S 519 | 1 |  | Quartz oscillator? |  |
+| T120 MeLS | 1 |  | Quartz oscillator, 12 MHz |  |
+| 24.000 53 Rite | 1 |  | Quartz oscillator, 24 MHz |  |
+| Altera Cyclone V 5CEFA4U19I7 | 1 |  | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C; Lightbridge digital part | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
+| CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 |  | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 
 ## Version P01007.08 components
 
 The part list is almost identical to P01007.08. The changes are TLV62130RGTR regulators which have been replaced. Only new components will be provided in the table.
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| IAEU6 | 2 | Step-Down Converter |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| IAEU6 | 2 |  | Step-Down Converter |  |
 
 ## Version P01007.14 components
 
 Full list of known components is presented in the table.
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| STM32F 103CBU6 GH24W 93 CHN 536 | 1 | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
-| ATH542 64DM Y A3GXAA | 1 | 8-pin SPI Serial EPPROM integrated chip; FPGA bitstream storage |  |
-| AEKF | 1 | Maxim MAX3051EKA-T CAN Transceiver |  |
-| K7K CN | 1 |  |  |
-| PA 6DA | 1 | Step-Down Converter? |  |
-| Xlat 20.000 605E | 1 | quartz oscillator, 20 MHz |  |
-| M9Y9975 46.5.8 | 1 | quartz oscillator? |  |
-| S 20 | 4 | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
-| Xlat 24.000 68 | 1 | quartz oscillator, 24 MHz |  |
-| Xlat T120 Px25 | 1 | quartz oscillator, 12 MHz |  |
-| IAEU6 | 2 | Step-Down Converter |  |
-| 53 625 | 1 |  |  |
-| VS6 U | 1 |  |  |
-| CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
-| PA 5206 WNSA | 2 |  |  |
-| Artosyn AR8003 CAK841 1603 | 1 | RF transciever |  |
-| Artosyn AR8001 612P6042 | 1 | Video encoder |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| STM32F 103CBU6 GH24W 93 CHN 536 | 1 |  | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
+| ATH542 64DM Y A3GXAA | 1 | 8-pin | SPI Serial EPPROM integrated chip; FPGA bitstream storage |  |
+| AEKF | 1 |  | Maxim MAX3051EKA-T CAN Transceiver |  |
+| K7K CN | 1 |  |  |  |
+| PA 6DA | 1 |  | Step-Down Converter? |  |
+| Xlat 20.000 605E | 1 |  | quartz oscillator, 20 MHz |  |
+| M9Y9975 46.5.8 | 1 |  | quartz oscillator? |  |
+| S 20 | 4 |  | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
+| Xlat 24.000 68 | 1 |  | quartz oscillator, 24 MHz |  |
+| Xlat T120 Px25 | 1 |  | quartz oscillator, 12 MHz |  |
+| IAEU6 | 2 |  | Step-Down Converter |  |
+| 53 625 | 1 |  |  |  |
+| VS6 U | 1 |  |  |  |
+| CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 |  | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
+| PA 5206 WNSA | 2 |  |  |  |
+| Artosyn AR8003 CAK841 1603 | 1 |  | RF transciever |  |
+| Artosyn AR8001 612P6042 | 1 |  | Video encoder |  |
 
 # Programming
 

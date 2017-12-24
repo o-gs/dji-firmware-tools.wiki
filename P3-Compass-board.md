@@ -23,9 +23,9 @@ Only one version of the module is known.
 
 # Parts
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| HMC5883L | 1 | Honeywell 3-Axis Digital Compass IC | [datasheet](https://media.digikey.com/PDF/Data%20Sheets/Honeywell%20PDFs/HMC5883L.pdf) |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| HMC5883L | 1 |  | Honeywell 3-Axis Digital Compass IC | [datasheet](https://media.digikey.com/PDF/Data%20Sheets/Honeywell%20PDFs/HMC5883L.pdf) |
 
 # Programming
 

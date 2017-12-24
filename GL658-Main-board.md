@@ -33,10 +33,10 @@ Variants of the board itself:
 
 ## Version WM610_GRCP_MAIN_V* components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| Altera Cyclone IV EF4CGXF27AF G CAAAF1301A KOREA | 1 | SoC FPGA with integrated transceiver |  |
-| NXP LPC1765 | 1 |  |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| Altera Cyclone IV EF4CGXF27AF G CAAAF1301A KOREA | 1 |  | SoC FPGA with integrated transceiver |  |
+| NXP LPC1765 | 1 |  |  |  |
 
 
 # Programming

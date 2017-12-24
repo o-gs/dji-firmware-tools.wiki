@@ -31,22 +31,22 @@ There are multiple versions of the board.
 
 ## Versions WM323_INTERFACE_V* and P00928.* components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| DM368ZCED 5IC5GKW | 1 | TMS320DM368 DaVinci Digital Media Processor |  |
-| ISSI 1513 IS43DR16640B-250BLI K063 8KR254000V1 | 1 | DRAM Chip DDR2 SDRAM 1Gbit 64Mx16 |  |
-| 4XE17 NW361 5ZP5 | 1 | MT29F1G08ABAEAH4:E Micron NAND Flash | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f1g08abaeah4) |
-| GL650G KJE0637 4832111 | 1 | Genesys Logic USB 2.0 STT Hub Controller | [description](http://www.genesyslogic.com/en/product_view.php?show=21) [datasheet](http://www.kean.com.au/oshw/WR703N/GL850G%20USB%20Hub%201.07.pdf) |
-| 24.000 33 BY LI | 1 | crystal oscillator, 24 MHz |  |
-| T120 MaNO | 1 | crystal oscillator, 12 MHz |  |
-| B44 | 1 | SMD diode |  |
-| 5R1 | 1 | SMD resistor, 50 Ohm |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | --------------- |
+| DM368ZCED 5IC5GKW | 1 |  | TMS320DM368 DaVinci Digital Media Processor |  |
+| ISSI 1513 IS43DR16640B-250BLI K063 8KR254000V1 | 1 |  | DRAM Chip DDR2 SDRAM 1Gbit 64Mx16 |  |
+| 4XE17 NW361 5ZP5 | 1 |  | MT29F1G08ABAEAH4:E Micron NAND Flash | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f1g08abaeah4) |
+| GL650G KJE0637 4832111 | 1 |  | Genesys Logic USB 2.0 STT Hub Controller | [description](http://www.genesyslogic.com/en/product_view.php?show=21) [datasheet](http://www.kean.com.au/oshw/WR703N/GL850G%20USB%20Hub%201.07.pdf) |
+| 24.000 33 BY LI | 1 |  | crystal oscillator, 24 MHz |  |
+| T120 MaNO | 1 |  | crystal oscillator, 12 MHz |  |
+| B44 | 1 |  | SMD diode |  |
+| 5R1 | 1 |  | SMD resistor, 50 Ohm |  |
 
 ## Version P01213.* components
 
-| Marking               | Amt. | Function | Specification |
-| --------------------- | ----:| ---------------------- | --------------- |
-| TODO |  |  |  |
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| TODO |  |  |  |  |
 
 # Programming
 
