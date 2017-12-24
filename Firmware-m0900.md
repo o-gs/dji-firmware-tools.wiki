@@ -107,7 +107,8 @@ The most independent and direct way of flashing is to connect STM STLink USB Pro
 
 ## Flight Controller interface
 
-The module communicates to [[Flight Controller m0306|Firmware m0306]] through ribbon cable connected to [[ESC center board|P3X ESC center board]]. The communication uses one of UART interfaces of the micro-controller (either USART1, USART2 or USART3). Transmission parameters are 256000 8N1. The packets sent through the link are in DUPC binary format.
+The module communicates to [[Flight Controller m0306|Firmware m0306]] through ribbon cable connected to [[ESC center board|P3X ESC center board]]. The communication uses one of UART interfaces of the micro-controller (either USART1, USART2 or USART3).
+Transmission configuration is 256000 8N1. It uses 3.3V logic. The packets sent through the link are in DUPC binary format. They can be captured by comm_serial2pcap, and then viewed in Wireshark with use of DUPC dissectors.
 
 ## Transciever interface
 
