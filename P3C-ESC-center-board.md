@@ -27,7 +27,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| PA 5TD | 1 |  | TPS7A16 Mini Buck Converter in 3x3mm WSON package; used to power uC and SD card slot; not sure if this is the TI chip or equivalent | [description](http://www.ti.com/product/TPS7A16) |
+| PA 5TD | 1 | 3x3 UDFN/WSON | Mini Linear Regultor; part used is DI&nbsp;AP7361ADJ, but it could also be TI&nbsp;TPS7A16 | [DI&nbsp;datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI&nbsp;description](http://www.ti.com/product/TPS7A16) |
 
 # Programming
 
