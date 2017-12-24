@@ -28,10 +28,12 @@ The known variants have only minor differences.
 | --------------------- | ----:| ---------------------- | --------------- |
 | Sony EXMOR 1/2.3” | 1 | Camera sensor; Effective pixels: 12.4M, total pixels: 12.76M. The model is most likely IMX078CQK. |  |
 | VUBI TI 53 | 1 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter In 3x3 QFN Package | [description](http://www.ti.com/product/TLV62130)|
-| BZN TI P 4910 | 1 |  |  |
-| M160A 1511I 549AF | 1 |  |  |
-| R18 | 1 |  |  |
-| RC43 | 1 |  |  |
+| BZN TI P 4910 | 1 | 12-pin 3x3 QFN Package |  |
+| M160A 1511I 549AF | 1 | 16-pin 3x3 QFN Package |  |
+| R18 | 1 | SOT-23 package |  |
+| RC43 | 1 | SOT-23 package |  |
+| H138 | 1 | SOT-23 package |  |
+| TCR | 1 | UQFN-6 package |  |
 
 # Programming
 
