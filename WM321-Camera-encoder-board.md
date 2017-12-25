@@ -28,6 +28,10 @@ The known variants are listed below.
 | Ambarella A9-A1-RH A1502 X1502-AN1 1R1 A9S15 | 1 | BGA | Ultra HD 4K Camera SoC | [datasheet](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
 | VUBI T1 54 S23F | 2 | 16-lead 3x3 QFN | TLV62130RGT - 3-17V 3A Step-Down Converter | [description](http://www.ti.com/product/TLV62130) |
 | 51AJ29U 26480CF | 1 | 24-lead 4x4 WQFN | TI LM26480QSQX-CF Dual High-Current Step-Down DC/DC and Dual Linear Regulators | [description](http://www.ti.com/product/LM26480-Q1) |
+| 24.000 55 8Y 8B | 1 | 4-lead SMD 3225 | Quartz oscillator, 24 MHz |  |
+| C 5A AW | 1 | 8-lead |  |  |
+| BNA | 1 | 5-pin SOT-23 |  |  |
+| CER | 1 | 5-lead 2x1.5 UQFN |  |
 
 # Programming
 
