@@ -34,7 +34,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | ARM1 STM32 F407IGH6 HPADU VQ KOR HP 501 | 1 | 201-ball 10x10 UFBGA176+25 | ARM-based 32-bit MCU; for gimbal master control | [description](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577/LN11) |
 | ISSI 1511 IS43DR16640B-250BLI K083 8KN373000V1 CHN | 1 | 84-ball 8x12.5 TW-BGA | DDR2 SDRAM 64MB x16; used by DM365; only on 4K boards | [datasheet](https://www.issi.com/WW/pdf/43-46DR81280B-16640B.pdf) |
 | Nanya 1541 NT5TU64M16HG 532037WOF | 1 | 84-ball 8x12.5 TW-BGA | DDR2 SDRAM 64MB x16; IS43DR replacement on some boards; only on 4K boards |  |
-| DSPIC33 EP128 MC504 1S02J70  | 1 | 44-lead 6x6 QFN-S/VTLA-44 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; for yaw motor control | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
+| DSPIC33 EP128 MC504 1S02J70  | 1 | 44-lead 6x6 QFN-S / VTLA-44 | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; for yaw motor control | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
 | DAJ TI 51X DEX3 | 1 | 20-pin 3x3 WQFN-5555 | TI TPS650061RUKR 2.25MHz Step-Down Converter with Dual LDOs & SVS Power Management | [description](http://www.ti.com/product/TPS650061) |
 | VUBI TI 48 SOOF | 2 | 16-pin 3x3 QFN-4444 | TI TLV62130RGT - 3-17V 3A Step-Down Converter | [description](http://www.ti.com/product/TLV62130) |
 | MXIC X154009 MX30LF2G18AC-XKI 8C149000 | 1 | 63-ball 11x9 VFBGA | 3V SLC NAND Flash memory | [description](http://www.macronix.com/en-us/products/NAND-Flash/SLC-NAND-Flash/Pages/spec.aspx?p=MX30LF2G18AC) |
@@ -47,8 +47,8 @@ There are multiple versions of the board. For each version, there are two sub-va
 | W1A 52 | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | 25R6 | 1 | 3-pin SOT-23 |  |  |
 | R18 | 1 | 5-pin SOT-25 | Low Dropout Linear Voltage regulator; produced by several manufacturers, ie. UTC UR132, ON NCP585 | [UTC&nbsp;description](http://utc-ic.com/2011/0902/UR132.html) [ON&nbsp;description](http://www.onsemi.com/PowerSolutions/product.do?id=NCP585) |
-| ? | 1 | 5-pin |  |  |
-| ? | 1 | 6-pin |  |  |
+| BNA | 1 | 5-pin SOT-25 |  |  |
+| F21A | 1 | 6-pin |  |  |
 | D 5A AK | 1 | 8-lead |  |  |
 | AEKF | 2 | 5-pin SOT-23 | MAX3051EKA+T IC TXRX CAN 1MBPS |  |
 | ADEF 089  | 3 | 10-lead 3x3 QFN-55 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
