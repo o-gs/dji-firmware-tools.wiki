@@ -49,13 +49,13 @@ There are multiple versions of the board. For each version, there are two sub-va
 | R18 | 1 | 5-pin SOT-25 | Low Dropout Linear Voltage regulator; produced by several manufacturers, ie. UTC UR132, ON NCP585 | [UTC&nbsp;description](http://utc-ic.com/2011/0902/UR132.html) [ON&nbsp;description](http://www.onsemi.com/PowerSolutions/product.do?id=NCP585) |
 | ? | 1 | 5-pin |  |  |
 | ? | 1 | 6-pin |  |  |
-| D 5A AK | 1 | 8-pin |  |  |
+| D 5A AK | 1 | 8-lead |  |  |
 | AEKF | 2 | 5-pin SOT-23 | MAX3051EKA+T IC TXRX CAN 1MBPS |  |
 | ADEF 089  | 3 | 10-lead 3x3 QFN-55 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 OV5U11 | 3 | 8-lead 3x3 DFN-44 | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
-| T120 MhNK | 2 |  | Quartz oscillator, 12 MHz |  |
-| T240 Me6P | 2 |  | Quartz oscillator, 24 MHz |  |
-| C3GEC | 1 |  | long, plastic covered metal part, 5 or 6 pins; quartz oscillator? |  |
+| T120 MhNK | 2 | 4-lead SMD 3225 | Quartz oscillator, 12 MHz |  |
+| T240 Me6P | 2 | 4-lead SMD 3225 | Quartz oscillator, 24 MHz |  |
+| C3GEC | 1 | SMD | long, plastic covered metal part, 5 or 6 pins; quartz oscillator? |  |
 
 # Programming
 
