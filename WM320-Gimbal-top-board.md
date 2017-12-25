@@ -49,6 +49,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | R18 | 1 | 5-pin SOT-25 | Low Dropout Linear Voltage regulator; produced by several manufacturers, ie. UTC UR132, ON NCP585 | [UTC&nbsp;description](http://utc-ic.com/2011/0902/UR132.html) [ON&nbsp;description](http://www.onsemi.com/PowerSolutions/product.do?id=NCP585) |
 | BNA | 1 | 5-pin SOT-25 |  |  |
 | F21A | 1 | 6-pin |  |  |
+| VS8 U | 1 | 3-pin SOT-23 |  |  |
 | D 5A AK | 1 | 8-lead |  |  |
 | AEKF | 2 | 5-pin SOT-23 | MAX3051EKA+T IC TXRX CAN 1MBPS |  |
 | ADEF 089  | 3 | 10-lead 3x3 QFN-55 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
