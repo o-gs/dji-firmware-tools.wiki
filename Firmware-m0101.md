@@ -135,6 +135,7 @@ Continue to booting up ......
 
 Transmission configuration is 115200 8N1.
 
-## Video input interface
+## Video i/o interfaces
 
-TODO
+These interfaces are not used by the loader firmware. See [[module m0100|Firmware m0100]] documentation for information about the video processing pipeline.
+
