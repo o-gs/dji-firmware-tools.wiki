@@ -2,8 +2,8 @@ Known firmware modules for DJI products are listed below:
 
 | Module | Board | Firmware packages | Purpose |
 | ------ | ----- | ----------------- | ------- |
-| [[m0100\|Firmware m0100]] | [[WM320 Gimbal top board]], [[WM321 Camera encoder board]] | OSMO_FC350Z_FW, OSMO_FC550R_FW, OSMO_FC550_FW, OSMO_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Video processing loader |
-| [[m0101\|Firmware m0101]] | [[WM320 Gimbal top board]], [[WM321 Camera encoder board]] | OSMO_FC350Z_FW, OSMO_FC550R_FW, OSMO_FC550_FW, OSMO_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Video processing app |
+| [[m0100\|Firmware m0100]] | [[WM320 Gimbal top board]], [[WM321 Camera encoder board]] | OSMO_FC350Z_FW, OSMO_FC550R_FW, OSMO_FC550_FW, OSMO_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Video processing app |
+| [[m0101\|Firmware m0101]] | [[WM320 Gimbal top board]], [[WM321 Camera encoder board]] | OSMO_FC350Z_FW, OSMO_FC550R_FW, OSMO_FC550_FW, OSMO_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Video processing loader |
 | [[m0305\|Firmware m0305]] | [[P3 Flight Controller\|P3 Flight Controller aka MC]] | A3_FW, AI900_AGR_FW, AM603_FW, MATRICE100_FW, MATRICE600PRO_FW, MATRICE600_FW, N3_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Flight controller loader |
 | [[m0306\|Firmware m0306]] | [[P3 Flight Controller\|P3 Flight Controller aka MC]] | A3_FW, AI900_AGR_FW, AI900_FW, AM603_FW, MATRICE100_FW, MATRICE600PRO_FW, MATRICE600_FW, MG1S_FW, N3_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Flight controller app |
 | [[m0400\|Firmware m0400]] | [[WM320 Gimbal top board]], [[WM321 Gimbal top board]] | HG300_FW, OSMO_FC350Z_FW, OSMO_FC550R_FW, OSMO_FC550_FW, OSMO_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Gimbal master control |
