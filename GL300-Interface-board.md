@@ -41,6 +41,7 @@ There are multiple versions of the board.
 | T120 MaNO | 1 |  | crystal oscillator, 12 MHz |  |
 | B44 | 1 |  | SMD diode |  |
 | 5R1 | 1 |  | SMD resistor, 50 Ohm |  |
+| C 5A AK | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication? |  |
 
 ## Version P01213.* components
 
