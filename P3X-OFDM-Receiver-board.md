@@ -40,14 +40,14 @@ Full list of known components is presented in the table.
 | VUBI TI 54 SI8F | 3 | 16-pin 3x3 QFN-4444 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter | [description](http://www.ti.com/product/TLV62130) |
 | 22003 KA1614 CL012 | 2 |  | Avago MGA-22003 2.3-2.7 GHz 3x3mm WiMAX and WiFi Power Amplifier | [description](https://www.broadcom.com/products/wireless/amplifiers/wifi/mga-22003) |
 | 9037 6620 | 2 |  | TriQuint TQP3M9037 Ultra Low Noise, High Linearity LNA | [datasheet](http://www.qorvo.com/products/d/da005549) |
-| S 20 | 4 | 6-lead QFN 1.5x1.5 | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
+| S 20 | 4 | 6-lead 1.5x1.5 QFN | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
 | 302AMIL 59400M 1519 | 1 |  |  |  |
 | AC | 1 |  | diode? |  |
 | TK2S 519 | 1 |  | Quartz oscillator? |  |
 | T120 MeLS | 1 |  | Quartz oscillator, 12 MHz |  |
 | 24.000 53 Rite | 1 |  | Quartz oscillator, 24 MHz |  |
 | Altera Cyclone V 5CEFA4U19I7 | 1 | 484-ball UFBGA | FPGA; Cyclone V E model 5CEA4, temp. range -40 to 100 deg C; Lightbridge digital part | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
-| CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 |  | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
+| CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 | 56-lead 8x8 QFN | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 
 ## Version P01007.08 components
 
