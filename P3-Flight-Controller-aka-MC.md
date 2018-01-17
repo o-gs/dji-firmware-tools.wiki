@@ -32,7 +32,7 @@ There are multiple versions of the board.
 | MEAS M3710J 560702 BA03 | 1 |  | Barometer/pressure sensor, 10-1.2BAR, QFN-8 | [datasheet](http://www.farnell.com/datasheets/1756127.pdf) |
 | PA 5fA | 1 |  | Mini Linear Regultor in 3x3mm UDFN/WSON package; part used is DI AP7361ADJ, but it could also be TI TPS7A16; used to power uC and SD card slot | [DI datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI description](http://www.ti.com/product/TPS7A16) |
 | RC09 | 1 |  | Buck Converter in SOT-5 package |  |
-| 3E AH C | 1 |  | 8-legged chip; marking read error |  |
+| 3E AH C | 1 |  | 8-legged chip; Atmel ATSHA204 CryptoAuthentication? |  |
 | VS6 | 1 |  | Unknown SOT-3 package; part of IMU circuit |  |
 
 ## Version P01006.0? components
