@@ -37,6 +37,7 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 | ADEF 044  | 3 |  | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 GV5K18 | 3 |  | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 | DSPIC33 EP32 MC504 15095 | 1 |  | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; 44/VTLA package; motor control MCU | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP32MC504) |
+| pot-3 | 1 |  | RDC506002A potentiometer; used for sensing arm position | [description](http://www.alps.com/prod/info/E/HTML/Sensor/Position/RDC50/RDC50_list.html) |
 
 ## Version P00953.0? components
 
