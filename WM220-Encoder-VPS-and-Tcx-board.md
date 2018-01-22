@@ -10,7 +10,7 @@
 
 # Function
 
-The board stores most of computational power of the drone. It contains video encoder for both FPV and SD-card, but also video recognition for positioning (VPS) and gesture control. It also contains transmitter and high-frequency components which make up Occusync radio channel.
+The board stores most of computational power of the drone. It contains video encoder for both FPV and SD-card, but also video recognition for positioning (VPS) and gesture control. It also contains transciever and high-frequency components which make up Occusync radio channel.
 
 # Variants
 
