@@ -1,4 +1,4 @@
-
+## Phantom 3 Pro/Adv
 Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
@@ -18,6 +18,7 @@ Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed b
 | [[RC 5G8 RF board\|GL300 5G8 RF board]]                 | P3-10       | remote controller | Phantom 3 Pro/Adv |
 | [[Battery Intelligent board\|P3 Battery Intelligent board]] | P3-12   | battery           | Phantom 3 (all)   |
 
+## Phantom 3 Std
 Known boards of DJI Phantom 3 Standard (P3C) and 4K (P34K) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
@@ -37,12 +38,14 @@ Known boards of DJI Phantom 3 Standard (P3C) and 4K (P34K) are listed below:
 | [[RC 900M RF board\|GL358 900M RF board]]               | P3-75 | remote controller | Phantom 3 Std |
 | [[Battery Intelligent board\|P3 Battery Intelligent board]] | P3-12       | battery | Phantom 3 (all) |
 
+## Inspire 1
 Known boards of DJI Inspire 1 (WM610) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[RC Main board\|GL658 Main board]]                     |             | remote controller | Inspire 1 |
 
+## Mavic Pro
 Known boards of DJI Mavic (WM220) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
