@@ -43,7 +43,7 @@ Known boards of DJI Inspire 1 (WM610) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
-| [[RC Main board\|GL658 Main board]]                     |             | remote controller | Inspire 1 |
+| [[RC Main board\|GL658 Main board]]                    |             | remote controller | Inspire 1 |
 
 ## Mavic Pro
 Known boards of DJI Mavic (WM220) are listed below:
@@ -53,3 +53,4 @@ Known boards of DJI Mavic (WM220) are listed below:
 | [[Compass board\|WM220 Compass board]]                 |             | quadcopter body | Mavic Pro |
 | [[Air WiFi board\|WM220 Air WiFi board]]               |             | quadcopter body | Mavic Pro |
 | [[FC and ESC board\|WM220 FC and ESC board]]           |             | quadcopter body | Mavic Pro |
+| [[Encoder, VPS and Tcx board\|WM220 Encoder VPS Tcx board]]|         | quadcopter body | Mavic Pro |
