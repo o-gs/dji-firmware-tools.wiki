@@ -112,8 +112,8 @@ The following service pads exist on this board:
 | 6V | CENTER con. power; top side |
 | FAN_VCC | Cooling fan con.; top side |
 | FAN_GND | Cooling fan con.; top side |
-| CLK | Serial Wire Debug clock; top side |
 | GND | Ground; top side |
+| CLK | Serial Wire Debug clock; top side |
 | DIO | Serial Wire Debug i/o; top side |
 | 3V3 | Regulated 3.3V power supply; top side |
 | GND | Ground; top side |
@@ -121,32 +121,32 @@ The following service pads exist on this board:
 | RX | CENTER con. FC serial receive; top side |
 | GND | CENTER con. ground; top side |
 | 6V | CENTER con. power; bottom side |
-| RD | ; bottom side |
-| WR | ; bottom side |
-| IFCLK | ; bottom side |
+| RD | Cypress Slave FIFO mode read; bottom side |
+| WR | Cypress Slave FIFO mode write; bottom side |
+| IFCLK | Cypress IfClk; bottom side |
 | 3V3 | Regulated 3.3V power; bottom side |
 | MOSI | SPI Master Output Slave Input line; bottom side |
 | MISO | SPI Master Input Slave Output line; bottom side |
 | 3V3 | Regulated 3.3V power; marking behind connector; bottom side |
 | NSS | SPI Slave Select line; bottom side |
 | SCK | SPI Clock line; bottom side |
-| TDO | ; bottom side |
-| TCK | ; bottom side |
-| CANL | ; bottom side |
-| CANH | ; bottom side |
+| TDO | JTAG Test Data Out; bottom side |
+| TCK | JTAG Test Clock; bottom side |
+| CANL | CAN bus Lo line; bottom side |
+| CANH | CAN bus Hi line; bottom side |
 | GND | Ground; bottom side |
 | 2V5 | Regulated 2.5V power; bottom side |
 | 1V1 | Regulated 1.1V power; bottom side |
-| DI | ; bottom side |
-| DO | ; bottom side |
+| DI | unknown data in; bottom side |
+| DO | unknown data out; bottom side |
 | 1V3 | Regulated 1.3V power; bottom side |
-| CLK | ; bottom side |
-| ENB | ; bottom side |
+| CLK | unknown clock; bottom side |
+| ENB | unknown enable; bottom side |
 | 1V7 | Regulated 1.7V power; bottom side |
-| TDI | ; bottom side |
-| TMS | ; bottom side |
-| FLAGB | ; bottom side |
-| FLAGC | ; bottom side |
+| TDI | JTAG Test Data In; bottom side |
+| TMS | JTAG Test Mode Select; bottom side |
+| FLAGB | Cypress FlagB line; bottom side |
+| FLAGC | Cypress FlagC line; bottom side |
 
 ## P01007.14 service pads
 
@@ -178,7 +178,7 @@ The following service pads exist on this board:
 | 3V3_MCU | Power; bottom side |
 | 5V | Power; bottom side |
 | VDDA33_VCO1 | ; bottom side |
-| IFCLK | Cypress IFCLK; bottom side |
+| IFCLK | Cypress IfClk; bottom side |
 | SLRD# | Cypress Slave FIFO mode read; bottom side |
 | SLWR# | Cypress Slave FIFO mode write; bottom side |
 | FLAGC# | Cypress FlagC line; bottom side |
