@@ -100,6 +100,56 @@ Connectors on the board are:
 
 # Service interfaces
 
+## P01007.06 service pads
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| DP | CAMERA con. USB-DP; top side |
+| DM | CAMERA con. USB-DM; top side |
+| GND | CENTER con. ground; top side |
+| 6V | CENTER con. power; top side |
+| FAN_VCC | Cooling fan con.; top side |
+| FAN_GND | Cooling fan con.; top side |
+| CLK | Serial Wire Debug clock; top side |
+| GND | Ground; top side |
+| DIO | Serial Wire Debug i/o; top side |
+| 3V3 | Regulated 3.3V power supply; top side |
+| GND | Ground; top side |
+| TX | CENTER con. FC serial transmit; top side |
+| RX | CENTER con. FC serial receive; top side |
+| GND | CENTER con. ground; top side |
+| 6V | CENTER con. power; bottom side |
+| RD | ; bottom side |
+| WR | ; bottom side |
+| IFCLK | ; bottom side |
+| 3V3 | Regulated 3.3V power; bottom side |
+| MOSI | SPI Master Output Slave Input line; bottom side |
+| MISO | SPI Master Input Slave Output line; bottom side |
+| 3V3 | Regulated 3.3V power; marking behind connector; bottom side |
+| NSS | SPI Slave Select line; bottom side |
+| SCK | SPI Clock line; bottom side |
+| TDO | ; bottom side |
+| TCK | ; bottom side |
+| CANL | ; bottom side |
+| CANH | ; bottom side |
+| GND | Ground; bottom side |
+| 2V5 | Regulated 2.5V power; bottom side |
+| 1V1 | Regulated 1.1V power; bottom side |
+| DI | ; bottom side |
+| DO | ; bottom side |
+| 1V3 | Regulated 1.3V power; bottom side |
+| CLK | ; bottom side |
+| ENB | ; bottom side |
+| 1V7 | Regulated 1.7V power; bottom side |
+| TDI | ; bottom side |
+| TMS | ; bottom side |
+| FLAGB | ; bottom side |
+| FLAGC | ; bottom side |
+
+## P01007.14 service pads
+
 The following service pads exist on this board:
 
 | Marking               | Overview |
@@ -145,6 +195,7 @@ The following service pads exist on this board:
 | ENB |  |
 | DO |  |
 | DI |  |
+
 # Board view
 
 Top of a P01007.06 board:
