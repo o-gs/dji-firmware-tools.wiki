@@ -154,47 +154,47 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 6V | CENTER con. power |
-| GND | CENTER con. ground |
-| DP | CAMERA con. USB-DP |
-| DM | CAMERA con. USB-DM |
-| FAN_VCC | Cooling fan con. |
-| FAN_GND | Cooling fan con. |
-| SWCLK |  |
-| SWDIO |  |
-| GND | Ground |
-| 5V | Power |
-| TX | CENTER con. FC serial transmit |
-| RX | CENTER con. FC serial receive |
-| GND | Ground |
-| MOSI | SPI Master Output Slave Input line |
-| MISO | SPI Master Input Slave Output line |
-| 3V? | Power; marking behind connector |
-| CANL2 |  |
-| CANH2 |  |
-| GND | Ground |
-| SCK | SPI Clock line |
-| NSS | SPI Slave Select line |
-| 3V3_MCU | Power |
-| 5V | Power |
-| VDDA33_VCO1 |  |
-| IFCLK |  |
-| SLRD# |  |
-| SLWR# |  |
-| FLAGC# |  |
-| FLAGB# |  |
-| RX1 |  |
-| TX1 |  |
-| RX2 |  |
-| TX2 |  |
-| GND | Ground |
-| 1V2 | Power |
-| 1V8 | Power |
-| VCCMCU_3V3 |  |
-| CLK |  |
-| ENB |  |
-| DO |  |
-| DI |  |
+| 5V | CENTER con. power; top side |
+| GND | CENTER con. ground; top side |
+| DP | CAMERA con. USB-DP; top side |
+| DM | CAMERA con. USB-DM; top side |
+| FAN_VCC | Cooling fan con.; top side |
+| FAN_GND | Cooling fan con.; top side |
+| SWCLK | Serial Wire debug clock; top side |
+| SWDIO | Serial Wire debug i/o; top side |
+| GND | Ground; top side |
+| 5V | CENTER con. power; top side |
+| RX | CENTER con. FC serial receive; top side |
+| TX | CENTER con. FC serial transmit; top side |
+| GND | Ground; top side |
+| MOSI | SPI Master Output Slave Input line; bottom side |
+| MISO | SPI Master Input Slave Output line; bottom side |
+| 3V3 | Regulated 3.3V power; marking behind connector |
+| CANL2 | CAN bus Lo line; bottom side |
+| CANH2 | CAN bus Hi line; bottom side |
+| GND | Ground; bottom side |
+| SCK | SPI Clock line; bottom side |
+| NSS | SPI Slave Select line; bottom side |
+| 3V3_MCU | Power; bottom side |
+| 5V | Power; bottom side |
+| VDDA33_VCO1 | ; bottom side |
+| IFCLK | Cypress IFCLK; bottom side |
+| SLRD# | Cypress Slave FIFO mode read; bottom side |
+| SLWR# | Cypress Slave FIFO mode write; bottom side |
+| FLAGC# | Cypress FlagC line; bottom side |
+| FLAGB# | Cypress FlagB line; bottom side |
+| RX1 | UART serial interface 1 receive; bottom side |
+| TX1 | UART serial interface 1 transmit; bottom side |
+| RX2 | UART serial interface 2 receive; bottom side |
+| TX2 | UART serial interface 2 transmit; bottom side |
+| GND | Ground; bottom side |
+| 1V2 | Regulated 1.2V power; bottom side |
+| 1V8 | Regulated 1.8V power; bottom side |
+| VCCMCU_3V3 | Regulated 3.3V power; bottom side |
+| CLK | unknown clock; bottom side |
+| ENB | unknown enable; bottom side |
+| DO | unknown data out; bottom side |
+| DI | unknown data in; bottom side |
 
 # Board view
 
