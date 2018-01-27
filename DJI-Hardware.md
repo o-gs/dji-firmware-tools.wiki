@@ -55,3 +55,4 @@ Known boards of DJI Mavic (WM220) are listed below:
 | [[FC and ESC board\|WM220 FC and ESC board]]           |             | quadcopter body | Mavic Pro |
 | [[Encoder, VPS and Tcx board\|WM220 Encoder VPS and Tcx board]]|     | quadcopter body | Mavic Pro |
 | [[Flight Controller and IMU board\|WM220 Flight Controller and IMU board]]|  | quadcopter body | Mavic Pro |
+| [[RC Main board\|GL200 Main board]]                    |             | remote controller | Mavic Pro |
