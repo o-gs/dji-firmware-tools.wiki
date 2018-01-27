@@ -34,23 +34,26 @@ Variants of the board itself:
 | --------------------- | ----:| ---- | -------- | ------------- |
 | 77614-1 89193.1 | 1 |  |  |  |
 | 78x | 1 |  |  |  |
-| ACPD4GD21D3 | 1 |  |  |  |
-| W1A | 17 |  |  |  |
-| LC1160 | 1 |  |  |  |
-| LC1860C | 1 |  |  |  |
-| 7AA98 JWB30 | 1 |  |  |  |
-| WM9 | 11 |  |  |  |
+| ACPD4GD21D3 EDA5167KB | 1 |  |  |  |
+| W1A 6o | 17 |  |  |  |
+| Leadcore LC1160 S259x8916 403 HA6956 | 1 |  |  |  |
+| Leadcore LC1860C 2F21716-323 HM842 08 ARM | 1 |  |  |  |
+| 7AA98 JWB30 19TY | 1 |  |  |  |
+| WM9 6b / WM9 71 | 11 |  |  |  |
 | PA 6uE | 1 |  |  |  |
+| P26.0 D652 | 1 |  |  |  |
 | S20 | 1 |  |  |  |
-| STM32F051K8 | 1 |  |  |  |
+| C3NGC | 1 |  |  |  |
+| STM32 F051K86 GH25Y9U CHN 697 | 1 |  |  |  |
+| T120 MBMN | 1 |  |  |  |
 | KL2 | 2 |  |  |  |
-| KL3 | 2 |  |  |  |
-| KJE | 2 |  |  |  |
+| KL3 ON | 2 |  |  |  |
+| KJE ON | 2 |  |  |  |
 | SBK TI 6CI CJ59 | 1 |  |  |  |
 | 2554 TI 6AF S18E | 1 |  |  |  |
-| LH7 | 1 |  |  |  |
+| LH7 | 1 | 10-lead UQFN/RSE | High-Speed USB 2.0 1:2 Mux/Demux Switch With Single Enable | [description](http://www.ti.com/product/ts3usb221a) |
 | 2015CS AD7V7J | 1 |  |  |  |
-| BQ24259 | 1 |  |  |  |
+| BQ24259 ATEN | 1 |  |  |  |
 | 392A M669 O645 | 1 |  |  |  |
 | 165 3959 1701 | 1 |  |  |  |
 | J1- | 5 |  |  |  |
