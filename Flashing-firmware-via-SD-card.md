@@ -26,7 +26,7 @@ In order for the firmware to be accepted:
 
 If the SD-card contains a file named ```<PTF>_FW_DEBUG```, where ```<PTF>``` is a short code name of the drone, then firmware package file on SD-card will be used to update the drone even if its version is lower or equal the current version. Any checks whether downgrade is allowed are skipped, and firmware modules are flashed to appropriate components.
 
-Content of the FW_DEBUG file does not matter, only its name is relevant. Platform code names include ```P3C```, ```P3S``` and ```P3X```.
+Content of the FW_DEBUG file does not matter, only its name is relevant. Platform code names include ```P3C```, ```P3S```, ```P3X``` and ```WM610```.
 
 Be careful while using this file, and remember to remove it just after use.
 
@@ -90,37 +90,37 @@ If the camera firmware version is greater or equal to the versions above, the fo
 | module | P3X/P3S/P3C file name | WM610 file name |
 | ------ | --------- | --------- |
 | [[m0100\|Firmware m0100]] | `PFC300XFw3.bin` in P3X, `PFC300SFw3.bin` in P3S, `PFC300CFw3.bin` in P3C | `INFC350Fw1.bin` |
-| [[m0101\|Firmware m0101]] | `PCAMLDRFw3.bin` | `` |
-| m0102 | `PCAMBSTFw3.bin` | `` |
-| m0104 | `PCAMBCPUFw3.bin` | `` |
-| m0105 | `PCAMLCPUFw3.bin` | `` |
-| [[m0306\|Firmware m0306]] | `PMCAPPFw3.bin` | `` |
-| [[m0305\|Firmware m0305]] | `PMCLDRFw3.bin` | `` |
-| [[m0400\|Firmware m0400]] | `PGIMBALFw3.bin` | `` |
-| [[m0500\|Firmware m0500]] | `PCENTERFw3.bin` | `` |
-| [[m0700\|Firmware m0700]] | `PWIFIFw3.bin` | `` |
-| [[m0800\|Firmware m0800]] | `PDM368Fw3.bin` | `` |
-| [[m0900\|Firmware m0900]] | `P1765Fw3.bin` | `` |
-| [[m1100\|Firmware m1100]] | `PBATTERYFw3.bin` | `` |
-| [[m1101\|Firmware m1101]] | `PBATTERY2Fw3.bin` | `` |
-| [[m1200\|Firmware m1200]] | `PESC0Fw3.bin` | `` |
-| [[m1201\|Firmware m1200]] | `PESC1Fw3.bin` | `` |
-| [[m1202\|Firmware m1200]] | `PESC2Fw3.bin` | `` |
-| [[m1203\|Firmware m1200]] | `PESC3Fw3.bin` | `` |
-| [[m1500\|Firmware m1500]] | `P68013Fw3.bin` | `` |
-| [[m1700\|Firmware m1700]] | `PMVOM4Fw3.bin` | `` |
-| [[m1701\|Firmware m1701]] | `PMVOM0Fw3.bin` | `` |
-| [[m1900\|Firmware m1900]] | `PFPGAFw3.bin` | `` |
-| m3002 | `PTEST3Fw3.bin` | `` |
-| m3003 | `PTEST4Fw3.bin` | `` |
-| m3004 | `PTEST5Fw3.bin` | `` |
-| m3005 | `PTEST6Fw3.bin` | `` |
-| m3006 | `PTEST7Fw3.bin` | `` |
-| m3007 | `PTEST8Fw3.bin` | `` |
-| m3100 | `PTEST9Fw3.bin` | `` |
-| m3101 | `PTEST10Fw3.bin` | `` |
-| m3102 | `PTEST11Fw3.bin` | `` |
-| m3103 | `PTEST12Fw3.bin` | `` |
+| [[m0101\|Firmware m0101]] | `PCAMLDRFw3.bin` | `INCAMLDRFw1.bin` |
+| m0102 | `PCAMBSTFw3.bin` | `INCAMBSTFw1.bin` |
+| m0104 | `PCAMBCPUFw3.bin` | `INCAMBCPUFw1.bin` |
+| m0105 | `PCAMLCPUFw3.bin` | `INCAMLCPUFw1.bin` |
+| [[m0306\|Firmware m0306]] | `PMCAPPFw3.bin` | `INMCAPPFw1.bin` |
+| [[m0305\|Firmware m0305]] | `PMCLDRFw3.bin` | `INMCLDRFw1.bin` |
+| [[m0400\|Firmware m0400]] | `PGIMBALFw3.bin` | `INGIMBALFw1.bin` |
+| [[m0500\|Firmware m0500]] | `PCENTERFw3.bin` | `INCENTERFw1.bin` |
+| [[m0700\|Firmware m0700]] | `PWIFIFw3.bin` | `INWIFIFw1.bin` |
+| [[m0800\|Firmware m0800]] | `PDM368Fw3.bin` | `INDM368Fw1.bin` |
+| [[m0900\|Firmware m0900]] | `P1765Fw3.bin` | `IN1765Fw1.bin` |
+| [[m1100\|Firmware m1100]] | `PBATTERYFw3.bin` | `INBATTERYFw1.bin` |
+| [[m1101\|Firmware m1101]] | `PBATTERY2Fw3.bin` | n/a |
+| [[m1200\|Firmware m1200]] | `PESC0Fw3.bin` | `INESC0Fw1.bin` |
+| [[m1201\|Firmware m1200]] | `PESC1Fw3.bin` | `INESC1Fw1.bin` |
+| [[m1202\|Firmware m1200]] | `PESC2Fw3.bin` | `INESC2Fw1.bin` |
+| [[m1203\|Firmware m1200]] | `PESC3Fw3.bin` | `INESC3Fw1.bin` |
+| [[m1500\|Firmware m1500]] | `P68013Fw3.bin` | `IN68013Fw.bin` |
+| [[m1700\|Firmware m1700]] | `PMVOM4Fw3.bin` | `INMVOM4Fw1.bin` |
+| [[m1701\|Firmware m1701]] | `PMVOM0Fw3.bin` | `INMVOMOFw1.bin` |
+| [[m1900\|Firmware m1900]] | `PFPGAFw3.bin` | `INFPGAFw1.bin` |
+| m3002 | `PTEST3Fw3.bin` | `INTEST3Fw1.bin` |
+| m3003 | `PTEST4Fw3.bin` | `INTEST4Fw1.bin` |
+| m3004 | `PTEST5Fw3.bin` | `INTEST5Fw1.bin` |
+| m3005 | `PTEST6Fw3.bin` | `INTEST6Fw1.bin` |
+| m3006 | `PTEST7Fw3.bin` | `INTEST7Fw1.bin` |
+| m3007 | `PTEST8Fw3.bin` | `INTEST8Fw1.bin` |
+| m3100 | `PTEST9Fw3.bin` | `INTEST9Fw1.bin` |
+| m3101 | `PTEST10Fw3.bin` | `INTEST10Fw1.bin` |
+| m3102 | `PTEST11Fw3.bin` | `INTEST11Fw1.bin` |
+| m3103 | `PTEST12Fw3.bin` | `INTEST12Fw1.bin` |
 
 ### Log file
 
