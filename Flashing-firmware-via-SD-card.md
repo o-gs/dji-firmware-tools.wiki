@@ -38,13 +38,13 @@ After the upgrade, two logs will be created on the SD-card. The more verbose log
 
 The camera can also upgrade specific modules of the drone if properly named files are found on the SD-card. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer.
 
-### Old Phantom 3 firmware module names
+### Old Phantom 3 and Inspire 1 firmware module names
 
 If the current firmware in the camera is old enough, file names from the following table are used for each module.
 
 | module | file name |
 | ------ | --------- |
-| [[m0100\|Firmware m0100]] | `FC300XFw.bin` in P3X, `FC300SFw.bin` in P3S |
+| [[m0100\|Firmware m0100]] | `FC300XFw.bin` in P3X, `FC300SFw.bin` in P3S, `FC300CFw.bin` in P3C, `FC350Fw.bin` in WM610 |
 | [[m0101\|Firmware m0101]] | `CAMLDRFw.bin` |
 | m0102 | `CAMBSTFw.bin` |
 | m0104 | `CAMBCPUFw.bin` |
@@ -78,48 +78,49 @@ If the current firmware in the camera is old enough, file names from the followi
 | m3103 | `TEST12Fw.bin` |
 
 The following current firmware versions qualify as the old firmware:
-* P3C firmware lower than P3C_FW_V01.00.0020
-* P3S firmware lower than P3S_FW_V01.04.0010
-* P3X firmware lower than P3X_FW_V01.05.0030
+* [[P3C|Abbreviations#p3c]] firmware lower than P3C_FW_V01.00.0020
+* [[P3S|Abbreviations#p3s]] firmware lower than P3S_FW_V01.04.0010
+* [[P3X|Abbreviations#p3x]] firmware lower than P3X_FW_V01.05.0030
+* [[WM610|Abbreviations#wm610]] firmware lower than  WM610_FW_V01.04.00.10
 
-### Updated Phantom 3 firmware module names
+### Updated Phantom 3 and Inspire 1 firmware module names
 
 If the camera firmware version is greater or equal to the versions above, the following names apply.
 
-| module | file name |
-| ------ | --------- |
-| [[m0100\|Firmware m0100]] | `PFC300XFw3.bin` in P3X, `PFC300SFw3.bin` in P3S |
-| [[m0101\|Firmware m0101]] | `PCAMLDRFw3.bin` |
-| m0102 | `PCAMBSTFw3.bin` |
-| m0104 | `PCAMBCPUFw3.bin` |
-| m0105 | `PCAMLCPUFw3.bin` |
-| [[m0306\|Firmware m0306]] | `PMCAPPFw3.bin` |
-| [[m0305\|Firmware m0305]] | `PMCLDRFw3.bin` |
-| [[m0400\|Firmware m0400]] | `PGIMBALFw3.bin` |
-| [[m0500\|Firmware m0500]] | `PCENTERFw3.bin` |
-| [[m0700\|Firmware m0700]] | `PWIFIFw3.bin` |
-| [[m0800\|Firmware m0800]] | `PDM368Fw3.bin` |
-| [[m0900\|Firmware m0900]] | `P1765Fw3.bin` |
-| [[m1100\|Firmware m1100]] | `PBATTERYFw3.bin` |
-| [[m1101\|Firmware m1101]] | `PBATTERY2Fw3.bin` |
-| [[m1200\|Firmware m1200]] | `PESC0Fw3.bin` |
-| [[m1201\|Firmware m1200]] | `PESC1Fw3.bin` |
-| [[m1202\|Firmware m1200]] | `PESC2Fw3.bin` |
-| [[m1203\|Firmware m1200]] | `PESC3Fw3.bin` |
-| [[m1500\|Firmware m1500]] | `P68013Fw3.bin` |
-| [[m1700\|Firmware m1700]] | `PMVOM4Fw3.bin` |
-| [[m1701\|Firmware m1701]] | `PMVOM0Fw3.bin` |
-| [[m1900\|Firmware m1900]] | `PFPGAFw3.bin` |
-| m3002 | `PTEST3Fw3.bin` |
-| m3003 | `PTEST4Fw3.bin` |
-| m3004 | `PTEST5Fw3.bin` |
-| m3005 | `PTEST6Fw3.bin` |
-| m3006 | `PTEST7Fw3.bin` |
-| m3007 | `PTEST8Fw3.bin` |
-| m3100 | `PTEST9Fw3.bin` |
-| m3101 | `PTEST10Fw3.bin` |
-| m3102 | `PTEST11Fw3.bin` |
-| m3103 | `PTEST12Fw3.bin` |
+| module | P3X/P3S/P3C file name | WM610 file name |
+| ------ | --------- | --------- |
+| [[m0100\|Firmware m0100]] | `PFC300XFw3.bin` in P3X, `PFC300SFw3.bin` in P3S, `PFC300CFw3.bin` in P3C | `INFC350Fw1.bin` |
+| [[m0101\|Firmware m0101]] | `PCAMLDRFw3.bin` | `` |
+| m0102 | `PCAMBSTFw3.bin` | `` |
+| m0104 | `PCAMBCPUFw3.bin` | `` |
+| m0105 | `PCAMLCPUFw3.bin` | `` |
+| [[m0306\|Firmware m0306]] | `PMCAPPFw3.bin` | `` |
+| [[m0305\|Firmware m0305]] | `PMCLDRFw3.bin` | `` |
+| [[m0400\|Firmware m0400]] | `PGIMBALFw3.bin` | `` |
+| [[m0500\|Firmware m0500]] | `PCENTERFw3.bin` | `` |
+| [[m0700\|Firmware m0700]] | `PWIFIFw3.bin` | `` |
+| [[m0800\|Firmware m0800]] | `PDM368Fw3.bin` | `` |
+| [[m0900\|Firmware m0900]] | `P1765Fw3.bin` | `` |
+| [[m1100\|Firmware m1100]] | `PBATTERYFw3.bin` | `` |
+| [[m1101\|Firmware m1101]] | `PBATTERY2Fw3.bin` | `` |
+| [[m1200\|Firmware m1200]] | `PESC0Fw3.bin` | `` |
+| [[m1201\|Firmware m1200]] | `PESC1Fw3.bin` | `` |
+| [[m1202\|Firmware m1200]] | `PESC2Fw3.bin` | `` |
+| [[m1203\|Firmware m1200]] | `PESC3Fw3.bin` | `` |
+| [[m1500\|Firmware m1500]] | `P68013Fw3.bin` | `` |
+| [[m1700\|Firmware m1700]] | `PMVOM4Fw3.bin` | `` |
+| [[m1701\|Firmware m1701]] | `PMVOM0Fw3.bin` | `` |
+| [[m1900\|Firmware m1900]] | `PFPGAFw3.bin` | `` |
+| m3002 | `PTEST3Fw3.bin` | `` |
+| m3003 | `PTEST4Fw3.bin` | `` |
+| m3004 | `PTEST5Fw3.bin` | `` |
+| m3005 | `PTEST6Fw3.bin` | `` |
+| m3006 | `PTEST7Fw3.bin` | `` |
+| m3007 | `PTEST8Fw3.bin` | `` |
+| m3100 | `PTEST9Fw3.bin` | `` |
+| m3101 | `PTEST10Fw3.bin` | `` |
+| m3102 | `PTEST11Fw3.bin` | `` |
+| m3103 | `PTEST12Fw3.bin` | `` |
 
 ### Log file
 
