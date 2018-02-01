@@ -25,5 +25,8 @@ Code name for Dji Spark aircraft.
 ## WM220
 Code name for Dji Mavic Pro aircraft.
 
+## WM230
+Code name for Dji Mavic Air aircraft.
+
 ## WM610
 Code name for Dji Inspire 1 aircraft.
