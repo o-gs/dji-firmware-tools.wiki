@@ -74,10 +74,6 @@ Top of a P02006.03 board:
 
 [![GL200a Right Dial board v3 A top](WM220-photos/GL200a-Right-Dial-boardv3a-top-mq.jpg)](WM220-photos/GL200a-Right-Dial-boardv3a-top.png)
 
-Bottom of the P02006.03 board:
-
-[![GL200a Right Dial board v3 A bottom](WM220-photos/GL200a-Right-Dial-boardv3a-btm-mq.jpg)](WM220-photos/GL200a-Right-Dial-boardv3a-btm.png)
-
 Top of a P02006.05 board:
 
 [![GL200a Right Dial board v5 A top](WM220-photos/GL200a-Right-Dial-boardv5a-top-mq.jpg)](WM220-photos/GL200a-Right-Dial-boardv5a-top.png)
