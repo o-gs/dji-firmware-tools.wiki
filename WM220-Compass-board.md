@@ -24,7 +24,8 @@ Only one version of the module is known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| 6180 013 | 1 |  |  |  |
+| LLVB | 1 | SOT-23 |  |  |
 
 # Programming
 
