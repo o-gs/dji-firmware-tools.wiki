@@ -30,3 +30,6 @@ Code name for Dji Mavic Air aircraft.
 
 ## WM610
 Code name for Dji Inspire 1 aircraft.
+
+WM610_FC550
+Code name for Dji Osmo gimbal with X5 camera attached.
