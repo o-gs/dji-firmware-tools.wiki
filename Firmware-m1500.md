@@ -9,13 +9,13 @@
 
 # Target
 
-The module programs the CY7C68013A firmware. Location of this chip:
+The module programs the Cypress CY7C68013A firmware. Location of this chip:
 - in P3X and P3S, it is on [[P3X OFDM Receiver board]]
 - in other products, the location is unknown
 
 # Purpose
 
-TODO
+The Cypress USB Controller acts as a deserializer of the video data transferred from [[Gibal top board|WM320 Gimbal top board]] to the [[OFDM Receiver board|P3X OFDM Receiver board]]. The data comes in wrapped into [USB](https://en.wikipedia.org/wiki/USB) protocol, so everything is serialized and received via single wire. The Cypress chip reads the data, and splits it into many parallel lines which can then be provided as inputs for FPGA.
 
 # Versions
 
