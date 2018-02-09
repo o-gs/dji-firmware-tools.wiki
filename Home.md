@@ -1,4 +1,4 @@
-Welcome to the phantom-firmware-tools wiki!
+Welcome to the dji-firmware-tools wiki!
 
 TOC:
 
