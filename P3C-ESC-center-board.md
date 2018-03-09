@@ -28,6 +28,8 @@ There are multiple versions of the board.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | PA 5TD | 1 | 3x3 UDFN/WSON | Mini Linear Regultor; part used is DI&nbsp;AP7361ADJ, but it could also be TI&nbsp;TPS7A16 | [DI&nbsp;datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI&nbsp;description](http://www.ti.com/product/TPS7A16) |
+| AC | 1 | SOD323 | ZMV831A Silicon 28V hyperabrupt varactor diode | [description](http://www.elenota.pl/datasheet-pdf/57391/Zetex/ZMV831A) |
+| W1A 54 | 4 |  | PMST3904 NPN switching transistor; used for LED driving |  |
 
 # Programming
 
