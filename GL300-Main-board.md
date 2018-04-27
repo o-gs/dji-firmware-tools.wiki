@@ -74,12 +74,10 @@ Variants of the board itself:
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
 | ? | [[m0605\|Firmware m0605]] | Unknown; included in C1 FW packages |
-| ? | [[m1301\|Firmware m1301]] | Unknown; included in C1 FW packages |
-| ? | [[m1300\|Firmware m1300]] | Unknown; included in C1 FW packages |
 | NXP LPC1765 | [[m1400\|Firmware m1400]] | Radio controller i/o processor in GL300a/b |
 | NXP LPC1549 | [[m1401\|Firmware m1401]] | Radio controller i/o processor in GL300c |
-| ? | [[m1601\|Firmware m1601]] | Unknown; included in C1 FW packages |
-| ? | [[m1600\|Firmware m1600]] | Unknown; included in C1 FW packages |
+| Cypress CYUSB2014 | [[m1601\|Firmware m1601]] | Lightbridge technology data serializer |
+| Cypress CY7C68013 | [[m1600\|Firmware m1600]] | Lightbridge technology data serializer |
 | FPGA | [[m2003\|Firmware m2003]] | Lightbridge 2 communication FPGA hardware model |
 | FPGA | [[m2002\|Firmware m2002]] | Lightbridge communication FPGA hardware model |
 | FPGA | [[m2001\|Firmware m2001]] | Lightbridge communication FPGA hardware model |
