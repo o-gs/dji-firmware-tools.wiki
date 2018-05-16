@@ -93,8 +93,8 @@ The following service pads exist on this board:
 | GND | Ground, connected connected to all other ground pads |
 | U0_T | 3.3V UART of Ambarella chip, Transmit line; allows access to Ambarella system console |
 | U0_R | 3.3V UART of Ambarella chip, Receive line; |
-| URAT2_RX |  |
-| URAT2_TX |  |
+| URAT2_RX | 3.3V UART? |
+| URAT2_TX | 3.3V UART? |
 | GND | Ground, connected connected to all other ground pads |
 | MCLR_N |  |
 | PGED |  |
@@ -126,17 +126,17 @@ The following service pads exist on this board:
 | RST | JTAG Test Reset |
 | RSTEX |  |
 | VCC1V8 | 1.8V power for the DM365 media processor (only in Ph3 Pro) |
-| U3_RX |  |
-| U3_CX |  |
+| U3_RX | 3.3V UART? |
+| U3_CX | 3.3V UART? |
 | BT00 | DM36x chip BOOT0 select pin. The ARM can boot from either Asynchronous EMIF (OneNand/NOR) or from ARM ROM, as determined by the setting of the pin. |
 | BT01 | DM36x chip BOOT1 pin; used for invoking bootloader |
-| VCC3V3 |  |
+| VCC3V3 | Regulated 3.3V power |
 | GND | Ground, connected connected to all other ground pads |
-| 368_U0_RXP | 3.3V UART of DM36x chip; allows access to UBoot and DaVinci Linux console |
-| 368_U0_TXP | 3.3V UART of DM36x chip |
+| 368_U0_RXP | 3.3V UART of DM36x chip, Receive line; allows access to UBoot and DaVinci Linux console |
+| 368_U0_TXP | 3.3V UART of DM36x chip, Transmit line |
 | 1V2 | 1.2V power for the DM365 media processor (only in Ph3 Pro) |
-| DP+ | USB multiplexer port 1 D+ line |
-| DM- | USB multiplexer port 1 D- line |
+| DP+ | USB multiplexer port 1, D+ line |
+| DM- | USB multiplexer port 1, D- line |
 | 3.3VD | Regulated 3.3V power |
 | U1_T1 | 3.3V UART, Transmit line |
 | U1_R1 | 3.3V UART, Receive line |
