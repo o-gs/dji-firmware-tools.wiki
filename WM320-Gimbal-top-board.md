@@ -89,20 +89,20 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 3V3VD |  |
-| GND |  |
-| U0_T | 3.3V UART of Ambarella chip; allows access to Ambarella system console |
-| U0_R | 3.3V UART of Ambarella chip |
+| 3V3VD | Regulated 3.3V power |
+| GND | Ground, connected connected to all other ground pads |
+| U0_T | 3.3V UART of Ambarella chip, Transmit line; allows access to Ambarella system console |
+| U0_R | 3.3V UART of Ambarella chip, Receive line; |
 | URAT2_RX |  |
 | URAT2_TX |  |
-| GND |  |
+| GND | Ground, connected connected to all other ground pads |
 | MCLR_N |  |
 | PGED |  |
 | PGEC |  |
-| 3.3VD |  |
+| 3.3VD | Regulated 3.3V power |
 | GND | Ground, supplied from ESC Center board. |
-| 12V | Regulated 12V power, supplied from ESC Center board. |
-| +5V | Main power line for the board, created from the 12V input by a switching regulator. |
+| 12V | Regulated 12V power, supplied from ESC Center board |
+| +5V | Main power line for the board, created from the 12V input by a switching regulator |
 | VDD |  |
 | H1 |  |
 | H2 |  |
@@ -110,10 +110,10 @@ The following service pads exist on this board:
 | MA |  |
 | MB |  |
 | MC |  |
-| A9S_3.3VD |  |
+| A9S_3.3VD | Regulated 3.3V power |
 | VDDA |  |
-| 1.8VD |  |
-| GND |  |
+| 1.8VD |Regulated 1.8V power  |
+| GND | Ground, connected connected to all other ground pads |
 | OUT6 |  |
 | OUT8 |  |
 | 1.25DDR2 |  |
@@ -131,19 +131,19 @@ The following service pads exist on this board:
 | BT00 | DM36x chip BOOT0 select pin. The ARM can boot from either Asynchronous EMIF (OneNand/NOR) or from ARM ROM, as determined by the setting of the pin. |
 | BT01 | DM36x chip BOOT1 pin; used for invoking bootloader |
 | VCC3V3 |  |
-| GND |  |
+| GND | Ground, connected connected to all other ground pads |
 | 368_U0_RXP | 3.3V UART of DM36x chip; allows access to UBoot and DaVinci Linux console |
 | 368_U0_TXP | 3.3V UART of DM36x chip |
 | 1V2 | 1.2V power for the DM365 media processor (only in Ph3 Pro) |
 | DP+ | USB multiplexer port 1 D+ line |
 | DM- | USB multiplexer port 1 D- line |
-| 3.3VD |  |
-| U1_T1 |  |
-| U1_R1 |  |
+| 3.3VD | Regulated 3.3V power |
+| U1_T1 | 3.3V UART, Transmit line |
+| U1_R1 | 3.3V UART, Receive line |
 | BOOT0 |  |
-| GND |  |
-| U1RT |  |
-| U1TT |  |
+| GND | Ground, connected connected to all other ground pads |
+| U1RT | 3.3V UART, Receive line |
+| U1TT | 3.3V UART, Transmit line |
 | CANH | CAN bus Hi wire |
 | CANL | CAN bus Lo wire |
 | SCL_DSP |  |
@@ -152,7 +152,7 @@ The following service pads exist on this board:
 | SWDIO | Serial Wire Debug I/O |
 | CS_DSP |  |
 | B_S |  |
-| GND |  |
+| GND | Ground, connected connected to all other ground pads |
 
 # Board view
 
