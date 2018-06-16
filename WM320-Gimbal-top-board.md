@@ -86,12 +86,18 @@ Connectors on the board are:
 ## Ribbon cable connector to ESC center board
 
 Here is the connector pinout:
+
+| Pin | Function |
+| --- | --- |
 | 1-4 | 12V |
 | 5-8 | GND |
 
 ## Ribbon cable connector to OFDM module
 
 Here is the connector pinout:
+
+| Pin | Function |
+| --- | --- |
 | 1 | USB_D- |
 | 2 | USB_D+ |
 | 3 | GND |
