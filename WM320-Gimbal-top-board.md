@@ -73,8 +73,8 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 8-pin ESC center brd. con. | [Ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector to ESC center board, which provides 12V power only. No communication channel exists on this connector. |
-| 6-pin OFDM brd. con. | [Ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector to OFDM module, which provides USB based interface to Cypress deserializer, and CAN communication interface to Lightbridge controller. |
+| 8-pin ESC center brd. con. | [Ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector to [[ESC center board\|P3X ESC center board]], which provides 12V power only. No communication channel exists on this connector. |
+| 6-pin OFDM brd. con. | [Ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector to [[OFDM module\|P3X OFDM Receiver board]], which provides USB based interface to Cypress deserializer, and CAN communication interface to Lightbridge controller. |
 | 2-pin fan con. | Connects cooling fan; usually soldered in. |
 | 2-pin unknown con. | No socket soldered; unknown purpose |
 | 35-pin FFC con. near screw | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector to moving boards in the gimbal |
