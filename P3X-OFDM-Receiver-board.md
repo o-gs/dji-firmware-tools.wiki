@@ -117,8 +117,8 @@ The following service pads exist on this board:
 | DIO | Serial Wire Debug i/o; top side |
 | 3V3 | Regulated 3.3V power supply; top side |
 | GND | Ground; top side |
-| TX | CENTER con. FC serial transmit; top side |
-| RX | CENTER con. FC serial receive; top side |
+| TX | CENTER con. FC serial transmit; UART 256000 8n1; top side |
+| RX | CENTER con. FC serial receive; UART 256000 8n1; top side |
 | GND | CENTER con. ground; top side |
 | 6V | CENTER con. power; bottom side |
 | RD | Cypress Slave FIFO mode read; bottom side |
@@ -164,8 +164,8 @@ The following service pads exist on this board:
 | SWDIO | Serial Wire debug i/o; top side |
 | GND | Ground; top side |
 | 5V | CENTER con. power; top side |
-| RX | CENTER con. FC serial receive; top side |
-| TX | CENTER con. FC serial transmit; top side |
+| RX | CENTER con. FC serial receive; UART 256000 8n1; top side |
+| TX | CENTER con. FC serial transmit; UART 256000 8n1; top side |
 | GND | Ground; top side |
 | MOSI | SPI Master Output Slave Input line; bottom side |
 | MISO | SPI Master Input Slave Output line; bottom side |
