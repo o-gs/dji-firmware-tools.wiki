@@ -20,7 +20,7 @@ Short name for DJI Phantom 3 Professional aircraft.
 Short name for DJI Phantom 3 4K aircraft.
 
 ## WM100
-Code name for Dji Spark aircraft.
+Code name for Dji Spark aircraft. Also called Mammoth within the code.
 
 ## WM220
 Code name for Dji Mavic Pro aircraft.
@@ -28,9 +28,18 @@ Code name for Dji Mavic Pro aircraft.
 ## WM230
 Code name for Dji Mavic Air aircraft.
 
+## WM300
+Code name for Dji Phantom 3 Pro and Advanced. Also called LitchiS and LitchiX within the Dji code.
+
+## WM330
+Code name for Dji Phantom 4 aircraft. Also called Tomato within the Dji code.
+
+## WM335
+Code name for Dji Phantom 4 Pro 2.0 aircraft.
+
 ## WM610
-Code name for Dji Inspire 1 aircraft.
-Also used for Dji Osmo gimbal with X3 camera?
+Code name for Dji Inspire 1 aircraft. Also called Orange within the Dji code.
+Used for Dji Osmo gimbal with X3 camera too?
 
 ## WM610_FC550
 Code name for Dji Osmo gimbal with X5 camera attached.
