@@ -38,6 +38,8 @@ After the upgrade, two logs will be created on the SD-card. The more verbose log
 
 The camera can also upgrade specific modules of the drone if properly named files are found on the SD-card. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer.
 
+After successful upgrade, firmware file will be renamed by adding `_updated` at end of file name, before extension.
+
 ### Old Phantom 3 and Inspire 1 firmware module names
 
 If the current firmware in the camera is old enough, file names from the following table are used for each module.
