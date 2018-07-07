@@ -10,7 +10,7 @@
 
 # Function
 
-TODO
+The board contains battery connector and plugs for ribbon cables to power other boards within the drone. It also transfers some communication between boards.
 
 # Variants
 
