@@ -52,6 +52,7 @@ Known boards of DJI Phantom 4 (sometimes called Ph4 Standard) are listed below:
 | [[Gimbal Master Control board\|WM330 Gimbal Master Control board]] |  | gimbal w/camera   | Phantom 4 |
 | [[Gimbal Power and SD, aka PTZ board\|WM330 Gimbal Power and SD PTZ board]] |  | gimbal w/camera   | Phantom 4 |
 | [[Gimbal Roll & Yaw Motor ESC board\|WM330 Gimbal Roll Yaw Motor ESC board]] |  | gimbal w/camera   | Phantom 4 |
+| [[GPS Module board\|P3 P4 GPS Module board]]           |        | quadcopter body   | Phantom 4 |
 | [[Receiver Main Processor 3-in-1 board\|WM330 Receiver Main Processor 3-in-1 board]] | P4-15 | quadcopter body   | Phantom 4 |
 | [[VPS Sonar board\|WM330 VPS Sonar board]]           |  | quadcopter body   | Phantom 4 |
 
