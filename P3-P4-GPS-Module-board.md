@@ -108,6 +108,14 @@ Bottom of the P01100.08 board:
 
 [![GPS Module board v8 bottom](P3X-photos/P3X-GPS-Module-boardv8-btm-mq.jpg)](P3X-photos/P3X-GPS-Module-boardv8-btm.png)
 
+Top of another P01100.08 board, from Phantom 4:
+
+[![GPS Module board v8 A top](WM330-photos/WM330-GPS-Module-boardv8a-top-mq.jpg)](WM330-photos/WM330-GPS-Module-boardv8a-top.png)
+
+Bottom of the P01100.08 board:
+
+[![GPS Module board v8 A bottom](WM330-photos/WM330-GPS-Module-boardv8a-btm-mq.jpg)](WM330-photos/WM330-GPS-Module-boardv8a-btm.png)
+
 # Schematics
 
 The following schematics were made by enthusiasts:
