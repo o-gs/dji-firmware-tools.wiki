@@ -7,7 +7,7 @@ Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed b
 | [[Flight Controller aka MC\|P3 Flight Controller aka MC]] | P3-33 P3-96 | quadcopter body   | Phantom 3 (all) |
 | [[OFDM Receiver board\|P3X OFDM Receiver board]]        | P3-35       | quadcopter body   | Phantom 3 Pro/Adv |
 | [[VPS Module board\|P3X VPS Module board]]              | P3-36       | quadcopter body   | Phantom 3 Pro/Adv |
-| [[GPS Module board\|P3X GPS Module board]]              | P3-01       | quadcopter body   | Phantom 3 Pro/Adv |
+| [[GPS Module board\|P3 P4 GPS Module board]]              | P3-01       | quadcopter body   | Phantom 3 Pro/Adv |
 | [[Compass board\|P3 Compass board]]                     | P3-29       | quadcopter body   | Phantom 3 (all)   |
 | [[Gimbal top board\|WM320 Gimbal top board]]            | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
 | [[Gimbal driver roll\|WM320 Gimbal driver roll]]        | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
@@ -37,6 +37,23 @@ Known boards of DJI Phantom 3 Standard (P3C) and 4K (P34K) are listed below:
 | [[RC 5G8 RF board\|GL358 5G8 RF board]]                 | P3-74 | remote controller | Phantom 3 Std |
 | [[RC 900M RF board\|GL358 900M RF board]]               | P3-75 | remote controller | Phantom 3 Std |
 | [[Battery Intelligent board\|P3 Battery Intelligent board]] | P3-12       | battery | Phantom 3 (all) |
+
+## Phantom 4
+Known boards of DJI Phantom 4 (sometimes called Ph4 Standard) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Aircraft Power Port board\|WM330 Aircraft Power Port board]] |  | quadcopter body   | Phantom 4 |
+| [[Antenna and Compass Leg board\|WM330 Antenna and Compass Leg board]] |  | quadcopter body   | Phantom 4 |
+| [[Camera Encoder board\|WM330 Camera Encoder board]]   |  | quadcopter body   | Phantom 4 |
+| [[Camera Sensor board\|WM330 Camera Sensor board]]     |  | quadcopter body   | Phantom 4 |
+| [[ESC Center Left/Right board\|WM330 ESC Center Left Right board]] |  | quadcopter body   | Phantom 4 |
+| [[Flight Controller board\|WM330 Flight Controller board]] |  | quadcopter body   | Phantom 4 |
+| [[Gimbal Master Control board\|WM330 Gimbal Master Control board]] |  | quadcopter body   | Phantom 4 |
+| [[Gimbal Power and SD, aka PTZ board\|WM330 Gimbal Power and SD PTZ board]] |  | quadcopter body   | Phantom 4 |
+| [[Gimbal Roll & Yaw Motor ESC board\|WM330 Gimbal Roll Yaw Motor ESC board]] |  | quadcopter body   | Phantom 4 |
+| [[Receiver Main Processor 3-in-1 board\|WM330 Receiver Main Processor 3-in-1 board]] |  | quadcopter body   | Phantom 4 |
+| [[VPS Module board\|WM330 VPS Module board]]           |  | quadcopter body   | Phantom 4 |
 
 ## Inspire 1
 Known boards of DJI Inspire 1 (WM610) are listed below:
