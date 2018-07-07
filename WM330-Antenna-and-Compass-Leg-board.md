@@ -10,7 +10,7 @@
 
 # Function
 
-TODO
+Contains antennas and compasses - circuits built into legs of the drone. Film board is used because legs may be deformed during hard landing, and there isn't much place within them for a laminate PCB.
 
 # Variants
 
