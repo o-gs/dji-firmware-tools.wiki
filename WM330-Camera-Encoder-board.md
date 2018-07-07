@@ -10,7 +10,7 @@
 
 # Function
 
-TODO
+Contains Ambarella pipeline - the SoC, its external RAM and Flash memory and power regulators. This pipeline is responsible for receiving data from [[Camera Sensor|WM330 Camera Sensor board]] and compressing it for SD-card storage. It also prepares another video stream, to be used for FPV.
 
 # Variants
 
