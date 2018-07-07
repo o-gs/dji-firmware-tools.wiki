@@ -10,7 +10,7 @@
 
 # Function
 
-TODO
+Contains CMOS image sensor with its power regulator. The sensor data is sent through flat film wire to [[Encoder Board|WM330 Camera Encoder board]].
 
 # Variants
 
