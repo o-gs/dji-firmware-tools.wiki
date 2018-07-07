@@ -10,7 +10,7 @@
 
 # Function
 
-TODO
+Visual Positioning System board, contains ultrasonic speaker and microphone, making up a sonar.
 
 # Variants
 
