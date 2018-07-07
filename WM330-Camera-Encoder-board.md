@@ -48,21 +48,29 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a TODO board:
+Top of a P01390.01 board:
 
 [![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Camera-Encoder-boardv1a-top-mq.jpg)](WM330-photos/WM330-Camera-Encoder-boardv1a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01390.01 board:
 
 [![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Camera-Encoder-boardv1a-btm-mq.jpg)](WM330-photos/WM330-Camera-Encoder-boardv1a-btm.png)
 
-Top of a TODO board:
+Top of a P01390.?? board:
 
 [![WM330 Camera Encoder board v2 A top](WM330-photos/WM330-Camera-Encoder-boardv2a-top-mq.jpg)](WM330-photos/WM330-Camera-Encoder-boardv2a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01390.?? board:
 
 [![WM330 Camera Encoder board v2 A bottom](WM330-photos/WM330-Camera-Encoder-boardv2a-btm-mq.jpg)](WM330-photos/WM330-Camera-Encoder-boardv2a-btm.png)
+
+Top of a P01390.?? board:
+
+[![WM330 Camera Encoder board v2 B top](WM330-photos/WM330-Camera-Encoder-boardv2b-top-mq.jpg)](WM330-photos/WM330-Camera-Encoder-boardv2b-top.png)
+
+Bottom of the P01390.?? board:
+
+[![WM330 Camera Encoder board v2 B bottom](WM330-photos/WM330-Camera-Encoder-boardv2b-btm-mq.jpg)](WM330-photos/WM330-Camera-Encoder-boardv2b-btm.png)
 
 # Schematics
 
