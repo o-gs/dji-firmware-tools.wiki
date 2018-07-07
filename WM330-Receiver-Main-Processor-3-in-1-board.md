@@ -1,0 +1,69 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
+# Function
+
+TODO
+
+# Variants
+
+The known variants are listed below.
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO | First version. |
+
+# Parts
+
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| TODO | 1 |  |  |  |
+
+# Programming
+
+TODO
+
+# External interfaces
+
+The board contains one connector:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Board view
+
+Top of a TODO board:
+
+[![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-top-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-top.png)
+
+Bottom of the TODO board:
+
+[![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-btm-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-btm.png)
+
+Top of a TODO board:
+
+[![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-top-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-top.png)
+
+Bottom of the TODO board:
+
+[![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-btm-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-btm.png)
+
+# Schematics
+
+No schematics available.
