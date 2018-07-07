@@ -10,7 +10,7 @@
 
 # Function
 
-The board contains gimbal controller and Camera Sensor interface. It is a hub for all gignals going to and from the Gimbal and Camera Sensor.
+The board contains gimbal controller and Camera Sensor interface. It is a hub for all signals going to and from the Gimbal and Camera Sensor.
 
 # Variants
 
@@ -18,7 +18,9 @@ Only one version of the module is known.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO | The first version. |
+| P01793.10 | The first version. |
+| P01793.11 |  |
+| P01793.12 |  |
 
 # Parts
 
@@ -42,35 +44,35 @@ No service pads exist on this board.
 
 # Board view
 
-Top of a TODO board:
+Top of a P01793.10 board:
 
 [![WM330 Gimbal Sensor Control board v10 A top](WM220-photos/WM220-Gimbal-Sensor-Control-boardv10a-top-mq.jpg)](WM220-photos/WM220-Gimbal-Sensor-Control-boardv10a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01793.10 board:
 
 [![WM330 Gimbal Sensor Control board v10 A bottom](WM220-photos/WM220-Gimbal-Sensor-Control-boardv10a-btm-mq.jpg)](WM220-photos/WM220-Gimbal-Sensor-Control-boardv10a-btm.png)
 
-Top of a TODO board:
+Top of a P01793.11 board:
 
 [![WM330 Gimbal Sensor Control board v11 A top](WM220-photos/WM220-Gimbal-Sensor-Control-boardv11a-top-mq.jpg)](WM220-photos/WM220-Gimbal-Sensor-Control-boardv11a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01793.11 board:
 
 [![WM330 Gimbal Sensor Control board v11 A bottom](WM220-photos/WM220-Gimbal-Sensor-Control-boardv11a-btm-mq.jpg)](WM220-photos/WM220-Gimbal-Sensor-Control-boardv11a-btm.png)
 
-Top of a TODO board:
+Top of another P01793.11 board:
 
 [![WM330 Gimbal Sensor Control board v11 B top](WM220-photos/WM220-Gimbal-Sensor-Control-boardv11b-top-mq.jpg)](WM220-photos/WM220-Gimbal-Sensor-Control-boardv11b-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01793.11 board:
 
 [![WM330 Gimbal Sensor Control board v11 B bottom](WM220-photos/WM220-Gimbal-Sensor-Control-boardv11b-btm-mq.jpg)](WM220-photos/WM220-Gimbal-Sensor-Control-boardv11b-btm.png)
 
-Top of a TODO board:
+Top of a P01793.12 board:
 
 [![WM330 Gimbal Sensor Control board v12 A top](WM220-photos/WM220-Gimbal-Sensor-Control-boardv12a-top-mq.jpg)](WM220-photos/WM220-Gimbal-Sensor-Control-boardv12a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01793.12 board:
 
 [![WM330 Gimbal Sensor Control board v12 A bottom](WM220-photos/WM220-Gimbal-Sensor-Control-boardv12a-btm-mq.jpg)](WM220-photos/WM220-Gimbal-Sensor-Control-boardv12a-btm.png)
 
