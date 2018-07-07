@@ -10,7 +10,7 @@
 
 # Function
 
-TODO
+Contains micro-controller which controls status of the gimbal.
 
 # Variants
 
