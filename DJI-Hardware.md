@@ -43,16 +43,16 @@ Known boards of DJI Phantom 4 (sometimes called Ph4 Standard) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
-| [[Aircraft Power Port board\|WM330 Aircraft Power Port board]] |  | quadcopter body   | Phantom 4 |
+| [[Aircraft Power Port board\|WM330 Aircraft Power Port board]] | P4-3 | quadcopter body   | Phantom 4 |
 | [[Antenna and Compass Leg board\|WM330 Antenna and Compass Leg board]] |  | quadcopter body   | Phantom 4 |
-| [[Camera Encoder board\|WM330 Camera Encoder board]]   |  | quadcopter body   | Phantom 4 |
-| [[Camera Sensor board\|WM330 Camera Sensor board]]     |  | quadcopter body   | Phantom 4 |
-| [[ESC Center Left/Right board\|WM330 ESC Center Left Right board]] |  | quadcopter body   | Phantom 4 |
+| [[Camera Encoder board\|WM330 Camera Encoder board]]   |  | gimbal w/camera   | Phantom 4 |
+| [[Camera Sensor board\|WM330 Camera Sensor board]]     |  | gimbal w/camera   | Phantom 4 |
+| [[ESC Center Left/Right board\|WM330 ESC Center Left Right board]] | P4-44 P4-45 | quadcopter body   | Phantom 4 |
 | [[Flight Controller board\|WM330 Flight Controller board]] |  | quadcopter body   | Phantom 4 |
-| [[Gimbal Master Control board\|WM330 Gimbal Master Control board]] |  | quadcopter body   | Phantom 4 |
-| [[Gimbal Power and SD, aka PTZ board\|WM330 Gimbal Power and SD PTZ board]] |  | quadcopter body   | Phantom 4 |
-| [[Gimbal Roll & Yaw Motor ESC board\|WM330 Gimbal Roll Yaw Motor ESC board]] |  | quadcopter body   | Phantom 4 |
-| [[Receiver Main Processor 3-in-1 board\|WM330 Receiver Main Processor 3-in-1 board]] |  | quadcopter body   | Phantom 4 |
+| [[Gimbal Master Control board\|WM330 Gimbal Master Control board]] |  | gimbal w/camera   | Phantom 4 |
+| [[Gimbal Power and SD, aka PTZ board\|WM330 Gimbal Power and SD PTZ board]] |  | gimbal w/camera   | Phantom 4 |
+| [[Gimbal Roll & Yaw Motor ESC board\|WM330 Gimbal Roll Yaw Motor ESC board]] |  | gimbal w/camera   | Phantom 4 |
+| [[Receiver Main Processor 3-in-1 board\|WM330 Receiver Main Processor 3-in-1 board]] | P4-15 | quadcopter body   | Phantom 4 |
 | [[VPS Module board\|WM330 VPS Module board]]           |  | quadcopter body   | Phantom 4 |
 
 ## Inspire 1
