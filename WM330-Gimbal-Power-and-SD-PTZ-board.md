@@ -10,7 +10,7 @@
 
 # Function
 
-TODO
+Contains power regulators for camera, and micro-SD card slot on which Ambarella writes compressed video streams and photos.
 
 # Variants
 
