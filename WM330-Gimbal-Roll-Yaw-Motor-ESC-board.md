@@ -10,7 +10,7 @@
 
 # Function
 
-TODO
+Contains two small Electronic Speed Controllers used for diving gimbal motors.
 
 # Variants
 
