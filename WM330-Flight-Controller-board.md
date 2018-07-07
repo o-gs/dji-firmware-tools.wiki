@@ -10,7 +10,7 @@
 
 # Function
 
-TODO
+Flight controller board is soldered at the top of a damper board. The damper board reduces vibration FC receives, and provides sockets for Flat Film Wire cables which connects it to [[ESC boards|WM330 ESC Center Left Right board]] and [[3-in-1 board|WM330 Receiver Main Processor 3-in-1 board]]. Flight Controller CPU runs Real-Time Operating System which acquires readings from all sensors and sends control signals to motors ESC units.
 
 # Variants
 
