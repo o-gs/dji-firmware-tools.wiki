@@ -10,7 +10,7 @@
 
 # Function
 
-Visual Positioning System board, contains ultrasonic speaker and microphone, making up a sonar.
+Visual Positioning System Sonar board, contains ultrasonic speaker and microphone, allowing to determine the distance from ground.
 
 # Variants
 
@@ -50,11 +50,11 @@ The following service pads exist on this board:
 
 Top of a P01554.04 board:
 
-[![WM330 VPS Module board v4 A top](WM330-photos/WM330-VPS-Module-boardv4a-top-mq.jpg)](WM330-photos/WM330-VPS-Module-boardv4a-top.png)
+[![WM330 VPS Sonar board v4 A top](WM330-photos/WM330-VPS-Sonar-boardv4a-top-mq.jpg)](WM330-photos/WM330-VPS-Sonar-boardv4a-top.png)
 
 Bottom of the P01554.04 board:
 
-[![WM330 VPS Module board v4 A bottom](WM330-photos/WM330-VPS-Module-boardv4a-btm-mq.jpg)](WM330-photos/WM330-VPS-Module-boardv4a-btm.png)
+[![WM330 VPS Sonar board v4 A bottom](WM330-photos/WM330-VPS-Sonar-boardv4a-btm-mq.jpg)](WM330-photos/WM330-VPS-Sonar-boardv4a-btm.png)
 
 # Schematics
 
