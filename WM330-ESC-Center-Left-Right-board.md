@@ -10,7 +10,7 @@
 
 # Function
 
-TODO
+Both Left and Right board contains two Electronic Speed Control circuits responsible for driving motors. Each ESC consists of 6 high-power MOSFET transistors, driving circuit which switches these transistors, and micro-controller responsible for monitoring the ESC circuit and providing status to [[Flight Controller|WM330 Flight Controller board]].
 
 # Variants
 
