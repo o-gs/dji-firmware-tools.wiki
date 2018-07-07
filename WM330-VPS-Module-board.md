@@ -18,7 +18,7 @@ The known variants are listed below.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO | First version. |
+| P01554.04 | First version. |
 
 # Parts
 
@@ -48,13 +48,13 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a TODO board:
+Top of a P01554.04 board:
 
-[![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-VPS-boardv4a-top-mq.jpg)](WM330-photos/WM330-VPS-boardv4a-top.png)
+[![WM330 VPS Module board v4 A top](WM330-photos/WM330-VPS-Module-boardv4a-top-mq.jpg)](WM330-photos/WM330-VPS-Module-boardv4a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01554.04 board:
 
-[![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-VPS-boardv4a-btm-mq.jpg)](WM330-photos/WM330-VPS-boardv4a-btm.png)
+[![WM330 VPS Module board v4 A bottom](WM330-photos/WM330-VPS-Module-boardv4a-btm-mq.jpg)](WM330-photos/WM330-VPS-Module-boardv4a-btm.png)
 
 # Schematics
 
