@@ -9,9 +9,11 @@
 
 # Target
 
-The module programs the STM32F407 micro-controller. Location of this chip:
-- in P3X and P3S, it is on [[WM320 Gimbal top board]]
-- in P3C and P3XW, it is on [[WM321 Gimbal top board]]
+The module programs internal flash of a micro-controller. Location and type of the chip:
+- in P3X and P3S, it is STM32F407 on [[WM320 Gimbal top board]]
+- in P3C and P3XW, it is STM32F407 on [[WM321 Gimbal top board]]
+- in P4, it is STM32F303 on [[WM330 Gimbal Master Control board]]
+- in Mavic, it is STM32F303 on [[WM220 Gimbal Sensor Control board]]
 - in other products, the location is unknown
 
 # Purpose
