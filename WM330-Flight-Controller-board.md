@@ -18,7 +18,10 @@ The known variants are listed below.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO | First version. |
+| P01551.06 | FC Core board first version. |
+| P01419.5 | FC Damper and Connectors board first version. |
+| P01551.10 | FC Core board. |
+| P01419.7 | FC Damper and Connectors board. |
 
 # Parts
 
@@ -113,27 +116,27 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a TODO board:
+Top of a P01551.06 board on P01419.5 board:
 
 [![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Flight-Controller-boardv05a-top-mq.jpg)](WM330-photos/WM330-Flight-Controller-boardv05a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01551.06 board on P01419.5 board:
 
 [![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Flight-Controller-boardv05a-btm-mq.jpg)](WM330-photos/WM330-Flight-Controller-boardv05a-btm.png)
 
-Top of a TODO board:
+Top of a P01551.10 board on P01419.7 board:
 
 [![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Flight-Controller-boardv10a-top-mq.jpg)](WM330-photos/WM330-Flight-Controller-boardv10a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01551.10 board on P01419.7 board:
 
 [![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Flight-Controller-boardv10a-btm-mq.jpg)](WM330-photos/WM330-Flight-Controller-boardv10a-btm.png)
 
-Top of a TODO board:
+Top of another P01551.10 board on P01419.7 board:
 
 [![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Flight-Controller-boardv10b-top-mq.jpg)](WM330-photos/WM330-Flight-Controller-boardv10b-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01551.10 board on P01419.7 board:
 
 [![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Flight-Controller-boardv10b-btm-mq.jpg)](WM330-photos/WM330-Flight-Controller-boardv10b-btm.png)
 
