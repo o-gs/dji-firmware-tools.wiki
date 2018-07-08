@@ -36,15 +36,80 @@ The board contains one connector:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| ESC A | 12-pin Flat Film Wire connector |
+| ESC B | 35-pin Flat Film Wire connector |
+| 3IN1 | 31-pin Flat Film Wire connector |
 
 # Service interfaces
+
+## Service pads on FC Core board
 
 The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| GND |  |
+| 3V3 |  |
+| JTAGSEL |  |
+| CLK |  |
+| DIO |  |
+| ERASE |  |
+| TXDO |  |
+| RXDO |  |
+| 3V3 |  |
+| MISO |  |
+| SCK |  |
+| CAN1_T |  |
+| CAN1_R |  |
+| SCK_MAM |  |
+| TEST |  |
+| RST |  |
+| GND |  |
+| 5V |  |
+| SS |  |
+| MISO |  |
+| MOSI |  |
+| VCC3V6 |  |
+| GND |  |
+
+## Service pads on FC Damping board
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| GND |  |
+| 3V6 |  |
+| 5V |  |
+| B_RX |  |
+| IO_1 |  |
+| T3 |  |
+| T1 |  |
+| SCL2 |  |
+| VBAT |  |
+| SDA2 |  |
+| IOO |  |
+| BR |  |
+| PWM1 |  |
+| PWM2 |  |
+| PWM3 |  |
+| PWM4 |  |
+| 3D |  |
+| 3A |  |
+| T4 |  |
+| R1 |  |
+| R2 |  |
+| T6 |  |
+| SDA0 |  |
+| SCL0 |  |
+| DM |  |
+| DP |  |
+| T2 |  |
+| BR |  |
+| R4 |  |
+| IO1 |  |
+| BG |  |
+| R6 |  |
 
 # Board view
 
