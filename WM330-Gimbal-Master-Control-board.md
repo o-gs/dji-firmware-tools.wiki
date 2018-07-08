@@ -18,7 +18,8 @@ The known variants are listed below.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO | First version. |
+| P01365.6 | First version. |
+| P01365.10 |  |
 
 # Parts
 
@@ -28,7 +29,9 @@ The known variants are listed below.
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| STM32F303 | [[m0400\|Firmware m0400]] | Gimbal master control; provides gimbal arm microcontrollers with proper signals to ensure stabilization and responsiveness to user commands. |
 
 # External interfaces
 
@@ -48,21 +51,21 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a TODO board:
-
-[![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Gimbal-Master-Control-boardv10a-top-mq.jpg)](WM330-photos/WM330-Gimbal-Master-Control-boardv10a-top.png)
-
-Bottom of the TODO board:
-
-[![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Gimbal-Master-Control-boardv10a-btm-mq.jpg)](WM330-photos/WM330-Gimbal-Master-Control-boardv10a-btm.png)
-
-Top of a TODO board:
+Top of a P01365.6 board:
 
 [![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Gimbal-Master-Control-boardv6a-top-mq.jpg)](WM330-photos/WM330-Gimbal-Master-Control-boardv6a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01365.6 board:
 
 [![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Gimbal-Master-Control-boardv6a-btm-mq.jpg)](WM330-photos/WM330-Gimbal-Master-Control-boardv6a-btm.png)
+
+Top of a P01365.10 board:
+
+[![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Gimbal-Master-Control-boardv10a-top-mq.jpg)](WM330-photos/WM330-Gimbal-Master-Control-boardv10a-top.png)
+
+Bottom of the P01365.10 board:
+
+[![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Gimbal-Master-Control-boardv10a-btm-mq.jpg)](WM330-photos/WM330-Gimbal-Master-Control-boardv10a-btm.png)
 
 # Schematics
 
