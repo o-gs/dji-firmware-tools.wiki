@@ -13,9 +13,9 @@ Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed b
 | [[Gimbal driver roll\|WM320 Gimbal driver roll]]        | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
 | [[Gimbal driver pitch\|WM320 Gimbal driver pitch]]      | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
 | [[Camera sensor board\|WM320 Camera sensor board]]      | P3-05 P3-06 | gimbal w/camera   | Phantom 3 Pro/Adv |
-| [[RC Main board\|GL300 Main board]]                     | P3-10       | remote controller | Phantom 3 Pro/Adv |
-| [[RC Interface board\|GL300 Interface board]]           | P3-10       | remote controller | Phantom 3 Pro/Adv |
-| [[RC 5G8 RF board\|GL300 5G8 RF board]]                 | P3-10       | remote controller | Phantom 3 Pro/Adv |
+| [[RC Main board\|GL300 Main board]]                     | P3-10       | remote controller | Ph3 Pro/Adv, Ph4 |
+| [[RC Interface board\|GL300 Interface board]]           | P3-10       | remote controller | Ph3 Pro/Adv, Ph4 |
+| [[RC 5G8 RF board\|GL300 5G8 RF board]]                 | P3-10       | remote controller | Ph3 Pro/Adv, Ph4 |
 | [[Battery Intelligent board\|P3 Battery Intelligent board]] | P3-12   | battery           | Phantom 3 (all)   |
 
 ## Phantom 3 Std
@@ -52,9 +52,12 @@ Known boards of DJI Phantom 4 (sometimes called Ph4 Standard) are listed below:
 | [[Gimbal Master Control board\|WM330 Gimbal Master Control board]] |  | gimbal w/camera   | Phantom 4 |
 | [[Gimbal Power and SD, aka PTZ board\|WM330 Gimbal Power and SD PTZ board]] |  | gimbal w/camera   | Phantom 4 |
 | [[Gimbal Roll & Yaw Motor ESC board\|WM330 Gimbal Roll Yaw Motor ESC board]] |  | gimbal w/camera   | Phantom 4 |
-| [[GPS Module board\|P3 P4 GPS Module board]]           |        | quadcopter body   | Phantom 4 |
+| [[GPS Module board\|P3 P4 GPS Module board]]           |        | quadcopter body   | Ph3 Pro/Adv, Ph4 |
 | [[Receiver Main Processor 3-in-1 board\|WM330 Receiver Main Processor 3-in-1 board]] | P4-15 | quadcopter body   | Phantom 4 |
 | [[VPS Sonar board\|WM330 VPS Sonar board]]           |  | quadcopter body   | Phantom 4 |
+| [[RC Main board\|GL300 Main board]]                     | P4-18       | remote controller | Ph3 Pro/Adv, Ph4 |
+| [[RC Interface board\|GL300 Interface board]]           | P4-18       | remote controller | Ph3 Pro/Adv, Ph4 |
+| [[RC 5G8 RF board\|GL300 5G8 RF board]]                 | P4-18       | remote controller | Ph3 Pro/Adv, Ph4 |
 
 ## Inspire 1
 Known boards of DJI Inspire 1 (WM610) are listed below:
