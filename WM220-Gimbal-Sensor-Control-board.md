@@ -27,16 +27,18 @@ Only one version of the module is known.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | STM32F303CBT6 GH26R CHN GH1001 | 1 |  |  |  |
-| PA 7CA | 1 |  |  |  |
+| PA 7CA / PA 6JA | 2 |  |  |  |
 | N24.0 R11 SC067A | 1 |  |  |  |
 | T120 PwA9 | 1 |  |  |  |
 | W1A 56 | 1 |  |  |  |
+| AEUG | 1 |  |  |  |
+| AEKF | 1 |  |  |  |
 
 # Programming
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| STM32F303 | [[m0400\|Firmware m0400]] | Gimbal master control; provides gimbal arm microcontrollers with proper signals to ensure stabilization and responsiveness to user commands. |
+| STM32F303 | [[m0400\|Firmware m0400]] | Gimbal master control; provides gimbal arm micro-controllers with proper signals to ensure stabilization and responsiveness to user commands. |
 
 # External interfaces
 
@@ -86,8 +88,8 @@ The following service pads exist on this board:
 | PGND |  |
 | VBAT |  |
 | PITCH |  |
-| SWCLK |  |
-| SWDIO |  |
+| SWCLK | JTAG test clock / Serial Wire Debug Clock |
+| SWDIO | JTAG test mode selection / Serial Wire Debug I/O |
 | TX1 |  |
 | RX1 |  |
 | GND |  |
