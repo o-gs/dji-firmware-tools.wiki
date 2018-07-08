@@ -26,11 +26,17 @@ Only one version of the module is known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| STM32F303CBT6 GH26R CHN GH1001 | 1 |  |  |  |
+| PA 7CA | 1 |  |  |  |
+| N24.0 R11 SC067A | 1 |  |  |  |
+| T120 PwA9 | 1 |  |  |  |
+| W1A 56 | 1 |  |  |  |
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| STM32F303 | [[m0400\|Firmware m0400]] | Gimbal master control; provides gimbal arm microcontrollers with proper signals to ensure stabilization and responsiveness to user commands. |
 
 # External interfaces
 
