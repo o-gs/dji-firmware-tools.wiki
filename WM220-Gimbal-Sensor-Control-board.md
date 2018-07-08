@@ -10,7 +10,7 @@
 
 # Function
 
-The board contains gimbal controller and Camera Sensor interface. It is a hub for all signals going to and from the Gimbal and Camera Sensor.
+The board contains gimbal controller and Camera Sensor interface. It is a hub for all signals going to and from the Gimbal and [[Camera Sensor|WM220 Camera Sensor board]].
 
 # Variants
 
@@ -40,7 +40,51 @@ TODO
 
 # Service interfaces
 
-No service pads exist on this board.
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| 3V6 |  |
+| GPIO1 |  |
+| GPIO2 |  |
+| H1_YAW |  |
+| H2_YAW |  |
+| H1_PITCH |  |
+| INT |  |
+| SCK |  |
+| MISO |  |
+| MOSI |  |
+| A3 |  |
+| B3 |  |
+| C3 |  |
+| C_N |  |
+| H1_ROLL |  |
+| H2_ROLL |  |
+| A1 |  |
+| B1 |  |
+| C1 |  |
+| A2 |  |
+| B2 |  |
+| C2 |  |
+| B_N |  |
+| GND |  |
+| IVA |  |
+| A_N |  |
+| 3V3_M |  |
+| TX |  |
+| RX |  |
+| LUB |  |
+| CS1 |  |
+| 26M |  |
+| CLK |  |
+| PGND |  |
+| VBAT |  |
+| PITCH |  |
+| SWCLK |  |
+| SWDIO |  |
+| TX1 |  |
+| RX1 |  |
+| GND |  |
 
 # Board view
 
