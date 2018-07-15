@@ -52,8 +52,8 @@ The following service pads exist on this board:
 
 # Board view
 
-No photos available.
+Photos of the board are available in [RC-groups thread](https://www.rcgroups.com/forums/showthread.php?2269089-Phantom-2-Central-Board-Schematic).
 
 # Schematics
 
-No schematics available.
+Schematic is available in [RC-groups thread](https://www.rcgroups.com/forums/showthread.php?2269089-Phantom-2-Central-Board-Schematic).
