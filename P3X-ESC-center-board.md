@@ -10,7 +10,7 @@
 
 # Function
 
-The ESC center board contains all four Electronic Speed Control circuits of the quadcopter. Flight controller (also called Main Controller) is placed on a separate board, soldered at the top of the ESC center board. This board also acts as a relay for connectors which link all other modules to the Flight Controller.
+The ESC & Center board contains all four Electronic Speed Control circuits of the quadcopter. Flight controller (also called Main Controller) is placed on a separate board, soldered at the top of the ESC & Center board. This board also acts as a relay for connectors which link all other modules to the Flight Controller.
 
 # Variants
 
