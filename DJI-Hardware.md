@@ -1,3 +1,27 @@
+## Phantom 2 H3-xD
+Known boards of DJI Phantom 2 with H3-2D or H3-3D gimbal (P330Z) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Center board\|P330 Center board]]                    | P2-25       | quadcopter body   | Phantom 2 (all)   |
+| [[ESC board\|P330 ESC green red board]]                | P2-05 P2-06 | quadcopter body   | Phantom 2 (all)   |
+
+## Phantom 2 Vision
+Known boards of DJI Phantom 2 Vision (PV330) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Center board\|P330 Center board]]                    | P2-25       | quadcopter body   | Phantom 2 (all)   |
+| [[ESC board\|P330 ESC green red board]]                | P2V-06 P2V-07 | quadcopter body | Phantom 2 (all)   |
+
+## Phantom 2 Vision Plus
+Known boards of DJI Phantom 2 Vision Plus (PV331) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Center board\|P330 Center board]]                    | P2-25       | quadcopter body   | Phantom 2 (all)   |
+| [[ESC board\|P330 ESC green red board]]                | P2V-06 P2V-07 | quadcopter body | Phantom 2 (all)   |
+
 ## Phantom 3 Pro/Adv
 Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed below:
 
