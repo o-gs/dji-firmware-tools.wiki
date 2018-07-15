@@ -52,8 +52,8 @@ The following service pads exist on this board:
 
 # Board view
 
-No photos available.
+Photos of the board are available in [RC-groups thread](https://www.rcgroups.com/forums/showthread.php?2264946-Phantom-2-ESC-modules-Repair-Info-LED-control).
 
 # Schematics
 
-No schematics available.
+Schematic is available in [RC-groups thread](https://www.rcgroups.com/forums/showthread.php?2264946-Phantom-2-ESC-modules-Repair-Info-LED-control).
