@@ -18,7 +18,7 @@ There are multiple versions of the board.
 
 | Marking            | Overview |
 | ------------------ | ---------------------- |
-| TODO          |  |
+| WM 301 BLDC V2     |  |
 
 # Parts
 
@@ -40,7 +40,9 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| A,B,C | High current pads to motors |
+| V,G | High current power input |
+| CTRL | 4-pin socket |
 
 # Service interfaces
 
