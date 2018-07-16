@@ -52,6 +52,8 @@ Connectors on the board are:
 | BAT-V,BAT-G | High current pads for battery connector |
 | GPS | 4-pin pads; for soldering in GPS |
 | TEMP | 2-pin pads |
+| G,V,B | 3-pin pads |
+| N,R,T,G | 4-pin pads |
 
 # Service interfaces
 
