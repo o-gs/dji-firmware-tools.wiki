@@ -18,7 +18,7 @@ There are multiple versions of the board.
 
 | Marking            | Overview |
 | ------------------ | ---------------------- |
-| TODO          |  |
+| P330CB-H3-2D V2    |  |
 
 # Parts
 
@@ -40,7 +40,18 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| M1,M2,M3,M4 | 4-pin socket to ESC; JST GHR-xxV-S Series |
+| FAN | 3-pin socket; JST GHR-xxV-S Series |
+| CAN | 4-pin socket; JST GHR-xxV-S Series; fitting plug Molex Micro-Fit 3.0 43640 - 43645 |
+| EXP | 6-pin socket; JST GHR-xxV-S Series |
+| SMB | 2-pin socket; Molex PicoBlade 51021 |
+| COMP | 5-pin socket; Molex PicoBlade 51021 |
+| CAM | 6-pin socket; Molex PicoBlade 51021 |
+| ZENMUSE | 8-pin socket; Molex PicoBlade 51021 |
+| Mx-V,Mx-G | High current pads, for each arm |
+| BAT-V,BAT-G | High current pads for battery connector |
+| GPS | 4-pin pads; for soldering in GPS |
+| TEMP | 2-pin pads |
 
 # Service interfaces
 
