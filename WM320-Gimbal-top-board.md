@@ -118,9 +118,9 @@ The following service pads exist on this board:
 | URAT2_RX | 3.3V UART? |
 | URAT2_TX | 3.3V UART? |
 | GND | Ground, connected connected to all other ground pads |
-| MCLR_N |  |
-| PGED |  |
-| PGEC |  |
+| MCLR_N | DSPIC33 [Master Clear Pin External Reset](http://microchipdeveloper.com/8bit:mclr) Negated  |
+| PGED | DSPIC33 related pin |
+| PGEC | DSPIC33 related pin |
 | 3.3VD | Regulated 3.3V power |
 | GND | Ground, supplied from ESC Center board. |
 | 12V | Regulated 12V power, supplied from ESC Center board |
