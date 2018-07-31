@@ -28,7 +28,7 @@ There are multiple versions of the board.
 | --------------------- | ----:| ---- | -------- | ------------- |
 | Micron 5KM12 D9NLC GZPC | 1 | 60-ball FBGA | MT46V16M16CY-5B:M Automotive DDR SDRAM, 4 Meg x 16 x 4 banks | [description](https://www.micron.com/parts/dram/ddr-sdram/mt46v16m16cy-5b-ait) |
 | Atheros AR9312 8B1A | 1 |  |  |  |
-| Winbond 25084FVSIG 1452 | 1 |  |  |  |
+| Winbond 25Q64FVSIG 1452 | 1 |  | 64MBit Serial NOR Flash Memory | [description](http://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q64FV) |
 | SiGe 2565T 510GR | 2 |  |  |  |
 | SKY2 5405 | 2 |  |  |  |
 | SKY 3348 | 2 |  |  |  |
@@ -37,7 +37,7 @@ There are multiple versions of the board.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| AR9312, MT46V16M16 |  | Programming for the WiFi video transmission relay |
+| AR9312, 25Q64FV, MT46V16M16 |  | Programming for the WiFi video transmission relay |
 
 # External interfaces
 
