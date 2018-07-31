@@ -53,16 +53,16 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TX1 |  |
-| RX1 |  |
+| TX1 | UART transmit |
+| RX1 | UART receive |
 | GND |  |
 | GPIO16 |  |
 | GND |  |
 | 3V6 |  |
 | GND |  |
 | 3V6 |  |
-| TX0 |  |
-| RX0 |  |
+| TX0 | UART transmit; Atheros system console |
+| RX0 | UART receive; Atheros system console |
 | GND |  |
 | 3V3 |  |
 | GPIO_4 |  |
@@ -70,8 +70,8 @@ The following service pads exist on this board:
 | TXD1 |  |
 | DEV |  |
 | HOST |  |
-| D+ |  |
-| D- |  |
+| D+ | USB D+ |
+| D- | USB D- |
 
 # Board view
 
