@@ -35,7 +35,9 @@ There are multiple versions of the board.
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| TODO |  |  |
 
 # External interfaces
 
@@ -51,7 +53,25 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| TX1 |  |
+| RX1 |  |
+| GND |  |
+| GPIO16 |  |
+| GND |  |
+| 3V6 |  |
+| GND |  |
+| 3V6 |  |
+| TX0 |  |
+| RX0 |  |
+| GND |  |
+| 3V3 |  |
+| GPIO_4 |  |
+| TXD3 |  |
+| TXD1 |  |
+| DEV |  |
+| HOST |  |
+| D+ |  |
+| D- |  |
 
 # Board view
 
