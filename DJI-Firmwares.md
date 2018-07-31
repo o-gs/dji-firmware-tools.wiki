@@ -30,5 +30,5 @@ Known firmware modules for DJI products are listed below:
 | [[m2001\|Firmware m2001]] | [[GL300 Main board]] | C1_FW, P3S_FW, P3XS_FW, P3X_FW | RC FPGA bitstream |
 | [[m2002\|Firmware m2002]] | [[GL300 Main board]] | C1_FW, P3S_FW, P3XS_FW, P3X_FW | RC FPGA bitstream |
 | [[m2003\|Firmware m2003]] | [[GL300 Main board]] | C1_FW | RC FPGA bitstream |
-| [[ublox M8\|Firmware ublox M8]] | [[P3X GPS Module board]] | n/a | GPS programming |
+| [[ublox M8\|Firmware ublox M8]] | [[P3 P4 GPS Module board]] | n/a | GPS programming |
 | [[DSPIC33 gimbal arm\|Firmware DSPIC33 gimbal arm]] | [[WM320 Gimbal top board]], [[WM320 Gimbal driver roll]], [[WM320 Gimbal driver pitch]] | n/a | Gimbal arm control |
