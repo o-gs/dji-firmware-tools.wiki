@@ -26,7 +26,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| Micron 5KM12 D9NLC GZPC | 1 |  |  |  |
+| Micron 5KM12 D9NLC GZPC | 1 | 60-ball FBGA | MT46V16M16CY-5B:M Automotive DDR SDRAM, 4 Meg x 16 x 4 banks | [description](https://www.micron.com/parts/dram/ddr-sdram/mt46v16m16cy-5b-ait) |
 | Atheros AR9312 8B1A | 1 |  |  |  |
 | Winbond 25084FVSIG 1452 | 1 |  |  |  |
 | SiGe 2565T 510GR | 2 |  |  |  |
@@ -37,7 +37,7 @@ There are multiple versions of the board.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| AR9312, MT46V16M16 |  | Programming for the WiFi video transmission relay |
 
 # External interfaces
 
