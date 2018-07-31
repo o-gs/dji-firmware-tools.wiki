@@ -10,7 +10,7 @@
 # Target
 
 The firmware programs internal flash of the u-blox M8 GNSS chip. Location of this chip:
-* in P3X and P3S it is on [[GPS Module board|P3X GPS Module board]]
+* in P3X and P3S it is on [[GPS Module board|P3 P4 GPS Module board]]
 * in other products, it is on their respective GPS boards
 
 # Purpose
