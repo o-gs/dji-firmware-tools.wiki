@@ -46,7 +46,7 @@ Full list of known components is presented in the table.
 | TK2S 519 | 1 |  | Quartz oscillator? |  |
 | T120 MeLS | 1 |  | Quartz oscillator, 12 MHz |  |
 | 24.000 53 Rite | 1 |  | Quartz oscillator, 24 MHz |  |
-| Altera Cyclone V 5CEFA4U19I7 | 1 | 484-ball UFBGA | FPGA; Cyclone V E model 5CEA4, temp. range -40 to 100 deg C; Lightbridge digital part | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
+| Altera Cyclone V 5CEFA4U19I7 | 1 | 484-ball UFBGA | FPGA; Cyclone V E model 5CEA4, temp. range -40 to 100 deg C; Lightbridge digital part; handles input and output data streams of the RF transceiver | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
 | CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 | 56-lead 8x8 QFN | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 
 ## Version P01007.08 components
@@ -78,8 +78,8 @@ Full list of known components is presented in the table.
 | VS6 U | 1 |  |  |  |
 | CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 |  | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 | PA 5206 WNSA | 2 |  |  |  |
-| Artosyn AR8003 CAK841 1603 | 1 |  | RF transciever |  |
-| Artosyn AR8001 612P6042 | 1 |  | Video encoder |  |
+| Artosyn AR8003 CAK841 1603 | 1 |  | Lightbridge RF transciever |  |
+| Artosyn AR8001 612P6042 | 1 |  | Lightbridge Data encoder; handles input and output data streams of the RF transceiver |  |
 
 # Programming
 
