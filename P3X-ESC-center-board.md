@@ -35,7 +35,7 @@ There are multiple versions of the board, divided into two major lines.
 | 585379 357 XY 434 | 1 |  | 8-legged chip; two transistors for LM25116? |  |
 | S2AJ3 LM25116 32 / 56A3F7U LM25116 MH | 1 |  | LM25116 6-42V Wide Vin, Current Mode Synchronous Buck Controller; used to prepare 12V line | [description](http://www.ti.com/product/LM25116) |
 | CAP PY 220 V TZ | 3 |  | electrolytic capacitor  |  |
-| W1A 53 | 4 |  | PMST3904 NPN switching transistor; used for LED driving |  |
+| W1A 53 | 4 |  | PMST3904 NPN switching transistor; used for LED driving | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | 312FV | 4 |  | 8-legged chip |  |
 | 54531 TI 56A | 2 |  | TPS54531 3.5V to 28V Input, 5A, 570kHz Step-Down Converter with Eco-mode; used to prepare 5V and 3V8 lines | [description](http://www.ti.com/product/TPS54531) |
 | 6524 GV5024 | 24 |  | ESC High Power MOSFET |  |
