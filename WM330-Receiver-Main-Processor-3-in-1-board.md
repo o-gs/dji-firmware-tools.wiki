@@ -28,12 +28,12 @@ The known variants are listed below.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | LC1860 | 1 |  |  |  |
-| AR8001 | 1 |  |  |  |
-| AR8003 | 1 |  |  |  |
 | Myriad 2 | 1 |  |  |  |
 | Lattice LCMXO3L-2100C-6BG256I | 1 |  | Lattice FPGA |  |
-| STM32F103 | 1 |  |  |  |
 | LPC1549 | 1 |  |  |  |
+| STM32F 103CBU6 GH24W 93 CHN 536 | 1 |  | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
+| Artosyn AR8003 CAK841 1603 | 1 |  | Lightbridge RF transciever |  |
+| Artosyn AR8001 612P6042 | 1 |  | Lightbridge Data encoder |  |
 
 # Programming
 
