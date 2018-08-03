@@ -27,7 +27,13 @@ The known variants are listed below.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| LC1860 | 1 |  |  |  |
+| AR8001 | 1 |  |  |  |
+| AR8003 | 1 |  |  |  |
+| Myriad 2 | 1 |  |  |  |
+| Lattice LCMXO3L-2100C-6BG256I | 1 |  | Lattice FPGA |  |
+| STM32F103 | 1 |  |  |  |
+| LPC1549 | 1 |  |  |  |
 
 # Programming
 
