@@ -37,7 +37,7 @@ The known variants have only minor differences.
 | T120 MfNA | 1 |  |  |  |
 | INVENSENSE MPU-6050 D4F971L81 EL T530 E | 1 |  | TDK Six-Axis (Gyro + Accelerometer) MEMS MotionTracking Devices | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/) |
 | CYY TYF 5327 | 1 |  |  |  |
-| W1A 55 | 1 |  |  |  |
+| W1A 55 | 1 |  | PMST3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 
 # Programming
 
