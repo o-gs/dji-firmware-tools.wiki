@@ -35,7 +35,7 @@ Variants of the board itself:
 | 77614-1 89193.1 | 1 |  |  |  |
 | 78x | 1 |  |  |  |
 | ACPD4GD21D3 EDA5167KB | 1 |  |  |  |
-| W1A 6o | 17 |  |  |  |
+| W1A 6o | 17 |  | PMST3904 NPN switching transistor; used for LED driving | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | Leadcore LC1160 S259x8916 403 HA6956 | 1 |  |  |  |
 | Leadcore LC1860C 2F21716-323 HM842 08 ARM | 1 |  |  |  |
 | 7AA98 JWB30 19TY | 1 |  |  |  |
