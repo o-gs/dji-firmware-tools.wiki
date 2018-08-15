@@ -83,6 +83,9 @@ The module is usually unencrypted, but there are encrypted versions too.
 
 The unencrypted firmware is a memory image of ARM binary. During startup, it is being loaded into memory at constant address and executed by a loader. Such memory images are usually prepared by first linking the file with all libraries, and then using ```objcopy -O binary``` to get the final file without ELF header. The ELF header can be re-created if the address and boundaries of sections are known.
 
+Base address is:
+- 0x08008000 in P3X and P3S
+
 # OS and Libraries
 
 TODO
