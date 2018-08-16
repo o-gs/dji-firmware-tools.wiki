@@ -192,6 +192,10 @@ Transmission configuration is 115200 8N1. It uses 3.3V logic.
 
 If you can't see any message, it is possible that the DaVinci chip cannot boot from NAND memory. To be sure, short BT00 and BT01 to 3.3V - this will cause it boot from internal ROM, and you should see continuous stream of "BOOTME" messages at serial console. If you can't see these, either your FTDI setup does not work or your DaVinci chip is dead.
 
+## Ethernet interface
+
+The DaVinci chip features Ethernet interface. The interface in normally not configured, but firmware contains a script to bring it up: `eth0config`. The script will configure DaVinci IP to `192.168.1.10`.
+
 ## Video input interface
 
 The DaVinci chip receives video from [[Ambarella SoC|Firmware m0100]]. The video is transmitted as HDMI YUV signal to DaVinci HDMI input.
