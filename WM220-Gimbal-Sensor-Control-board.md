@@ -30,9 +30,9 @@ Only one version of the module is known.
 | PA 7CA / PA 6JA | 2 |  |  |  |
 | N24.0 R11 SC067A | 1 |  |  |  |
 | T120 PwA9 | 1 |  |  |  |
-| W1A 56 | 1 |  |  |  |
+| W1A 56 | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | AEUG | 1 |  |  |  |
-| AEKF | 1 |  |  |  |
+| AEKF | 1 | SOT23-8 | MAX3051EKA+T 1Mbps, Low-Supply-Current CAN Transceiver | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
 
 # Programming
 
