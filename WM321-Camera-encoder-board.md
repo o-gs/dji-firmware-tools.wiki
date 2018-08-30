@@ -51,7 +51,33 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| U0RX |  |
+| U0TX |  |
+| 5V |  |
+| GND |  |
+| A9S_3V3 |  |
+| 1.25V |  |
+| VBUS |  |
+| 3V3 |  |
+| DM |  |
+| DP |  |
+| VDD |  |
+| RST |  |
+| TDI |  |
+| TMS |  |
+| TDO |  |
+| CLK |  |
+| GND |  |
+| 1V8 |  |
+| GND |  |
+| U3_RX |  |
+| U3_TX |  |
+| ISP |  |
+| GND |  |
+| O6 |  |
+| U2TX |  |
+| U2RX |  |
+| RSTEX |  |
 
 # Board view
 
