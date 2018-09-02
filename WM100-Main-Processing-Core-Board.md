@@ -10,7 +10,7 @@
 
 # Function
 
-The board contains all processing units of Spark. It contains Flight Controller and ESC drivers, but also sensors processing and VPS, plus the main video and FPV pipeline, and radio transceiver too.
+The board contains all processing units of Spark. It contains Flight Controller, but also sensors processing and VPS, plus the main video and FPV pipeline, gimbal driver and arm motor drivers, and radio transceiver too.
 
 # Variants
 
