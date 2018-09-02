@@ -10,7 +10,7 @@
 
 # Function
 
-TODO
+The board contains all processing units of Spark. It contains Flight Controller and ESC drivers, but also sensors processing and VPS, plus the main video and FPV pipeline, and radio transceiver too.
 
 # Variants
 
@@ -57,7 +57,7 @@ Bottom of the P02110.09 board:
 
 [![WM100 Main Processing Core board v9 A bottom](WM100-photos/WM100-Main-Processing-Core-boardv9a-btm-mq.jpg)](WM100-photos/WM100-Main-Processing-Core-boardv9a-btm.png)
 
-Top of a P02960.01 board:
+Top of a P02960.01 board, with salty water damage:
 
 [![WM100 Main Processing Core board v1 A top](WM100-photos/WM100-Main-Processing-Core-boardv1a-top-mq.jpg)](WM100-photos/WM100-Main-Processing-Core-boardv1a-top.png)
 
