@@ -42,14 +42,14 @@ Several versions of the module are known.
 | V5 IIIO | 4 |  |  |  |
 | STM32F303 C8TB GH22Z 90 CHN GH 707 | 1 |  |  |  |
 | MPS1711 MP6536 H177542 | 2 |  |  |  |
-| 7C AQ C | 1 |  |  |  |
+| 7C AQ C | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication? |  |
 | K7K E2 | 1 |  |  |  |
 | Atmel ATSAME70Q21 CN 1703C AF72VA ARM | 1 |  |  |  |
 | X1FA 3N | 1 |  |  |  |
 | X0KX 12 | 1 |  |  |  |
 | AEUG | 2 |  |  |  |
 | AEUH | 4 |  |  |  |
-| PA 7CA | 1 |  |  |  |
+| PA 7CA | 1 | 3x3 UDFN/WSON | Mini Linear Regultor; part used is DI AP7361ADJ | [DI datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) |
 | 2.2 | 2 |  | Inductor for Switching Regulator |  |
 | 2R2 1702 | 1 |  | Inductor for Switching Regulator |  |
 | T4 | 3 |  |  |  |
