@@ -48,6 +48,23 @@ Several versions of the module are known.
 | X1FA 3N | 1 |  |  |  |
 | X0KX 12 | 1 |  |  |  |
 | AEUG | 2 |  |  |  |
+| AEUH | 4 |  |  |  |
+| 2.2 | 2 |  | Inductor for Switching Regulator |  |
+| 2R2 1702 | 1 |  | Inductor for Switching Regulator |  |
+| T4 | 3 |  |  |  |
+| K7K E4 | 1 |  |  |  |
+| T400 EC7Q | 1 |  |  |  |
+| OAK 1R | 3 |  |  |  |
+| V5 IIIO | 7 |  |  |  |
+| VN IIIO | 1 |  |  |  |
+| BR | 2 |  |  |  |
+| ZZ | 8 |  |  |  |
+| H141 | 1 |  |  |  |
+| K7K E4 | 1 |  |  |  |
+| C708 | 1 |  |  |  |
+| 1R0 | 1 |  | Inductor for Switching Regulator |  |
+| ATO G38 246 | 1 |  |  |  |
+| X1 | 1 |  |  |  |
 
 # Programming
 
