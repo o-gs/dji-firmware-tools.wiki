@@ -25,7 +25,29 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| B025700 TI 718 A3Y2 | 1 |  |  |  |
+| BGTAE FDMC 6679AZ | 1 |  |  |  |
+| 17578 TI 72E ME4E | 4 |  |  |  |
+| SKY85809 708TV 1708 MY | 1 |  |  |  |
+| Atheros AR1021X-CL3D FK70334K 1703 Taiwan | 1 |  |  |  |
+| R010 | 1 |  |  |  |
+| LEADCORE LC1160 S2F2 1017 300 HAK235 | 1 |  |  |  |
+| TSSF649 | 1 |  |  |  |
+| T120 MEGT | 3 |  |  |  |
+| GL850H OMA0111 7105861 | 1 |  |  |  |
+| Movidius MA2155 704-C1 532T | 1 |  |  |  |
+| T4 | 1 |  |  |  |
+| Micron 7GA98 JWB30 NH21 | 1 |  |  |  |
+| 26A0 711X | 1 |  |  |  |
+| V5 IIIO | 4 |  |  |  |
+| STM32F303 C8TB GH22Z 90 CHN GH 707 | 1 |  |  |  |
+| MPS1711 MP6536 H177542 | 2 |  |  |  |
+| 7C AQ C | 1 |  |  |  |
+| K7K E2 | 1 |  |  |  |
+| Atmel ATSAME70Q21 CN 1703C AF72VA ARM | 1 |  |  |  |
+| X1FA 3N | 1 |  |  |  |
+| X0KX 12 | 1 |  |  |  |
+| AEUG | 2 |  |  |  |
 
 # Programming
 
