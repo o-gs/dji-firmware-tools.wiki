@@ -30,7 +30,7 @@ Several versions of the module are known.
 | 17578 TI 72E ME4E | 4 |  |  |  |
 | SKY85809 708TV 1708 MY | 1 |  |  |  |
 | Atheros AR1021X-CL3D FK70334K 1703 Taiwan | 1 |  |  |  |
-| R010 | 1 |  |  |  |
+| R010 | 1 |  | Current sense resistor |  |
 | LEADCORE LC1160 S2F2 1017 300 HAK235 | 1 |  |  |  |
 | TSSF649 | 1 |  |  |  |
 | T120 MEGT | 3 |  |  |  |
@@ -49,6 +49,7 @@ Several versions of the module are known.
 | X0KX 12 | 1 |  |  |  |
 | AEUG | 2 |  |  |  |
 | AEUH | 4 |  |  |  |
+| PA 7CA | 1 |  |  |  |
 | 2.2 | 2 |  | Inductor for Switching Regulator |  |
 | 2R2 1702 | 1 |  | Inductor for Switching Regulator |  |
 | T4 | 3 |  |  |  |
