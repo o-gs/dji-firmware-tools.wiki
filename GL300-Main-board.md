@@ -39,7 +39,7 @@ Variants of the board itself:
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | Altera Cyclone V 5CEFA4U19I7 | 1 |  | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
-| NXP LPC1765 | 1 |  | Either LPC1765 or LPC1768; Cortex-M3 microcontroller | [description](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1700-cortex-m3/256kb-flash-64kb-sram-usb-tfbga100-package:LPC1765) |
+| NXP LPC1765 | 1 |  | Either LPC1765 or LPC1768; Cortex-M3 microcontroller | [description](https://www.nxp.com/products/processors-and-microcontrollers/arm-based-processors-and-mcus/lpc-cortex-m-mcus/lpc1700-cortex-m3/256kb-flash-64kb-sram-usb-tfbga100-package:LPC1765FET100) |
 | CY7C68013 | 1 |  | High-Speed USB Peripheral Controller |  |
 | C9257 TI144W 2265 | 1 |  | markings read error? |  |
 | NS S58810 17YC1 4H1 | 1 |  | National Semiconductor logo; markings read error? |  |
