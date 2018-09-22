@@ -50,6 +50,7 @@ Variants of the board itself:
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | Altera Cyclone V 5CEFA4U19I7 | 1 |  | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
+| 25Q128A | 1 |  | Serial flash storing FPGA bitstream |  |
 | NXP LPC1765FET100 8AK902.1 09 ZSD1513A | 1 |  | Cortex-M3 microcontroller | [description](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1700-cortex-m3/256kb-flash-64kb-sram-usb-tfbga100-package:LPC1765) |
 | CYUSB2014-BZX C 1525 A 33 PHI CYP 620145 | 1 |  | SuperSpeed USB Controller | [description](http://www.cypress.com/part/cyusb2014-bzxc) |
 | Analog Devices AD9363 B8CZ | 1 |  | RF Agile Transceiver | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
