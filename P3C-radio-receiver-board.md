@@ -27,6 +27,7 @@ There are multiple versions of the board.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | BK5811 | 1 |  | Low Power High Performance 5GHz GFSK Transceiver | [datasheet](https://www.hobbielektronika.hu/forum/getfile.php?id=291458) |
+| S 20 | 4 | 6-lead 1.5x1.5 QFN-33 | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
 
 # Programming
 
