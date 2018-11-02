@@ -52,6 +52,14 @@ Top of a P01828.05 board:
 
 [![WM220 Flight Ctrl board v5 A top](WM220-photos/WM220-Flight-Ctrl-boardv5a-top-mq.jpg)](WM220-photos/WM220-Flight-Ctrl-boardv5a-top.png)
 
+Top of another P01828.05 board:
+
+[![WM220 Flight Ctrl board v5 B top](WM220-photos/WM220-Flight-Ctrl-boardv5b-top-mq.jpg)](WM220-photos/WM220-Flight-Ctrl-boardv5b-top.png)
+
+Bottom of the P01828.05 board:
+
+[![WM220 Flight Ctrl board v5 B bottom](WM220-photos/WM220-Flight-Ctrl-boardv5b-btm-mq.jpg)](WM220-photos/WM220-Flight-Ctrl-boardv5b-btm.png)
+
 Bottom of IMU Unit attached to the P01828.05 board:
 
 [![WM220 IMU v1 A bottom](WM220-photos/WM220-IMU-boardv1a-btm-mq.jpg)](WM220-photos/WM220-IMU-boardv1a-btm.png)
