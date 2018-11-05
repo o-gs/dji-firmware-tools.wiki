@@ -29,6 +29,7 @@ There are multiple versions of the board.
 | STM32F407 | 1 |  |  |  |
 | DSPIC32 | 1 |  |  |  |
 | Artheros AR9342 | 1 |  |  |  |
+| CON 1-35 2-34 | 1 | SMD |  Omron XF2B-3545-31A; Flat Film Cable Connector | [datasheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-xf2b.pdf) |
 
 # Programming
 
