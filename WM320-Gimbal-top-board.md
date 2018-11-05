@@ -57,6 +57,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | T120 MhNK | 2 | 4-lead SMD 3225 | Quartz oscillator, 12 MHz |  |
 | T240 Me6P | 2 | 4-lead SMD 3225 | Quartz oscillator, 24 MHz |  |
 | C3GEC | 1 | SMD | long, plastic covered metal part, 5 or 6 pins; quartz oscillator? |  |
+| CON 1-35 2-34 | 2 | SMD |  Omron XF2B-3545-31A; Flat Film Cable Connector | [datasheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-xf2b.pdf) |
 
 # Programming
 
