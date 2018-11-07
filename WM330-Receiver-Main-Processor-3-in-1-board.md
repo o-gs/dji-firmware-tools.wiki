@@ -21,7 +21,7 @@ The known variants are listed below.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO | First version. |
+| P01396.08 |  |
 
 # Parts
 
@@ -59,11 +59,11 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a TODO board:
+Top of a P01396.08 board:
 
 [![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-top-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01396.08 board:
 
 [![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-btm-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-btm.png)
 
