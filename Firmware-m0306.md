@@ -11,6 +11,7 @@
 
 The firmware programs application part of STM32F427 micro-controller. Location of this chip:
 - in P3X, P3S, P3C and P3XW it is on [[P3 Flight Controller board|P3 Flight Controller aka MC]]
+- in WM330, it is on [[WM330 Flight Controller board]]
 - in other products, it is placed on their respective flight controller boards
 
 # Purpose
