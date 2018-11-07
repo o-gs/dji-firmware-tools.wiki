@@ -12,11 +12,12 @@
 The firmware programs STM32F103 micro-controller. Location of this chip:
 - in P3X and P3S, it is on [[P3X OFDM Receiver board]]
 - in P3C and P3XW, the module is included even though Lightbridge is not supported; maybe it programs chip of different function
+- in WM330, it is on [[WM330 Receiver Main Processor 3-in-1 board]]
 - in other products, the location is unknown
 
 # Purpose
 
-The module is a MCU of Lightbridge communication system. It configures and drives both the FPGA array and RF transciever used for Lightbridge states encoding and transmission.
+The module is a MCU of Lightbridge communication system. It configures and drives both the FPGA array and RF transceiver used for Lightbridge states encoding and transmission.
 
 # Versions
 
@@ -107,12 +108,12 @@ The most independent and direct way of flashing is to connect STM STLink USB Pro
 
 ## Flight Controller interface
 
-The module communicates to [[Flight Controller m0306|Firmware m0306]] through ribbon cable connected to [[ESC center board|P3X ESC center board]]. The communication uses one of UART interfaces of the micro-controller (either USART1, USART2 or USART3).
-Transmission configuration is 256000 8N1. It uses 3.3V logic. The packets sent through the link are in DUPC binary format. They can be captured by comm_serial2pcap, and then viewed in Wireshark with use of DUPC dissectors.
+The module communicates to [[Flight Controller m0306|Firmware m0306]] through ribbon cable connected to [[P3X ESC center board]] or [[WM330 Flight Controller board]]. The communication uses one of UART interfaces of the micro-controller (either USART1, USART2 or USART3).
+Transmission configuration is 256000 8N1. It uses 3.3V logic. The packets sent through the link are in DUPC binary format. They can be captured by `comm_serial2pcap`, and then viewed in Wireshark with use of DUPC dissectors.
 
-## Transciever interface
+## Transceiver interface
 
-The module uses SPI to talk with radio transciever. It can support both AD9363 and AR8003, as those two chips have identical interfaces (with only minimal difference in some register addresses). The transmission parameters are in conformance with AD9363 specification.
+The module uses SPI to talk with radio transceiver. It can support both AD9363 and AR8003, as those two chips have identical interfaces (with only minimal difference in some register addresses). The transmission parameters are in conformance with AD9363 specification.
 
 ## FPGA interface
 
