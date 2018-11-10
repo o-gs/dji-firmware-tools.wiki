@@ -113,3 +113,4 @@ Known boards of DJI Spark (WM100) are listed below:
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[GPS Module board\|WM100 GPS Module board]]           |             | quadcopter body   | Spark |
 | [[Main Processing Core Board\|WM100 Main Processing Core Board]] |   | quadcopter body   | Spark |
+| [[RC Main board\|GL100 Main board]]                    |             | remote controller | Spark |
