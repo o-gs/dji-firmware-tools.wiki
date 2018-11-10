@@ -38,6 +38,60 @@ Only one version of the module is known.
 | --------------------- | ---------------------- |
 | TODO |  |
 
+## FC board edge connector
+
+Pad 1 is marked with white dot.
+Here is the top connector pinout:
+
+| Pad | Function |
+| --- | --- |
+| 1 | PWM0 |
+| 2 | PWM1 |
+| 3 | PWM2 |
+| 4 | PWM3 |
+| 5 | LED? |
+| 6 |  |
+| 7 | C SDA |
+| 8 | VBAT |
+| 9 | GND |
+| 10 | 3V6 |
+| 11 | 5V |
+| 12 | GND |
+| 13 | GND |
+| 14 | C SCL |
+| 15 | CAM TX |
+| 16 | ESC TX |
+| 17 | ESC RX |
+| 18 | GPS RX |
+| 19 | GPS TX |
+| 20 | GND |
+
+The bottom connector pinout:
+
+| Pad | Function |
+| --- | --- |
+| 1 | RX VISION_SS |
+| 2 | LED GREEN |
+| 3 |  |
+| 4 | RX BAT |
+| 5 | LED RED |
+| 6 |  |
+| 7 |  |
+| 8 |  |
+| 9 | GND |
+| 10 | GPS SCL |
+| 11 | GPS SDA |
+| 12 | TX VISION_SS |
+| 13 | GND |
+| 14 |  |
+| 15 | RX CAM |
+| 16 | TX BAT |
+| 17 | GND |
+| 18 |  |
+| 19 | GND |
+| 20 |  |
+| 21 | GND |
+
 # Service interfaces
 
 The following service pads exist on this board:
