@@ -67,7 +67,7 @@ Connectors on the board are:
 | M3 VCC/G/R | LED Light 3 power |
 | M4 VCC/G/R | LED Light 4 power |
 | VCC/GND/BAT | Battery soldering pads and 2-pin connector |
-| 3-pin USB con. | micro-USB socket [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector |
+| 3-pin USB con. | micro-USB socket [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector; provides USB-to-TTL converter connected to Flight Controller, were DUML communication to external PC takes place; comm parameters are 9600 8N1 |
 | 8-pin Gimbal con. | Gimbal top board [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector |
 | 5-pin Compass con. | Compass [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector; only 4 pins used |
 | 10-pin OFDM con. | OFDM Module [ribbon cable](https://en.wikipedia.org/wiki/Ribbon_cable) connector; also provides VPS connection |
