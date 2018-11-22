@@ -35,7 +35,7 @@ There are multiple versions of the board.
 | SKY2 5405 | 2 |  |  |  |
 | SKY 3348 | 2 |  |  |  |
 | 2Fx | 2 |  |  |  |
-| AEUF | 1 |  |  |  |
+| AEUF | 1 | 8-pin SOT-23 | MAX6370KA+ Pin-Selectable Watchdog Timer | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX6369-MAX6374.pdf) |
 | OFW | 2 | 10-lead 2x1.5 UQFN-4141 | TI TS3USB221A-Q1 480 Mbps 1:2 Multiplexer/Demultiplexer Switch | [description](http://www.ti.com/product/TS3USB221A-Q1) |
 | AEKF | 2 | 5-pin SOT-23 | MAX3051EKA+T IC TXRX CAN 1MBPS |  |
 | T120 MhNK | 2 | 4-lead SMD 3225 | Quartz oscillator, 12 MHz |  |
