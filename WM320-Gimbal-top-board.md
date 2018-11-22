@@ -47,7 +47,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | W1A 52 | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | 25R6 | 1 | 3-pin SOT-23 |  |  |
 | R18 | 1 | 5-pin SOT-25 | Low Dropout Linear Voltage regulator; produced by several manufacturers, ie. UTC UR132, ON NCP585 | [UTC&nbsp;description](http://utc-ic.com/2011/0902/UR132.html) [ON&nbsp;description](http://www.onsemi.com/PowerSolutions/product.do?id=NCP585) |
-| BNA | 1 | 5-pin SOT-25 |  |  |
+| BNA | 1 | 5-pin SOT-25 | TPS71730DCKR Low-Noise, High-Bandwidth PSRR, Low-Dropout, 150 mA Linear Regulator | [datasheet](http://www.ti.com/lit/ds/symlink/tps717.pdf) |
 | F21A | 1 | 6-pin | TI LM3880MF-1AB Three-Rail Simple Power Sequencer | [datasheet](http://www.ti.com/lit/ds/symlink/lm3880.pdf) |
 | VS8 U | 1 | 3-pin SOT-23 |  |  |
 | C 5A AK | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication? |  |
