@@ -33,6 +33,7 @@ The known variants are listed below.
 | 51AJ29U 26480CF | 1 | 24-lead 4x4 WQFN | TI LM26480QSQX-CF Dual High-Current Step-Down DC/DC and Dual Linear Regulators | [description](http://www.ti.com/product/LM26480-Q1) |
 | 24.000 55 8Y 8B | 1 | 4-lead SMD 3225 | Quartz oscillator, 24 MHz |  |
 | C 5A AW | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication? |  |
+| F21A | 1 | 6-pin | TI LM3880MF-1AB Three-Rail Simple Power Sequencer | [datasheet](http://www.ti.com/lit/ds/symlink/lm3880.pdf) |
 | BNA | 1 | 5-pin SOT-23 |  |  |
 | CER | 1 | 5-lead 2x1.5 UQFN |  |
 
