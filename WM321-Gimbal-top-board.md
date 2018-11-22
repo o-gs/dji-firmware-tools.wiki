@@ -40,6 +40,7 @@ There are multiple versions of the board.
 | AEKF | 2 | 5-pin SOT-23 | MAX3051EKA+T IC TXRX CAN 1MBPS |  |
 | T120 MhNK | 2 | 4-lead SMD 3225 | Quartz oscillator, 12 MHz |  |
 | T400 UaB0 | 1 | 4-lead SMD 3225 | Quartz oscillator, 40 MHz |  |
+| 316BCG M48845 | 1 | 8-pin 5x4.4 SOIC | MLX90316 Triaxis rotary position sensor | [decription](https://www.melexis.com/en/product/MLX90316/Absolute-Rotary-Position-Sensor-IC) |
 | CON 1-35 2-34 | 1 | SMD |  Omron XF2B-3545-31A; Flat Film Cable Connector | [datasheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-xf2b.pdf) |
 
 # Programming
