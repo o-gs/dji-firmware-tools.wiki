@@ -28,7 +28,12 @@ There are multiple versions of the board.
 | --------------------- | ----:| ---- | -------- | ------------- |
 | STM32F407 | 1 |  |  |  |
 | DSPIC32 | 1 |  |  |  |
-| Artheros AR9342 | 1 |  |  |  |
+| Micron 5GM12 D9NLC D8VC | 1 | 60-ball FBGA | MT46V16M16CY-5B:M Automotive DDR SDRAM, 4 Meg x 16 x 4 banks | [description](https://www.micron.com/parts/dram/ddr-sdram/mt46v16m16cy-5b-ait) |
+| Atheros AR9312 8B1A | 1 |  |  |  |
+| Winbond 25Q64FVSIG 1452 | 1 |  | 64MBit Serial NOR Flash Memory | [description](http://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q64FV) |
+| SiGe 2565T 510GR | 2 |  |  |  |
+| SKY2 5405 | 2 |  |  |  |
+| SKY 3348 | 2 |  |  |  |
 | CON 1-35 2-34 | 1 | SMD |  Omron XF2B-3545-31A; Flat Film Cable Connector | [datasheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-xf2b.pdf) |
 
 # Programming
