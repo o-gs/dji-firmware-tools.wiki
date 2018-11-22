@@ -34,6 +34,12 @@ There are multiple versions of the board.
 | SiGe 2565T 510GR | 2 |  |  |  |
 | SKY2 5405 | 2 |  |  |  |
 | SKY 3348 | 2 |  |  |  |
+| 2Fx | 2 |  |  |  |
+| AEUF | 1 |  |  |  |
+| OFW | 2 | 10-lead 2x1.5 UQFN-4141 | TI TS3USB221A-Q1 480 Mbps 1:2 Multiplexer/Demultiplexer Switch | [description](http://www.ti.com/product/TS3USB221A-Q1) |
+| AEKF | 2 | 5-pin SOT-23 | MAX3051EKA+T IC TXRX CAN 1MBPS |  |
+| T120 MhNK | 2 | 4-lead SMD 3225 | Quartz oscillator, 12 MHz |  |
+| T400 UaB0 | 1 | 4-lead SMD 3225 | Quartz oscillator, 40 MHz |  |
 | CON 1-35 2-34 | 1 | SMD |  Omron XF2B-3545-31A; Flat Film Cable Connector | [datasheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-xf2b.pdf) |
 
 # Programming
