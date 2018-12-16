@@ -118,6 +118,10 @@ Bottom of IMU Unit attached to the P01828.05 board:
 
 [![WM220 IMU v1 A bottom](WM220-photos/WM220-IMU-boardv1a-btm-mq.jpg)](WM220-photos/WM220-IMU-boardv1a-btm.png)
 
+Bottom of IMU Unit attached to another P01828.05 board:
+
+[![WM220 IMU v1 B bottom](WM220-photos/WM220-IMU-boardv1b-btm-mq.jpg)](WM220-photos/WM220-IMU-boardv1b-btm.png)
+
 # Schematics
 
 No schematics available.
