@@ -33,7 +33,7 @@ To switch the boot mode, short the Boot Select service pad to ```3.3V```. Markin
 * in HDMI board, the name is ```BTSEL```
 * for [[WM320 Gimbal top board]] you have to short two pads - ```BT00``` and ```BT01```
 
-After the pad is connected, use TI utilities on connected PC to flash your new image:
+After the pad is connected, use [TI utilities](#TI Serial Flashing tool) on connected PC to flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
 
 If you typed the correct port name, and service pads are shorted properly, you should see ```Target: BOOTME``` message. You have to press Ctrl+C to get back to a prompt, and then run the command again. The second time it will work, resulting in message ```Target: DONE Target: DONE Operation completed successfully.```.
@@ -47,7 +47,9 @@ You will need the unencrypted images of TI DaVinci Linux and the U-boot bootload
 You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
 There is also a P3X-specific tutorial for Gimbal Top board, created by SunsetCatcher; you should be able to find [links to his ph3pns.zip archive on PhantomPilots](https://phantompilots.com/threads/no-image-transmission-signal-p3p.116019/).
 
-This method is based on [Serial Boot and Flash Loading Utility](http://processors.wiki.ti.com/index.php/Serial_Boot_and_Flash_Loading_Utility) provided by Texas Instruments.
+### TI Serial Flashing tool
+
+This method is based on [Serial Boot and Flash Loading Utility](http://processors.wiki.ti.com/index.php/Serial_Boot_and_Flash_Loading_Utility) provided by Texas Instruments. See "Obtaining the software" and "Versions for Other Devices" chapters of that page to download a version for the correct processor series.
 
 ## Flashing kernel
 
