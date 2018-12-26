@@ -49,7 +49,7 @@ There is also a P3X-specific tutorial for Gimbal Top board, created by SunsetCat
 
 ### TI Serial Flashing tool
 
-This method is based on [Serial Boot and Flash Loading Utility](http://processors.wiki.ti.com/index.php/Serial_Boot_and_Flash_Loading_Utility) provided by Texas Instruments. See "Obtaining the software" and "Versions for Other Devices" chapters of that page to download a version for the correct processor series.
+This method is based on [Serial Boot and Flash Loading Utility](http://processors.wiki.ti.com/index.php/Serial_Boot_and_Flash_Loading_Utility) provided by Texas Instruments. See _"Obtaining the software"_ and _"Versions for Other Devices"_ chapters of that page to download a version for the correct processor series.
 
 ## Flashing kernel
 
@@ -216,7 +216,7 @@ nand write 0x80008000 0x0d60000 0xa0000</pre>
 
 ## Flashing Root Filesystem
 
-The Ubi File System is able to correct its errors and mark would-be bad sectors in advance, so it is unusual for it to get corrupted. It is also the hardest component to recover. Do not flash the UbiFS unless error messages explicitly say it is damaged!
+The [Ubi File System](https://en.wikipedia.org/wiki/UBIFS) is able to correct its errors and mark would-be bad sectors in advance, so it is unusual for it to get corrupted. It is also the hardest component to recover. Do not flash the UbiFS unless error messages explicitly say it is damaged!
 
 The UbiFS partitions cannot be just written by ```nand write``` as all the others, because it contains EC blocks supported by NAND hardware. Writing them this way would make them possible to read only once, after that EC block would be damaged.
 
