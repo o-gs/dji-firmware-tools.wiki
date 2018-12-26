@@ -29,18 +29,18 @@ To re-flash [u-boot](https://en.wikipedia.org/wiki/Das_U-Boot), you should boot 
 
 To switch the boot mode, short the Boot Select service pad to ```3.3V```. Marking of Boot Select pad depends on board:
 
-* in GL300a board (WM323_INTERFACE_V2 or P00928.??), the name is ```BTSELV```
+* in [[GL300a board|GL300 Interface board]] (WM323_INTERFACE_V2 or P00928.??), the name is ```BTSELV```
 * in HDMI board, the name is ```BTSEL```
 * for [[WM320 Gimbal top board]] you have to short two pads - ```BT00``` and ```BT01```
 
 After the pad is connected, use [TI utilities](#ti-serial-flashing-tool) on connected PC to flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
 
-If you typed the correct port name, and service pads are shorted properly, you should see ```Target: BOOTME``` message. You have to press Ctrl+C to get back to a prompt, and then run the command again. The second time it will work, resulting in message ```Target: DONE Target: DONE Operation completed successfully.```.
+If you typed the correct port name, and service pads are shorted properly, you should see ```Target: BOOTME``` message. You have to press _Ctrl+C_ to get back to a prompt, and then run the command again. The second time it will work, resulting in message ```Target: DONE Target: DONE Operation completed successfully.```.
 
 You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing - files ```ubl1.img``` and ```u-boot.img```. Depending on the board you're fixing, these are stored in appropriate modules within firmware update:
 
-* for GL300a board (WM323_INTERFACE_V2 or P00928.??) and HDMI board, the module is [[m1300|Firmware m1300]]
+* for [[GL300a board|GL300 Interface board]] (WM323_INTERFACE_V2 or P00928.??) and HDMI board, the module is [[m1300|Firmware m1300]]
 * for GL658 SDI board, the module is [[m1301|Firmware m1301]]
 * for [[WM320 Gimbal top board]], the module is [[m0800|Firmware m0800]]
 
