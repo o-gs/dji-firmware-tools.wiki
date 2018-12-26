@@ -33,7 +33,7 @@ To switch the boot mode, short the Boot Select service pad to ```3.3V```. Markin
 * in HDMI board, the name is ```BTSEL```
 * for [[WM320 Gimbal top board]] you have to short two pads - ```BT00``` and ```BT01```
 
-After the pad is connected, use [TI utilities](#TI Serial Flashing tool) on connected PC to flash your new image:
+After the pad is connected, use [TI utilities](#ti-serial-flashing-tool) on connected PC to flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
 
 If you typed the correct port name, and service pads are shorted properly, you should see ```Target: BOOTME``` message. You have to press Ctrl+C to get back to a prompt, and then run the command again. The second time it will work, resulting in message ```Target: DONE Target: DONE Operation completed successfully.```.
