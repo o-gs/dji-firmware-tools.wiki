@@ -99,7 +99,7 @@ Starting kernel ...
 ...
 </pre>
 
-If both primary and secondary kernel is corrupted, the booting will end at U-Boot command line:
+If both primary and recovery kernel is corrupted, the booting will end at U-Boot command line:
 <pre>Loading from nand0, offset 0x4a0000
 ** Unknown image type
 Wrong Image Format for bootm command
@@ -111,6 +111,9 @@ Wrong Image Format for bootm command
 ERROR: can't get kernel image!
 Dji-Pro #
 </pre>
+
+Note that u-boot tries to load primary kernel after message ```Loading from nand0, offset 0x4a0000```, and recovery kernel is tried only if primary failed, with message ```Loading from nand0, offset 0x900000```.
+
 Usually you will want to flash the primary kernel,  ```uImage```, which you can get from any firmware update (see chapter about flashing bootloader for firmware module marking). But if your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. It is not a part of firmware update, so you need to find a proper image:
 
 * for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!sFdgABAa!Jgf20CbfdOfuxZDieGJMs0sm6BDR0bJEzy0nK0RkUPo).
