@@ -114,11 +114,13 @@ Dji-Pro #
 
 Note that u-boot tries to load primary kernel after message ```Loading from nand0, offset 0x4a0000```, and recovery kernel is tried only if primary failed, with message ```Loading from nand0, offset 0x900000```.
 
-Usually you will want to flash the primary kernel,  ```uImage```, which you can get from any firmware update (see chapter about flashing bootloader for firmware module marking). But if your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. It is not a part of firmware update, so you need to find a proper image:
+Usually you will want to flash the primary kernel,  ```uImage```, which you can get from any firmware update (see [chapter about flashing bootloader](#flashing-u-boot-by-serial-port) for firmware module marking). But if your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. It is not a part of firmware update, so you need to find a proper image:
 
 * for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!sFdgABAa!Jgf20CbfdOfuxZDieGJMs0sm6BDR0bJEzy0nK0RkUPo).
 * for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!AJ1VyazJ!mVk6sNHxU24idvPQLQsqT5J7kcpnV5Vicy2JUpUBYXI).
 * for other boards, you're on your own
+
+You can also use the primary kernel image to flash both copies of kernel.
 
 ### Preparations
 
@@ -195,7 +197,7 @@ In case you are writing Recovery Kernel, run the commands below instead:
 <pre>Dji-Pro # nand erase 0x0900000 0x460000
 Dji-Pro # nand write 0x80008000 0x0900000 0x460000</pre>
 
-Do NOT write the same kernel image over the two locations! Having different kernels is beneficial.
+You can write the same kernel image over the two locations. But if the recovery kernel works, there is no reason to overwrite it.
 
 ## Flashing encrypted partition
 
