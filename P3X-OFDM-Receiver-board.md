@@ -14,13 +14,13 @@ The OFDM Receiver module is responsible for pairing with RC and communicating wi
 
 # Variants
 
-There are multiple versions of the board, with two major lines. The older OFDM boards implement Lightbridge via Altera FPGA chip, while later boards use Artosyn SDR chips. Switching from multi-purpose chips to dedicated transceivers reduced cost and power consumption of the boards.
+There are multiple versions of the board, with two major lines. The older OFDM boards implement Lightbridge via Altera FPGA chip, while later boards use Artosyn Custom Radio chips. Switching from multi-purpose chips to dedicated transceivers reduced cost and power consumption of the boards. The Custom Chip manufactured by Artosyn has a design which exactly matches the previously used FPGA bitstream, so both boards are compatible with all GL300 Radio Controllers.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | P01007.06 | First known version. |
 | P01007.08 | Switched to different voltage regulators. |
-| P01007.14 | Switched from FPGA to SDR; often called OFDM v2 module. |
+| P01007.14 | Switched from FPGA to Custom Chip; often called OFDM v2 module. |
 
 # Parts
 
