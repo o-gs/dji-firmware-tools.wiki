@@ -36,7 +36,85 @@ To switch the boot mode, short the Boot Select service pad to ```3.3V```. Markin
 After the pad is connected, use [TI utilities](#ti-serial-flashing-tool) on connected PC to flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
 
-If you typed the correct port name, and service pads are shorted properly, you should see ```Target: BOOTME``` message. You have to press _Ctrl+C_ to get back to a prompt, and then run the command again. The second time it will work, resulting in message ```Target: DONE Target: DONE Operation completed successfully.```.
+If you typed the correct port name, and service pads are shorted properly, you should see ```Target: BOOTME``` message. You have to press _Ctrl+C_ to get back to a prompt, and then run the command again. The second time it will work, resulting in message ```Operation completed successfully.```. Example for full log from the flashing:
+
+<pre>-----------------------------------------------------
+   TI Serial Flasher Host Program for DM36x
+   (C) 2009, Texas Instruments, Inc.
+-----------------------------------------------------
+
+Flashing NAND with ubl1.img and u-boot.img.
+
+Attempting to connect to device comX...
+
+Waiting for the DM36x...
+        Target:  BOOTME
+BOOTME commmand received. Returning ACK and header...
+ACK command sent. Waiting for BEGIN command...
+        Target:   BEGIN
+BEGIN commmand received. Sending CRC table...
+                           CRC table sent....
+Waiting for DONE...
+        Target:    DONE
+DONE received.  Sending the UBL...
+                              UBL sent....
+        Target:    DONE
+DONE received.  UBL was accepted.
+UBL transmitted successfully.
+
+Waiting for SFT on the DM36x...
+        Target: Starting UART Boot...
+        Target: BOOTUBL
+BOOTUBL commmand received. Returning CMD and command...
+CMD value sent.  Waiting for DONE...
+        Target:    DONE
+DONE received. Command was accepted.
+Sending the UBL image
+Waiting for SENDIMG sequence...
+        Target: SENDIMG
+SENDIMG received. Returning ACK and header for image data...
+ACK command sent. Waiting for BEGIN command...
+        Target:   BEGIN
+BEGIN commmand received.
+                           Image data sent...
+Waiting for DONE...
+        Target:    DONE
+DONE received.  All bytes of image data received...
+        Target: Writing UBL to NAND flash
+        Target: Unprotecting blocks 0x00000001 through 0x00000018.
+        Target: Number of blocks needed for header and data: 0x0x00000001
+        Target: Attempting to start in block number 0x0x00000001.
+        Target: Erasing block 0x00000001 through 0x00000001.
+        Target: Writing header and image data to Block 0x00000001, Page 0x00000000
+[...] - above 2 messages will show for a sequence ob blocks
+        Target: Erasing block 0x00000018 through 0x00000018.
+        Target: Writing header and image data to Block 0x00000018, Page 0x00000000
+        Target: Protecting the entire NAND flash.
+        Target:    DONE
+Sending the Application image
+Waiting for SENDIMG sequence...
+        Target: SENDIMG
+SENDIMG received. Returning ACK and header for image data...
+ACK command sent. Waiting for BEGIN command...
+        Target:   BEGIN
+BEGIN commmand received.
+                           Image data sent...
+Waiting for DONE...
+        Target:    DONE
+DONE received.  All bytes of image data received...
+        Target: Writing APP to NAND flash
+        Target: Unprotecting blocks 0x00000019 through 0x00000032.
+        Target: Number of blocks needed for header and data: 0x0x00000003
+        Target: Attempting to start in block number 0x0x00000019.
+        Target: Erasing block 0x00000019 through 0x0000001B.
+        Target: Writing header and image data to Block 0x00000019, Page 0x00000000
+[...] - above 2 messages will show for a sequence ob blocks
+        Target: Erasing block 0x0000002E through 0x00000030.
+        Target: Writing header and image data to Block 0x0000002E, Page 0x00000000
+        Target: Protecting the entire NAND flash.
+        Target:    DONE
+        Target:    DONE
+Operation completed successfully.</pre>
 
 You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing - files ```ubl1.img``` and ```u-boot.img```. Depending on the board you're fixing, these are stored in appropriate modules within firmware update:
 
