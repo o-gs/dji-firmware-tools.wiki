@@ -5,6 +5,7 @@
 &nbsp; [Flashing kernel](#flashing-kernel)  
 &nbsp; [Flashing encrypted partition](#flashing-encrypted-partition)  
 &nbsp; [Flashing Root Filesystem](#flashing-root-filesystem)  
+&nbsp; [Fix FPV restricted to 8 fps](#fix-fpv-restricted-to-8-fps)  
 
 # Overview
 
@@ -344,3 +345,17 @@ To check whether the filesystem is functional, try:
 If this resulted in details on file system blocks and no error information, UbiFS is restored! Now, booting from Recovery Kernel should work without using our Recovery Root Filesystem. Restart the board; since the Primary Kernel does not contain a valid Kernel, u-boot will boot Recovery kernel automatically.
 
 If the Linux system boots properly, we can restore the Primary Kernel to finish the process. Follow the [instructions above](#flashing-kernel) to do that.
+
+# Fix FPV restricted to 8 fps
+
+When _Encrypted Partition_ or _Root Filesystem_ are re-flashed, the First Person View Video on Mobile Device will come back but only at 8 frames per second. This chapter will focus on explaining and providing a fix for this issue.
+
+Modules [[m0100\|Firmware m0100]] (Ambarella App), [[m0800\|Firmware m0800]] (DaVinci Processor) and [[m0400\|Firmware m0400]] (Gimbal Controller) share access to ATSHA204 chip, which provides safe storage for a cryptographic key. Using that chip, these modules can encrypt data in a way which is hard to break - because there is no way to extract key from ATSHA204. They do not use the key from ATSHA204 directly - instead, it is used to store another key within persistent storage of each of the modules, and they are stored in encrypted form.
+
+In case of DaVinci Media Processor, there are two copies stored - one as the entire _Encrypted Partition_, and second as `/etc/key.bin` within the _Root Filesystem_. If these were damaged, they're not easy to recover.
+
+The encryption capability is used at startup, to verify whether all modules share the same key. If that verification fails, DaVinci processor will continuously re-try encryption pairing, forever. Since encryption is computationally expensive, that will degrade FPV video to 8 fps.
+
+As a side note - if that same verification fails in Ambarella App, the module will enter _AuthorityLevel=0_ mode. In this mode, it will ignore most commands. If your Ambarella works, but refuses to start recording or to take a photo - this might be the cause.
+
+To fix the issue when the encryption keys were damaged, the best approach is to mod the firmware so that it will ignore encryption fail at startup. In case of DaVinci, `encode_usb` binary needs to be modified and copied back to the Root Filesystem. In case of Ambarella App, the `sys` partition needs to be modified. Modifications can be performed using `*_hardcoder.py` scripts from this repository.
