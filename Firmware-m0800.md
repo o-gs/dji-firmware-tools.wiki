@@ -36,8 +36,8 @@ There are multiple versions, encrypted, but not by the usual Dji method.
 
 # Structure
 
-The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is "Dji123456". Here is an example decryption command:
-<pre>openssl des3 -d -k Dji123456 -in P3X_FW_V01.11.0020_m0800.bin  -out P3X_FW_V01.11.0020_m0800_decrypted.tar.gz</pre>
+The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is "Dji123456". Here is an example decryption command (using openssl 1.1.0):
+<pre>openssl des3 -md md5 -d -k Dji123456 -in P3X_FW_V01.11.0020_m0800.bin  -out P3X_FW_V01.11.0020_m0800_decrypted.tar.gz</pre>
 
 Unencrypted firmware is a TAR GZip archive containing some Linux tools, boot configuration and kernel modules. It also contains partition images which can be flashed.
 
