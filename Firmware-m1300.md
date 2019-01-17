@@ -17,7 +17,7 @@ The firmware is used on all boards with HDMI output, and on GL300a boards even i
 
 # Purpose
 
-The DaVinci firmware handles video transcoding between Lightbridge compression and the compression for mobile app. In the boards with HDMI output, it also prepares the uncompressed video signal for that output.
+The DaVinci firmware forwards video signal from Cypress serializer to the USB port for mobile app. In the boards with HDMI output, it also transcodes the video signal for that output. It also allows to handle RC firmware updates via SD-card; but because RC versions without this chip cannot be updated that way, the SD-card update capability was disabled in firmware after GL300b was released.
 
 # Versions
 
@@ -38,7 +38,7 @@ There are multiple versions, always unencrypted.
 # Structure
 
 The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is "Dji123456". Here is an example decryption command:
-<pre>openssl des3 -d -k Dji123456 -in C1_FW_V01.06.0000_m1300.bin -out C1_FW_V01.06.0000_m1300_decrypted.tar.gz</pre>
+<pre>openssl des3 -md md5 -d -k Dji123456 -in C1_FW_V01.06.0000_m1300.bin -out C1_FW_V01.06.0000_m1300_decrypted.tar.gz</pre>
 
 Unencrypted firmware is a TAR GZip archive containing some Linux tools compiled for ARM, boot configuration and kernel modules. It also contains partition images which can be flashed.
 
