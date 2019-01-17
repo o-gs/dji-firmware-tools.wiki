@@ -17,11 +17,13 @@ The firmware is used on all boards with HDMI output, and on GL300a boards even i
 
 # Purpose
 
-The DaVinci firmware forwards video signal from Cypress serializer to the USB port for mobile app. In the boards with HDMI output, it also transcodes the video signal for that output. It also allows to handle RC firmware updates via SD-card; but because RC versions without this chip cannot be updated that way, the SD-card update capability was disabled in firmware after GL300b was released.
+The DaVinci firmware forwards video signal from Cypress serializer to the USB port for mobile app. In boards with HDMI output, it also transcodes the video signal for that output. In addition, it allows to handle RC firmware upgrades via SD-card.
+
+Because RC versions without this chip cannot upgrade firmware via SD-card, that capability was disabled in firmware after GL300b was released. This was done to ensure uniform upgrade method across the product series.
 
 # Versions
 
-There are multiple versions, always unencrypted.
+There are multiple versions, always without package-related encryption. But inside, the binary is encrypted - see Structure chapter for details.
 
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
