@@ -14,8 +14,6 @@ It also contains support of DM8107; whether it is used is unknown.
 
 # Purpose
 
-# Purpose
-
 The DaVinci firmware forwards video signal from Cypress serializer to the USB port for mobile app. In boards with HDMI output, it also transcodes the video signal for that output. In addition, it allows to handle RC firmware upgrades via SD-card.
 
 Because RC versions without this chip cannot upgrade firmware via SD-card, that capability was disabled in firmware after GL300b was released. This was done to ensure uniform upgrade method across the product series.
