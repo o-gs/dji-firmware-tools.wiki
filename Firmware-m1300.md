@@ -19,11 +19,13 @@ The firmware is used on all boards with HDMI output, and on GL300a boards even i
 
 The DaVinci firmware forwards video signal from Cypress serializer to the USB port for mobile app. In boards with HDMI output, it also transcodes the video signal for that output. In addition, it allows to handle RC firmware upgrades via USB Thumb Drive.
 
-RC versions without this chip cannot upgrade firmware via USB Thumb Drive, because Cypress controller is not capable of such tasks. Older Phantom 3 firmwares contained both AC and RC upgrade in one file; after FW_V01.03.0020, RC firmware became a separate file, starting with `C1_FW_`.
+RC versions without this chip cannot upgrade firmware via USB Thumb Drive, because Cypress controller is not capable of such tasks.
 
 # Versions
 
 There are multiple versions, always without package-related encryption. But inside, the binary is encrypted - see Structure chapter for details.
+
+Older Phantom 3 firmwares contained both AC and RC upgrade in one file; after `P3?_FW_V01.03.0020`, RC firmware became a separate file, starting with `C1_FW_`. Since V01.03.0020, the device will no longer react to any `P3?_FW_` file inserted into USB port.
 
 | Marking | Packages | Timestamp | Overview |
 | ------- | -------- | --------- | -------- |
@@ -79,7 +81,13 @@ Here are the known ways to flash the U-Boot bootloader and DaVinci Linux. Some o
 
 ## By official package through mobile app
 
-The official way of flashing the firmware is by selecting upgrade (or downgrade) in the mobile app. The app will download the firmware, extract modules from the package and distribute them to proper target components. In older versions of the firmware, it was also possible to update by inserting a flash drive containing new firmware to the USB port. In order to use this method, the DaVinci Linux system has to be functional. This means boot loader must work, at least one kernel image must work, UbiFS must be a valid root file system and encrypted partition must have valid data.
+In order to use this method on RC which has DaVinci media processor, the DaVinci Linux system has to be functional. This means boot loader must work, at least one kernel image must work, UbiFS must be a valid root file system and encrypted partition must have valid data.
+
+See [[Flashing RC by official package through mobile app|Flashing-firmware-via-SD-card#flashing-rc-by-official-package-through-mobile-app]] for details.
+
+## By official package on USB Stick
+
+See [[Flashing RC by official package on USB stick|Flashing-firmware-via-SD-card#flashing-rc-by-official-package-on-usb-stick]] for details.
 
 ## By service serial port
 
