@@ -1,3 +1,8 @@
+### Table of Contents
+[Overview](#overview)  
+[Flashing the drone](#flashing-the-drone)  
+[Flashing the remote controller](#flashing-the-remote-controller)  
+
 # Overview
 
 A commonly used way of upgrading DJI products, especially older ones, is by inserting SD-card with the new firmware. This page will explain the procedure.
