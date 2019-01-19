@@ -81,9 +81,7 @@ Here are the known ways to flash the U-Boot bootloader and DaVinci Linux. Some o
 
 ## By official package through mobile app
 
-In order to use this method on RC which has DaVinci media processor, the DaVinci Linux system has to be functional. This means boot loader must work, at least one kernel image must work, UbiFS must be a valid root file system and encrypted partition must have valid data.
-
-See [[Flashing RC by official package through mobile app|Flashing-firmware-via-SD-card#flashing-rc-by-official-package-through-mobile-app]] for details.
+The official way of flashing the firmware is by selecting upgrade (or downgrade) in the mobile app. The app will download the firmware, extract modules from the package and distribute them to proper target components. In order to use this method on RC which has DaVinci media processor, the DaVinci Linux system has to be functional. This means boot loader must work, at least one kernel image must work, UbiFS must be a valid root file system and encrypted partition must have valid data.
 
 ## By official package on USB Stick
 
