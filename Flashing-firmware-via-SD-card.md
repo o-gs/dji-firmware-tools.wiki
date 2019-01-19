@@ -136,7 +136,7 @@ The flashing methods are as follows.
 
 ## Flashing RC by official package on USB stick
 
-To upgrade the firmware this way, place it into any USB Card Reader or USB Thumb Drive. Insert the drive into full sized USB port on Interface Board of your GL300a RC. The DaVinci processor on Interface Board will extract modules from the package and distribute them to proper target components. It requires the firmware in bin form to exist in root directory of the SD-card or Thumb Drive.
+To upgrade the firmware this way, place it into any USB Card Reader or USB Thumb Drive. Insert the drive into full sized USB port on [[Interface Board|GL300 Interface board]] of your GL300a RC. The [[DaVinci media processor|Firmware m1300]] on [[Interface Board|GL300 Interface board]] will extract modules from the package and distribute them to proper target components. It requires the firmware in `bin` form to exist in root directory of the SD-card or Thumb Drive.
 
 ### GL300 remote controller
 
