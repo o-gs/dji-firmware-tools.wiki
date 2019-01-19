@@ -17,7 +17,7 @@ The firmware is used on all boards with HDMI output, and on GL300a boards even i
 
 # Purpose
 
-The DaVinci firmware forwards video signal from Cypress serializer to the USB port for mobile app. In boards with HDMI output, it also transcodes the video signal for that output. In addition, it allows to handle RC firmware upgrades via USB Thumb Drive.
+The DaVinci firmware forwards video signal from [[Cypress serializer|Firmware m1600]] to the USB port for mobile app. In boards with HDMI output, it also transcodes the video signal for that output. In addition, it allows to handle RC firmware upgrades via USB Thumb Drive.
 
 RC versions without this chip cannot upgrade firmware via USB Thumb Drive, because Cypress controller is not capable of such tasks.
 
@@ -87,7 +87,7 @@ See [[Flashing RC by official package through mobile app|Flashing-firmware-via-S
 
 ## By official package on USB Stick
 
-See [[Flashing RC by official package on USB stick|Flashing-firmware-via-SD-card#flashing-rc-by-official-package-on-usb-stick]] for details.
+See [[Flashing RC by official package on USB Stick|Flashing-firmware-via-SD-card#flashing-rc-by-official-package-on-usb-stick]] for details.
 
 ## By firmware module on USB Stick
 
