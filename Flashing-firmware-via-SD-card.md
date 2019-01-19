@@ -134,6 +134,10 @@ It is also possible to flash RC firmware by inserting card reader to the USB slo
 
 The flashing methods are as follows.
 
+## Flashing RC by official package through mobile app
+
+The official way of flashing the firmware is by selecting upgrade (or downgrade) in the mobile app. The app will download the firmware, extract modules from the package and distribute them to proper target components. In order to use this method, the chip wich controls USB port (either DaVinci or Cypress) has to be functional.
+
 ## Flashing RC by official package on USB stick
 
 To upgrade the firmware this way, place it into any USB Card Reader or USB Thumb Drive. Insert the drive into full sized USB port on [[Interface Board|GL300 Interface board]] of your GL300a RC. The [[DaVinci media processor|Firmware m1300]] on [[Interface Board|GL300 Interface board]] will extract modules from the package and distribute them to proper target components. It requires the firmware in `bin` form to exist in root directory of the SD-card or Thumb Drive.
