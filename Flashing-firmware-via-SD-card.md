@@ -130,6 +130,16 @@ After the upgrade, log files will be created on SD-card, similar to the method w
 
 # Flashing the remote controller
 
-In some cases, it is also possible to flash RC firmware by inserting card reader to the USB slot at back of it.
+It is also possible to flash RC firmware by inserting card reader to the USB slot at back of it. The RC firmware is usually a different package, separate to the drone firmware file.
+
+The flashing methods are as follows.
+
+## By official package on USB stick
+
+For Phantom 3 and its GL300 remote controller, there are some misconceptions regarding this method, because the required firmware file changed at some point, and RCs other than GL300a don't support USB upgrade at all.
+
+To upgrade the firmware this way, place it into any USB Card Reader or USB Thumb Drive. Insert the drive into full sized USB port on Interface Board of your GL300a RC. The DaVinci processor on Interface Board will extract modules from the package and distribute them to proper target components. It requires the firmware in bin form to exist in root directory of the SD-card or Thumb Drive.
+
+If the current version of GL300 FW is lower than V01.03.0020, then the same firmware file as used for the drone should be used to upgrade RC. The RC will search for both `P3X_FW_V??.??.????.bin` and `P3S_FW_V??.??.????.bin` in the root folder of USB drive. But if current firmware is at V01.03.0020 or higher, then a separate firmware update package - `C1_FW_V??.??.????.bin` - will be required to upgrade it. For that current firmware, it will also be possible to upgrade via the mobile app.
 
 TODO
