@@ -89,6 +89,10 @@ See [[Flashing RC by official package through mobile app|Flashing-firmware-via-S
 
 See [[Flashing RC by official package on USB stick|Flashing-firmware-via-SD-card#flashing-rc-by-official-package-on-usb-stick]] for details.
 
+## By firmware module on USB Stick
+
+See [[Flashing RC by firmware module on USB Stick|Flashing-firmware-via-SD-card#flashing-rc-by-firmware-module-on-usb-stick]] for details.
+
 ## By service serial port
 
 This is a very reliable method of fixing a board with damaged firmware. Requires removing target board from the device and basic soldering skill. It is explained in detail on the page [[Flashing firmware on DaVinci media processors]].
