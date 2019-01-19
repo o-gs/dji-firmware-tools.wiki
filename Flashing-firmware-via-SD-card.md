@@ -162,4 +162,6 @@ After the upgrade, a log file will be created on the SD-card. It will be located
 
 ## Flashing RC by firmware module on USB stick
 
+The DaVinci media processor can also upgrade specific modules of the RC if properly named files are found on the USB Thumb Drive. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer.
+
 TODO
