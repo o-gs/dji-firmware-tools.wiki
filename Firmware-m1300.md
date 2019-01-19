@@ -17,9 +17,9 @@ The firmware is used on all boards with HDMI output, and on GL300a boards even i
 
 # Purpose
 
-The DaVinci firmware forwards video signal from Cypress serializer to the USB port for mobile app. In boards with HDMI output, it also transcodes the video signal for that output. In addition, it allows to handle RC firmware upgrades via SD-card.
+The DaVinci firmware forwards video signal from Cypress serializer to the USB port for mobile app. In boards with HDMI output, it also transcodes the video signal for that output. In addition, it allows to handle RC firmware upgrades via USB Thumb Drive.
 
-Because RC versions without this chip cannot upgrade firmware via SD-card, that capability was disabled in firmware after GL300b was released. This was done to ensure uniform upgrade method across the product series.
+RC versions without this chip cannot upgrade firmware via USB Thumb Drive, because Cypress controller is not capable of such tasks. Older Phantom 3 firmwares contained both AC and RC upgrade in one file; after FW_V01.03.0020, RC firmware became a separate file, starting with `C1_FW_`.
 
 # Versions
 
