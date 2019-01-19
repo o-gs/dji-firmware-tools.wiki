@@ -142,7 +142,7 @@ To upgrade the firmware this way, place it into any USB Card Reader or USB Thumb
 
 For Phantom 3 and its GL300 remote controller, there are some misconceptions regarding this method, because the required firmware file changed at some point, and RCs other than GL300a don't support USB upgrade at all.
 
-If the current version of GL300 FW is lower than V01.03.0020, then the same firmware file as used for the drone should be used to upgrade RC. The RC will search for both `P3X_FW_V??.??.????.bin` and `P3S_FW_V??.??.????.bin` in the root folder of USB drive. But if current firmware is at V01.03.0020 or higher, then a separate firmware update package - `C1_FW_V??.??.????.bin` - will be required to upgrade it. From that current firmware, it will also be possible to upgrade via the mobile app.
+If the current version of GL300a FW is lower than V01.03.0020, then the same firmware file as used for the drone should be used to upgrade RC. The RC will search for both `P3X_FW_V??.??.????.bin` and `P3S_FW_V??.??.????.bin` in the root folder of USB drive. But if current firmware is at V01.03.0020 or higher, then a separate firmware update package - `C1_FW_V??.??.????.bin` - will be required to upgrade it. From that current firmware, it will also be possible to upgrade via the mobile app.
 
 ### Procedure details for RC
 
@@ -150,7 +150,7 @@ The details are basically the same as for upgrading the drone. See [Requirements
 
 ### Using FW_DEBUG file for RC
 
-The controllers also react on that file. In case of GL300 and firmware below V01.03.0020, the `<PTF>` name is `P3`; for newer firmwares, the name is `C1`.
+The controllers also react on that file. In case of GL300a and firmware below V01.03.0020, the `<PTF>` name is `P3`; for newer firmwares, the name is `C1`.
 
 ### Log file for RC
 
