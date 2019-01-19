@@ -169,4 +169,13 @@ After the upgrade, a log file will be created on the SD-card. It will be located
 
 The DaVinci media processor can also upgrade specific modules of the RC if properly named files are found on the USB Thumb Drive. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer.
 
+Recognized module file names:
+
+| module | file name |
+| ------ | --------- |
+| [[m1600\|Firmware m1600]] or [[m1601\|Firmware m1601]] | `gs_68013.bix` |
+| [[m2000\|Firmware m2000]], [[m2001\|Firmware m2001]], [[m2002\|Firmware m2002]] or [[m2003\|Firmware m2003]] | `gs_fpga.bin` |
+| [[m1400\|Firmware m1400]], [[m1401\|Firmware m1401]] | `gs_ofdm.bin` |
+| [[m1300\|Firmware m1300]] | `usbupdate.tar.gz` |
+
 TODO
