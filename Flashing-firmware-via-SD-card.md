@@ -141,7 +141,7 @@ The flashing methods are as follows.
 
 ## Flashing RC by official package through mobile app
 
-The official way of flashing the firmware is by selecting upgrade (or downgrade) in the mobile app. The app will download the firmware, extract modules from the package and distribute them to proper target components. In order to use this method, the chip wich controls USB port (either DaVinci or Cypress) has to be functional.
+The official way of flashing the firmware is by selecting upgrade (or downgrade) in the mobile app. This is outside the scope of this page though.
 
 ## Flashing RC by official package on USB stick
 
