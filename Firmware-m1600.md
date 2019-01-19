@@ -15,7 +15,7 @@ The module programs the CY7C68013 firmware. Location of this chip:
 
 # Purpose
 
-TODO
+The chip receives video stream from the Lightbridge system FPGA, and serializes it to transmission via USB. The USB can be either directly connected to a mobile device, or to a DaVinci media processor.
 
 # Versions
 
