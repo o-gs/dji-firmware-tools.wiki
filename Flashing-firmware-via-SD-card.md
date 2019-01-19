@@ -134,12 +134,28 @@ It is also possible to flash RC firmware by inserting card reader to the USB slo
 
 The flashing methods are as follows.
 
-## By official package on USB stick
-
-For Phantom 3 and its GL300 remote controller, there are some misconceptions regarding this method, because the required firmware file changed at some point, and RCs other than GL300a don't support USB upgrade at all.
+## Flashing RC by official package on USB stick
 
 To upgrade the firmware this way, place it into any USB Card Reader or USB Thumb Drive. Insert the drive into full sized USB port on Interface Board of your GL300a RC. The DaVinci processor on Interface Board will extract modules from the package and distribute them to proper target components. It requires the firmware in bin form to exist in root directory of the SD-card or Thumb Drive.
 
-If the current version of GL300 FW is lower than V01.03.0020, then the same firmware file as used for the drone should be used to upgrade RC. The RC will search for both `P3X_FW_V??.??.????.bin` and `P3S_FW_V??.??.????.bin` in the root folder of USB drive. But if current firmware is at V01.03.0020 or higher, then a separate firmware update package - `C1_FW_V??.??.????.bin` - will be required to upgrade it. For that current firmware, it will also be possible to upgrade via the mobile app.
+### GL300 remote controller
+
+For Phantom 3 and its GL300 remote controller, there are some misconceptions regarding this method, because the required firmware file changed at some point, and RCs other than GL300a don't support USB upgrade at all.
+
+If the current version of GL300 FW is lower than V01.03.0020, then the same firmware file as used for the drone should be used to upgrade RC. The RC will search for both `P3X_FW_V??.??.????.bin` and `P3S_FW_V??.??.????.bin` in the root folder of USB drive. But if current firmware is at V01.03.0020 or higher, then a separate firmware update package - `C1_FW_V??.??.????.bin` - will be required to upgrade it. From that current firmware, it will also be possible to upgrade via the mobile app.
+
+### Procedure details for RC
+
+The details are basically the same as for upgrading the drone. See [Requirements checklist](#requirements-checklist) and following chapters in the drone upgrade section.
+
+### Using FW_DEBUG file for RC
+
+The controllers also react on that file. In case of GL300 and firmware below V01.03.0020, the `<PTF>` name is `P3`; for newer firmwares, the name is `C1`.
+
+### Log file for RC
+
+After the upgrade, a log file will be created on the SD-card. It will be located in root folder of the USB drive, and named `<PTF>_FW_RESULT_GS.txt` or `<PTF>_FW_GS_LOG.txt`. On Ph3, the `<PTF>` is either `P3` or `C1`, as explained above. Copy of the log will be also stored in filesystem of the DaVinci internal storage.
+
+## Flashing RC by firmware module on USB stick
 
 TODO
