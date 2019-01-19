@@ -178,4 +178,5 @@ Recognized module file names:
 | [[m1400\|Firmware m1400]], [[m1401\|Firmware m1401]] | `gs_ofdm.bin` |
 | [[m1300\|Firmware m1300]] | `usbupdate.tar.gz` |
 
-TODO
+TODO - the single modules flashing was never actually tested.
+
