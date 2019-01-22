@@ -130,4 +130,5 @@ Bottom of the P01793.12 board:
 
 # Schematics
 
-No schematics available.
+The following schematics were made by enthusiasts:
+* [Mavic Pro Gimbal Control board Schematic - KiCad/PDF](https://github.com/o-gs/dji-hardware-schematics/tree/master/mavic_pro_gimbal_ctrl_board)
