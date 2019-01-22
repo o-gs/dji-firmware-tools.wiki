@@ -97,6 +97,7 @@ Known boards of DJI Mavic (WM220) are listed below:
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[Compass board\|WM220 Compass board]]                 |             | quadcopter body | Mavic Pro |
 | [[Air WiFi board\|WM220 Air WiFi board]]               |             | quadcopter body | Mavic Pro |
+| [[GPS Module board\|WM220 GPS Module board]]           |             | quadcopter body | Mavic Pro |
 | [[FC and ESC board\|WM220 FC and ESC board]]           |             | quadcopter body | Mavic Pro |
 | [[Core Board A\|WM220 Core Board A]]                   |             | quadcopter body | Mavic Pro |
 | [[Flight Controller and IMU board\|WM220 Flight Controller and IMU board]]|  | quadcopter body | Mavic Pro |
