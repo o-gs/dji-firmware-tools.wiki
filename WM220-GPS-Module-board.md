@@ -1,0 +1,67 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
+# Function
+
+The GPS module provides the Flight Controller with current GPS coordinates.
+
+# Variants
+
+There are multiple versions of the board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| P01559.08 |  |
+
+# Parts
+
+## Version P01559.08 components
+
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| TODO | 1 |  |  |
+
+# Programming
+
+The u-blox modules are programmable, but there is no capability of updating GPS firmware via WM220 firmware package.
+
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| todo | n/a |  |
+
+# External interfaces
+
+Connector on the board is:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| todo |  |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Board view
+
+Top of a P01559.08 board, antenna visible:
+
+[![GPS Module board v8 top](WM220-photos/WM220-GPS-Module-boardv8a-top-mq.jpg)](WM220-photos/WM220-GPS-Module-boardv8a-top.png)
+
+Bottom of the P01559.08 board, SMD components visible:
+
+[![GPS Module board v8 bottom](WM220-photos/WM220-GPS-Module-boardv8a-btm-mq.jpg)](WM220-photos/WM220-GPS-Module-boardv8a-btm.png)
+
+# Schematics
+
+No schematics available.
