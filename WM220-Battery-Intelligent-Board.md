@@ -52,11 +52,19 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of the board:
+Top of a P01690.06 board:
+
+[![WM220 Battery Intelligent board v6 top](WM220-photos/WM220-Battery-Intellig-boardv6b-top-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6b-top.png)
+
+Bottom of the P01690.06 board:
+
+[![WM220 Battery Intelligent board v6 bottom](WM220-photos/WM220-Battery-Intellig-boardv6b-btm-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6b-btm.png)
+
+Top of another P01690.06 board:
 
 [![WM220 Battery Intelligent board v6 top](WM220-photos/WM220-Battery-Intellig-boardv6a-top-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6a-top.png)
 
-Bottom of the board:
+Bottom of the P01690.06 board:
 
 [![WM220 Battery Intelligent board v6 bottom](WM220-photos/WM220-Battery-Intellig-boardv6a-btm-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6a-btm.png)
 
