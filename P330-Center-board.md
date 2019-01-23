@@ -65,7 +65,15 @@ The following service pads exist on this board:
 
 # Board view
 
-Photos of the board are available in [RC-groups thread](https://www.rcgroups.com/forums/showthread.php?2269089-Phantom-2-Central-Board-Schematic).
+Top of a P330CB-H3-2D V2 board:
+
+[![P330 Center H3-2D board v2 top](P330-photos/P330-Center-H3-2D-boardv2a-top-mq.jpg)](P330-photos/P330-Center-H3-2D-boardv2a-top.png)
+
+Bottom of the P330CB-H3-2D V2 board:
+
+[![P330 Center H3-2D board v2 bottom](P330-photos/P330-Center-H3-2D-boardv2a-btm-mq.jpg)](P330-photos/P330-Center-H3-2D-boardv2a-btm.png)
+
+More photos of the board are available in [RC-groups thread](https://www.rcgroups.com/forums/showthread.php?2269089-Phantom-2-Central-Board-Schematic).
 
 # Schematics
 
