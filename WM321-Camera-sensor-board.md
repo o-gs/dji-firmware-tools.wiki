@@ -18,7 +18,8 @@ The known variants are listed below.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| P01036.02 |  |
+| P01036.02 | Used in original Phantom 3 Std |
+| P01036.06 | Used in Phantom 3 SE |
 
 # Parts
 
@@ -68,7 +69,15 @@ Bottom of the P01036.02 board:
 
 [![WM321 Gimbal sensor board v2 B bottom](P3C-photos/WM321-Camera-sensor-boardv2b-btm-mq.jpg)](P3C-photos/WM321-Camera-sensor-boardv2b-btm.png)
 
-Bottom of an unknown board, presumably newer than P01036.02:
+Top of P01036.06 board:
+
+[![WM321 Gimbal sensor board v6 A top](P3C-photos/WM321-Camera-sensor-boardv6a-top-mq.jpg)](P3C-photos/WM321-Camera-sensor-boardv6a-top.png)
+
+Bottom of the P01036.06 board:
+
+[![WM321 Gimbal sensor board v6 A bottom](P3C-photos/WM321-Camera-sensor-boardv6a-btm-mq.jpg)](P3C-photos/WM321-Camera-sensor-boardv6a-btm.png)
+
+Bottom of an unknown board, probably another P01036.06:
 
 [![WM321 Gimbal sensor board v3 A bottom](P3C-photos/WM321-Camera-sensor-boardv3a-btm-mq.jpg)](P3C-photos/WM321-Camera-sensor-boardv3a-btm.png)
 
