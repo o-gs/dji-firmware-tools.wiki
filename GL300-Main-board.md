@@ -101,6 +101,7 @@ Some of RC button combinations have special functions. Note that Cam Settings Di
 | Combination           | Overview |
 | --------------------- | ---------------------- |
 | when RC is off, hold: C1, C2, Vid Record, Cam Settings Dial buttons simultaneously, while turning it on | Failsafe boot mode, for emergency firmware update. It worked if the status LED turned blue. |
+| when RC is off, hold: C1, Shutter buttons simultaneously, while turning it on | Unknown mode. It worked if the status LED turned blue. |
 | when RC is on, hold: C1, C2, Shutter buttons simultaneously, while turning it off | Restore factory settings. It worked if a special quick audio queue was played. |
 | when RC is on, hold: C1, C2, Vid Record buttons simultaneously, until beep (dash-dot-dot) | Special mode selection; lasts only ~3 seconds. From there you can enter RC Linking Mode by pressing Cam Settings Dial button. Cancel by pressing playback button. |
 
