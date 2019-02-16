@@ -18,7 +18,7 @@ The known variants have only minor differences.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| K170902.3 |  |
+| K1709D2.3 |  |
 
 # Parts
 
@@ -46,11 +46,11 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of the K170902.3 board:
+Top of the K1709D2.3 board:
 
 [![WM100 Camera sensor board v3 A top](WM100-photos/WM100-Camera-Sensor-boardv3a-top-mq.jpg)](WM100-photos/WM100-Camera-Sensor-boardv3a-top.png)
 
-Bottom of the K170902.3 board:
+Bottom of the K1709D2.3 board:
 
 [![WM100 Camera sensor board v3 A bottom](WM100-photos/WM100-Camera-Sensor-boardv3a-btm-mq.jpg)](WM100-photos/WM100-Camera-Sensor-boardv3a-btm.png)
 
