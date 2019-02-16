@@ -10,7 +10,7 @@
 
 # Function
 
-Forward Visual Positioning System Infrared Sensor daugher board, contains IR LED and photodiode, allowing to determine the distance from forward obstacles.
+Forward Visual Positioning System Infrared Sensor daughter board, contains IR LED and photodiode, allowing to determine the distance from forward obstacles.
 
 # Variants
 
@@ -50,11 +50,11 @@ The following service pads exist on this board:
 
 Top of a 05 board:
 
-[![WM100 Forward VPS IR daugter board v5 A top](WM100-photos/WM100-Forward-VPS-IR-daugter-boardv5a-top-mq.jpg)](WM1030-photos/WM100-Forward-VPS-IR-daugter-boardv5a-top.png)
+[![WM100 Forward VPS IR daughter board v5 A top](WM100-photos/WM100-Forward-VPS-IR-daugter-boardv5a-top-mq.jpg)](WM1030-photos/WM100-Forward-VPS-IR-daugter-boardv5a-top.png)
 
 Bottom of the 05 board:
 
-[![WM100 Forward VPS IR daugter board v5 A bottom](WM100-photos/WM100-Forward-VPS-IR-daugter-boardv5a-btm-mq.jpg)](WM100-photos/WM100-Forward-VPS-IR-daugter-boardv5a-btm.png)
+[![WM100 Forward VPS IR daughter board v5 A bottom](WM100-photos/WM100-Forward-VPS-IR-daugter-boardv5a-btm-mq.jpg)](WM100-photos/WM100-Forward-VPS-IR-daugter-boardv5a-btm.png)
 
 # Schematics
 
