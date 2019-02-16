@@ -10,7 +10,7 @@
 
 # Function
 
-Forward Visual Positioning System Infrared Sensor daughter board, contains IR LED and photodiode, allowing to determine the distance from forward obstacles.
+Forward Visual Positioning System Infrared Light daughter board, contains two IR LEDs, allowing sensors from the main Forward VPS board to determine the distance from forward obstacles.
 
 # Variants
 
