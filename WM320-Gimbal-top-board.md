@@ -21,7 +21,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | P01069.03 |  |
 | P01069.04 | Since this version, "Pb free" marking was moved to top side. |
 | P01069.07 |  |
-| P01644.02 |  |
+| P01644.02 | Phantom 3 4K; visually similar, but incompatible with P01069 boards. |
 
 # Parts
 
