@@ -42,4 +42,7 @@ Code name for Dji Inspire 1 aircraft. Also called Orange within the Dji code.
 Used for Dji Osmo gimbal with X3 camera too?
 
 ## WM610_FC550
-Code name for Dji Osmo gimbal with X5 camera attached.
+Code name for Dji Inspire 1 Pro aircraft (with X5 camera). Used for Dji Osmo gimbal with X5 camera too?
+
+## MG-1S
+Short name for Dji Agras MG-1S, an agricultural drone.
