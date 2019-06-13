@@ -10,12 +10,12 @@
 # Target
 
 The module programs the CYUSB2014 firmware. Location of this chip:
-- in P3X and P3S, it is on [[GL300 Main board]]
+- in P3X and P3S, it is on [[GL300 Main board]] of GL300b and newer RCs
 - in other products, the location is unknown
 
 # Purpose
 
-TODO
+The chip receives video stream from the Lightbridge system FPGA, and serializes it for transmission via USB. The USB output can be directly connected to a mobile device.
 
 # Versions
 
@@ -30,11 +30,13 @@ There are multiple versions, always unencrypted.
 
 # Structure
 
-TODO
+All the published versions are without encryption.
+
+The unencrypted firmware is a Cypress format firmware package.
 
 # OS and Libraries
 
-TODO
+The firmware uses ThreadX RTOS. It is compiled with EZ-USB FX3 SDK software from Cypress.
 
 # Flashing
 
