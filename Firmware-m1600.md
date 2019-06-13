@@ -35,7 +35,7 @@ It is not encrypted.
 
 # OS and Libraries
 
-The firmware size is below 3kB. It is probably just a simple, bare metal programming. It is compiled with EZ-USB FX3 SDK software from Cypress.
+The firmware size is below 3kB. It is probably just a simple, bare metal programming. It is compiled with [EZ-USB FX3 SDK software](https://www.cypress.com/documentation/software-and-drivers/ez-usb-fx3-software-development-kit) from Cypress.
 
 # Flashing
 
