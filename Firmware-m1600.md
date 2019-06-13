@@ -10,7 +10,7 @@
 # Target
 
 The module programs the CY7C68013 firmware. Location of this chip:
-- in P3X and P3S, it is on [[GL300 Main board]]
+- in P3X and P3S, it is on [[GL300 Main board]] of GL300a RC; models above "a" use [[m1601\|Firmware m1601]] instead
 - in other products, the location is unknown
 
 # Purpose
@@ -27,7 +27,11 @@ There is only one known version of the module.
 
 # Structure
 
-TODO
+The firmware is very short, as the Cypress chip it programs contains only a very simple 8051 like micro-controller.
+
+It contains a UTF-16 string `EX-USB_FX2`.
+
+It is not encrypted.
 
 # OS and Libraries
 
