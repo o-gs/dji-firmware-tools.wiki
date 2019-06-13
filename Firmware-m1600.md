@@ -29,13 +29,13 @@ There is only one known version of the module.
 
 The firmware is very short, as the Cypress chip it programs contains only a very simple 8051 like micro-controller.
 
-It contains a UTF-16 string `EX-USB_FX2`.
+It contains a UTF-16 string `EX-USB_FX2` marking the Cypress SDK used.
 
 It is not encrypted.
 
 # OS and Libraries
 
-TODO
+The firmware size is below 3kB. It is probably just a simple, bare metal programming. It is compiled with EZ-USB FX3 SDK software from Cypress.
 
 # Flashing
 
