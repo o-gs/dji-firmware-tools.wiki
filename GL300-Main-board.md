@@ -56,6 +56,7 @@ Variants of the board itself:
 | Analog Devices AD9363 B8CZ | 1 |  | RF Agile Transceiver | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
 | S86C M55 | 1 |  |  |  |
 | AEUF | 4 |  | Buck converter |  |
+| PA 5QA | 1 | 3x3 UDFN/WSON | Mini Linear Regultor; part used is DI&nbsp;AP7361ADJ, but it could also be TI&nbsp;TPS7A16 | [DI&nbsp;datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI&nbsp;description](http://www.ti.com/product/TPS7A16) |
 | C 5A AS | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication |  |
 | HYDZ | 1 |  | Piezoelectronic Buzzer |  |
 
