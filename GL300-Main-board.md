@@ -112,7 +112,9 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| PMODE0 | Boot mode selector for Cypress chip |
+| PMODE0 | Boot mode selector bit 0 for Cypress chip |
+| PMODE1 | Boot mode selector bit 1 for Cypress chip |
+| PMODE2 | Boot mode selector bit 2 for Cypress chip |
 | 1765_RX | receive for Cypress chip |
 | 1765_TX | transmit for Cypress chip |
 | TODO |  |
