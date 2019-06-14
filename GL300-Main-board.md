@@ -52,10 +52,12 @@ Variants of the board itself:
 | Altera Cyclone V 5CEFA4U19I7 | 1 |  | FPGA; Cyclone V E model 5CEA4, Ultra Fineline 484 pin BGA package, temp. range -40 to 100 deg C | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
 | 25Q128A | 1 |  | Serial flash storing FPGA bitstream |  |
 | NXP LPC1765FET100 8AK902.1 09 ZSD1513A | 1 |  | Cortex-M3 microcontroller | [description]( https://www.nxp.com/products/processors-and-microcontrollers/arm-based-processors-and-mcus/lpc-cortex-m-mcus/lpc1700-cortex-m3/256kb-flash-64kb-sram-usb-tfbga100-package:LPC1765FET100) |
+| 25Q12? ??? | 1 | 8-pin 4x5 SOP | Serial Flash Memory; stores LPC1765 programming |  |
 | CYUSB2014-BZX C 1525 A 33 PHI CYP 620145 | 1 |  | SuperSpeed USB Controller | [description](http://www.cypress.com/part/cyusb2014-bzxc) |
 | Analog Devices AD9363 B8CZ | 1 |  | RF Agile Transceiver | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
 | S86C M55 | 1 |  |  |  |
-| AEUF | 4 |  |  |  |
+| AEUF | 4 |  | Buck converter |  |
+| C 5A AS | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication |  |
 | HYDZ | 1 |  | Piezoelectronic Buzzer |  |
 
 ## Version P01298.05 components
@@ -111,6 +113,9 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
+| PMODE0 | Boot mode selector for Cypress chip |
+| 1765_RX | receive for Cypress chip |
+| 1765_TX | transmit for Cypress chip |
 | TODO |  |
 
 # Board view
