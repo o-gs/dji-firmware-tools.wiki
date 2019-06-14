@@ -40,7 +40,9 @@ The firmware uses ThreadX RTOS. It is compiled with [EZ-USB FX3 SDK software](ht
 
 # Flashing
 
-TODO
+We have no reports on anyone trying to re-flash the firmware directly.
+
+Information to do such re-flashing should be available in [FX3 Programmers Manual](https://www.cypress.com/documentation/reference-designs/fx3-programmers-manual).
 
 # Interfaces
 
