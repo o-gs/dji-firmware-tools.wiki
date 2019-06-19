@@ -114,7 +114,7 @@ Known boards of DJI Mavic 2 (WM240) are listed below:
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[GPS Module board\|WM240 GPS Module board]]           |             | quadcopter body   | Mavic 2 P/Z |
-| [[Camera sensor board\|WM240 Camera sensor board]]     |             | gimbal w/camera   | Mavic 2 P/Z |
+| [[Pro Camera sensor board\|WM240 Pro Camera sensor board]] |         | gimbal w/camera   | Mavic 2 Pro |
 
 ## Spark
 Known boards of DJI Spark (WM100) are listed below:
