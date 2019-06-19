@@ -108,6 +108,14 @@ Known boards of DJI Mavic (WM220) are listed below:
 | [[RC Buttons board\|GL200 Buttons board]]              |             | remote controller | Mavic Pro |
 | [[RC Dial board\|GL200 Dial board]]                    |             | remote controller | Mavic Pro |
 
+## Mavic 2 Pro/Zoom
+Known boards of DJI Mavic 2 (WM240) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[GPS Module board\|WM240 GPS Module board]]           |             | quadcopter body   | Mavic 2 P/Z |
+| [[Camera sensor board\|WM240 Camera sensor board]]     |             | gimbal w/camera   | Mavic 2 P/Z |
+
 ## Spark
 Known boards of DJI Spark (WM100) are listed below:
 
