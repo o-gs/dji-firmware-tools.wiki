@@ -32,7 +32,7 @@ There are multiple versions, always unencrypted.
 
 All the published versions are without encryption.
 
-The unencrypted firmware is a Cypress format firmware package.
+The unencrypted firmware is a Cypress format firmware package. This can be verified by magic value of "CY" at the beginning of firmware file.
 
 # OS and Libraries
 
@@ -40,9 +40,9 @@ The firmware uses ThreadX RTOS. It is compiled with [EZ-USB FX3 SDK software](ht
 
 # Flashing
 
-We have no reports on anyone trying to re-flash the firmware directly.
+The "CY" firmwares can be flashed into Cypress chip using [EZ-USB FX3 SDK software](https://www.cypress.com/documentation/software-and-drivers/ez-usb-fx3-software-development-kit).
 
-Information to do such re-flashing should be available in [FX3 Programmers Manual](https://www.cypress.com/documentation/reference-designs/fx3-programmers-manual).
+Information on such re-flashing is available in [FX3 Programmers Manual](https://www.cypress.com/documentation/reference-designs/fx3-programmers-manual).
 
 # Interfaces
 
