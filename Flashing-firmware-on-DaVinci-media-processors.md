@@ -18,7 +18,8 @@ It is possible to boot the chip into a mode which allows programming it via seri
 Connect your 3.3V TTL converter to service pads. While this depends on markings of specific TTL converter, usually RX should be connected to TX and vice versa. Don't worry about connecting RX and TX incorrectly, switching them will not damage anything, it just won't work. The pad names depend on the board you have:
 
 * for GL300a board (WM323_INTERFACE_V2 or P00928.??), the names are ```UART0_RX```, ```UART0_TX``` and ```GND```.
-* for HDMI board, the names are ```368_RX```, ```368_TX``` and ```GND```.
+* for GL300 HDMI board, the names are ```368_RX```, ```368_TX``` and ```GND```,
+* for Lightbridge Ground Unit board, the names are ```RXD```, ```TXD``` and ```GND```.
 
 If your TTL converter has a 5V power output, you may also choose to power your board from it, completely disconnecting it from aircraft. Be careful with that - connecting power from the drone and from TTL at the same time may overheat and damage some of the components. If you want to work on your board disconnected, connect power to a service pad marked ```5V```. The board will draw up to 700mA of current (over 1000 mA if it also contains Ambarella) - connecting it to low-power USB will cause random resets and transmission errors.
 
@@ -30,9 +31,10 @@ To re-flash [u-boot](https://en.wikipedia.org/wiki/Das_U-Boot), you should boot 
 
 To switch the boot mode, short the Boot Select service pad to ```3.3V```. Marking of Boot Select pad depends on board:
 
-* in [[GL300a board|GL300 Interface board]] (WM323_INTERFACE_V2 or P00928.??), the name is ```BTSELV```
-* in HDMI board, the name is ```BTSEL```
-* for [[WM320 Gimbal top board]] you have to short two pads - ```BT00``` and ```BT01```
+* on [[GL300a board|GL300 Interface board]] (WM323_INTERFACE_V2 or P00928.??), the name is ```BTSELV```
+* on GL300 HDMI board, the name is ```BTSEL```
+* on [[WM320 Gimbal top board]] you have to short two pads - ```BT00``` and ```BT01```
+* on Lightbridge Ground Unit board, the name is ```BSEL```
 
 After the pad is connected, use [TI utilities](#ti-serial-flashing-tool) on connected PC to flash your new image:
 <pre>sfh_DM36x -nandflash -v -p "COM21" ubl1.img u-boot.img</pre>
