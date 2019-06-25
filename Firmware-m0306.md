@@ -116,7 +116,7 @@ It is possible to hook to several interfaces to monitor and influence the flight
 
 ## Debug serial interface
 
-Hooking a PC to the micro-USB connector in front of the drone gives access to an UART interface. Accessing this interface via terminal provides access to the flight logs in real-time. Transmission configuration is 115200 8N1. The interface also allow injecting commands to the drone, as long as they meet the binary packet format.
+Hooking a PC to the micro-USB connector in front of the drone gives access to an UART interface. Accessing this interface via terminal provides access to the flight logs in real-time. Transmission configuration is 115200 8N1. The interface also allow injecting commands to the drone, as long as they meet the DUML binary packet format.
 
 ## Inter-component serial interfaces
 
@@ -124,7 +124,7 @@ The micro-controller uses several serial interfaces to communicate with other co
 
 ## Flight Controller Parameters API
 
-The Flight Controller also contains flight parameters array, which contains hundreds of parameters and their bounds. these flyc_params can be changed through mobile API, and bounds can be extended by modifying array within the firmware binary.
+The Flight Controller also contains flight parameters array, which contains hundreds of parameters and their bounds. Values of these flyc_params can be changed through mobile API or Dji Assistant app, and bounds can be extended by modifying array within the firmware binary (a python tool is available which does that).
 
 ## Flight logs SD-card
 
