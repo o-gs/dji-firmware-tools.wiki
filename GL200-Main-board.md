@@ -43,7 +43,7 @@ Variants of the board itself:
 | PA 6uE | 1 |  |  |  |
 | P26.0 D652 | 1 |  |  |  |
 | S20 | 1 |  |  |  |
-| C3NGC | 1 |  |  |  |
+| C3NGC | 1 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
 | STM32 F051K86 GH25Y9U CHN 697 | 1 |  |  |  |
 | T120 MBMN | 1 |  |  |  |
 | KL2 | 2 |  |  |  |

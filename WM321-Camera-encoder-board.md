@@ -34,7 +34,7 @@ The known variants are listed below.
 | 24.000 55 8Y 8B | 1 | 4-lead SMD 3225 | Quartz oscillator, 24 MHz |  |
 | C 5A AW | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication? |  |
 | F21A | 1 | 6-pin | TI LM3880MF-1AB Three-Rail Simple Power Sequencer | [datasheet](http://www.ti.com/lit/ds/symlink/lm3880.pdf) |
-| C3JEC | 1 | SMD | long, plastic covered metal part, 5 or 6 pins; quartz oscillator? |  |
+| C3JEC | 1 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
 | BNA | 1 | 5-pin SOT-23 |  |  |
 | CER | 1 | 5-lead 2x1.5 UQFN |  |
 
