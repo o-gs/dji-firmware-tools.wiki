@@ -29,7 +29,8 @@ The known variants are listed below.
 | WE245 TI 54K A0JP | 1 |  | SN74AVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs | [description](http://www.ti.com/product/SN74AVC8T245) |
 | 25R2 | 2 | 5-lead |  |  |
 | CEG 401 CKE9 | 1 | VSON-10 | TI TPS74701 500-mA Low-Dropout Linear Regulator With Programmable Soft-Start | [description](http://www.ti.com/product/TPS74701#) |
-| M160A 15191 607AA | 1 |  | InvenSense accelerometer/gyroscope device (clone?) |  |
+| M160A 15191 607AA | 1 |  | MAX21100 6-axis MEMS digital gyro + accelerometer | [guide](https://www.maximintegrated.com/en/app-notes/index.mvp/id/6192) [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX21100.pdf) |
+| MP66 | 1 |  | InvenSense accelerometer/gyroscope device (MPU-6600? or MPU-6500 clone?) |  |
 
 # Programming
 
