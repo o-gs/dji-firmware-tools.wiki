@@ -108,6 +108,16 @@ Known boards of DJI Mavic (WM220) are listed below:
 | [[RC Buttons board\|GL200 Buttons board]]              |             | remote controller | Mavic Pro |
 | [[RC Dial board\|GL200 Dial board]]                    |             | remote controller | Mavic Pro |
 
+## Mavic Air
+Known boards of DJI Mavic Air (WM230) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[GPS Module board\|WM230 GPS Module board]]           |             | quadcopter body   | Mavic Air |
+| [[Camera sensor board\|WM230 Camera sensor board]]     |             | gimbal w/camera   | Mavic Air |
+| [[Main Core Processor board\|WM230 Main Core Processor board]] |     | quadcopter body   | Mavic Air |
+| [[ESC Power board\|WM230 ESC Power board]]             |             | quadcopter body   | Mavic Air |
+
 ## Mavic 2 Pro/Zoom
 Known boards of DJI Mavic 2 (WM240) are listed below:
 
