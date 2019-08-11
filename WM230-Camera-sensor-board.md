@@ -10,7 +10,7 @@
 
 # Function
 
-The Camera sensor board contains a 12MPx CMOS sensor.
+The Camera sensor board contains a 12MPx CMOS sensor. Gimbal Inertial Feedback daugterboard plugs to it.
 
 # Variants
 
