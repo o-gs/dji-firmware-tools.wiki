@@ -24,7 +24,7 @@ Only one version of the module is known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| Atheros AR1021X CL3D FU63022R 1630 China | 1 |  | Long Range 802.11A/N USB WiFi Module |  |
 
 # Programming
 
