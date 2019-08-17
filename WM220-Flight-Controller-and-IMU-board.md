@@ -24,7 +24,7 @@ Only one version of the module is known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| Atmel ATSAME70Q21 CN ARM | 1 |  | Flight Controller MPU | [description](https://www.microchip.com/wwwproducts/en/ATSAME70Q21) [datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/SAM-E70-S70-V70-V71-Family-Data-Sheet-DS60001527D.pdf) |
 
 # Programming
 
