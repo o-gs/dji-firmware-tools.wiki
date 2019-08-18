@@ -95,7 +95,7 @@ The binary was most likely generated using [IAR Embedded Workbench](https://www.
 
 The image is based on [uC/OS-III real time operating system](https://doc.micrium.com/display/osiiidoc/Preface).
 
-Implementations using Atmel MCU contain code from [SAM v7.1 softpack](https://www.microchip.com/design-centers/32-bit/softpacks/legacy-softpacks).
+Implementations using Atmel MCU contain code from [at91lib SAM softpack](http://www.at91.com/viewtopic.php?t=5420).
 
 No signatures of common libraries were found in the code.
 
