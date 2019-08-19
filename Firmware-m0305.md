@@ -9,10 +9,7 @@
 
 # Target
 
-The firmware programs loader part of STM32F427 micro-controller. Location of this chip:
-- in P3X, P3S, P3C and P3XW it is on [[P3 Flight Controller board|P3 Flight Controller aka MC]]
-- in WM330, it is on [[WM330 Flight Controller board]]
-- in other products, it is placed on their respective flight controller boards
+The firmware programs loader part of a micro-controller. MCU model depends on device generation - see [[application part target info\|Firmware m0306#target]] for details on the model and location of the target chip.
 
 # Purpose
 
