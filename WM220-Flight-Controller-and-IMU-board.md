@@ -29,8 +29,8 @@ Only one version of the module is known.
 # Programming
 
 | Chips | Firmware | Description |
-| --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| ----- | -------- | ----------- |
+| ATSAME70Q21 | [[m0305\|Firmware m0305]], [[m0306\|Firmware m0306]] | Flight controller (MC) programming, loader(05) and application(06). |
 
 # External interfaces
 
