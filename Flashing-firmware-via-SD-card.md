@@ -31,7 +31,7 @@ In order for the firmware to be accepted:
 
 If the SD-card contains a file named ```<PTF>_FW_DEBUG```, where ```<PTF>``` is a short code name of the drone, then firmware package file on SD-card will be used to update the drone even if its version is lower or equal the current version. Any checks whether downgrade is allowed are skipped, and firmware modules are flashed to appropriate components.
 
-Content of the FW_DEBUG file does not matter, only its name is relevant. Platform code names include ```P3C```, ```P3S```, ```P3X``` and ```WM610```.
+Content of the FW_DEBUG file does not matter, only its name is relevant. Platform code names include ```P3C```, ```P3S```, ```P3X``` for Phantom 3 variants, and ```WM610```, ```WM610_FC550```, ```WM610_FC550R``` for Inspire with various cameras.
 
 Be careful while using this file, and remember to remove it just after use.
 
