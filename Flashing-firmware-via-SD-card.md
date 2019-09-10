@@ -129,7 +129,7 @@ If the camera firmware version is greater or equal to the versions above, the fo
 | m3102 | `PTEST11Fw3.bin` | `INTEST11Fw1.bin` |
 | m3103 | `PTEST12Fw3.bin` | `INTEST12Fw1.bin` |
 
-### Log file
+### Log file for AC single module update
 
 During the update, log files will be created and stored internally. After the upgrade, log files will be copied to SD-card, similar to the method with package.
 
@@ -167,7 +167,7 @@ The controllers also react on that file. In case of GL300a and firmware below V0
 
 ### Log file for RC
 
-After the upgrade, a log file will be created on the SD-card. It will be located in root folder of the USB drive, and named `<PTF>_FW_RESULT_GS.txt` or `<PTF>_FW_GS_LOG.txt`. On Ph3, the `<PTF>` is either `P3` or `C1`, as explained above. Copy of the log will be also stored in filesystem of the DaVinci internal storage.
+During the update, log file will be created and stored in internal filesystem of the module which controls update. At end, it will be copied to root folder of the USB Thumb Drive. It will be named `<PTF>_FW_RESULT_GS.txt`, `<PTF>_FW_GS_LOG.txt` or `<PTF>_FW_LOG.txt`. On Ph3, the `<PTF>` is either `P3` or `C1`, as explained above. 
 
 ## Flashing RC by firmware module on USB stick
 
@@ -200,6 +200,6 @@ If the RC firmware version is greater or equal to the versions above, the follow
 | [[m1400\|Firmware m1400]], [[m1401\|Firmware m1401]] | `gs_1765.bin` |
 | [[m1300\|Firmware m1300]] | `usbupdate.tar.gz` |
 
-### Log file
+### Log file for RC single module update
 
-During the update, log files will be created and stored internally. At end, the `C1_FW_LOG.txt` will be copied to root folder of the USB Thumb Drive.
+During the update, log files will be created and stored internally. After the upgrade, log files will be copied to USB Thumb Drive, similar to the method with package.
