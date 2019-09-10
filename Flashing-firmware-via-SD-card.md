@@ -37,7 +37,7 @@ Be careful while using this file, and remember to remove it just after use.
 
 ### Log file
 
-After the upgrade, two logs will be created on the SD-card. The more verbose log will be in a ```MISC/LOG``` folder which has the hidden attribute set. It is best to check that log for a result information.
+During the update, log files will be created and stored internally. After the upgrade, two logs will be copied to the SD-card. The more verbose log will be in a ```MISC/LOG``` folder which has the hidden attribute set. It is best to check that log for a result information.
 
 ## By firmware module in camera
 
@@ -131,7 +131,7 @@ If the camera firmware version is greater or equal to the versions above, the fo
 
 ### Log file
 
-After the upgrade, log files will be created on SD-card, similar to the method with package.
+During the update, log files will be created and stored internally. After the upgrade, log files will be copied to SD-card, similar to the method with package.
 
 # Flashing the remote controller
 
@@ -145,13 +145,17 @@ The official way of flashing the firmware is by selecting upgrade (or downgrade)
 
 ## Flashing RC by official package on USB stick
 
-To upgrade the firmware this way, place it into any USB Card Reader or USB Thumb Drive. Insert the drive into full sized USB port on [[Interface Board|GL300 Interface board]] of your GL300a RC. The [[DaVinci media processor|Firmware m1300]] on [[Interface Board|GL300 Interface board]] will extract modules from the package and distribute them to proper target components. It requires the firmware in `bin` form to exist in root directory of the SD-card or Thumb Drive.
+To upgrade the firmware this way, place it into any USB Card Reader or USB Thumb Drive. Insert the drive into full sized USB port of your RC. The processor which controls USB port in your model, will extract modules from the package and distribute them to proper target components. It requires the firmware in `bin` form to exist in root directory of the SD-card or Thumb Drive.
+
+This method is supported by most platforms which have full sized USB on the RC. That includes GL300a and GL658a Remote Controllers.
 
 ### GL300 remote controller
 
 For Phantom 3 and its GL300 remote controller, there are some misconceptions regarding this method, because the required firmware file changed at some point, and RCs other than GL300a don't support USB upgrade at all.
 
 If the current version of GL300a FW is lower than V01.03.0020, then the same firmware file as used for the drone should be used to upgrade RC. The RC will search for both `P3X_FW_V??.??.????.bin` and `P3S_FW_V??.??.????.bin` in the root folder of USB drive. But if current firmware is at V01.03.0020 or higher, then a separate firmware update package - `C1_FW_V??.??.????.bin` - will be required to upgrade it. From that current firmware, it will also be possible to upgrade via the mobile app.
+
+Place the firmware on an USB thumb drive and connect it to [[Interface Board|GL300 Interface board]] of your GL300. The [[DaVinci media processor|Firmware m1300]] on [[Interface Board|GL300 Interface board]] is the component which will control the upgrade process on that platform.
 
 ### Procedure details for RC
 
@@ -169,7 +173,9 @@ After the upgrade, a log file will be created on the SD-card. It will be located
 
 The DaVinci media processor can also upgrade specific modules of the RC if properly named files are found on the USB Thumb Drive. The firmware module file needs to be unencrypted - flashing an encrypted firmware this way will cause the updated device to crash during startup, and the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer.
 
-Recognized module file names:
+### Old GL3xx firmware module names
+
+If the current firmware in the RC is old enough, file names from the following table are used for each module.
 
 | module | file name |
 | ------ | --------- |
@@ -178,5 +184,22 @@ Recognized module file names:
 | [[m1400\|Firmware m1400]], [[m1401\|Firmware m1401]] | `gs_ofdm.bin` |
 | [[m1300\|Firmware m1300]] | `usbupdate.tar.gz` |
 
-TODO - the single modules flashing was never actually tested.
+The following current firmware versions qualify as the old firmware:
+* [[C1|Abbreviations#c1]] firmware lower than C1_FW_V01.06.0000
 
+TODO exact version when the change happens was not checked carefully
+
+### Updated GL3xx firmware module names
+
+If the RC firmware version is greater or equal to the versions above, the following names apply.
+
+| module | file name |
+| ------ | --------- |
+| [[m1600\|Firmware m1600]] or [[m1601\|Firmware m1601]] | `gs_68013.bix` |
+| [[m2000\|Firmware m2000]], [[m2001\|Firmware m2001]], [[m2002\|Firmware m2002]] or [[m2003\|Firmware m2003]] | `gs_fpga.bin` |
+| [[m1400\|Firmware m1400]], [[m1401\|Firmware m1401]] | `gs_1765.bin` |
+| [[m1300\|Firmware m1300]] | `usbupdate.tar.gz` |
+
+### Log file
+
+During the update, log files will be created and stored internally. At end, the `C1_FW_LOG.txt` will be copied to root folder of the USB Thumb Drive.
