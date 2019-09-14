@@ -1,0 +1,59 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
+# Function
+
+The Air Side OFDM Transceiver board is responsible for pairing with Ground Side and communicating with it. The name comes from [Orthogonal Frequency Division Multiplexing](https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing) - which is a way of transferring broadband data. It implements the Lightbridge technology, and transferring both data packets and video stream.
+
+# Variants
+
+Several versions of the board are known.
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| P00929.03 |  |
+
+# Parts
+
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| TODO |  |  |  |  |
+
+# Programming
+
+No programmable components exist on the board.
+
+# External interfaces
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO  |  |
+
+# Board view
+
+Top of the P00929.03 board:
+
+[![LB1-Air-OFDM-Transceiver-boardv3a v1 A top](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-top-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-top.png)
+
+Bottom of the P00929.03 board:
+
+[![WM240 Pro Camera sensor board v1 A bottom](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-btm-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-btm.png)
+
+# Schematics
+
+No schematics available.

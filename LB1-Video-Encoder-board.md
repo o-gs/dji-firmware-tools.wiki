@@ -1,0 +1,59 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
+# Function
+
+The Air Side Video Encoder board does real-time digital video stream compression for radio transfer. That stream can then be decoded and viewed on Ground Side.
+
+# Variants
+
+Several versions of the board are known.
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| P00924.04 |  |
+
+# Parts
+
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| TODO |  |  |  |  |
+
+# Programming
+
+No programmable components exist on the board.
+
+# External interfaces
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO  |  |
+
+# Board view
+
+Top of the P00924.04 board:
+
+[![LB1-Video-Encoder-boardv4a v1 A top](LB1-photos/LB1-Video-Encoder-boardv4a-top-mq.jpg)](LB1-photos/LB1-Video-Encoder-boardv4a-top.png)
+
+Bottom of the P00924.04 board:
+
+[![WM240 Pro Camera sensor board v1 A bottom](LB1-photos/LB1-Video-Encoder-boardv4a-btm-mq.jpg)](LB1-photos/LB1-Video-Encoder-boardv4a-btm.png)
+
+# Schematics
+
+No schematics available.
