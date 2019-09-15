@@ -171,11 +171,19 @@ Bottom of the WM610_GRCP_MFI368_V1 board:
 
 Top of the P01389.02 board:
 
-[![GL300 Connectors HDMI with SDI board v2 top](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-top-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-top.png)
+[![GL300 Connectors HDMI with SDI board v2 A top](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-top-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-top.png)
 
 Bottom of the P01389.02 board:
 
-[![GL300 Connectors HDMI with SDI board v2 bottom](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-btm-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-btm.png)
+[![GL300 Connectors HDMI with SDI board v2 A bottom](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-btm-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2-btm.png)
+
+Top of the P01389.02 board:
+
+[![GL300 Connectors HDMI with SDI board v2 B top](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2b-top-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2b-top.png)
+
+Bottom of the P01389.02 board:
+
+[![GL300 Connectors HDMI with SDI board v2 B bottom](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2b-btm-mq.jpg)](P3X-photos/GL300-Connectors-hdmi-sdi-boardv2b-btm.png)
 
 # Schematics
 
