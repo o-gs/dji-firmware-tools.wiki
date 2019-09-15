@@ -46,13 +46,21 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of the P00929.03 board:
+Top of a P00929.03 board:
 
-[![LB1-Air-OFDM-Transceiver-boardv3a v1 A top](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-top-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-top.png)
+[![LB1 Air OFDM Transceiver board v3 A top](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-top-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-top.png)
 
 Bottom of the P00929.03 board:
 
-[![WM240 Pro Camera sensor board v1 A bottom](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-btm-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-btm.png)
+[![LB1 Air OFDM Transceiver board v3 A bottom](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-btm-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-btm.png)
+
+Top of another P00929.03 board:
+
+[![LB1 Air OFDM Transceiver board v3 B top](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3b-top-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3b-top.png)
+
+Bottom of the P00929.03 board:
+
+[![LB1 Air OFDM Transceiver board v3 B bottom](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3b-btm-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3b-btm.png)
 
 # Schematics
 
