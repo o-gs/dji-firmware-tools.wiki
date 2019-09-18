@@ -18,7 +18,7 @@ Several versions of the board are known.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| Unmarked.V1 |  |
+| P00033.V1 |  |
 
 # Parts
 
@@ -52,19 +52,19 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of an Unmarked.V1 board, with DM3xx chip desoldered:
+Top of an unknown P00033 board, with DM3xx chip desoldered:
 
 [![FC200 FPV Encoder board v1 A top](P330-photos/FC200-FPV-Encoder-boardv1a-top-mq.jpg)](P330-photos/FC200-FPV-Encoder-boardv1a-top.png)
 
-Bottom of the Unmarked.V1 board:
+Bottom of the P00033 board:
 
 [![FC200 FPV Encoder board v1 A bottom](P330-photos/FC200-FPV-Encoder-boardv1a-btm-mq.jpg)](P330-photos/FC200-FPV-Encoder-boardv1a-btm.png)
 
-Top of another Unmarked.V1 board:
+Top of another P00033.V1 board:
 
 [![FC200 FPV Encoder board v1 B top](P330-photos/FC200-FPV-Encoder-boardv1b-top-mq.jpg)](P330-photos/FC200-FPV-Encoder-boardv1b-top.png)
 
-Bottom of the Unmarked.V1 board:
+Bottom of the P00033.V1 board:
 
 [![FC200 FPV Encoder board v1 B bottom](P330-photos/FC200-FPV-Encoder-boardv1b-btm-mq.jpg)](P330-photos/FC200-FPV-Encoder-boardv1b-btm.png)
 
