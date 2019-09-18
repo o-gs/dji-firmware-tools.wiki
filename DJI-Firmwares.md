@@ -8,6 +8,7 @@ Known firmware modules for DJI products are listed below:
 | [[m0306\|Firmware m0306]] | [[P3 Flight Controller\|P3 Flight Controller aka MC]] | A3_FW, AI900_AGR_FW, AI900_FW, AM603_FW, MATRICE100_FW, MATRICE600PRO_FW, MATRICE600_FW, MG1S_FW, N3_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Flight controller app |
 | [[m0400\|Firmware m0400]] | [[WM320 Gimbal top board]], [[WM321 Gimbal top board]] | HG300_FW, OSMO_FC350Z_FW, OSMO_FC550R_FW, OSMO_FC550_FW, OSMO_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Gimbal master control |
 | [[m0605\|Firmware m0605]] |  | C1_FW | Radio |
+| [[m0700\|Firmware m0700]] |  | P3C_FW | Wi-Fi host |
 | [[m0800\|Firmware m0800]] | [[WM320 Gimbal top board]] | OSMO_FC550R_FW, OSMO_FC550_FW, OSMO_FW, P3X_FW, WM610_FC550_FW, WM610_FW | FPV feed in P3X |
 | [[m0900\|Firmware m0900]] | [[P3X OFDM Receiver board]] | HG300_FW, LBTX_FW, MATRICE100_FW, MG1S_FW, OSMO_FC350Z_FW, OSMO_FC550R_FW, OSMO_FC550_FW, OSMO_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Lightbridge transmission control |
 | [[m1100\|Firmware m1100]] | [[P3 Battery Intelligent board]] | MATRICE100_FW, MATRICE600PRO_FW, MATRICE600_FW, MG1S_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Battery model 1 FW |
