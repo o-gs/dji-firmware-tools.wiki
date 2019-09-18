@@ -30,8 +30,6 @@ Several versions of the board are known.
 
 # Programming
 
-# Programming
-
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
 | DM3xx, IS43DR?, MX30LF1G/MT29F1G? | [[m0800\|Firmware m0800]] | Live feed video encoding. |
@@ -56,7 +54,7 @@ Top of an unknown P00033 board:
 
 [![FC200 FPV Encoder board v1 A top](P330-photos/FC200-FPV-Encoder-boardv1a-top-mq.jpg)](P330-photos/FC200-FPV-Encoder-boardv1a-top.png)
 
-Bottom of the P00033 board, with DM3xx chip desoldered:
+Bottom of the P00033 board, with DM3xx chip de-soldered:
 
 [![FC200 FPV Encoder board v1 A bottom](P330-photos/FC200-FPV-Encoder-boardv1a-btm-mq.jpg)](P330-photos/FC200-FPV-Encoder-boardv1a-btm.png)
 
