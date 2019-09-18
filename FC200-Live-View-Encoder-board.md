@@ -54,8 +54,9 @@ The following service pads exist on this board:
 | TP6 |  |
 | TP7 | 1.8V power for the DM3xx chip |
 | TP8 | 3V(power)  |
-| TP10 | 3V |
+| TP10 | 3.3V |
 | FD1  |  |
+| BSEL  | Boot Select pin of DM3xx chip does not exist as service pad, but is accessible as a specific resistor on the board |
 
 # Board view
 
