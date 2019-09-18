@@ -10,7 +10,7 @@
 
 # Function
 
-The WiFi board contains transciever which sends video data to a connected client device.
+The WiFi board contains transceiver which sends video data to a connected client device.
 
 # Variants
 
@@ -18,8 +18,7 @@ Several versions of the board are known.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| P00034.V1 |  |
-| P00034.V4 |  |
+| Unmarked.V1 |  |
 
 # Parts
 
@@ -27,9 +26,9 @@ Several versions of the board are known.
 | --------------------- | ----:| ---- | -------- | ------------- |
 | TODO |  |  |  |  |
 
-# Programming
-
-No programmable components exist on the board.
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| TODO | [[m0700\|Firmware m0700]] | Allows Wifi clients to connect and sends them live feed.  |
 
 # External interfaces
 
@@ -47,21 +46,13 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of an P00034.V1 board:
+Top of an Unmarked.V1 board:
 
-[![FC200 Power board v1 A top](P330-photos/FC200-Power-boardv1a-top-mq.jpg)](P330-photos/FC200-Power-boardv1a-top.png)
+[![FC200 WiFi board v1 A top](P330-photos/FC200-Wifi-boardv1a-top-mq.jpg)](P330-photos/FC200-Wifi-boardv1a-top.png)
 
-Bottom of the P00034.V1 board:
+Bottom of the Unmarked.V1 board:
 
-[![FC200 Power board v1 A bottom](P330-photos/FC200-Power-boardv1a-btm-mq.jpg)](P330-photos/FC200-Power-boardv1a-btm.png)
-
-Top of another P00034.V4 board:
-
-[![FC200 Power board v4 B top](P330-photos/FC200-Power-boardv1b-top-mq.jpg)](P330-photos/FC200-Power-boardv1b-top.png)
-
-Bottom of the P00034.V4 board:
-
-[![FC200 Power board v4 B bottom](P330-photos/FC200-Power-boardv1b-btm-mq.jpg)](P330-photos/FC200-Power-boardv1b-btm.png)
+[![FC200 WiFi board v1 A bottom](P330-photos/FC200-Wifi-boardv1a-btm-mq.jpg)](P330-photos/FC200-Wifi-boardv1a-btm.png)
 
 # Schematics
 
