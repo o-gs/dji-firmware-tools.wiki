@@ -31,11 +31,11 @@ TODO
 
 # OS and Libraries
 
-The module uses [OpenWRT](https://openwrt.org/) as its firmware.
+The module uses [OpenWRT](https://openwrt.org/) as its firmware, with additional code which makes it act as the host, transfer video feed and data.
 
 # Flashing
 
-TODO
+The OpenWRT project is the best place for finding flashing information for specific Wi-Fi chips.
 
 # Interfaces
 
