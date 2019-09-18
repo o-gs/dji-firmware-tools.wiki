@@ -18,7 +18,7 @@ Several versions of the board are known.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| Unmarked.V1 |  |
+| P00037.V4 |  |
 
 # Parts
 
@@ -50,21 +50,21 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of an Unmarked.V1 board:
+Top of an P00037.V4 board:
 
-[![FC200 SD Encoder board v1 A top](P330-photos/FC200-SD-Encoder-boardv1a-top-mq.jpg)](P330-photos/FC200-SD-Encoder-boardv1a-top.png)
+[![FC200 SD Encoder board v4 A top](P330-photos/FC200-SD-Encoder-boardv1a-top-mq.jpg)](P330-photos/FC200-SD-Encoder-boardv1a-top.png)
 
-Bottom of the Unmarked.V1 board:
+Bottom of the P00037.V4 board:
 
-[![FC200 SD Encoder board v1 A bottom](P330-photos/FC200-SD-Encoder-boardv1a-btm-mq.jpg)](P330-photos/FC200-SD-Encoder-boardv1a-btm.png)
+[![FC200 SD Encoder board v4 A bottom](P330-photos/FC200-SD-Encoder-boardv1a-btm-mq.jpg)](P330-photos/FC200-SD-Encoder-boardv1a-btm.png)
 
-Top of another Unmarked.V1 board:
+Top of another P00037.V4 board:
 
-[![FC200 SD Encoder board v1 B top](P330-photos/FC200-SD-Encoder-boardv1b-top-mq.jpg)](P330-photos/FC200-SD-Encoder-boardv1b-top.png)
+[![FC200 SD Encoder board v4 B top](P330-photos/FC200-SD-Encoder-boardv1b-top-mq.jpg)](P330-photos/FC200-SD-Encoder-boardv1b-top.png)
 
-Bottom of the Unmarked.V1 board:
+Bottom of the P00037.V4 board:
 
-[![FC200 SD Encoder board v1 B bottom](P330-photos/FC200-SD-Encoder-boardv1b-btm-mq.jpg)](P330-photos/FC200-SD-Encoder-boardv1b-btm.png)
+[![FC200 SD Encoder board v4 B bottom](P330-photos/FC200-SD-Encoder-boardv1b-btm-mq.jpg)](P330-photos/FC200-SD-Encoder-boardv1b-btm.png)
 
 # Schematics
 
