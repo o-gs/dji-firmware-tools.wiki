@@ -13,6 +13,10 @@ Known boards of DJI Phantom 2 Vision (PV330) are listed below:
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[Center board\|P330 Center board]]                    | P2-25       | quadcopter body   | Phantom 2 (all)   |
 | [[ESC board\|P330 ESC green red board]]                | P2V-06 P2V-07 | quadcopter body | Phantom 2 (all)   |
+| [[Camera FPV Encoder board\|FC200 FPV Encoder board]]  |             | camera | Phantom 2 Vision   |
+| [[Camera Power board\|FC200 Power board]]              |             | camera | Phantom 2 Vision   |
+| [[Camera SD Encoder board\|FC200 SD Encoder board]]    |             | camera | Phantom 2 Vision   |
+| [[Camera Wifi board\|FC200 Wifi board]]                |             | camera | Phantom 2 Vision   |
 
 ## Phantom 2 Vision Plus
 Known boards of DJI Phantom 2 Vision Plus (PV331) are listed below:
