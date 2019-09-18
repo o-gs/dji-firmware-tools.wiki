@@ -24,7 +24,7 @@ Several versions of the board are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  | Video encoder, Ambarella? |  |
+| Ambarella A5M |  |  | CMOS sensor driver and video encoder for SD-card storage |  |
 | TODO |  |  | RAM, EDB8132B? |  |
 | TODO |  |  | NAND, MX30LF2G/MT29F2G? |  |
 
@@ -32,7 +32,7 @@ Several versions of the board are known.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| Ambarella?, EDB8132B?, MX30LF2G/MT29F2G? | [[m0100\|Firmware m0100]], [[m0101\|Firmware m0101]] | Takes care of driving CMOS sensor and does high resolution video encoding. Controls SD card slot. Consists of loader (01) and application (00).  |
+| A5M, EDB8132B?, MX30LF2G/MT29F2G? | [[m0100\|Firmware m0100]], [[m0101\|Firmware m0101]] | Takes care of driving CMOS sensor and does high resolution video encoding. Controls SD card slot. Consists of loader (01) and application (00).  |
 
 # External interfaces
 
