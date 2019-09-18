@@ -46,7 +46,16 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO  |  |
+| TP1 | UART_TX; 3.3V UART of DM3xx chip, Transmit line; allows access to UBoot and DaVinci Linux console |
+| TP2 | UART_RX; 3.3V UART of DM3xx chip, Receive line  |
+| TP3 | GND; Ground, connected connected to all other ground pads  |
+| TP4 | 1.2V power for the DM3xx chip |
+| TP5 | 5V  |
+| TP6 |  |
+| TP7 | 1.8V power for the DM3xx chip |
+| TP8 | 3V(power)  |
+| TP10 | 3V |
+| FD1  |  |
 
 # Board view
 
