@@ -26,9 +26,11 @@ Several versions of the board are known.
 | --------------------- | ----:| ---- | -------- | ------------- |
 | TODO |  |  |  |  |
 
+# Programming
+
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO | [[m0700\|Firmware m0700]] | Allows Wifi clients to connect and sends them live feed.  |
+| TODO | similar to [[m0700\|Firmware m0700]] | Allows Wi-fi clients to connect and sends them live feed.  |
 
 # External interfaces
 
