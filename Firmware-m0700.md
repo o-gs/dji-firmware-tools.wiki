@@ -1,0 +1,42 @@
+### Table of Contents
+[Target](#target)  
+[Purpose](#purpose)  
+[Versions](#versions)  
+[Structure](#structure)  
+[OS and Libraries](#os-and-libraries)  
+[Flashing](#flashing)  
+[Interfaces](#interfaces)  
+
+# Target
+
+The module programs a Wi-Fi controller chip. Location of this chip:
+- in P3C, it is on [[WM321 Gimbal top board]]
+- in other products, the location is unknown
+
+# Purpose
+
+The Wi-Fi controller acts as a host, allowing clients to connect to it. A connected client can receive live feed viseo from the drone, and exchange DUML packets, including telemetry data and control commands.
+
+# Versions
+
+Below are known version of the module.
+
+| Marking | Packages | Timestamp | Overview |
+| ------- | -------- | --------- | -------- |
+| TODO |  |  |  |
+
+# Structure
+
+TODO
+
+# OS and Libraries
+
+The module uses [OpenWRT](https://openwrt.org/) as its firmware.
+
+# Flashing
+
+TODO
+
+# Interfaces
+
+TODO
