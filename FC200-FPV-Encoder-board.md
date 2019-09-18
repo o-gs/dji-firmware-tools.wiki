@@ -52,11 +52,11 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of an unknown P00033 board, with DM3xx chip desoldered:
+Top of an unknown P00033 board:
 
 [![FC200 FPV Encoder board v1 A top](P330-photos/FC200-FPV-Encoder-boardv1a-top-mq.jpg)](P330-photos/FC200-FPV-Encoder-boardv1a-top.png)
 
-Bottom of the P00033 board:
+Bottom of the P00033 board, with DM3xx chip desoldered:
 
 [![FC200 FPV Encoder board v1 A bottom](P330-photos/FC200-FPV-Encoder-boardv1a-btm-mq.jpg)](P330-photos/FC200-FPV-Encoder-boardv1a-btm.png)
 
