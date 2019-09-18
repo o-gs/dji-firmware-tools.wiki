@@ -18,6 +18,7 @@ Several versions of the board are known.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
+| P00034.V1 |  |
 | P00034.V4 |  |
 
 # Parts
@@ -46,13 +47,13 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of an P00034.V4 board:
+Top of an P00034.V1 board:
 
-[![FC200 Power board v4 A top](P330-photos/FC200-Power-boardv1a-top-mq.jpg)](P330-photos/FC200-Power-boardv1a-top.png)
+[![FC200 Power board v1 A top](P330-photos/FC200-Power-boardv1a-top-mq.jpg)](P330-photos/FC200-Power-boardv1a-top.png)
 
-Bottom of the P00034.V4 board:
+Bottom of the P00034.V1 board:
 
-[![FC200 Power board v4 A bottom](P330-photos/FC200-Power-boardv1a-btm-mq.jpg)](P330-photos/FC200-Power-boardv1a-btm.png)
+[![FC200 Power board v1 A bottom](P330-photos/FC200-Power-boardv1a-btm-mq.jpg)](P330-photos/FC200-Power-boardv1a-btm.png)
 
 Top of another P00034.V4 board:
 
