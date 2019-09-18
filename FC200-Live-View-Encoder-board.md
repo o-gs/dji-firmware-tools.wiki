@@ -10,7 +10,7 @@
 
 # Function
 
-The FPV encoder board is responsible for preparing digital video signal for live FPV feed. It encodes the video and sends the stream to WiFi board.
+The Live View encoder board is responsible for preparing digital video signal for live FPV feed. It encodes the video and sends the stream to WiFi board.
 
 # Variants
 
