@@ -49,7 +49,7 @@ There are multiple versions of the board.
 | --------------------- | ---------------------- | --------------- |
 | DSPIC33 | [[gimbal arm Firmware\|Firmware DSPIC33 gimbal arm]] | Gimbal yaw control; reads yaw arm position [potentiometer](https://en.wikipedia.org/wiki/Potentiometer) and supplies control signal to the motor driver circuit. Pre-programmed and not included in firmware updates. |
 | STM32F407 | [[m0400\|Firmware m0400]] | Gimbal master control; provides gimbal arm microcontrollers with proper signals to ensure stabilization and responsiveness to user commands. |
-| AR9342 | [[m0700\|Firmware m0700]] |  |
+| AR9342 | [[m0700\|Firmware m0700]] | Creates Wi-Fi hosts. Transfers video feed and data packets between the drone and connected client. |
 
 # External interfaces
 
