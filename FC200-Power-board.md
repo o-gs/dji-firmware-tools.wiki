@@ -25,7 +25,7 @@ Several versions of the board are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| APL5620 | 1 | TDFN3x3-10 | 2A, Ultra Low Dropout Linear Regulator | [datasheet](http://www.anpec.com.tw/ashx_prod_file.ashx?prod_id=429&file_path=20131021182447216.pdf&original_name=APL5620.pdf) |
 
 # Programming
 
