@@ -42,7 +42,20 @@ Connector on the board is:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| todo |  |
+| Tied 6 Wires | Supplies power and allows I/O with the board |
+
+## Tied 6 Wires connector
+
+Here is the connector pinout:
+
+| Pin | Function |
+| --- | --- |
+| 1 | SCA |
+| 2 | SCL |
+| 3 | TX |
+| 4 | RX |
+| 5 | GND |
+| 6 |+5V  |
 
 # Service interfaces
 
