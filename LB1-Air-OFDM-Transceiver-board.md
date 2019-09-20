@@ -10,7 +10,7 @@
 
 # Function
 
-The Air Side OFDM Transceiver board is responsible for pairing with Ground Side and communicating with it. The name comes from [Orthogonal Frequency Division Multiplexing](https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing) - which is a way of transferring broadband data. It implements the Lightbridge technology, and transferring both data packets and video stream.
+The Air Side OFDM Transceiver board is responsible for pairing with Ground Side and communicating with it. The name comes from [Orthogonal Frequency Division Multiplexing](https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing) - which is a way of transferring broadband data. It implements the Lightbridge technology, and is transferring both data packets and video stream.
 
 # Variants
 
