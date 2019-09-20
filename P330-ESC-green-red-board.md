@@ -12,6 +12,8 @@
 
 The ESC Green board and ESC Red Board are two Electronic Speed Control modules. Each of the modules controls one brushless motor.
 
+ESC is used to convert input [PWM](https://en.wikipedia.org/wiki/Pulse-width_modulation) data (which fill factor represents requested speed) into 3-phase BLDC motor driving signal.
+
 # Variants
 
 There are multiple versions of the board.
