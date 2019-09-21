@@ -7,6 +7,12 @@ It is neither based on markups nor it is a language.
 ## DUPC
 Dji Universal Packet Container. Proper name for the serial communication format used between internal modules of Dji products.
 
+## IG800
+Code name for stand-alone Dji Lightbridge radio communication system, both Air Unit and Ground Unit.
+
+## IG810
+Code name for stand-alone Dji Lightbridge 2 radio communication system, Air Unit and RC.
+
 ## P3C
 Short name for DJI Phantom 3 Standard aircraft.
 
