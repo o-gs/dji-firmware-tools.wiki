@@ -27,13 +27,19 @@ Known boards of DJI Phantom 2 Vision Plus (PV331) are listed below:
 | [[ESC board\|P330 ESC green red board]]                | P2V-06 P2V-07 | quadcopter body | Phantom 2 (all)   |
 
 ## Lightbridge
-Known boards of DJI Ligtbridhe (LB1) are listed below:
+Known boards of DJI Lightbridge (IG800) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
-| [[Video Encoder board\|LB1 Video Encoder board]]       |             | air unit          | Lightbridge       |
-| [[OFDM Transceiver board\|LB1 Air OFDM Transceiver board]] |         | air unit          | Lightbridge       |
-| [[IG800 Ground Station Main board\|LB1 IG800 Ground Station Main board]] |    | ground unit       | Lightbridge       |
+| [[Ground Station Main board\|IG800 Ground Station Main board]] |     | ground unit       | Lightbridge       |
+
+## Lightbridge 2
+Known boards of DJI Lightbridge 2 (IG810) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Video Encoder board\|IG810 Video Encoder board]]       |           | air unit          | Lightbridge 2     |
+| [[OFDM Transceiver board\|IG810 Air OFDM Transceiver board]] |       | air unit          | Lightbridge 2     |
 
 ## Phantom 3 Pro/Adv
 Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed below:
