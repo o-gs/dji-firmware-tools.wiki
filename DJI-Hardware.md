@@ -33,6 +33,7 @@ Known boards of DJI Ligtbridhe (LB1) are listed below:
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[Video Encoder board\|LB1 Video Encoder board]]       |             | air unit          | Lightbridge       |
 | [[OFDM Transceiver board\|LB1 Air OFDM Transceiver board]] |         | air unit          | Lightbridge       |
+| [[IG800 Ground Station Main board\|LB1 IG800 Ground Station Main board]] |    | ground unit       | Lightbridge       |
 
 ## Phantom 3 Pro/Adv
 Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed below:
