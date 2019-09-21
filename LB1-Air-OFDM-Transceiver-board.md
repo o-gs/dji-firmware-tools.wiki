@@ -28,7 +28,9 @@ Several versions of the board are known.
 
 # Programming
 
-No programmable components exist on the board.
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| TODO |  |  |
 
 # External interfaces
 

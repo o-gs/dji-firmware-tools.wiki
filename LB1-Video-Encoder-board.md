@@ -28,7 +28,9 @@ Several versions of the board are known.
 
 # Programming
 
-No programmable components exist on the board.
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| DM3xx, IS43DR?, MX30LF1G/MT29F1G? | [[m0800\|Firmware m0800]] | Live feed video encoding. |
 
 # External interfaces
 
