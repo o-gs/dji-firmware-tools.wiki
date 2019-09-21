@@ -50,19 +50,19 @@ The following service pads exist on this board:
 
 Top of a P00929.03 board:
 
-[![LB1 Air OFDM Transceiver board v3 A top](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-top-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-top.png)
+[![IG810 Air OFDM Transceiver board v3 A top](LB-photos/IG810-Air-OFDM-Transceiver-boardv3a-top-mq.jpg)](LB-photos/IG810-Air-OFDM-Transceiver-boardv3a-top.png)
 
 Bottom of the P00929.03 board:
 
-[![LB1 Air OFDM Transceiver board v3 A bottom](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-btm-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3a-btm.png)
+[![IG810 Air OFDM Transceiver board v3 A bottom](LB-photos/IG810-Air-OFDM-Transceiver-boardv3a-btm-mq.jpg)](LB-photos/IG810-Air-OFDM-Transceiver-boardv3a-btm.png)
 
 Top of another P00929.03 board:
 
-[![LB1 Air OFDM Transceiver board v3 B top](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3b-top-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3b-top.png)
+[![IG810 Air OFDM Transceiver board v3 B top](LB-photos/IG810-Air-OFDM-Transceiver-boardv3b-top-mq.jpg)](LB-photos/IG810-Air-OFDM-Transceiver-boardv3b-top.png)
 
 Bottom of the P00929.03 board:
 
-[![LB1 Air OFDM Transceiver board v3 B bottom](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3b-btm-mq.jpg)](LB1-photos/LB1-Air-OFDM-Transceiver-boardv3b-btm.png)
+[![IG810 Air OFDM Transceiver board v3 B bottom](LB-photos/IG810-Air-OFDM-Transceiver-boardv3b-btm-mq.jpg)](LB-photos/IG810-Air-OFDM-Transceiver-boardv3b-btm.png)
 
 # Schematics
 

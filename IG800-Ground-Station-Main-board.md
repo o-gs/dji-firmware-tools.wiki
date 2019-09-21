@@ -50,19 +50,19 @@ The following service pads exist on this board:
 
 Top of a IG800_GPS_V1 board:
 
-[![LB1 IG800 Ground Station Main board v1 A top](LB1-photos/LB1-IG800-Ground-Station-Main-boardv1a-top-mq.jpg)](LB1-photos/LB1-IG800-Ground-Station-Main-boardv1a-top.png)
+[![IG800 Ground Station Main board v1 A top](LB-photos/IG800-Ground-Station-Main-boardv1a-top-mq.jpg)](LB-photos/IG800-Ground-Station-Main-boardv1a-top.png)
 
 Bottom of the IG800_GPS_V1 board:
 
-[![LB1 IG800 Ground Station Main board v1 A bottom](LB1-photos/LB1-IG800-Ground-Station-Main-boardv1a-btm-mq.jpg)](LB1-photos/LB1-IG800-Ground-Station-Main-boardv1a-btm.png)
+[![IG800 Ground Station Main board v1 A bottom](LB-photos/IG800-Ground-Station-Main-boardv1a-btm-mq.jpg)](LB-photos/IG800-Ground-Station-Main-boardv1a-btm.png)
 
 Top of another IG800_GPS_V? board:
 
-[![LB1 IG800 Ground Station Main board v2 A top](LB1-photos/LB1-IG800-Ground-Station-Main-boardv2a-top-mq.jpg)](LB1-photos/LB1-IG800-Ground-Station-Main-boardv2a-top.png)
+[![IG800 Ground Station Main board v2 A top](LB-photos/IG800-Ground-Station-Main-boardv2a-top-mq.jpg)](LB-photos/IG800-Ground-Station-Main-boardv2a-top.png)
 
 Bottom of the IG800_GPS_V? board:
 
-[![LB1 IG800 Ground Station Main board v2 A bottom](LB1-photos/LB1-IG800-Ground-Station-Main-boardv2a-btm-mq.jpg)](LB1-photos/LB1-IG800-Ground-Station-Main-boardv2a-btm.png)
+[![IG800 Ground Station Main board v2 A bottom](LB-photos/IG800-Ground-Station-Main-boardv2a-btm-mq.jpg)](LB-photos/IG800-Ground-Station-Main-boardv2a-btm.png)
 
 
 # Schematics

@@ -50,11 +50,11 @@ The following service pads exist on this board:
 
 Top of the P00924.04 board:
 
-[![LB1-Video-Encoder-boardv4a v1 A top](LB1-photos/LB1-Video-Encoder-boardv4a-top-mq.jpg)](LB1-photos/LB1-Video-Encoder-boardv4a-top.png)
+[![IG810 Video Encoder board v4 A top](LB-photos/IG810-Video-Encoder-boardv4a-top-mq.jpg)](LB-photos/IG810-Video-Encoder-boardv4a-top.png)
 
 Bottom of the P00924.04 board:
 
-[![WM240 Pro Camera sensor board v1 A bottom](LB1-photos/LB1-Video-Encoder-boardv4a-btm-mq.jpg)](LB1-photos/LB1-Video-Encoder-boardv4a-btm.png)
+[![IG810 Video Encoder board v4 A bottom](LB-photos/IG810-Video-Encoder-boardv4a-btm-mq.jpg)](LB-photos/IG810-Video-Encoder-boardv4a-btm.png)
 
 # Schematics
 
