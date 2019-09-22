@@ -73,7 +73,19 @@ Bottom of the P330CB-H3-2D V2 board:
 
 [![P330 Center H3-2D board v2 bottom](P330-photos/P330-Center-H3-2D-boardv2a-btm-mq.jpg)](P330-photos/P330-Center-H3-2D-boardv2a-btm.png)
 
-More photos of the board are available in [RC-groups thread](https://www.rcgroups.com/forums/showthread.php?2269089-Phantom-2-Central-Board-Schematic).
+The same top board with some components desoldered:
+
+[![P330 Center H3-2D board v2 top desolder1](P330-photos/P330-Center-H3-2D-boardv2a-desolder1-mq.jpg)](P330-photos/P330-Center-H3-2D-boardv2a-desolder1.png)
+
+The same top board again, with all components gone:
+
+[![P330 Center H3-2D board v2 top pcb1](P330-photos/P330-Center-H3-2D-boardv2a-top-pcb1-mq.jpg)](P330-photos/P330-Center-H3-2D-boardv2a-top-pcb1.png)
+
+And last picture of that board, now with copper traces exposed:
+
+[![P330 Center H3-2D board v2 top pcb2](P330-photos/P330-Center-H3-2D-boardv2a-top-pcb2-mq.jpg)](P330-photos/P330-Center-H3-2D-boardv2a-top-pcb2.png)
+
+Photos of the board with desoldered components come from an [RC-groups thread](https://www.rcgroups.com/forums/showthread.php?2269089-Phantom-2-Central-Board-Schematic).
 
 # Schematics
 
