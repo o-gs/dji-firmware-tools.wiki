@@ -14,7 +14,7 @@ The Air Side OFDM Transceiver board is responsible for pairing with Ground Side 
 
 # Variants
 
-Several versions of the board are known.
+Known versions of the board are listed below. Additinally, the board is very similar to [[IG800 Air OFDM Transceiver board]].
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
