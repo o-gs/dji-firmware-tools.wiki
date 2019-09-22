@@ -14,7 +14,7 @@ The Ground Station Main board contains everything needed to recive and decode Li
 
 # Variants
 
-Several versions of the board are known.
+Known versions of the board are listed below.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
