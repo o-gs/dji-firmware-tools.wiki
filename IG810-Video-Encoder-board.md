@@ -19,6 +19,7 @@ Several versions of the board are known.
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | P00924.04 |  |
+| P00924.05 |  |
 
 # Parts
 
@@ -48,13 +49,21 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of the P00924.04 board:
+Top of a P00924.04 board:
 
 [![IG810 Video Encoder board v4 A top](LB-photos/IG810-Video-Encoder-boardv4a-top-mq.jpg)](LB-photos/IG810-Video-Encoder-boardv4a-top.png)
 
 Bottom of the P00924.04 board:
 
 [![IG810 Video Encoder board v4 A bottom](LB-photos/IG810-Video-Encoder-boardv4a-btm-mq.jpg)](LB-photos/IG810-Video-Encoder-boardv4a-btm.png)
+
+Top of a P00924.05 board:
+
+[![IG810 Video Encoder board v5 A top](LB-photos/IG810-Video-Encoder-boardv5a-top-mq.jpg)](LB-photos/IG810-Video-Encoder-boardv5a-top.png)
+
+Bottom of the P00924.05 board:
+
+[![IG810 Video Encoder board v5 A bottom](LB-photos/IG810-Video-Encoder-boardv5a-btm-mq.jpg)](LB-photos/IG810-Video-Encoder-boardv5a-btm.png)
 
 # Schematics
 
