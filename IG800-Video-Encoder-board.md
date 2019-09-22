@@ -56,6 +56,10 @@ Bottom of the IG800_AP_V? board:
 
 [![IG800 Video Encoder board v1 A bottom](LB-photos/IG800-Video-Encoder-boardv1a-btm-mq.jpg)](LB-photos/IG800-Video-Encoder-boardv1a-btm.png)
 
+Bottom of another IG800_AP_V? board, with a few service pads named:
+
+[![IG800 Video Encoder board v1 B bottom](LB-photos/IG800-Video-Encoder-boardv1b-btm-mq.jpg)](LB-photos/IG800-Video-Encoder-boardv1b-btm.png)
+
 # Schematics
 
 No schematics available.
