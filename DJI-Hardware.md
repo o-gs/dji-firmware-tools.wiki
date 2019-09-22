@@ -32,6 +32,7 @@ Known boards of DJI Lightbridge (IG800) are listed below:
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[Video Encoder board\|IG800 Video Encoder board]]       |           | air unit          | Lightbridge       |
+| [[OFDM Transceiver board\|IG800 Air OFDM Transceiver board]] |       | air unit          | Lightbridge       |
 | [[Ground Station Main board\|IG800 Ground Station Main board]] |     | ground unit       | Lightbridge       |
 
 ## Lightbridge 2
