@@ -10,8 +10,8 @@
 # Target
 
 The module programs a DM36x Media Processor firmware. Location of this chip:
-- in WM610, TMS320DM368 is on [[WM610 X5 Camera Live View Encoder board]]
-- in P3X, TMS320DM365 is on [[WM320 Gimbal top board]]
+- in [WM610](Abbreviations#WM610), TMS320DM368 is on [[WM610 X5 Camera Live View Encoder board]]
+- in [P3X](Abbreviations#P3X), TMS320DM365 is on [[WM320 Gimbal top board]]
 - in OSMO, the location is unknown
 
 Complementary DM36x chip exists within the Remote Controller; the ground part is programmed by module [[m1300|Firmware m1300]] or [[m1301|Firmware m1301]] depending on RC version.
