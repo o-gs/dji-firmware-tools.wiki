@@ -12,6 +12,7 @@
 The firmware programs ATH542 NAND array which loads [bitstream](https://en.wikipedia.org/wiki/Bitstream) into Altera Cyclone V FPGA. Location of this chip:
 - in P3X and P3S, it is on [[OFDM Receiver board|P3X OFDM Receiver board]]
 - in other products, the location is unknown
+In later Lightbridge implementations, this module was replaced by functionally identical ASIC chip from Artosyn.
 
 # Purpose
 
