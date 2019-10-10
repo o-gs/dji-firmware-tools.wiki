@@ -14,12 +14,11 @@ The module programs application part of Ambarella A9SE firmware. Location of thi
 - in [P3X](Abbreviations#P3X) and [P3S](Abbreviations#P3S), it is on [[WM320 Gimbal top board]]
 - in [P3C](Abbreviations#P3C) and [P3XW](Abbreviations#P3XW), it is on [[WM321 Camera encoder board]]
 - in [WM330](Abbreviations#WM330), it is on [[WM330 Camera Encoder board]]
-- in [WM610](Abbreviations#WM610), the location is unknown
 - in OSMO, the location is unknown
 
 # Purpose
 
-The Ambarella firmware does RAW image processing and then encoding of the video and photos to be saved on the SD card. On P3S, this firmware contains a secondary processing pipeline which prepares low-bandwidth video stream to be sent via Lightbridge technology to the remote controller for FPV functionality.
+The Ambarella firmware does RAW image processing and then encoding of the video and photos to be saved on the SD card. On lower tier platforms, this firmware contains a secondary processing pipeline which prepares low-bandwidth video stream to be sent to the remote controller for FPV functionality (ie in P3C).
 
 # Versions
 
