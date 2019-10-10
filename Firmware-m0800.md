@@ -9,15 +9,16 @@
 
 # Target
 
-The module programs the TMS320DM365 firmware. Location of this chip:
-- in P3X, it is on [[WM320 Gimbal top board]]
+The module programs a DM36x Media Processor firmware. Location of this chip:
+- in WM610, TMS320DM368 is on [[WM610 X5 Camera Live View Encoder board]]
+- in P3X, TMS320DM365 is on [[WM320 Gimbal top board]]
 - in OSMO, the location is unknown
 
 Complementary DM36x chip exists within the Remote Controller; the ground part is programmed by module [[m1300|Firmware m1300]] or [[m1301|Firmware m1301]] depending on RC version.
 
 # Purpose
 
-Since the camera requires full capabilities of the Ambarella chip for transcoding 4K video, the secondary video encoding channel (for FPV) is processed by a separate hardware. The firmware contains video encoder which prepares video for FPV transmission through Lightbridge. This also allows higher bitrates of FPV transmission than the ones P3S can achieve via shared Ambarella processing.
+Since the camera requires full capabilities of the Ambarella chip for transcoding 4K video, the secondary video encoding channel (for FPV) is processed by a separate hardware. The firmware contains video encoder which prepares video for FPV transmission through Lightbridge. This also allows higher bitrates of FPV transmission than the lower tier platforms can achieve via shared Ambarella processing (ie [P3C](Abbreviations#P3C)).
 
 # Versions
 
