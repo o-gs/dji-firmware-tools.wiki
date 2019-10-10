@@ -30,7 +30,7 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | HV232Q 4CM ACVS G4  | 1 |  | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
-| AEKF | 1 |  |  |  |
+| AEKF | 1 | 8-pin SOT23 | Maxim MAX3051EKA-T CAN Transceiver | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
 | RC43 | 1 |  |  |  |
 | MPFA 3606 967 | 1 |  |  |  |
 | T120 MeMo | 1 |  | Quartz oscillator, 12 MHz |  |
