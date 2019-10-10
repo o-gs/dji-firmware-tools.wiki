@@ -9,11 +9,11 @@
 
 # Target
 
-The module programs second stage loader part of Ambarella A9SE firmware. Location of this chip:
-- in P3X and P3S, it is on [[WM320 Gimbal top board]]
-- in P3C and P3XW, it is on [[WM321 Camera encoder board]]
-- in WM330, it is on [[WM330 Camera Encoder board]]
-- in WM610, the location is unknown
+The module programs application part of Ambarella A9SE firmware. Location of this chip:
+- in [WM610](Abbreviations#WM610), it is on [[WM610 X5 Camera Hi Res Encoder Gimbal Control board]]
+- in [P3X](Abbreviations#P3X) and [P3S](Abbreviations#P3S), it is on [[WM320 Gimbal top board]]
+- in [P3C](Abbreviations#P3C) and [P3XW](Abbreviations#P3XW), it is on [[WM321 Camera encoder board]]
+- in [WM330](Abbreviations#WM330), it is on [[WM330 Camera Encoder board]]
 - in OSMO, the location is unknown
 
 # Purpose
