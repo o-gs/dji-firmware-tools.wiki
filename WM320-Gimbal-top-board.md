@@ -52,8 +52,8 @@ There are multiple versions of the board. For each version, there are two sub-va
 | BNA | 1 | 5-pin SOT-25 | TPS71730DCKR Low-Noise, High-Bandwidth PSRR, Low-Dropout, 150 mA Linear Regulator | [datasheet](http://www.ti.com/lit/ds/symlink/tps717.pdf) |
 | F21A | 1 | 6-pin | TI LM3880MF-1AB Three-Rail Simple Power Sequencer | [datasheet](http://www.ti.com/lit/ds/symlink/lm3880.pdf) |
 | VS8 U | 1 | 3-pin SOT-23 |  |  |
-| C 5A AK | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication? |  |
-| AEKF | 2 | 5-pin SOT-23 | MAX3051EKA+T IC TXRX CAN 1MBPS |  |
+| C 5A AK | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication | [datasheet](http://ww1.microchip.com/downloads/en/devicedoc/Atmel-8740-CryptoAuth-ATSHA204-Datasheet.pdf) |
+| AEKF | 2 | 5-pin SOT-23 | MAX3051EKA+T IC TXRX CAN 1MBPS | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
 | ADEF 089  | 3 | 10-lead 3x3 QFN-55 | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 OV5U11 | 3 | 8-lead 3x3 DFN-44 | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 | T120 MhNK | 2 | 4-lead SMD 3225 | Quartz oscillator, 12 MHz |  |
