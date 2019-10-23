@@ -74,6 +74,42 @@ Connectors on the board are:
 | 3-pin API con. | Connector not soldered; purpose unknown |
 | 21+20 pin edge pads | The pads are soldered directly to the Flight Controller aka MC. |
 
+## Gimbal top board ribbon cable connector
+
+Here is the connector pinout:
+
+| Pin | Function |
+| --- | --- |
+| 1-4 | GND |
+| 5-8 | 12V |
+
+## Compass ribbon cable connector
+
+Here is the connector pinout:
+
+| Pin | Function |
+| --- | --- |
+| 1 | SCL3 |
+| 2 | GND |
+| 3 | HDRDY |
+| 4 | 3V6 |
+| 5 | SDA3 |
+
+## OFDM Module ribbon cable connector
+
+Here is the connector pinout:
+
+| Pin | Function |
+| --- | --- |
+| 1,2 | GND |
+| 3,4 | 5V |
+| 5 | TX1 |
+| 6 | RX1 |
+| 7 | GND |
+| 8 | TX6 |
+| 9 | RX6 |
+| 10 | 5V |
+
 # Service interfaces
 
 The following service pads exist on this board:
