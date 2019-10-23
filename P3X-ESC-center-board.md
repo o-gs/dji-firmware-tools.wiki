@@ -139,8 +139,6 @@ Here is the 20-pin side pinout:
 
 And the 21-pin side pinout:
 
-# Service interfaces
-
 | Pin | Function |
 | --- | --- |
 | 1 | M12_G |
@@ -164,6 +162,8 @@ And the 21-pin side pinout:
 | 19 | U4_TX |
 | 20 | U4_RX |
 | 21 | GND |
+
+# Service interfaces
 
 The following service pads exist on this board:
 
