@@ -26,7 +26,7 @@ The known variants are listed below.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | MP66 | 1 |  | Inertial Measurement Unit |  |
-| STM32F303 | 1 |  |  | Gimbal MCU |
+| STM32F303 | 1 |  | Gimbal MCU |  |
 
 # Programming
 
@@ -36,7 +36,7 @@ The known variants are listed below.
 
 # External interfaces
 
-The board contains one connector:
+The board contains three connectors:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
