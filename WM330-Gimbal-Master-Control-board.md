@@ -10,7 +10,7 @@
 
 # Function
 
-Contains micro-controller which controls status of the gimbal.
+Contains gimbal Main Controller Unit which sends commands to all arm motors and controls gimbal status. Also includes Inertial Measurement Unit which the MCU micro-controller uses to track camera position.
 
 # Variants
 
@@ -25,7 +25,8 @@ The known variants are listed below.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| MP66 | 1 |  | Inertial Measurement Unit |  |
+| STM32F303 | 1 |  |  | Gimbal MCU |
 
 # Programming
 
