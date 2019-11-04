@@ -51,7 +51,7 @@ The following service pads exist on this board:
 
 Top of a PP000103.04 board:
 
-[![WM230 ESC and Power board v4 A top](WM230-photos/WM230-ESC-Power-boardv4a-top-mq.jpg)](WM230-photosWM230-ESC-Power-boardv4a-top.png)
+[![WM230 ESC and Power board v4 A top](WM230-photos/WM230-ESC-Power-boardv4a-top-mq.jpg)](WM230-photos/WM230-ESC-Power-boardv4a-top.png)
 
 Bottom of the PP000103.04 board:
 
@@ -59,7 +59,7 @@ Bottom of the PP000103.04 board:
 
 Top of a PP000103.5 board:
 
-[![WM230 ESC and Power board v5 A top](WM230-photos/WM230-ESC-Power-boardv5a-top-mq.jpg)](WM230-photosWM230-ESC-Power-boardv5a-top.png)
+[![WM230 ESC and Power board v5 A top](WM230-photos/WM230-ESC-Power-boardv5a-top-mq.jpg)](WM230-photos/WM230-ESC-Power-boardv5a-top.png)
 
 Bottom of the PP000103.5 board:
 
