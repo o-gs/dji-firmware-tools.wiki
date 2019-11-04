@@ -1,0 +1,57 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
+# Function
+
+The board acts as battery power relay and contains all four Electronic Speed Control circuits of the quadcopter.
+
+# Variants
+
+Only one version of the module is known.
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| PP0013xx.0x | The first version. |
+
+# Parts
+
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| TODO |  |  |  |  |
+
+# Programming
+
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| TODO |  |  |
+
+# External interfaces
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO  |  |
+
+# Board view
+
+Top of a PP0013xx.0x board:
+
+[![WM160 ESC and Power board v1 A top](WM160-photos/WM160-ESC-Power-boardv1a-top-mq.jpg)](WM160-photos/WM160-ESC-Power-boardv1a-top.png)
+
+# Schematics
+
+No schematics available.
