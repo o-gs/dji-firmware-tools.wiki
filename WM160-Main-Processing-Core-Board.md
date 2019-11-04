@@ -24,7 +24,19 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| MIMXRT1061 DVL6A 0N00X CTAB1912K | 1 |  |  |  |
+| winbond 15Q16JVX0 1918 | 1 |  |  |  |
+| Ambarella H22-A0-RH A1907 S8?W??2N | 1 |  |  |  |
+| Atheros AR1021X-CL3D FK915KXL 1915 Taiwan | 1 |  |  |  |
+| BD 26700A TI 938 A2E1 | 1 |  |  |  |
+| ??CT10?? ?846Q? ??71R1 | 1 |  |  |  |
+| 213 GAA | 1 |  |  |  |
+| 1A x89 | 1 |  |  |  |
+| .17 | 1 |  |  |  |
+| 25R4 | 1 |  |  |  |
+| BN40.0 D916 | 1 |  | Quartz Oscillator |  |
+| T240 MdBD | 1 |  | Quartz Oscillator |  |
+| 2R2 | 1 |  | Inductor for Buck Converter |  |
 
 # Programming
 
