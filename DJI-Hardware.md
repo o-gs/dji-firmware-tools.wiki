@@ -161,3 +161,12 @@ Known boards of DJI Spark (WM100) are listed below:
 | [[GPS Module board\|WM100 GPS Module board]]           |             | quadcopter body   | Spark |
 | [[Main Processing Core Board\|WM100 Main Processing Core Board]] |   | quadcopter body   | Spark |
 | [[RC Main board\|GL100 Main board]]                    |             | remote controller | Spark |
+
+## Mavic Mini
+Known boards of DJI Mavic Mini (WM160) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[ESC Power board\|WM160 ESC Power board]]             |             | quadcopter body   | Mavic Mini |
+| [[GPS Module board\|WM160 GPS Module board]]           |             | quadcopter body   | Mavic Mini |
+| [[Main Processing Core Board\|WM160 Main Processing Core Board]] |   | quadcopter body   | Mavic Mini |
