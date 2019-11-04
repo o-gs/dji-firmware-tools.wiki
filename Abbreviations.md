@@ -28,6 +28,9 @@ Short name for DJI Phantom 3 4K aircraft.
 ## WM100
 Code name for Dji Spark aircraft. Also called Mammoth within the code.
 
+## WM160
+Code name for Dji Mavic Mini aircraft. Also called Arya on DJI website.
+
 ## WM220
 Code name for Dji Mavic Pro aircraft.
 
