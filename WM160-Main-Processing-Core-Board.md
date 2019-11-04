@@ -24,8 +24,8 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| MIMXRT1061 DVL6A 0N00X CTAB1912K | 1 |  |  |  |
-| winbond 15Q16JVX0 1918 | 1 |  |  |  |
+| MIMXRT1061 DVL6A 0N00X CTAB1912K | 1 | LFBGA196 | i.MX RT1060 Crossover Processor with Arm Cortex-M7 core | [description](https://www.nxp.com/part/MIMXRT1061DVL6A) |
+| winbond 25Q16JVX0 1918 | 1 |  | 16M-bit Serial Flash Memory with uniform 4KB sectors and Dual/Quad SPI | [description](https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/index.html?__locale=en&partNo=W25Q16JV) [datasheet](https://www.winbond.com/resource-files/w25q16jv%20spi%20revh%2004082019%20plus.pdf) |
 | Ambarella H22-A0-RH A1907 S8?W??2N | 1 |  |  |  |
 | Atheros AR1021X-CL3D FK915KXL 1915 Taiwan | 1 |  |  |  |
 | BD 26700A TI 938 A2E1 | 1 |  |  |  |
