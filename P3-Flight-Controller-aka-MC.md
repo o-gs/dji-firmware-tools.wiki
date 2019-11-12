@@ -61,7 +61,7 @@ Connectors on the board are:
 | --------------------- | ---------------------- |
 | 21+20 pin edge pads | The pads are soldered directly to the ESC center board, providing power and communication with the rest of the drone. |
 | 24-pin FFC con. | [Flex flat cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) connector for the sensors mounted within the flight controller plastic case. |
-| Molex micro-SD card slot | For inserting the SD-card for storing flight logs. |
+| Molex micro-SD card slot | For inserting the SD-card for storing flight logs. This card only stores logs, any videos and photos are kept on another SD-card, within gimbal. Old logs are automatically removed to make place for new ones. The card slot latch is glued with silicon. It is possible to control the card content by DUML commands. |
 
 # Service interfaces
 
