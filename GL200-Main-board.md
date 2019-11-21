@@ -88,6 +88,14 @@ Bottom of the P01831.06 board:
 
 [![GL200a Main board v6 A btm](WM220-photos/GL200a-Main-boardv6a-btm-mq.jpg)](WM220-photos/GL200a-Main-boardv6a-btm.png)
 
+Top of another P01831.06 board, with Test Point names layer:
+
+[![GL200a Main board v6 B top](WM220-photos/GL200a-Main-boardv6b-top-mq.jpg)](WM220-photos/GL200a-Main-boardv6b-top.png)
+
+Bottom of the P01831.06 board:
+
+[![GL200a Main board v6 B btm](WM220-photos/GL200a-Main-boardv6b-btm-mq.jpg)](WM220-photos/GL200a-Main-boardv6b-btm.png)
+
 # Schematics
 
 No schematics available.
