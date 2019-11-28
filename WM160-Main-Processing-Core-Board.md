@@ -14,7 +14,7 @@ The board contains all processing units of Mavic Mini. It contains Flight Contro
 
 # Variants
 
-Several versions of the module are known.
+Each version of the board has capability of soldering two RF last stage amplifier paths - one is used for CE compliant zones, another for FCC.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
@@ -60,7 +60,7 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a PP001324.05 board:
+Top of a PP001324.05 board, CE compliant version:
 
 [![WM160 Main Processing Core board v5 A top](WM160-photos/WM160-Main-Processing-Core-boardv5a-top-mq.jpg)](WM160-photos/WM160-Main-Processing-Core-boardv5a-top.png)
 
