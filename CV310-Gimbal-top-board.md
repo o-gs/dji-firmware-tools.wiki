@@ -1,0 +1,65 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
+# Function
+
+The top gimbal board is responsible for video processing and encoding for SD-card output. Downscaled video stream is provided at a connector, to allow FPV. The board also controls the gimbal, and contains yaw motor driver. Drivers for two remaining gimbal motors are placed on separate boards. The board allows firmware update via SD-card slot, but only Ambarella firmware is updated that way.
+
+# Variants
+
+There are multiple versions of the board.
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| GIMBAL_CAMERA_PLUS V2 |  |
+| GIMBAL_CAMERA_PLUS V3 |  |
+
+# Parts
+
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| TODO | 1 |  |  |  |
+
+# Programming
+
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| TODO |  |  |
+
+# External interfaces
+
+Connectors on the board are:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+| micro-USB connector |  |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Board view
+
+Top of a GIMBAL_CAMERA_PLUS V3 board:
+
+[![CV310 Gimbal top board v3 top](P330-photos/CV310-Gimbal-top-boardv3a-top-mq.jpg)](P330-photos/CV310-Gimbal-top-boardv3a-top.png)
+
+Bottom of the GIMBAL_CAMERA_PLUS V3 board:
+
+[![CV310 Gimbal top board v3 bottom](P330-photos/CV310-Gimbal-top-boardv3a-btm-mq.jpg)](P330-photos/CV310-Gimbal-top-boardv3a-btm.png)
+
+# Schematics
+
+Some schematics were made by enthusiasts; links are TODO.
