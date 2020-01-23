@@ -31,7 +31,7 @@ There are multiple versions of the board.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| A5M, EDB8132B?, MX30LF2G/MT29F2G? | [[m0100\|Firmware m0100]], [[m0101\|Firmware m0101]] | Takes care of driving CMOS sensor and does high resolution video encoding. Controls SD card slot. Consists of loader (01) and application (00). Looks very similar to [[FC200 video pipeline\|FC200 SD Encoder board]]. |
 
 # External interfaces
 
