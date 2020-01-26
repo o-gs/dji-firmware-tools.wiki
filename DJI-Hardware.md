@@ -26,6 +26,7 @@ Known boards of DJI Phantom 2 Vision Plus (PV331) are listed below:
 | [[Center board\|P330 Center board]]                    | P2-25       | quadcopter body   | Phantom 2 (all)   |
 | [[ESC board\|P330 ESC green red board]]                | P2V-06 P2V-07 | quadcopter body | Phantom 2 (all)   |
 | [[Gimbal top board\|CV310 Gimbal top board]]            |  | gimbal w/camera   | Phantom 2 VP |
+| [[Wifi Live Feed Encoder board\|WM301 Live View Encoder board]] |     | wi-fi module     | Phantom 2 VP   |
 
 ## Lightbridge
 Known boards of DJI Lightbridge (IG800) are listed below:
