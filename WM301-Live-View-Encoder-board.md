@@ -63,11 +63,11 @@ Bottom of the WM301_DM368_V1 board:
 
 Top of a WM301_DM368_V2 board:
 
-[![WM301 Wifi FPV Encoder board v2 A top](P330-photos/WM301-Wifi-FPV-Encoder-boardv1a-top-mq.jpg)](P330-photos/WM301-Wifi-FPV-Encoder-boardv1a-top.png)
+[![WM301 Wifi FPV Encoder board v2 A top](P330-photos/WM301-Wifi-FPV-Encoder-boardv2a-top-mq.jpg)](P330-photos/WM301-Wifi-FPV-Encoder-boardv2a-top.png)
 
 Bottom of the WM301_DM368_V2 board:
 
-[![WM301 Wifi FPV Encoder board v2 A bottom](P330-photos/WM301-Wifi-FPV-Encoder-boardv1a-btm-mq.jpg)](P330-photos/WM301-Wifi-FPV-Encoder-boardv1a-btm.png)
+[![WM301 Wifi FPV Encoder board v2 A bottom](P330-photos/WM301-Wifi-FPV-Encoder-boardv2a-btm-mq.jpg)](P330-photos/WM301-Wifi-FPV-Encoder-boardv2a-btm.png)
 
 # Schematics
 
