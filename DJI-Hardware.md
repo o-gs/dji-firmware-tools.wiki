@@ -28,6 +28,7 @@ Known boards of DJI Phantom 2 Vision Plus (PV331) are listed below:
 | [[Gimbal top board\|CV310 Gimbal top board]]            |            | gimbal w/camera   | Phantom 2 VP      |
 | [[Wifi Live Feed Encoder board\|WM301 Live View Encoder board]] |    | wi-fi module      | Phantom 2 VP      |
 | [[Wifi Transceiver board\|WM301 Wifi Transceiver board]] |           | wi-fi module      | Phantom 2 VP      |
+| [[RC Wifi Repeater board\|WM301 Wifi Repeater board]]  |             | repeater module   | Phantom 2 VP      |
 
 ## Lightbridge
 Known boards of DJI Lightbridge (IG800) are listed below:
