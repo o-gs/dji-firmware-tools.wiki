@@ -50,7 +50,7 @@ The following service pads exist on this board:
 
 Top of a P02097.09 board with salt water damage:
 
-[![WM100 Forward VPS IR receiver board v9 A top](WM100-photos/WM100-Forward-VPS-IR-receiver-boardv9a-top-mq.jpg)](WM1030-photos/WM100-Forward-VPS-IR-receiver-boardv9a-top.png)
+[![WM100 Forward VPS IR receiver board v9 A top](WM100-photos/WM100-Forward-VPS-IR-receiver-boardv9a-top-mq.jpg)](WM100-photos/WM100-Forward-VPS-IR-receiver-boardv9a-top.png)
 
 Bottom of the P02097.09 board:
 

@@ -50,7 +50,7 @@ The following service pads exist on this board:
 
 Top of a 05 board:
 
-[![WM100 Forward VPS IR daughter board v5 A top](WM100-photos/WM100-Forward-VPS-IR-daugter-boardv5a-top-mq.jpg)](WM1030-photos/WM100-Forward-VPS-IR-daugter-boardv5a-top.png)
+[![WM100 Forward VPS IR daughter board v5 A top](WM100-photos/WM100-Forward-VPS-IR-daugter-boardv5a-top-mq.jpg)](WM100-photos/WM100-Forward-VPS-IR-daugter-boardv5a-top.png)
 
 Bottom of the 05 board:
 
