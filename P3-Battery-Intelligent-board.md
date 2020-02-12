@@ -57,13 +57,21 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of the board:
+Top of a DJI0617_Rev_04 board:
 
-[![P3 Battery Intelligent board v1 top](P3X-photos/P3-Battery-Intellig-boardv1-top-mq.jpg)](P3X-photos/P3-Battery-Intellig-boardv1-top.png)
+[![P3 Battery Intelligent board v4 A top](P3X-photos/P3-Battery-Intellig-boardv4a-top-mq.jpg)](P3X-photos/P3-Battery-Intellig-boardv4a-top.png)
 
-Bottom of the board:
+Bottom of the DJI0617_Rev_04 board:
 
-[![P3 Battery Intelligent board v1 bottom](P3X-photos/P3-Battery-Intellig-boardv1-btm-mq.jpg)](P3X-photos/P3-Battery-Intellig-boardv1-btm.png)
+[![P3 Battery Intelligent board v4 A bottom](P3X-photos/P3-Battery-Intellig-boardv4a-btm-mq.jpg)](P3X-photos/P3-Battery-Intellig-boardv4a-btm.png)
+
+Top of another DJI0617_Rev_04 board:
+
+[![P3 Battery Intelligent board v4 B top](P3X-photos/P3-Battery-Intellig-boardv4b-top-mq.jpg)](P3X-photos/P3-Battery-Intellig-boardv4b-top.png)
+
+Bottom of the DJI0617_Rev_04 board:
+
+[![P3 Battery Intelligent board v4 B bottom](P3X-photos/P3-Battery-Intellig-boardv4b-btm-mq.jpg)](P3X-photos/P3-Battery-Intellig-boardv4b-btm.png)
 
 # Schematics
 
