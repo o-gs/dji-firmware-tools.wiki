@@ -47,6 +47,13 @@ Known boards of DJI Lightbridge 2 (IG810) are listed below:
 | [[Video Encoder board\|IG810 Video Encoder board]]       |           | air unit          | Lightbridge 2     |
 | [[OFDM Transceiver board\|IG810 Air OFDM Transceiver board]] |       | air unit          | Lightbridge 2     |
 
+## Matrice 100
+Known boards of DJI Matrice 100 (M100) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[N1 Video Encoder board\|M100 N1 Video Encoder board]] |            | air unit          | M100 N1           |
+
 ## Phantom 3 Pro/Adv
 Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed below:
 
