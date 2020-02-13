@@ -50,11 +50,11 @@ The following service pads exist on this board:
 
 Top of a P00303.02 board:
 
-[![M100 N1 Video Encoder board v2 A top](LB-photos/M100-N1-Video-Encoder-boardv2a-top-mq.jpg)](LB-photos/M100-N1-Video-Encoder-boardv2a-top.png)
+[![M100 N1 Video Encoder board v2 A top](M100-photos/M100-N1-Video-Encoder-boardv2a-top-mq.jpg)](M100-photos/M100-N1-Video-Encoder-boardv2a-top.png)
 
 Bottom of the P00303.02 board:
 
-[![M100 N1 Video Encoder board v2 A bottom](LB-photos/M100-N1-Video-Encoder-boardv2a-btm-mq.jpg)](LB-photos/M100-N1-Video-Encoder-boardv2a-btm.png)
+[![M100 N1 Video Encoder board v2 A bottom](M100-photos/M100-N1-Video-Encoder-boardv2a-btm-mq.jpg)](M100-photos/M100-N1-Video-Encoder-boardv2a-btm.png)
 
 # Schematics
 
