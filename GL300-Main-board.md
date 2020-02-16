@@ -182,6 +182,14 @@ Bottom of an unknown GL300C board:
 
 [![GL300c Main board vX btm](P3X-photos/GL300c-Main-boardvXa-btm-mq.jpg)](P3X-photos/GL300c-Main-boardvXa-btm.png)
 
+Top of yet another P01298.05 board, with FFC connector damage:
+
+[![GL300c Main board v5 C top](P3X-photos/GL300c-Main-boardv5c-top-mq.jpg)](P3X-photos/GL300c-Main-boardv5c-top.png)
+
+Bottom of the P01298.05 board:
+
+[![GL300c Main board v5 C btm](P3X-photos/GL300c-Main-boardv5c-btm-mq.jpg)](P3X-photos/GL300c-Main-boardv5c-btm.png)
+
 # Schematics
 
 No schematics available.
