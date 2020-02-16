@@ -1,3 +1,10 @@
+## Phantom
+Known boards of first DJI Phantom are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[FC40 Camera board]]                                  |             | camera            | Phantom FC40      |
+
 ## Phantom 2 H3-xD
 Known boards of DJI Phantom 2 with H3-2D or H3-3D gimbal (P330Z) are listed below:
 
