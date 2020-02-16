@@ -202,7 +202,14 @@ Dji-Pro #
 
 Note that u-boot tries to load primary kernel after message ```Loading from nand0, offset 0x4a0000```, and recovery kernel is tried only if primary failed, with message ```Loading from nand0, offset 0x900000```.
 
-Usually you will want to flash the primary kernel,  ```uImage```, which you can get from any firmware update (see [chapter about flashing bootloader](#flashing-u-boot-by-serial-port) for firmware module marking). But if your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. It is not a part of firmware update, so you need to find a proper image:
+Usually you will want to flash the primary kernel,  ```uImage```. For most boards, you can get it from firmware update (see [chapter about flashing bootloader](#flashing-u-boot-by-serial-port) for firmware module marking). For specific boards:
+
+* for [[Ph3 Pro Gimbal Top board|WM320 Gimbal top board]], you need to extract ```P3X_FW_V??.??.????.bin``` and then module ```P3X_FW_V??.??.????_m0800.bin``` from inside.
+* for [[GL300a board and HDMI board|GL300 Interface board]], extract ```C1_FW_v??.??.????.bin``` and then module ```C1_FW_v??.??.????_m130?.bin``` from inside.
+* for [[WM301 Live View Encoder board]], firmware update only modifies Ambarella programming, so you can get the image directly [here](https://mega.nz/#!BQlRWBBA!4x-ST7km0JCEdjzZgjFhXzN_gt_yykP-0ih9kRqK4uo).
+* for other boards, you're on your own
+
+If your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. It is not a part of firmware update, so you need to find a proper image:
 
 * for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!sFdgABAa!Jgf20CbfdOfuxZDieGJMs0sm6BDR0bJEzy0nK0RkUPo).
 * for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!AJ1VyazJ!mVk6sNHxU24idvPQLQsqT5J7kcpnV5Vicy2JUpUBYXI).
@@ -319,8 +326,9 @@ The only viable option is to flash the new UbiFS image from Linux. To run Linux 
 
 You will also need a valid UbiFS Root Filesystem image. It is not a part of firmware update, so you need to find one:
 
-* for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
+* for [[GL300a board and HDMI board|GL300 Interface board]], you can get it [here](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
 * for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!IAUVFIoD!UcisgZCMx-m9E8G1PX_5wetzlDtzNE_nQivByMwop5w).
+* for [[WM301 Live View Encoder board]], it is [here](https://mega.nz/#!8N1nxRzL!SFBupj4uDQkVQJmucuab6MGOTz9nNQ35L72IL-HByd0).
 * for other boards, you're on your own
 
 Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice our primary kernel. To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
