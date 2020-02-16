@@ -1,0 +1,76 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
+# Function
+
+The board receiver RF signals from the Remote Controller, and prepares packets for Flight Controller based on them.
+
+The receiver used should work on a different frequency band than FPV transmission.
+
+# Variants
+
+There are multiple versions of the board.
+
+| Marking            | Overview |
+| ------------------ | ---------------------- |
+| Phantom II 5.8G TX RF V3 | The "TX" in marking looks like a mistake. |
+| Phantom II 5.8G RX RF V5 |  |
+
+# Parts
+
+## Version TODO components
+
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+| TODO | 1 |  |  |  |
+
+# Programming
+
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| TODO |  |  |
+
+# External interfaces
+
+Connectors on the board are:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Service interfaces
+
+The following service pads exist on this board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO  |  |
+
+# Board view
+
+Top of a "5.8G TX RF V3" board:
+
+[![P330 Receiver 5.8G board v3 A top](P330-photos/P330-Receiver-5_8G-boardv3a-top-mq.jpg)](P330-photos/P330-Receiver-5_8G-boardv3a-top.png)
+
+Bottom of the "5.8G TX RF V3" board:
+
+[![P330 Receiver 5.8G board v3 A bottom](P330-photos/P330-Receiver-5_8G-boardv3a-btm-mq.jpg)](P330-photos/P330-Receiver-5_8G-boardv3a-btm.png)
+
+Top of a "5.8G RX RF V5" board:
+
+[![P330 Receiver 5.8G board v5 A top](P330-photos/P330-Receiver-5_8G-boardv3a-top-mq.jpg)](P330-photos/P330-Receiver-5_8G-boardv3a-top.png)
+
+Bottom of the "5.8G RX RF V5" board:
+
+[![P330 Receiver 5.8G board v5 A bottom](P330-photos/P330-Receiver-5_8G-boardv3a-btm-mq.jpg)](P330-photos/P330-Receiver-5_8G-boardv3a-btm.png)
+
+# Schematics
+
+No schematics available.
