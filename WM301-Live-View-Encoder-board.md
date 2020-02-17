@@ -27,15 +27,15 @@ Known versions of the board are shown below.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  | DM3xx Media Processor |  |
-| TODO |  |  | RAM from DM3xx, IS43DR? |  |
+| TI DM368ZCED |  |  | DM368 Media Processor |  |
+| 30H22 D9LHT | 1 |  | MT47H64M16HR-25E 1Gbit DDR2-800; RAM from DM368 |  |
 | TODO |  |  | NAND for DM3xx, MX30LF1G/MT29F1G? |  |
 
 # Programming
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| DM3xx, IS43DR?, MX30LF1G/MT29F1G? | [[m0800\|Firmware m0800]] | Live feed video encoding. |
+| DM368, MT47H64M16, MX30LF1G/MT29F1G? | [[m0800\|Firmware m0800]] | Live feed video encoding. |
 
 # External interfaces
 
