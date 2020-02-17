@@ -25,7 +25,12 @@ Several versions of the board are known. Additinally, the board is very similar 
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| TI DaVinci DM365AAAROI 48PDCN0 61 644A AAR | 1 |  | Media Processor |  |
+| 5DK77 D9PSK P6L7 | 2 |  | RAM |  |
+| 2JE12 NW362 6TTH | 1 |  | NAND |  |
+| ADV7650 66CZ-P #1507 3032805.1 CHINA | 1 |  |  |  |
+| PA 5TD | 2 |  |  |  |
+| C ?? ?? | 1 |  | Atmel AT88/ATSHA204 |  |
 
 # Programming
 
