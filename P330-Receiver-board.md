@@ -72,6 +72,14 @@ Bottom of the "5.8G RX RF V5" board:
 
 [![P330 Receiver 5.8G board v5 A bottom](P330-photos/P330-Receiver-5_8G-boardv5a-btm-mq.jpg)](P330-photos/P330-Receiver-5_8G-boardv5a-btm.png)
 
+Top of another "5.8G RX RF V5" board:
+
+[![P330 Receiver 5.8G board v5 B top](P330-photos/P330-Receiver-5_8G-boardv5b-top-mq.jpg)](P330-photos/P330-Receiver-5_8G-boardv5b-top.png)
+
+Bottom of the "5.8G RX RF V5" board:
+
+[![P330 Receiver 5.8G board v5 B bottom](P330-photos/P330-Receiver-5_8G-boardv5b-btm-mq.jpg)](P330-photos/P330-Receiver-5_8G-boardv5b-btm.png)
+
 # Schematics
 
 No schematics available.
