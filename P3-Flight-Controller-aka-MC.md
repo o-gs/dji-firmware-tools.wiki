@@ -81,7 +81,7 @@ The following service pads exist on this board:
 | GND     |  |
 | SWCLK   |  |
 | SWDIO   |  |
-| BOOT0   | The BOOT0 pin of the MCU. This allows booting from system memory, and re-programming STM32F427 through serial interface. |
+| BOOT0   | The BOOT0 pin of the MCU. This allows booting from system memory (factory-programmed ROM), and re-programming STM32F427 through serial interface. The system memory boot is locked in Readout Protection Lv2 (which is activated in un-tampered products). |
 | PB10    |  |
 | PB11    |  |
 | DAC_OUT |  |
