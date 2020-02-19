@@ -21,8 +21,10 @@ There are multiple versions of the board.
 
 | Marking            | Overview |
 | ------------------ | ---------------------- |
+| WM300 2.4G TX RF V1 | The "TX" in marking looks like a mistake. |
+| Phantom 2.4G RF V3 |  |
 | Phantom 2.4G RX RF V4 |  |
-| Phantom II 5.8G TX RF V3 | The "TX" in marking looks like a mistake. |
+| Phantom II 5.8G TX RF V3 | Again, "TX" marking is inaccurate. |
 | Phantom II 5.8G RX RF V5 |  |
 
 # Parts
@@ -56,6 +58,14 @@ The following service pads exist on this board:
 | TODO  |  |
 
 # Board view
+
+Top of a "2.4G TX RF V1" board:
+
+[![P330 Receiver 2.4G board v1 A top](P330-photos/P330-Receiver-2_4G-boardv1a-top-mq.jpg)](P330-photos/P330-Receiver-2_4G-boardv1a-top.png)
+
+Top of a "2.4G RF V3" board:
+
+[![P330 Receiver 2.4G board v3 A top](P330-photos/P330-Receiver-2_4G-boardv3a-top-mq.jpg)](P330-photos/P330-Receiver-2_4G-boardv3a-top.png)
 
 Top of a "2.4G RX RF V4" board:
 
