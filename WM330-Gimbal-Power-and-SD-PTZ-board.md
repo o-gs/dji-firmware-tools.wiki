@@ -18,7 +18,8 @@ The known variants are listed below.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO | First version. |
+| P01495.06 | First version. |
+| P01495.08 |  |
 
 # Parts
 
@@ -48,29 +49,25 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a TODO board:
+Top of a P01495.06 board:
 
-[![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv6a-top-mq.jpg)](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv6a-top.png)
+[![WM330 Camera Encoder board v6 A top](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv6a-top-mq.jpg)](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv6a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01495.06 board:
 
-[![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv6a-btm-mq.jpg)](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv6a-btm.png)
+[![WM330 Camera Encoder board v6 A bottom](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv6a-btm-mq.jpg)](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv6a-btm.png)
 
-Top of a TODO board:
+Top of a P01495.08 board:
 
-[![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8a-top-mq.jpg)](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8a-top.png)
+[![WM330 Camera Encoder board v8 A top](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8a-top-mq.jpg)](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01495.08 board:
 
-[![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8a-btm-mq.jpg)](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8a-btm.png)
+[![WM330 Camera Encoder board v8 A bottom](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8a-btm-mq.jpg)](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8a-btm.png)
 
-Top of a TODO board:
+Top of another P01495.08 board:
 
-[![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8b-top-mq.jpg)](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8b-top.png)
-
-Bottom of the TODO board:
-
-[![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8b-btm-mq.jpg)](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8b-btm.png)
+[![WM330 Camera Encoder board v8 B top](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8b-top-mq.jpg)](WM330-photos/WM330-Gimbal-Power-and-SD-PTZ-boardv8b-top.png)
 
 # Schematics
 
