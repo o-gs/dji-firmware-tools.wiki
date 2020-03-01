@@ -25,11 +25,11 @@ Variants of the board itself:
 
 | Marking | Overview |
 | ------- | ---------------------- |
-| P001219.06 |  |
+| PP001219.06 |  |
 
 # Parts
 
-## Version P02357.T7 components
+## Version PP001219.06 components
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
@@ -57,13 +57,13 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a P001219.06 board from MR1SD25 remote controller:
+Top of a PP001219.06 board from MR1SD25 remote controller:
 
-[![GL100a Main board v6 A top](WM160-photos/MR1SD25-Main-boardv6a-top-mq.jpg)](WM160-photos/MR1SD25-Main-boardv6a-top.png)
+[![MR1SD25 Main board v6 A top](WM160-photos/MR1SD25-Main-boardv6a-top-mq.jpg)](WM160-photos/MR1SD25-Main-boardv6a-top.png)
 
-Bottom of the P001219.06 board:
+Bottom of the PP001219.06 board:
 
-[![GL100a Main board v6 A btm](WM160-photos/MR1SD25-Main-boardv6a-btm-mq.jpg)](WM160-photos/MR1SD25-Main-boardv6a-btm.png)
+[![MR1SD25 Main board v6 A btm](WM160-photos/MR1SD25-Main-boardv6a-btm-mq.jpg)](WM160-photos/MR1SD25-Main-boardv6a-btm.png)
 
 # Schematics
 
