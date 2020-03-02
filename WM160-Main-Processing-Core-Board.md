@@ -32,7 +32,6 @@ Each version of the board has capability of soldering two RF last stage amplifie
 | ACTIVE 8846QM C71R1 | 1 |  |  |  |
 | 1933KLE ZN4481 CHINA TC58NVG1S3H EA15 | 1 |  |  |  |
 | 213 GAA | 1 |  |  |  |
-| B0 26700A TI 931 A2E1 | 1 |  |  |  |
 | 1A x89 | 1 |  |  |  |
 | .17 | 1 |  |  |  |
 | 25R4 | 1 |  |  |  |
