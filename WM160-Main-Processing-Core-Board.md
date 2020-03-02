@@ -29,8 +29,10 @@ Each version of the board has capability of soldering two RF last stage amplifie
 | Ambarella H22-A0-RH A1907 S7Y69-2NX 1R1 H22A35 | 1 | BGA |  Ambarella H22 SoC for consumer applications; integrates image sensor pipeline (ISP), H.265 (HEVC) and H.264 (AVC) encoders, and a Quad core ARM Cortex-A53 CPU | [description](https://3vpstm1hc6e52739x31131p2-wpengine.netdna-ssl.com/wp-content/uploads/H22-Product-Brief.pdf) |
 | Atheros AR1021X-CL3D FK915KXL 1915 Taiwan | 1 |  |  |  |
 | BD 26700A TI 938 A2E1 | 1 |  |  |  |
-| ??CT10?? ?846Q? ??71R1 | 1 |  |  |  |
+| ACTIVE 8846QM C71R1 | 1 |  |  |  |
+| 1933KLE ZN4481 CHINA TC58NVG1S3H EA15 | 1 |  |  |  |
 | 213 GAA | 1 |  |  |  |
+| B0 26700A TI 931 A2E1 | 1 |  |  |  |
 | 1A x89 | 1 |  |  |  |
 | .17 | 1 |  |  |  |
 | 25R4 | 1 |  |  |  |
