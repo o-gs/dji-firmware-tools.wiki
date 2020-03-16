@@ -18,7 +18,8 @@ The known variants are listed below.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO | First version. |
+| P01935.05 | First version. |
+| P01935.07 |  |
 
 # Parts
 
@@ -48,13 +49,29 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a TODO board:
+Top of a P01935.05 board:
 
 [![WM330 Camera Sensor board v5 A top](WM330-photos/WM330-Camera-Sensor-boardv5a-top-mq.jpg)](WM330-photos/WM330-Camera-Sensor-boardv5a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01935.05 board:
 
 [![WM330 Camera Sensor board v5 A bottom](WM330-photos/WM330-Camera-Sensor-boardv5a-btm-mq.jpg)](WM330-photos/WM330-Camera-Sensor-boardv5a-btm.png)
+
+Top of a P01935.07 board:
+
+[![WM330 Camera Sensor board v7 A top](WM330-photos/WM330-Camera-Sensor-boardv7a-top-mq.jpg)](WM330-photos/WM330-Camera-Sensor-boardv7a-top.png)
+
+Bottom of the P01935.07 board:
+
+[![WM330 Camera Sensor board v7 A bottom](WM330-photos/WM330-Camera-Sensor-boardv7a-btm-mq.jpg)](WM330-photos/WM330-Camera-Sensor-boardv7a-btm.png)
+
+Top of another P01935.07 board:
+
+[![WM330 Camera Sensor board v7 B top](WM330-photos/WM330-Camera-Sensor-boardv7b-top-mq.jpg)](WM330-photos/WM330-Camera-Sensor-boardv7b-top.png)
+
+Bottom of the P01935.07 board:
+
+[![WM330 Camera Sensor board v7 B bottom](WM330-photos/WM330-Camera-Sensor-boardv7b-btm-mq.jpg)](WM330-photos/WM330-Camera-Sensor-boardv7b-btm.png)
 
 # Schematics
 
