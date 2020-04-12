@@ -39,6 +39,7 @@ There are multiple versions of the board, divided into two major lines.
 | 312FV | 4 |  | 8-legged chip |  |
 | 54531 TI 56A | 2 |  | TPS54531 3.5V to 28V Input, 5A, 570kHz Step-Down Converter with Eco-mode; used to prepare 5V and 3V8 lines | [description](http://www.ti.com/product/TPS54531) |
 | 6524 GV5024 | 24 |  | ESC High Power MOSFET |  |
+| ATP | 4 | PDSO-G8 | OPA2374 Dual rail-to-rail I/O CMOS operational amplifier  | [description](http://www.ti.com/product/OPA2374) |
 
 ## Version P01012.09 components
 
