@@ -207,6 +207,7 @@ Usually you will want to flash the primary kernel,  ```uImage```. For most board
 * for [[Ph3 Pro Gimbal Top board|WM320 Gimbal top board]], you need to extract ```P3X_FW_V??.??.????.bin``` and then [[module m0800 from inside|WM320 Gimbal top board#programming]].
 * for [[GL300a board and HDMI board|GL300 Interface board]], extract ```C1_FW_v??.??.????.bin``` and then [[module m130? from inside|GL300 Interface board#programming]].
 * for [[WM301 Live View Encoder board]], firmware update only modifies [[Ambarella programming|Firmware m0100]], but you can get the image directly [here](https://mega.nz/#!BQlRWBBA!4x-ST7km0JCEdjzZgjFhXzN_gt_yykP-0ih9kRqK4uo).
+* for [[FC200 Live View Encoder board]] the image is also not part of updates; you can get it directly [here](https://mega.nz/file/pFNk0KLb#VJoRiiEI5t0deV91j4Ig0haBzc-itGCkFTtTuNgSTR0).
 * for other boards, you're on your own
 
 If your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. It is not a part of firmware update, so you need to find a proper image:
@@ -230,7 +231,7 @@ Now, you need to load a new kernel image to DRAM, and from there, flash it to NA
 Let's start by cleaning a portion of DRAM which we will use:
 <pre>Dji-Pro # mw.b 0x80008000 0xFF 0x460000</pre>
 
-Now we need to put our kernel image into that location. There are two ways:
+Next we need to put our kernel image into that location. There are two ways:
 
 ### Loading kernel via serial using ModemY
 
@@ -329,6 +330,7 @@ You will also need a valid UbiFS Root Filesystem image. It is not a part of firm
 * for [[GL300a board and HDMI board|GL300 Interface board]], you can get it [here](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
 * for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!IAUVFIoD!UcisgZCMx-m9E8G1PX_5wetzlDtzNE_nQivByMwop5w).
 * for [[WM301 Live View Encoder board]], it is [here](https://mega.nz/#!8N1nxRzL!SFBupj4uDQkVQJmucuab6MGOTz9nNQ35L72IL-HByd0).
+* for [[FC200 Live View Encoder board]], it is [here](https://mega.nz/file/RIFEWSBC#iFZctjGHQBC8KDSuPwO5DeiUp_0vnXu7uN2RoSrXNdY).
 * for other boards, you're on your own
 
 Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice our primary kernel. To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
