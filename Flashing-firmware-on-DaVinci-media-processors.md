@@ -286,13 +286,19 @@ Dji-Pro #</pre>
 
 Be careful, you are now going to make changes to your NAND memory. Do not lose or add any zeros in the offsets.
 
-To write Primary Kernel, execute the following commands:
+To write Primary Kernel on Lightbridge-capable product, execute the following commands:
 <pre>Dji-Pro # nand erase 0x04a0000 0x460000
 Dji-Pro # nand write 0x80008000 0x04a0000 0x460000</pre>
+The older Ph2-class drones have a bit [different memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m0800#structure):
+<pre>Dji-Pro # nand erase 0x0680000 0x300000
+Dji-Pro # nand write 0x80008000 0x0680000 0x300000</pre>
 
 In case you are writing Recovery Kernel, run the commands below instead:
 <pre>Dji-Pro # nand erase 0x0900000 0x460000
 Dji-Pro # nand write 0x80008000 0x0900000 0x460000</pre>
+And for the older Ph2-class drones:
+<pre>Dji-Pro # nand erase 0x0980000 0x300000
+Dji-Pro # nand write 0x80008000 0x0980000 0x300000</pre>
 
 You can write the same kernel image over the two locations. But if the recovery kernel works, there is no reason to overwrite it.
 
@@ -306,7 +312,7 @@ If this happens, you may want to reflash this partition. It is not a part of fir
 * for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!tUk2AKQb!QVoxl1NmoqGLr3EVJ8pdVF-A54g36rVXHkSobNxHcPE).
 * for other boards, you're on your own - but one of the images above will probably work
 
-Note: this partition is different for every specific board instance; do not reflash it unless you are having issues you know are related to it!
+Note: this partition is different for every specific board instance; do not reflash it unless you are having issues you know are related to it! Products of P2 series do not have that partition at all.
 
 The procedure is almost the same as for [flashing kernel](#flashing-kernel), so it will not be explained in detail. Commands:
 <pre>mw.b 0x80008000 0xFF 0xa0000
@@ -341,6 +347,9 @@ usb storage
 fatload usb 0 0x82000000 dm365_recovery_rootfs.bin
 nand erase 0x04a0000 0x400000
 nand write 0x82000000 0x04a0000 0x400000</pre>
+For P2-class products with different memory map, the last two commands are different:
+<pre>Dji-Pro # nand erase 0x0980000 0x400000
+Dji-Pro # nand write 0x82000000 0x0980000 0x400000</pre>
 
 If you don't understand the above commands, or want to use serial instead of USB, read [flashing kernel](#flashing-kernel) section.
 
@@ -349,6 +358,7 @@ Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel p
 <pre>env set bootargs 'console=ttyS0,115200n8 rw dm365_imp.oper_mode=0 video=davincifb:vid0=0,10K:vid1=0,10K:osd0=1920x1080X16,8100K mem=96MB davinci_enc_mngr.ch0_output=COMPOSITE loglevel=8 davinci_enc_mngr.ch0_mode=pal root=/dev/mtdblock1 rootfstype=cramfs ip=off lpj=1077248'
 nboot 80700000 0 900000
 bootm 80700000</pre>
+For products of P2 class, you need to mind the [memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m0800#structure) and modify the commands accordingly.
 
 When the Linux is started, you can format the UbiFS partition with new image. The commands below assume that UbiFS partition is visible as ```mtd2``` - make sure it is the case before executing the commands:
 
