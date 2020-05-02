@@ -131,6 +131,7 @@ You will need the unencrypted images of TI DaVinci Linux and the U-boot bootload
 * for [[GL300a board|GL300 Interface board]] (WM323_INTERFACE_V2 or P00928.??) and HDMI board, the module is [[m1300|Firmware m1300]]
 * for GL658 SDI board, the module is [[m1301|Firmware m1301]]
 * for [[WM320 Gimbal top board]], the module is [[m0800|Firmware m0800]]
+* for [[FC200 Live View Encoder board]] the images are not part of updates; you can get them directly [here](https://mega.nz/file/lcU01CjY#3PlOr2Fs2D63u-zlR5HOgij0IF0TszwtyWYtKG5kRlo).
 
 You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
 There is also a P3X-specific tutorial for Gimbal Top board, created by SunsetCatcher; you should be able to find [links to his ph3pns.zip archive on PhantomPilots](https://phantompilots.com/threads/no-image-transmission-signal-p3p.116019/).
