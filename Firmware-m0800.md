@@ -12,13 +12,15 @@
 The module programs a DM36x Media Processor firmware. Location of this chip:
 - in [WM610](Abbreviations#WM610), TMS320DM368 is on [[WM610 X5 Camera Live View Encoder board]]
 - in [P3X](Abbreviations#P3X), TMS320DM365 is on [[WM320 Gimbal top board]]
+- in [P2VP](Abbreviations#P2VP), TMS320DM36x is on [[WM301 Live View Encoder board]]
+- in [P2V](Abbreviations#P2V), TMS320DM36x is on [[FC200 Live View Encoder board]]
 - in OSMO, the location is unknown
 
-Complementary DM36x chip exists within the Remote Controller; the ground part is programmed by module [[m1300|Firmware m1300]] or [[m1301|Firmware m1301]] depending on RC version.
+Complementary DM36x chip exists within some of Remote Controllers; the ground part is programmed by module [[m1300|Firmware m1300]] or [[m1301|Firmware m1301]] depending on RC version. The chip in ground part is really only neccessary for transcoding the video for HDMI output, so not all devices have it.
 
 # Purpose
 
-Since the camera requires full capabilities of the Ambarella chip for transcoding 4K video, the secondary video encoding channel (for FPV) is processed by a separate hardware. The firmware contains video encoder which prepares video for FPV transmission through Lightbridge. This also allows higher bitrates of FPV transmission than the lower tier platforms can achieve via shared Ambarella processing (ie [P3C](Abbreviations#P3C)).
+Since the camera requires full capabilities of the Ambarella chip for transcoding high resolution video (4K video in case of P3P and Inspire), the secondary video encoding channel (for FPV) is processed by a separate hardware. The firmware contains video encoder which prepares video for FPV transmission through radio channel (WiFi in P2 drones, Lightbridge in other). This also allows higher bitrates of FPV transmission than the lower tier platforms can achieve via shared Ambarella processing (ie [P3C](Abbreviations#P3C)).
 
 # Versions
 
@@ -40,6 +42,8 @@ There are multiple versions, encrypted, but not by the usual Dji method.
 The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is "Dji123456". Here is an example decryption command (using openssl 1.1.0):
 <pre>openssl des3 -md md5 -d -k Dji123456 -in P3X_FW_V01.11.0020_m0800.bin  -out P3X_FW_V01.11.0020_m0800_decrypted.tar.gz</pre>
 
+In drones from P2 family, firmware updates do not include any update for the DM36x chip and there is no official way to reflash them.
+
 Unencrypted firmware is a TAR GZip archive containing some Linux tools, boot configuration and kernel modules. It also contains partition images which can be flashed.
 
 In order to use the decrypted bootloader images ```dji/data/*.img``` with sfh_DM36x or other chip manufacturers tools, first 0x800 bytes of the files have to be removed, ie.:
@@ -52,7 +56,9 @@ Note that instead of one ```ubl1``` image, there are 3 variants. The specific va
 * DM368 can go up to 432MHz
 * DM368E has the max frequency of 486MHz
 
-The files included in firmware update are written in appropriate places of the 128MB NAND flash memory. Map of the flash memory is as follows:
+The files included in firmware update are written in appropriate places of the 128MB NAND flash memory.
+
+Map of the flash memory in Lightbridge-capable products is as follows:
 
 | Offset | Description | Content |
 | ------ | ------- | ------- |
@@ -65,11 +71,24 @@ The files included in firmware update are written in appropriate places of the 1
 | 0e00000 | Root Filesystem | ubifs-partition.ubi; Linux Root Filesystem, using UbiFS; contains kernel modules, tools and applications |
 | 7f00000 | End of flash | also end of Root Filesystem partition |
 
+Map of the flash memory in in older, P2 class products:
+
+| Offset | Description | Content |
+| ------ | ------- | ------- |
+| 0020000 | U-boot init | ubl?.img, a copy every 0x20000 bytes; initial startup code for u-boot |
+| 0320000 | U-boot app | u-boot.img, a copy every 0x60000 bytes, 8 copies total; main part of the u-boot bootloader |
+| 0640000 | U-boot env | environment variables for the u-boot bootloader; usually not set |
+| 0680000 | Primary kernel | uImage; the Linux Kernel normally used for booting |
+| 0980000 | Recovery kernel | uImage_recovery; the Linux Kernel which is used when primary kernel gets corrupted |
+| 0be0000 | Old filesystem | Part of old, damaged UbiFS filesystem |
+| 1280000 | Root Filesystem | ubifs-partition.ubi; Linux Root Filesystem, using UbiFS; contains kernel modules, tools and applications |
+| 7f00000 | End of flash | also end of Root Filesystem partition |
+
 # OS and Libraries
 
 The firmware consists of U-Boot boot loader and DaVinci Linux as OS.
 
-The DaVinci Linux kernel has additional modules compiled into it, and can use some additional non-standard ```.ko``` modules. These include Atmel AT88 cryptoflash support, and Cypress USB controller driver.
+The DaVinci Linux kernel in Lightbridge-capable devices has additional modules compiled into it, and can use some additional non-standard ```.ko``` modules. These include Atmel AT88 cryptoflash support, and Cypress USB controller driver.
 
 # Flashing
 
@@ -101,6 +120,8 @@ What they propose as primary method is to update the firmware via Ethernet contr
 # Interfaces
 
 ## OFDM USB interface
+
+Applies only to lightbridge-capable products.
 
 The software sends encoded video data to USB Controller on the OFDM board, which is controlled by [[Firmware m1500]]. It provides the only interface between the camera and the Cypress USB Controller - if there is an issue in the DM368 chip or software, it will not be possible for camera to contact the USB Controller. This leads to a common issue when a firmware update cannot reach two modules:
 <pre> [timestmp]Version checking[3]...
@@ -195,7 +216,7 @@ If you can't see any message, it is possible that the DaVinci chip cannot boot f
 
 ## Ethernet interface
 
-The DaVinci chip features Ethernet interface. The interface in normally not configured, but firmware contains a script to bring it up: `eth0config`. The script will configure DaVinci IP to `192.168.1.10`.
+The DaVinci chip features Ethernet interface. In Lightbridge-capable products the interface is normally not configured, but firmware contains a script to bring it up: `eth0config`. The script will configure DaVinci IP to `192.168.1.10`.
 
 ## Video input interface
 
