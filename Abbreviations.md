@@ -13,6 +13,12 @@ Code name for stand-alone Dji Lightbridge radio communication system, both Air U
 ## IG810
 Code name for stand-alone Dji Lightbridge 2 radio communication system, Air Unit and RC.
 
+## P2V
+Short name for DJI Phantom 2 Vision aircraft with FC200 Camera.
+
+## P2VP
+Short name for DJI Phantom 2 Vision Plus aircraft.
+
 ## P3C
 Short name for DJI Phantom 3 Standard aircraft.
 
