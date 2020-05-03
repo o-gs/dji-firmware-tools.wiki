@@ -347,10 +347,10 @@ usb storage
 fatload usb 0 0x82000000 dm365_recovery_rootfs.bin
 nand erase 0x04a0000 0x400000
 nand write 0x82000000 0x04a0000 0x400000</pre>
-For P2-class products with different memory map, the last two commands needs to be changed, and will overwrite both kernels:
+For FC200 camera from P2V with different memory map, the last two commands needs to be changed, and will overwrite both kernels:
 <pre>nand erase 0x0680000 0x400000
 nand write 0x82000000 0x0680000 0x400000</pre>
-If you are fixing P2 board, you need to write a third kernel somewhere further, ie. at 0xa80000.
+If you are fixing FC200 board, you need to write a third kernel somewhere further, I'd suggest at 0x0a80000.
 
 If you don't understand the above commands, or want to use serial instead of USB, read [flashing kernel](#flashing-kernel) section.
 
@@ -359,7 +359,7 @@ Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel p
 <pre>env set bootargs 'console=ttyS0,115200n8 rw dm365_imp.oper_mode=0 video=davincifb:vid0=0,10K:vid1=0,10K:osd0=1920x1080X16,8100K mem=96MB davinci_enc_mngr.ch0_output=COMPOSITE loglevel=8 davinci_enc_mngr.ch0_mode=pal root=/dev/mtdblock1 rootfstype=cramfs ip=off lpj=1077248'
 nboot 80700000 0 900000
 bootm 80700000</pre>
-For products of P2 class, you need to mind the [memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m0800#structure) and instead boot to your third kernel:
+For FC200 camera from P2V, you need to mind the [memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m0800#structure) and instead boot to your third kernel:
 <pre>env set bootargs 'console=ttyS0,115200n8 rw dm365_imp.oper_mode=0 video=davincifb:vid0=OFF:vid1=OFF:osd0=480x272x16,4050K mem=96MB davinci_enc_mngr.ch0_output=LCD davinci_enc_mngr.ch0_mode=480x272 loglevel=8 root=/dev/mtdblock1 rootfstype=cramfs ip=192.168.1.10:192.168.1.5:192.168.2.2:255.255.255.0::eth0:off'
 nboot 80700000 0 a80000
 bootm 80700000</pre>
