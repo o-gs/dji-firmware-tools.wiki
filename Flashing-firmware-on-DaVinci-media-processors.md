@@ -286,17 +286,17 @@ Dji-Pro #</pre>
 
 Be careful, you are now going to make changes to your NAND memory. Do not lose or add any zeros in the offsets.
 
-To write Primary Kernel on Lightbridge-capable product, execute the following commands:
+To write Primary Kernel, execute the following commands:
 <pre>Dji-Pro # nand erase 0x04a0000 0x460000
 Dji-Pro # nand write 0x80008000 0x04a0000 0x460000</pre>
-The first use of DM36x by Dji, FC200 camera from P2V has a bit [different memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m0800#structure):
+The first use of DM36x by Dji, FC200 camera from P2V, has a bit different [memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m0800#structure) and requires different addresses; kernel is also compressed there and therefore smaller:
 <pre>Dji-Pro # nand erase 0x0680000 0x300000
 Dji-Pro # nand write 0x80008000 0x0680000 0x300000</pre>
 
 In case you are writing Recovery Kernel, run the commands below instead:
 <pre>Dji-Pro # nand erase 0x0900000 0x460000
 Dji-Pro # nand write 0x80008000 0x0900000 0x460000</pre>
-And for the FC200 camera:
+Or instead, to do the same thing on the FC200 camera:
 <pre>Dji-Pro # nand erase 0x0980000 0x300000
 Dji-Pro # nand write 0x80008000 0x0980000 0x300000</pre>
 
