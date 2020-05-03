@@ -58,7 +58,7 @@ Note that instead of one ```ubl1``` image, there are 3 variants. The specific va
 
 The files included in firmware update are written in appropriate places of the 128MB NAND flash memory.
 
-Map of the flash memory in Lightbridge-capable products is as follows:
+Map of the flash memory in P2VP and all newer products is as follows:
 
 | Offset | Description | Content |
 | ------ | ------- | ------- |
@@ -71,7 +71,7 @@ Map of the flash memory in Lightbridge-capable products is as follows:
 | 0e00000 | Root Filesystem | ubifs-partition.ubi; Linux Root Filesystem, using UbiFS; contains kernel modules, tools and applications |
 | 7f00000 | End of flash | also end of Root Filesystem partition |
 
-Map of the flash memory in in older, P2 class products:
+Map of the flash memory in oldest product, FC200 camera from P2V:
 
 | Offset | Description | Content |
 | ------ | ------- | ------- |
