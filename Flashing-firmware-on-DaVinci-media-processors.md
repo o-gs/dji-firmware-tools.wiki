@@ -296,7 +296,7 @@ Dji-Pro # nand write 0x80008000 0x0680000 0x300000</pre>
 In case you are writing Recovery Kernel, run the commands below instead:
 <pre>Dji-Pro # nand erase 0x0900000 0x460000
 Dji-Pro # nand write 0x80008000 0x0900000 0x460000</pre>
-Or instead, to do the same thing on the FC200 camera:
+Or instead, to write Recovery Kernel on the FC200 camera:
 <pre>Dji-Pro # nand erase 0x0980000 0x300000
 Dji-Pro # nand write 0x80008000 0x0980000 0x300000</pre>
 
