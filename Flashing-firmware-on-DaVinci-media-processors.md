@@ -131,7 +131,7 @@ You will need the unencrypted images of TI DaVinci Linux and the U-boot bootload
 * for [[GL300a board|GL300 Interface board]] (WM323_INTERFACE_V2 or P00928.??) and HDMI board, the module is [[m1300|Firmware m1300]]
 * for GL658 SDI board, the module is [[m1301|Firmware m1301]]
 * for [[WM320 Gimbal top board]], the module is [[m0800|Firmware m0800]]
-* for [[FC200 Live View Encoder board]] the images are not part of updates; you can get them directly [here](https://mega.nz/file/lcU01CjY#3PlOr2Fs2D63u-zlR5HOgij0IF0TszwtyWYtKG5kRlo).
+* for [[FC200 Live View Encoder board]] the images are not part of updates; you can get them directly [here](https://mega.nz/file/JccGAADT#7eyzET6MQF3-5-0mFWj2llZNHGtFxu62QxPdwTmVm-o).
 
 You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
 There is also a P3X-specific tutorial for Gimbal Top board, created by SunsetCatcher; you should be able to find [links to his ph3pns.zip archive on PhantomPilots](https://phantompilots.com/threads/no-image-transmission-signal-p3p.116019/).
@@ -207,8 +207,8 @@ Usually you will want to flash the primary kernel,  ```uImage```. For most board
 
 * for [[Ph3 Pro Gimbal Top board|WM320 Gimbal top board]], you need to extract ```P3X_FW_V??.??.????.bin``` and then [[module m0800 from inside|WM320 Gimbal top board#programming]].
 * for [[GL300a board and HDMI board|GL300 Interface board]], extract ```C1_FW_v??.??.????.bin``` and then [[module m130? from inside|GL300 Interface board#programming]].
-* for [[WM301 Live View Encoder board]], firmware update only modifies [[Ambarella programming|Firmware m0100]], but you can get the image directly [here](https://mega.nz/#!BQlRWBBA!4x-ST7km0JCEdjzZgjFhXzN_gt_yykP-0ih9kRqK4uo).
-* for [[FC200 Live View Encoder board]] the image is also not part of updates; you can get it directly [here](https://mega.nz/file/pFNk0KLb#VJoRiiEI5t0deV91j4Ig0haBzc-itGCkFTtTuNgSTR0).
+* for [[WM301 Live View Encoder board]], firmware update only modifies [[Ambarella programming|Firmware m0100]], but you can get the image directly [here](https://mega.nz/file/lZN2TAJZ#4x-ST7km0JCEdjzZgjFhXzN_gt_yykP-0ih9kRqK4uo).
+* for [[FC200 Live View Encoder board]] the image is also not part of updates; you can get it directly [here](https://mega.nz/file/4cVAyKLQ#d5EnHCQq4WnQ2dAqAJWqo7YCxdxPur9dCn82Jm5d21Q).
 * for other boards, you're on your own
 
 If your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. It is not a part of firmware update, so you need to find a proper image:
@@ -360,7 +360,7 @@ Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel p
 nboot 80700000 0 900000
 bootm 80700000</pre>
 For FC200 camera from P2V, you need to mind the [memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m0800#structure) and instead boot to your third kernel:
-<pre>env set bootargs 'console=ttyS0,115200n8 rw dm365_imp.oper_mode=0 video=davincifb:vid0=OFF:vid1=OFF:osd0=480x272x16,4050K mem=96MB davinci_enc_mngr.ch0_output=LCD davinci_enc_mngr.ch0_mode=480x272 loglevel=8 root=/dev/mtdblock1 rootfstype=cramfs ip=192.168.1.10:192.168.1.5:192.168.2.2:255.255.255.0::eth0:off'
+<pre>env set bootargs 'console=ttyS0,115200n8 rw dm365_imp.oper_mode=0 video=davincifb:vid0=OFF:vid1=OFF:osd0=480x272x16,4050K mem=96MB davinci_enc_mngr.ch0_output=LCD davinci_enc_mngr.ch0_mode=480x272 loglevel=8 root=/dev/mtdblock2 rootfstype=cramfs ip=192.168.1.10:192.168.1.5:192.168.2.2:255.255.255.0::eth0:off'
 nboot 80700000 0 a80000
 bootm 80700000</pre>
 
