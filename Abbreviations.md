@@ -50,16 +50,34 @@ Code name for Dji Spark aircraft. Also called Mammoth within the code.
 Code name for Dji Mavic Mini aircraft. Also called Arya on DJI website.
 
 ## WM220
-Code name for Dji Mavic Pro aircraft. Also called Kumquat X within the Dji code.
+Code name for Dji Mavic Pro aircraft. Also called Kumquat X within the Dji materials.
 
 ## WM230
 Code name for Dji Mavic Air aircraft.
 
 ## WM300
-Code name for Dji Phantom 3 Pro and Advanced.
+Code name for Cameras used in Dji Phantom 3 Pro and Advanced, often associated with the whole drone.
+
+## WM322
+Code name for Dji Phantom 3 Advanced.
+
+## WM323
+Code name for Dji Phantom 3 Pro.
+
+## WM328
+Code name for Dji Phantom 3 SE. Though FCC documents call it W328, everyone still uses WM prefix.
 
 ## WM330
 Code name for Dji Phantom 4 aircraft. Also called Tomato within the Dji code.
+
+## WM331
+Code name for Dji Phantom 4 Pro aircraft. Also called WM331S by FCC documents.
+
+## WM332
+Code name for Dji Phantom 4 Advanced aircraft.
+
+## WM334R
+Code name for Dji Phantom 4 RTK aircraft.
 
 ## WM335
 Code name for Dji Phantom 4 Pro 2.0 aircraft.
