@@ -7,6 +7,12 @@ It is neither based on markups nor it is a language.
 ## DUPC
 Dji Universal Packet Container. Proper name for the serial communication format used between internal modules of Dji products.
 
+## FC40
+Code name for Wi-Fi camera sold with Phantom FC40. The camera was not designed by Dji.
+
+## FC200
+Code name for Wi-Fi camera sold with Phantom 2 Vision. It was the first camera designed by DJI.
+
 ## IG800
 Code name for stand-alone Dji Lightbridge radio communication system, both Air Unit and Ground Unit.
 
@@ -20,16 +26,22 @@ Short name for DJI Phantom 2 Vision aircraft with FC200 Camera.
 Short name for DJI Phantom 2 Vision Plus aircraft.
 
 ## P3C
-Short name for DJI Phantom 3 Standard aircraft.
+Short name for DJI Phantom 3 Standard aircraft. Also called LitchiC within the Dji code.
 
 ## P3S
-Short name for DJI Phantom 3 Advanced aircraft.
+Short name for DJI Phantom 3 Advanced aircraft. Also called LitchiS within the Dji code.
 
 ## P3X
-Short name for DJI Phantom 3 Professional aircraft.
+Short name for DJI Phantom 3 Professional aircraft. Also called LitchiX within the Dji code.
 
 ## P3XW
 Short name for DJI Phantom 3 4K aircraft.
+
+## PV330
+Code name for DJI Phantom 2 Vision aircraft.
+
+## PV331
+Code name for DJI Phantom 2 Vision+ aircraft.
 
 ## WM100
 Code name for Dji Spark aircraft. Also called Mammoth within the code.
@@ -38,13 +50,13 @@ Code name for Dji Spark aircraft. Also called Mammoth within the code.
 Code name for Dji Mavic Mini aircraft. Also called Arya on DJI website.
 
 ## WM220
-Code name for Dji Mavic Pro aircraft.
+Code name for Dji Mavic Pro aircraft. Also called Kumquat X within the Dji code.
 
 ## WM230
 Code name for Dji Mavic Air aircraft.
 
 ## WM300
-Code name for Dji Phantom 3 Pro and Advanced. Also called LitchiS and LitchiX within the Dji code.
+Code name for Dji Phantom 3 Pro and Advanced.
 
 ## WM330
 Code name for Dji Phantom 4 aircraft. Also called Tomato within the Dji code.
