@@ -43,6 +43,9 @@ Code name for DJI Phantom 2 Vision aircraft.
 ## PV331
 Code name for DJI Phantom 2 Vision+ aircraft.
 
+## WK300
+Code name for DJI Phantom 1 aircraft. Used in board marking of the core board and ESC boards.
+
 ## WM100
 Code name for Dji Spark aircraft. Also called Mammoth within the code.
 
