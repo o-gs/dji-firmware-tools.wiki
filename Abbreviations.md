@@ -56,10 +56,10 @@ Code name for Dji Mavic Pro aircraft. Also called Kumquat X within the Dji mater
 Code name for Dji Mavic Air aircraft.
 
 ## WM300
-Code name for Cameras used in Dji Phantom 3 Pro and Advanced, often associated with the whole drone.
+Code name for Cameras used in Dji Phantom 3 Pro and Advanced, often associated with the whole drone. Some of RC receiver boards from Phantom 2 series drones were also marked WM300.
 
 ## WM301
-Board marking for Wifi Module used in Dji Phantom 2 Vision+.
+Board marking for Wifi Module used in Dji Phantom 2 Vision+. The same marking was used for antennas and then ESC Boards, but not the main board which remained P330CB.
 
 ## WM322
 Code name for Dji Phantom 3 Advanced.
