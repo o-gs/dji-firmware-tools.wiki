@@ -59,7 +59,7 @@ Code name for Dji Mavic Air aircraft.
 Code name for Cameras used in Dji Phantom 3 Pro and Advanced, often associated with the whole drone.
 
 ## WM301
-Code name for Wifi Module used in Dji Phantom 2 Vision+.
+Board marking for Wifi Module used in Dji Phantom 2 Vision+.
 
 ## WM322
 Code name for Dji Phantom 3 Advanced.
