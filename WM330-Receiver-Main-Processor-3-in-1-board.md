@@ -27,7 +27,8 @@ The known variants are listed below.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| LC1860 | 1 |  |  |  |
+| Lattice LC1860 | 1 |  | Leadcore InnoPower LC1860; 6x ARM Cortex-A7 MPcore |  |
+| SEC 637 B213 KMFJ20005A | 1 |  | Samsung KMFJ20005A-B213 533M; 4GB EMMC+4GB LPDDR3 |  |
 | Myriad 2 | 1 |  |  |  |
 | Lattice LCMXO3L-2100C-6BG256I | 1 |  | Lattice FPGA |  |
 | LPC1549 | 1 |  |  |  |
