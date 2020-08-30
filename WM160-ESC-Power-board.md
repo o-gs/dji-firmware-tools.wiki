@@ -54,4 +54,5 @@ Top of a PP0013xx.0x board:
 
 # Schematics
 
-No schematics available.
+The following schematics were made by enthusiasts:
+* [Mavic Mini ESC Power Board diagnosis, voltages - image](https://raw.githubusercontent.com/o-gs/dji-hardware-schematics/master/mavic_mini_esc_power_board/mavic_mini_esc_power_board_fix_diagnosis.png)
