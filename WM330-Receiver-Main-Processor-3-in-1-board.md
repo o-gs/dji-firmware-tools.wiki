@@ -22,6 +22,7 @@ The known variants are listed below.
 | Marking               | Overview |
 | --------------------- | ---------------------- |
 | P01396.08 |  |
+| P01396.10 |  |
 
 # Parts
 
@@ -44,7 +45,7 @@ The known variants are listed below.
 
 # External interfaces
 
-The board contains one connector:
+The board contains connectors:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
@@ -56,6 +57,9 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
+| GND | Ground |
+| TX | UART Transmit line of the LC1860 console |
+| RX | UART Receive line of the LC1860 console |
 | TODO |  |
 
 # Board view
