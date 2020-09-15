@@ -116,7 +116,7 @@ The following service pads exist on this board:
 | --------------------- | ---------------------- |
 | 3V3VD | Regulated 3.3V power |
 | GND | Ground, connected connected to all other ground pads |
-| U0_T | 3.3V UART of Ambarella chip, Transmit line; allows access to Ambarella system console |
+| U0_T | 3.3V UART of Ambarella chip, Transmit line; [[Debug serial interface U0\|Firmware-m0100#debug-serial-interface-u0]] which allows access to Ambarella system console |
 | U0_R | 3.3V UART of Ambarella chip, Receive line; |
 | URAT2_RX | 3.3V UART? |
 | URAT2_TX | 3.3V UART? |
@@ -157,7 +157,7 @@ The following service pads exist on this board:
 | BT01 | DM36x chip BOOT1 pin; used for invoking bootloader |
 | VCC3V3 | Regulated 3.3V power |
 | GND | Ground, connected connected to all other ground pads |
-| 368_U0_RXP | 3.3V UART of DM36x chip, Receive line; allows access to UBoot and DaVinci Linux console |
+| 368_U0_RXP | 3.3V UART of DM36x chip, Receive line; [[Debug serial interface 368_U0\|Firmware-m0800#debug-serial-interface-368_u0]] which allows access to UBoot and DaVinci Linux console |
 | 368_U0_TXP | 3.3V UART of DM36x chip, Transmit line |
 | 1V2 | 1.2V power for the DM365 media processor (only in Ph3 Pro) |
 | DP+ | USB multiplexer port 1, D+ line |
