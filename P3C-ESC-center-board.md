@@ -18,8 +18,9 @@ There are multiple versions of the board.
 
 | Marking            | Overview |
 | ------------------ | ---------------------- |
-| P01103.05          |  |
-| P01103.06          |  |
+| P01103.05          | Ph3 Standard board |
+| P01103.06          | Ph3 Standard board update |
+| P03077.01          | Ph3 SE board |
 
 # Parts
 
