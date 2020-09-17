@@ -85,7 +85,7 @@ Known boards of DJI Phantom 3 Professional (P3X) and Advanced (P3S) are listed b
 | [[Battery Intelligent board\|P3 Battery Intelligent board]] | P3-12   | battery           | Phantom 3 (all)   |
 
 ## Phantom 3 Std
-Known boards of DJI Phantom 3 Standard (P3C) and 4K (P34K) are listed below:
+Known boards of DJI Phantom 3 Standard (P3C), SE and 4K (P34K) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
