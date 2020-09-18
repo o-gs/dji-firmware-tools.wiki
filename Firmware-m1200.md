@@ -16,7 +16,11 @@ The firmwares m1200-m1203 are all copy of the same ESC firmware. Location of the
 
 # Purpose
 
-TODO
+[Electronic Speed Control](https://en.wikipedia.org/wiki/Electronic_speed_control) circuit for each motor has its own micro-controller which communicates with motor driver. The micro-controller controls status of the motor driver and finds possible issues and parameters outside of acceptable ranges. It is connected via UART to the Flight Controller, and periodically sends reports about the ESC status. Speed of the motor is controlled by a PWM line, separate to the UART communication.
+
+ESC mmicro-controller firmware contains a verification function to be performed before the motor starts, as well as in-flight parameters verification function. Based on verification results, ESC firmware shares ESC Status bits with the Flight Controller. Flight Controller typically disallows arming motors if any status bits are set before the flight starts.
+
+UART interface is also used to update firmware within the ESC micro-controller.
 
 # Versions
 
