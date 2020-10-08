@@ -42,6 +42,7 @@ There are multiple versions of the board.
 | B44 | 1 |  | SMD diode |  |
 | 5R1 | 1 |  | SMD resistor, 50 Ohm |  |
 | C 5A AK | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication? |  |
+| FFC CON 32 pin | 1 |  | Omron XF2M-3215-1A Flat Film Cable Connector; 32 pin, 0.5mm spacing. |  |
 
 ## Version P01213.* components
 
