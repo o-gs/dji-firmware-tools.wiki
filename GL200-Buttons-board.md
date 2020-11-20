@@ -24,7 +24,7 @@ Only one version of the module is known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| Micro USB AB | 1 |  | USB Micro AB female, SMD, direct socket |  |
 
 # Programming
 
@@ -34,7 +34,7 @@ No programmable components exist on the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| Micro USB AB | USB Interface, allows connecting a charger or a mobile device. |
 
 # Service interfaces
 
