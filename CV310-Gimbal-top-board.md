@@ -20,7 +20,7 @@ There are multiple versions of the board.
 | --------------------- | ---------------------- |
 | GIMBAL_CAMERA_PLUS V2 |  |
 | GIMBAL_CAMERA_PLUS V3 |  |
-| GIMBAL_CAMERA_PLUS V4 |  |
+| CV310_CAMERA_GIMBAL_BOARD V4 |  |
 
 # Parts
 
@@ -61,11 +61,11 @@ Bottom of the GIMBAL_CAMERA_PLUS V3 board:
 
 [![CV310 Gimbal top board v3 bottom](P330-photos/CV310-Gimbal-top-boardv3a-btm-mq.jpg)](P330-photos/CV310-Gimbal-top-boardv3a-btm.png)
 
-Top of a GIMBAL_CAMERA_PLUS V4 board:
+Top of a CV310_CAMERA_GIMBAL_BOARD V4 board:
 
 [![CV310 Gimbal top board v4 top](P330-photos/CV310-Gimbal-top-boardv4a-top-mq.jpg)](P330-photos/CV310-Gimbal-top-boardv4a-top.png)
 
-Bottom of the GIMBAL_CAMERA_PLUS V4 board:
+Bottom of the CV310_CAMERA_GIMBAL_BOARD V4 board:
 
 [![CV310 Gimbal top board v4 bottom](P330-photos/CV310-Gimbal-top-boardv4a-btm-mq.jpg)](P330-photos/CV310-Gimbal-top-boardv4a-btm.png)
 
