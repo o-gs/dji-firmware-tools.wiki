@@ -50,11 +50,19 @@ The following service pads exist on this board:
 
 Top of a PP000145.06 board:
 
-[![WM004 Main Processing Core board v6 A top](WM004-photos/WM004-Main-Processing-Core-boardv6a-top-mq.jpg)](WM04-photos/WM004-Main-Processing-Core-boardv6a-top.png)
+[![WM004 Main Processing Core board v6 A top](WM004-photos/WM004-Main-Processing-Core-boardv6a-top-mq.jpg)](WM004-photos/WM004-Main-Processing-Core-boardv6a-top.png)
 
 Bottom of the PP000145.06 board:
 
-[![WM004 Main Processing Core board v6 A bottom](WM004-photos/WM004-Main-Processing-Core-boardv6a-btm-mq.jpg)](WM04-photos/WM004-Main-Processing-Core-boardv6a-btm.png)
+[![WM004 Main Processing Core board v6 A bottom](WM004-photos/WM004-Main-Processing-Core-boardv6a-btm-mq.jpg)](WM004-photos/WM004-Main-Processing-Core-boardv6a-btm.png)
+
+Top of another PP000145.06 board:
+
+[![WM004 Main Processing Core board v6 B top](WM004-photos/WM004-Main-Processing-Core-boardv6b-top-mq.jpg)](WM004-photos/WM004-Main-Processing-Core-boardv6b-top.png)
+
+Bottom of the PP000145.06 board:
+
+[![WM004 Main Processing Core board v6 B bottom](WM004-photos/WM004-Main-Processing-Core-boardv6b-btm-mq.jpg)](WM004-photos/WM004-Main-Processing-Core-boardv6b-btm.png)
 
 # Schematics
 

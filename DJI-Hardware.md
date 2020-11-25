@@ -184,7 +184,7 @@ Known boards of DJI Spark (WM100) are listed below:
 | [[Main Processing Core Board\|WM100 Main Processing Core Board]] |   | quadcopter body   | Spark |
 | [[RC Main board\|GL100 Main board]]                    |             | remote controller | Spark |
 
-## Spark
+## Tello
 Known boards of DJI/Ryze Tello (WM004) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
