@@ -184,6 +184,13 @@ Known boards of DJI Spark (WM100) are listed below:
 | [[Main Processing Core Board\|WM100 Main Processing Core Board]] |   | quadcopter body   | Spark |
 | [[RC Main board\|GL100 Main board]]                    |             | remote controller | Spark |
 
+## Goggles
+Known boards of DJI Goggles (P1GS) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Main Board\|P1GS Main Board]]     |             | goggles   | Goggles Std |
+
 ## Mavic Mini
 Known boards of DJI Mavic Mini (WM160) are listed below:
 
