@@ -51,7 +51,7 @@ The following service pads exist on this board:
 
 Top of a P01962.08 board:
 
-[![P1GS Main board v8 A top](P1GS-photos/P1GS-Main-boardv8a-top-mq.jpg)](WM100-photos/P1GS-photos/P1GS-Main-boardv8a-top.png)
+[![P1GS Main board v8 A top](P1GS-photos/P1GS-Main-boardv8a-top-mq.jpg)](P1GS-photos/P1GS-Main-boardv8a-top.png)
 
 Bottom of the P01962.08 board:
 
