@@ -204,6 +204,6 @@ Known boards of DJI Mavic Mini (WM160) are listed below:
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[ESC Power board\|WM160 ESC Power board]]             |             | quadcopter body   | Mavic Mini |
-| [[GPS Module board\|WM160 GPS Module board]]           |             | quadcopter body   | Mavic Mini |
+| [[GPS and IMU board\|WM160 GPS and IMU board]]           |             | quadcopter body   | Mavic Mini |
 | [[Main Processing Core Board\|WM160 Main Processing Core Board]] |   | quadcopter body   | Mavic Mini |
 | [[RC Main board\|MR1S Main board]]                     |             | remote controller | Mavic Mini |

@@ -10,7 +10,7 @@
 
 # Function
 
-The GPS module provides the Flight Controller with current GPS coordinates.
+The GPS module provides the Flight Controller with current GPS coordinates, while IMU and barometer are used to measure movement in space and height above starting point.
 
 # Variants
 
@@ -24,7 +24,10 @@ There are multiple versions of the board:
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO  | 1 |  |  |  |
+| u-blox M8030-KT 83000A 05761033 1925A3 | 1 |  |  |  |
+| NAP2002 X61926f | 1 |  | Quartz oscillator |  |
+| ?.ZQ | 1 |  |  |  |
+| In Yg | 1 |  |  |  |
 
 # Programming
 
@@ -54,7 +57,15 @@ The following service pads exist on this board:
 
 Top of a PP001325.05 board:
 
-[![GPS Module board v5 A top](WM160-photos/WM160-GPS-boardv5a-top-mq.jpg)](WM160-photos/WM160-GPS-boardv5a-top.png)
+[![GPS and IMU board v5 A top](WM160-photos/WM160-GPS-IMU-boardv5a-top-mq.jpg)](WM160-photos/WM160-GPS-IMU-boardv5a-top.png)
+
+Top of another PP001325.05 board:
+
+[![GPS and IMU board v5 B top](WM160-photos/WM160-GPS-IMU-boardv5b-top-mq.jpg)](WM160-photos/WM160-GPS-IMU-boardv5b-top.png)
+
+Bottom of the PP001325.05 board:
+
+[![GPS and IMU board v5 B btm](WM160-photos/WM160-GPS-IMU-boardv5b-btm-mq.jpg)](WM160-photos/WM160-GPS-IMU-boardv5b-btm.png)
 
 # Schematics
 
