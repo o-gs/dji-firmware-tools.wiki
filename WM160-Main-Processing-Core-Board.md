@@ -69,6 +69,14 @@ Bottom of the PP001324.05 board:
 
 [![WM160 Main Processing Core board v5 A bottom](WM160-photos/WM160-Main-Processing-Core-boardv5a-btm-mq.jpg)](WM160-photos/WM160-Main-Processing-Core-boardv5a-btm.png)
 
+Top of another PP001324.05 board, CE compliant version:
+
+[![WM160 Main Processing Core board v5 B top](WM160-photos/WM160-Main-Processing-Core-boardv5b-top-mq.jpg)](WM160-photos/WM160-Main-Processing-Core-boardv5b-top.png)
+
+Bottom of the PP001324.05 board:
+
+[![WM160 Main Processing Core board v5 B bottom](WM160-photos/WM160-Main-Processing-Core-boardv5b-btm-mq.jpg)](WM160-photos/WM160-Main-Processing-Core-boardv5b-btm.png)
+
 # Schematics
 
 No schematics available.
