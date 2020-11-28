@@ -33,7 +33,24 @@ Variants of the board itself:
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| H1A | 3 | 3-pin SOT-23 |  |  |
+| 2F 5 | 2 | 3-pin SOT-23 |  |  |
+| 8205B | 2 | 6-pin SOT-23 |  |  |
+| HYDZ | 1 |  | piezoelectric speaker |  |
+| A93? | 1 | 5-pin SOT-23 |  |  |
+| qHAZE | 1 | 5-pin SOT-23 |  |  |
+| SJ7JH | 1 | 6-pin SOT-23 |  |  |
+| ?407. | 1 | 3-pin SOT-23 |  |  |
+| K38 G5 | 2 | 3-pin SOT-23 |  |  |
+| BQ24259 TI 788 A84P | 1 | 24-pin QFN-6666 |  |  |
+| ESMT M14D5121632A AZK1 -2.5B P89HY 838 | 1 | BGA |  |  |
+| Atheros AR9342-DL3A FK9016CJ 1901 TAIWAN | 1 | QFN |  |  |
+| 213 GAD | 1 | 6-pin DFN-33 |  |  |
+| 22E CAB | 1 | 6-pin DFN-33 |  |  |
+| 790 CAZ | 1 | 8-pin DFN-44 |  |  |
+| .17 | 1 | 4-pin DFN-22 |  |  |
+| BN40.0 ???939 | 1 | 8-pin DFN-44 |  |  |
+| FS250084 F2TFJT1820 | 1 | 8-pin SOP-8 |  |  |
 
 # Programming
 
