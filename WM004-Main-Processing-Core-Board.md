@@ -24,13 +24,17 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| SN 1708031 TI 8B8 A0HF | 1 | QFN |  |  |
-| BQ24259 TI 7A8 AD1R | 1 | QFN | bq24259 I2C Controlled 2A Single Cell USB Charger | [datasheet](https://www.ti.com/lit/ds/symlink/bq24259.pdf) |
+| Movidius MA2155 743-C1 S743JL17 | 1 |  |  |  |
+| Marvell 88W8801-NMD2 K85JWA.01JW 1828 B0P TW | 1 |  | 2.4 GHz band Wi-Fi 4 1x1 System-on-Chip for High Throughput data rates | [description](https://www.nxp.com/products/wireless/wi-fi-plus-bluetooth/88w8801-2-4-ghz-single-band-1x1-wi-fi-4-802-11n-solution:88W8801) |
+| SN 1708031 TI 8B8 A0HF | 1 | QFN | Texas Instruments chip, VPS? |  |
+| BQ24259 TI 7A8 AD1R | 1 | QFN | BQ24259 I2C Controlled 2A Single Cell USB Charger | [datasheet](https://www.ti.com/lit/ds/symlink/bq24259.pdf) |
 | ACTIVE 8846QM JH 381 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
-| G AJ1826 25LC640WIG C7T892 | 1 | TSSOP-44 | 64K SPI Bus Serial EEPROM |  |
+| G AJ1826 25LC640WIG C7T892 | 1 | TSSOP-44 | 25LC640 64K SPI Bus Serial EEPROM |  |
 | 2R2 | 2 |  | Inductor for Buck Converter |  |
 | 3R3 | 4 |  | Inductor for Buck Converter |  |
-| T120 ?F9? | 1 |  |  |  |
+| T120 PF9U | 1 |  |  |  |
+| SV4 ED / S34 | 4 |  |  |  |
+| 1C w7o | 4 |  |  |  |
 
 # Programming
 

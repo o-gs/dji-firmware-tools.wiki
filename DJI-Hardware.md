@@ -3,6 +3,7 @@ Known boards of first DJI Phantom are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Center board\|P330D Center board]]                   |             | quadcopter body   | Phantom 1/FC40    |
 | [[FC40 Camera board]]                                  |             | camera            | Phantom FC40      |
 
 ## Phantom 2 H3-xD
@@ -10,7 +11,7 @@ Known boards of DJI Phantom 2 with H3-2D or H3-3D gimbal (P330Z) are listed belo
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
-| [[Center board\|P330 Center board]]                    | P2-25       | quadcopter body   | Phantom 2 (all)   |
+| [[Center board\|P330Z Center board]]                   | P2-25       | quadcopter body   | Phantom 2 (all)   |
 | [[ESC board\|P330 ESC green red board]]                | P2-05 P2-06 | quadcopter body   | Phantom 2 (all)   |
 | [[Receiver board\|P330 Receiver board]]                |             | quadcopter body   | Phantom 2 (all)   |
 
