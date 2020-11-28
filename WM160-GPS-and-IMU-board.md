@@ -12,6 +12,8 @@
 
 The GPS module provides the Flight Controller with current GPS coordinates, while IMU and barometer are used to measure movement in space and height above starting point.
 
+The GPS Patch Antenna usually has factory cut-ins to improve impedance match. One corner of the antenna is also cut, to widen bandwidth.
+
 # Variants
 
 There are multiple versions of the board:
@@ -55,7 +57,7 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a PP001325.05 board:
+Top of a PP001325.05 board with IMU chip visible:
 
 [![GPS and IMU board v5 A top](WM160-photos/WM160-GPS-IMU-boardv5a-top-mq.jpg)](WM160-photos/WM160-GPS-IMU-boardv5a-top.png)
 
