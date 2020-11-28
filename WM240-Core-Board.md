@@ -29,7 +29,7 @@ Several versions of the module are known.
 | Leadcore LC1160 S2F2 0918 200 HEE663 | 1 |  |  |  |
 | Micron 8GA98 JWB30 9JPY | 1 |  |  |  |
 | SEC 807 B041 KLMAGIJETD | 1 |  |  |  |
-| ACTIVE 8846QM JI 162 | 1 |  |  |  |
+| ACTIVE 8846QM JI 162 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
 | ACP ACPD4GD31D3 EDEG977KC | 1 |  |  |  |
 | JBO | 1 |  |  |  |
 | SKY 3330 | 2 |  |  |  |

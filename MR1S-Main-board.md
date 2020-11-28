@@ -49,8 +49,9 @@ Variants of the board itself:
 | 22E CAB | 1 | 6-pin DFN-33 |  |  |
 | 790 CAZ | 1 | 8-pin DFN-44 |  |  |
 | .17 | 1 | 4-pin DFN-22 |  |  |
-| BN40.0 ???939 | 1 | 8-pin DFN-44 |  |  |
+| BN40.0 D939 | 1 | 4-pin DFN-22 | quartz oscillator |  |
 | FS250084 F2TFJT1820 | 1 | 8-pin SOP-8 |  |  |
+| SKY 746 2N01C | 1 | 16-pin QFN-4444 | high requency amplifier used in FCC version |  |
 
 # Programming
 

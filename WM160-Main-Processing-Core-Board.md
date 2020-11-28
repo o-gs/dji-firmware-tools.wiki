@@ -28,16 +28,21 @@ Each version of the board has capability of soldering two RF last stage amplifie
 | winbond 25Q16JVX0 1918 | 1 |  | 16M-bit Serial Flash Memory with uniform 4KB sectors and Dual/Quad SPI | [description](https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/index.html?__locale=en&partNo=W25Q16JV) [datasheet](https://www.winbond.com/resource-files/w25q16jv%20spi%20revh%2004082019%20plus.pdf) |
 | Ambarella H22-A0-RH A1907 S7Y69-2NX 1R1 H22A35 | 1 | BGA |  Ambarella H22 SoC for consumer applications; integrates image sensor pipeline (ISP), H.265 (HEVC) and H.264 (AVC) encoders, and a Quad core ARM Cortex-A53 CPU | [description](https://3vpstm1hc6e52739x31131p2-wpengine.netdna-ssl.com/wp-content/uploads/H22-Product-Brief.pdf) |
 | Atheros AR1021X-CL3D FK915KXL 1915 Taiwan | 1 |  |  |  |
-| BD 26700A TI 938 A2E1 | 1 |  |  |  |
-| ACTIVE 8846QM C71R1 | 1 |  |  |  |
-| 1933KLE ZN4481 CHINA TC58NVG1S3H EA15 | 1 |  |  |  |
+| BQ 25700A TI .938 A2E1 | 1 |  |  |  |
+| ACTIVE 8846QM C71R1 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
+| Toshiba 1923KLE ZN4481 CHINA TC58NVG1S3H BAI6 | 1 | 67-ball BGA | NAND Flash Memory, 2GBit, 2Kb page, 128Kb block |  |
 | 213 GAA | 1 |  |  |  |
-| 1A x89 | 1 |  |  |  |
-| .17 | 1 |  |  |  |
+| 790 CAZ | 1 | 8-pin DFN-44 |  |  |
+| .17 | 1 | 4-pin DFN-22 |  |  |
+| 1A w89 | 1 | 6-pin DFN-33 |  |  |
+| .SH | 1 | QFN | high frequency switch? |  |
+| f 793 GV9AB1 | 1 | DFN-44 |  |  |
 | 25R4 | 1 |  |  |  |
-| BN40.0 D916 | 1 |  | Quartz Oscillator |  |
+| BN40.0 D916 | 1 |  | Quartz Oscillator for AR1021 |  |
 | T240 MdBD | 1 |  | Quartz Oscillator |  |
 | 2R2 | 1 |  | Inductor for Buck Converter |  |
+| SN 1708031 TI 8B8 A0HF | 1 | QFN |  |  |
+| BQ24259 TI 7A8 AD1R | 1 | QFN | bq24259 I2C Controlled 2A Single Cell USB Charger | [datasheet](https://www.ti.com/lit/ds/symlink/bq24259.pdf) |
 
 # Programming
 
