@@ -3,7 +3,7 @@ Known boards of first DJI Phantom are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
-| [[Center board\|P330D Center board]]                   |             | quadcopter body   | Phantom 1/FC40    |
+| [[Center board\|P330D Center board]]                   | P1-04       | quadcopter body   | Phantom 1/FC40    |
 | [[FC40 Camera board]]                                  |             | camera            | Phantom FC40      |
 
 ## Phantom 2 H3-xD
