@@ -37,6 +37,7 @@ Known boards of DJI Phantom 2 Vision Plus (PV331) are listed below:
 | [[ESC board\|P330 ESC green red board]]                | P2V-06 P2V-07 | quadcopter body | Phantom 2 (all)   |
 | [[Receiver board\|P330 Receiver board]]                |             | quadcopter body   | Phantom 2 (all)   |
 | [[Gimbal top board\|CV310 Gimbal top board]]           |             | gimbal w/camera   | Phantom 2 VP      |
+| [[Gimbal driver pitch\|CV310 Gimbal driver pitch]]     |             | gimbal w/camera   | Phantom 2 VP/H3-xD |
 | [[Camera sensor board\|CV310 Camera sensor board]]     |             | gimbal w/camera   | Phantom 2 VP      |
 | [[Wifi Live Feed Encoder board\|WM301 Live View Encoder board]] |    | wi-fi module      | Phantom 2 VP      |
 | [[Wifi Transceiver board\|WM301 Wifi Transceiver board]] |           | wi-fi module      | Phantom 2 VP      |
