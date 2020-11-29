@@ -49,7 +49,23 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO  |  |
+| WIFI_TX |  |
+| WIFI_RX |  |
+| UART0_TX |  |
+| UART0_RX |  |
+| GND |  |
+| TV_OUT |  |
+| 368_SDA |  |
+| 368_SCL |  |
+| 5V |  |
+| DP |  |
+| DM |  |
+| UART1_TX |  |
+| UART1_RX |  |
+| 3V3 |  |
+| BOOT | Bootloader mode |
+| 12V |  |
+| GND |  |
 
 # Board view
 

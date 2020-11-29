@@ -53,6 +53,14 @@ The following service pads exist on this board:
 
 # Board view
 
+Top of a GIMBAL_CAMERA_PLUS V2 board:
+
+[![CV310 Gimbal top board v2 top](P330-photos/CV310-Gimbal-top-boardv2a-top-mq.jpg)](P330-photos/CV310-Gimbal-top-boardv2a-top.png)
+
+Bottom of the GIMBAL_CAMERA_PLUS V2 board:
+
+[![CV310 Gimbal top board v2 bottom](P330-photos/CV310-Gimbal-top-boardv2a-btm-mq.jpg)](P330-photos/CV310-Gimbal-top-boardv2a-btm.png)
+
 Top of a GIMBAL_CAMERA_PLUS V3 board:
 
 [![CV310 Gimbal top board v3 top](P330-photos/CV310-Gimbal-top-boardv3a-top-mq.jpg)](P330-photos/CV310-Gimbal-top-boardv3a-top.png)
