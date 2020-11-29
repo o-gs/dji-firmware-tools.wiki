@@ -20,7 +20,7 @@ Known boards of DJI Phantom 2 Vision (PV330) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
-| [[Center board\|P330 Center board]]                    | P2-25       | quadcopter body   | Phantom 2 (all)   |
+| [[Center board\|P330Z Center board]]                   | P2-25       | quadcopter body   | Phantom 2 (all)   |
 | [[ESC board\|P330 ESC green red board]]                | P2V-06 P2V-07 | quadcopter body | Phantom 2 (all)   |
 | [[Receiver board\|P330 Receiver board]]                |             | quadcopter body   | Phantom 2 (all)   |
 | [[Camera SD Encoder board\|FC200 SD Encoder board]]    |             | camera | Phantom 2 Vision   |
@@ -33,10 +33,11 @@ Known boards of DJI Phantom 2 Vision Plus (PV331) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
-| [[Center board\|P330 Center board]]                    | P2-25       | quadcopter body   | Phantom 2 (all)   |
+| [[Center board\|P330Z Center board]]                   | P2-25       | quadcopter body   | Phantom 2 (all)   |
 | [[ESC board\|P330 ESC green red board]]                | P2V-06 P2V-07 | quadcopter body | Phantom 2 (all)   |
 | [[Receiver board\|P330 Receiver board]]                |             | quadcopter body   | Phantom 2 (all)   |
-| [[Gimbal top board\|CV310 Gimbal top board]]            |            | gimbal w/camera   | Phantom 2 VP      |
+| [[Gimbal top board\|CV310 Gimbal top board]]           |             | gimbal w/camera   | Phantom 2 VP      |
+| [[Camera sensor board\|CV310 Camera sensor board]]     |             | gimbal w/camera   | Phantom 2 VP      |
 | [[Wifi Live Feed Encoder board\|WM301 Live View Encoder board]] |    | wi-fi module      | Phantom 2 VP      |
 | [[Wifi Transceiver board\|WM301 Wifi Transceiver board]] |           | wi-fi module      | Phantom 2 VP      |
 | [[RC Wifi Repeater board\|WM301 Wifi Repeater board]]  |             | repeater module   | Phantom 2 VP      |
