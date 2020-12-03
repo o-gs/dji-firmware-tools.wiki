@@ -29,7 +29,7 @@ There are multiple versions of the board.
 | --------------------- | ----:| ---- | -------- | ------------- |
 | MP65 F404E1 L1343 | 1 |  | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6500 QFN Accelerometer gyroscope sensor | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
 | STM32F427IIH6 HPAAT VG KOR HP 528 | 1 |  | ARM Cortex-M4 core with DSP and FPU, 2 Mbytes Flash, 180 MHz CPU, ART Accelerator, Chrom-ART Accelerator, FMC with SDRAM | [description](http://www.st.com/en/microcontrollers/stm32f427ii.html) |
-| MEAS M3710J 560702 BA03 | 1 | QFN-8 | Barometer/pressure sensor, 10-1.2BAR | [datasheet](http://www.farnell.com/datasheets/1756127.pdf) |
+| MEAS M3710J 560702 BA03 | 1 | QFN-8 | MS5607-02BA03 barometer/pressure sensor, 10-1.2BAR | [datasheet](http://www.farnell.com/datasheets/1756127.pdf) |
 | PA 5fA | 1 | 3x3 UDFN/WSON | Mini Linear Regultor; part used is DI AP7361ADJ, but it could also be TI TPS7A16; used to power uC and SD card slot | [DI datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI description](http://www.ti.com/product/TPS7A16) |
 | RC09 | 1 | SOT-5 | Buck Converter |  |
 | 3E AH C | 1 | 8-pin | Atmel ATSHA204 CryptoAuthentication? |  |

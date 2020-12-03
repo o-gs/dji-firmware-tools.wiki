@@ -10,7 +10,11 @@
 
 # Function
 
-Flight controller board is soldered at the top of a damper board. The damper board reduces vibration FC receives, and provides sockets for Flat Film Wire cables which connects it to [[ESC boards|WM330 ESC Center Left Right board]] and [[3-in-1 board|WM330 Receiver Main Processor 3-in-1 board]]. Flight Controller CPU runs Real-Time Operating System which acquires readings from all sensors and sends control signals to motors ESC units.
+Flight controller board is soldered at the top of a damper board, and has Inertial Measurement Unit and barometer soldered on it as well. The damper board reduces vibration the IMU and barometer receives, and provides sockets for Flat Film Wire cables which connects it to [[ESC boards|WM330 ESC Center Left Right board]] and [[3-in-1 board|WM330 Receiver Main Processor 3-in-1 board]].
+
+Flight Controller CPU runs Real-Time Operating System which acquires readings from all sensors and sends control signals to motors ESC units.
+
+IMU precision is improved by using 2 chips, put on the board in different orientations. The board has cutouts around the IMU chips, which are also covered by silicon. This helps with accurately measuring acceleration by nullifying stress caused by mass of the board.
 
 # Variants
 
@@ -27,7 +31,9 @@ The known variants are listed below.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| MP66 | 2 | QFN-24 | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6600 QFN Accelerometer gyroscope sensor | [mp65 description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
+| STM32F427? | 1 |  | ARM Cortex-M4 core with DSP and FPU, 2 Mbytes Flash, 180 MHz CPU, ART Accelerator, Chrom-ART Accelerator, FMC with SDRAM | [description](http://www.st.com/en/microcontrollers/stm32f427ii.html) |
+| MEAS M????? 5607?? | 1 | QFN-8 | MS5607 barometer/pressure sensor |  |
 
 # Programming
 
