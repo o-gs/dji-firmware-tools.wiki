@@ -22,6 +22,7 @@ Connect your 3.3V TTL converter to service pads. While this depends on markings 
 * for GL300 HDMI board, the names are ```368_RX```, ```368_TX``` and ```GND```.
 * for [[Lightbridge Air Unit Encoder board|IG800 Video Encoder board]], the names are ```U_RX```, ```U_TX``` and ```GND```.
 * for [[Lightbridge Ground Unit board|IG800 Ground Station Main board]], the names are ```RXD```, ```TXD``` and ```GND```.
+* for [[N1 Video Encoder board|M100 N1 Video Encoder board]] from Matrice 100, the names are ```U0_RX```, ```U0_TX``` and ```GND```.
 * for Ph2 Vision+ WiFi module and the [[WM301 Live View Encoder board]], the names are ```UART0_RX```, ```UART0_TX``` and ```GND``` is Ground.
 * for the [[FC200 Live View Encoder board]] inside egg camera of Ph2 Vision, the names are ```TP2``` (RX), ```TP1``` (TX) and ```TP3``` is Ground.
 
@@ -40,6 +41,7 @@ To switch the boot mode, short the Boot Select service pad to ```3.3V```. Markin
 * for GL300 HDMI board, the name is ```BTSEL```.
 * for [[Lightbridge Air Unit Encoder board|IG800 Video Encoder board]], the name is ```BSEL```, but markings are rarely printed.
 * for [[Lightbridge Ground Unit board|IG800 Ground Station Main board]], the name is ```BSEL```.
+* for [[N1 Video Encoder board|M100 N1 Video Encoder board]] from Matrice 100, the name is ```BTSEL00```.
 * for Ph2 Vision+ WiFi module and the [[WM301 Live View Encoder board]], the name is ```BOOT```.
 * for the [[FC200 Live View Encoder board]] inside egg camera of Ph2 Vision, there is no pad, but a specific resistor is connected to the boot select input of the chip.
 
