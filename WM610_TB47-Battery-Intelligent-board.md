@@ -62,9 +62,9 @@ Bottom of the DJI0538-1,REV.06 board:
 
 [![TB47 Battery Intelligent board v6 A bottom](WM610-photos/WM610_TB47-Battery-boardv6a-btm-mq.jpg)](WM610-photos/WM610_TB47-Battery-boardv6a-btm.png)
 
-Bottom of an unknown DJI0538-1 board:
+Bottom of an unknown DJI0538-1 board, with two MOSFETs desoldered:
 
-[![TB47 Battery Intelligent board v6 A bottom](WM610-photos/WM610_TB47-Battery-boardv6a-btm-mq.jpg)](WM610-photos/WM610_TB47-Battery-boardv6b-btm.png)
+[![TB47 Battery Intelligent board v6 B bottom](WM610-photos/WM610_TB47-Battery-boardv6b-btm-mq.jpg)](WM610-photos/WM610_TB47-Battery-boardv6b-btm.png)
 
 # Schematics
 
