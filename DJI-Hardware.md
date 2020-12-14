@@ -137,6 +137,7 @@ Known boards of DJI Inspire 1 (WM610) are listed below:
 | [[X5 Camera Hi-Res Encoder & Gimbal Control board\|WM610 X5 Camera Hi-Res Encoder Gimbal Control board]] | | gimbal w/camera | Inspire 1 X5 |
 | [[X5 Camera Live View Encoder board\|WM610 X5 Camera Live View Encoder board]] | | gimbal w/camera | Inspire 1 X5 |
 | [[X5 Camera Sensor board\|WM610 X5 Camera Sensor board]] |           | gimbal w/camera | Inspire 1 X5 |
+| [[TB47 Battery Intelligent board\|WM610_TB47 Battery Intelligent board]] |    | battery           | Inspire 1   |
 
 ## Mavic Pro
 Known boards of DJI Mavic (WM220) are listed below:
