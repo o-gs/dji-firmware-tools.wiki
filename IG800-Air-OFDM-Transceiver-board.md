@@ -24,7 +24,8 @@ Known versions of the board are listed below. Additinally, the board is very sim
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| AD9363 | 1 | 144-ball 10x10 CSP-BGA | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF transciever | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
+| Altera Cyclone | 1 | UFBGA | FPGA; Lightbridge digital data scrambler; handles input and output data streams of the RF transceiver | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
 
 # Programming
 

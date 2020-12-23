@@ -36,7 +36,7 @@ Full list of known components is presented in the table.
 | AEKF | 1 | 8-pin SOT23 | Maxim MAX3051EKA-T CAN Transceiver |  |
 | PA 5QA | 1 | 3x3 UDFN/WSON | Mini Linear Regultor; part used is DI&nbsp;AP7361ADJ, but it could also be TI&nbsp;TPS7A16 | [DI&nbsp;datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI&nbsp;description](http://www.ti.com/product/TPS7A16) |
 | 1755 ADJ #518 0220 | 1 | 16-lead 4x4 LFCSP-WQ | 1.2A Low-Vin, Adjustable-Vout LDO Linear Regulator | [description](http://www.analog.com/en/products/power-management/linear-regulators/adp1755.html) |
-| AD9363 BBCZ #1518 3144402.1 Singapore | 1 | 144-ball 10x10 CSP-BGA | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF part | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
+| AD9363 BBCZ #1518 3144402.1 Singapore | 1 | 144-ball 10x10 CSP-BGA | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF transciever | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
 | VUBI TI 54 SI8F | 3 | 16-pin 3x3 QFN-4444 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter | [description](http://www.ti.com/product/TLV62130) |
 | 22003 KA1614 CL012 | 2 | 16-lead 3x3 QFN | Avago MGA-22003 2.3-2.7 GHz WiMAX and WiFi Power Amplifier | [description](https://www.broadcom.com/products/wireless/amplifiers/wifi/mga-22003) |
 | 9037 6620 | 2 | 8-lead 2x2 QFN-44 | TriQuint TQP3M9037 Ultra Low Noise, High Linearity LNA | [datasheet](http://www.qorvo.com/products/d/da005549) |
@@ -46,8 +46,8 @@ Full list of known components is presented in the table.
 | TK2S 519 | 1 |  | Quartz oscillator? |  |
 | T120 MeLS | 1 |  | Quartz oscillator, 12 MHz |  |
 | 24.000 53 Rite | 1 |  | Quartz oscillator, 24 MHz |  |
-| Altera Cyclone V 5CEFA4U19I7 | 1 | 484-ball UFBGA | FPGA; Cyclone V E model 5CEA4, temp. range -40 to 100 deg C; Lightbridge digital part; handles input and output data streams of the RF transceiver | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
-| CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 | 56-lead 8x8 QFN | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
+| Altera Cyclone V 5CEFA4U19I7 | 1 | 484-ball UFBGA | FPGA; Cyclone V E model 5CEA4, temp. range -40 to 100 deg C; Lightbridge digital data scrambler; handles input and output data streams of the RF transceiver | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
+| CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 | 56-lead 8x8 QFN | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; Lightbridge deserializer; receives H.264 encoded video data stream from USB input and deserializes it for Lightbridge digital data scrambler | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 
 ## Version P01007.08 components
 
@@ -76,10 +76,10 @@ Full list of known components is presented in the table.
 | IAEU6 | 2 |  | Step-Down Converter |  |
 | 53 625 | 1 |  |  |  |
 | VS6 U | 1 |  |  |  |
-| CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 |  | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; receives video from camera | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
+| CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 |  | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; Lightbridge deserializer; receives H.264 encoded video data stream from USB input and deserializes it for Lightbridge digital data scrambler | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 | PA 5206 WNSA | 2 |  |  |  |
-| Artosyn AR8003 CAK841 1603 | 1 |  | Lightbridge RF transciever |  |
-| Artosyn AR8001 612P6042 | 1 |  | Lightbridge Data encoder; handles input and output data streams of the RF transceiver |  |
+| Artosyn AR8003 CAK841 1603 | 1 |  | Lightbridge RF transciever; WiMAX 2T2R, frequencies 2.3G-2.6G or 3.3G-3.8G, modulations BPSK, QPSK, 16QAM, 64QAM adaptive |  |
+| Artosyn AR8001 612P6042 | 1 |  | Lightbridge digital data scrambler; handles input and output data streams of the RF transceiver, implements digital processing previously handled by [[FPGA Bitstream\|Firmware m1900]] |  |
 
 # Programming
 
