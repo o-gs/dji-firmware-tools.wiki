@@ -30,7 +30,7 @@ Known versions of the board are listed below. Additinally, the board is very sim
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| Altera Cyclone + Flash | [[m1900\|Firmware m1900]] | Lightbridge FPGA air part; NAND flash memory stores the programming and the FPGA chip reads it during each startup. |
 
 # External interfaces
 
