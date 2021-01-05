@@ -41,7 +41,7 @@ Each version of the board has capability of soldering two RF last stage amplifie
 | BN40.0 D916 | 1 |  | Quartz Oscillator for AR1021 |  |
 | T240 MdBD | 1 |  | Quartz Oscillator |  |
 | 2R2 | 1 |  | Inductor for Buck Converter |  |
-| SN 1708031 TI 8B8 A0HF | 1 | QFN | OPT3101 ToF-based long-range proximity and distance sensor analog front end | https://www.ti.com/product/OPT3101 |
+| SN 1708031 TI 8B8 A0HF | 1 | QFN | OPT3101 ToF-based long-range proximity and distance sensor analog front end | [description](https://www.ti.com/product/OPT3101) |
 | BQ24259 TI 7A8 AD1R | 1 | QFN | bq24259 I2C Controlled 2A Single Cell USB Charger | [datasheet](https://www.ti.com/lit/ds/symlink/bq24259.pdf) |
 
 # Programming
