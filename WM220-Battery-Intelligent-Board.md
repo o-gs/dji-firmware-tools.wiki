@@ -26,7 +26,19 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |
+| BQ30Z55 6CT G4 AQGF | 1 | TSSOP-30 | Li-Ion Battery Pack Manager | [description](https://www.ti.com/product/BQ30Z554-R1) |
+| 1C530l Prm 1708 C1 9632 | 4 | | Nexperia N-channel 30V 1.55mOhm logic level MOSFET in LFPAK using NextPower technology | [description](https://www.nexperia.com/products/mosfets/power-mosfets/PSMN1R5-30YLC.html) |
+| MSP430 G2755 TI A66K CF0Q G4 | 1 |  | MSP430 ultra-low-power sensing and measurement MCU | [description](https://www.ti.com/microcontrollers/msp430-ultra-low-power-mcus/overview.html) |
+| WM9 71 | 2 | SOT23 |  |  |
+| VS6 Z | 1 | SOT23 |  |  |
+| K7K DN | 5 | SOT23 |  |  |
+| 14D | 1 | SOT25 |  |  |
+| R004 | 2 | | SMD Resistors |  |
+| 101 | 2 | | SMD Resistors |  |
+| 201 | 3 | | SMD Resistors |  |
+| 330 | 8 | | SMD Resistors |  |
+| T4 | 3 | |  |  |
+| AC | 7 | |  |  |
 
 # Programming
 
