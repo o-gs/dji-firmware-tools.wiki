@@ -10,7 +10,9 @@
 
 # Function
 
-The Camera sensor board contains a CMOS sensor.
+The Camera sensor board contains the 4/3" CMOS sensor. It is screwed on springs,
+so that distance from the lens can be calibrated to make the whole image sharp.
+
 
 # Variants
 
@@ -24,13 +26,13 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| STM32F103CBU6 GH20X 93 CHN 517 | 1 |  |  |  |
 
 # Programming
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| STM32F103 | TODO |  |
 
 # External interfaces
 

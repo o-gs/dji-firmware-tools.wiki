@@ -28,7 +28,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| BQ78350 | 1 |  |  | [description](https://www.ti.com/product/BQ78350) |
 
 # Programming
 
