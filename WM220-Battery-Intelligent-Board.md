@@ -14,7 +14,7 @@ DJI Intelligent Flight Battery for Mavic is a 3830mAh, 11.4V LiPo-3s battery, su
 
 The battery management system chip (TI BQ30Z55) is queried for data by a small micro-controller (TI MSP430) through a [Smart Battery System protocol](https://en.wikipedia.org/wiki/Smart_Battery_System). That micro-controller sends updates to the FC in regard to current battery status.
 
-The SBS protocol defines battery-related commands to be transferred over [SMBus](https://en.wikipedia.org/wiki/System_Management_Bus), which in turen is deviced from [I2C](https://en.wikipedia.org/wiki/I%C2%B2C).
+The SBS protocol defines battery-related commands to be transferred over [SMBus](https://en.wikipedia.org/wiki/System_Management_Bus), which in turn is deviced from [I2C](https://en.wikipedia.org/wiki/I%C2%B2C).
 
 # Variants
 

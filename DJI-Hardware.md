@@ -201,6 +201,7 @@ Known boards of DJI/Ryze Tello (WM004) are listed below:
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[Main Processing Core Board\|WM004 Main Processing Core Board]] |   | quadcopter body   | Tello |
+| [[Battery Board\|WM004 Battery Board]]                 |             | battery           | Tello |
 
 ## Goggles
 Known boards of DJI Goggles (P1GS) are listed below:
