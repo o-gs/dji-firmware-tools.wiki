@@ -43,7 +43,7 @@ During the update, log files will be created and stored internally. After the up
 
 The camera can also upgrade specific modules of the drone if properly named files are found on the SD-card. The firmware module file needs have 1st encryption level removed - the one which comes with `xv4` container file. Some modules have only one encryption level and thus will be unencrypted, others have multiple levels, so the flashed data will still be encrypted.
 
-If trying to flash an encrypted firmware module, different chips will react in different ways. For example STM32 uCs will typically accept the new binary, and this will cause the updated chip to crash during startup; the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer. But some more sophisticated chips (ie. Ambarella) will verify the module and refuse to flash it.
+When trying to flash an incorrectly encrypted or just invalid firmware module, different chips will react in different ways. For example STM32 uCs will typically accept the new binary, and this will cause the updated chip to crash during startup; the only way to bring it back to life will be to hook to it directly and flash it using a hardware programmer. But some more sophisticated chips (ie. Ambarella) will verify the module and refuse to flash it.
 
 After successful upgrade, firmware file will be renamed by adding `_updated` at end of file name, before extension.
 
