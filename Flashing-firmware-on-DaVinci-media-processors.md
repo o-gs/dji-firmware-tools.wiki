@@ -11,6 +11,10 @@
 
 Several DJI products use DM3xx family DaVinci media processors from Texas Instruments. Since the NAND memory chips which DJI uses to store their firmware can often stop working or lose data after several months without powering on, there is sometimes a need to re-flash part of the firmware, or even replace the chip and re-flash all partitions of the firmware. This page will explain the procedure.
 
+## Replacing whole NAND chip
+
+When going the chip replacement route, you may first check whether some data can be still salvaged from the board. There are some files on the NAND which are unique to every drone, and can't be completely recovered when lost. Read the [info on 8 fps issue](#fix-fpv-restricted-to-8-fps) for details.
+
 # Flashing via serial port
 
 It is possible to boot the chip into a mode which allows programming it via serial port. Since the board requires 3.3V serial interface, you will need USB to TTL converter (aka FTDI adapter) which supports this voltage.
@@ -316,6 +320,7 @@ If this happens, you may want to reflash this partition. It is not a part of fir
 
 * for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!gYVjmCiS!wBBv7BxFnLZbPJydxl0MTZVVVDb9yt91EzeYcLrmdBs).
 * for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!tUk2AKQb!QVoxl1NmoqGLr3EVJ8pdVF-A54g36rVXHkSobNxHcPE).
+* for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], [here](https://mega.nz/file/RE1AwDrY#JuIUOWiDbo4ipriJFXB16w1z6c1dc4yUHwves3MAHQ8) is one, and [here](https://mega.nz/file/sV8EVZjS#-MQpU5gdENRada8VJ_3yvgaljIcmNJGw7qowU4CoTEc) different one from another board,
 * for other boards, you're on your own - but one of the images above will probably work
 
 Note: this partition is different for every specific board instance; do not reflash it unless you are having issues you know are related to it! Products of P2 series do not have that partition at all.
@@ -400,3 +405,5 @@ The encryption capability is used at startup, to verify whether all modules shar
 As a side note - if that same verification fails in Ambarella App, the module will enter _AuthorityLevel=0_ mode. In this mode, it will ignore most commands. If your Ambarella works, but refuses to start recording or to take a photo - this might be the cause.
 
 To fix the issue when the encryption keys were damaged, the best approach is to mod the firmware so that it will ignore encryption fail at startup. In case of DaVinci, `encode_usb` binary needs to be modified and copied back to the Root Filesystem. In case of Ambarella App, the `sys` partition needs to be modified. Modifications can be performed using `*_hardcoder.py` scripts from this repository. Some details are provided within these scripts.
+
+Why we can't just pair these chips again, you ask? The factory pairing DUML command can be easily triggered on the gimbal, but it won't be able to update key within ATSHA204 chip - it was irreversibly sealed during first pairing. So to do the pairing again, you'd have to replace that chip. Without replacing it, the only way is to workaround the issue by fixing `encode_usb`.
