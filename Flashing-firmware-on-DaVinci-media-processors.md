@@ -18,6 +18,7 @@ It is possible to boot the chip into a mode which allows programming it via seri
 Connect your 3.3V TTL converter to service pads. While this depends on markings of specific TTL converter, usually RX should be connected to TX and vice versa. Don't worry about connecting RX and TX incorrectly, switching them will not damage anything, it just won't work. The pad names depend on the board you have:
 
 * for [[Ph3 Pro Gimbal Top board|WM320 Gimbal top board]], the names are ```368_U0_RXP```, ```368_U0_TXP``` and ```GND```.
+* for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], the names are ```RXP```, ```TXP``` and ```GND```.
 * for GL300a Interface board (WM323_INTERFACE_V2 or P00928.??), the names are ```UART0_RX```, ```UART0_TX``` and ```GND```.
 * for GL300 HDMI board, the names are ```368_RX```, ```368_TX``` and ```GND```.
 * for [[Lightbridge Air Unit Encoder board|IG800 Video Encoder board]], the names are ```U_RX```, ```U_TX``` and ```GND```.
@@ -37,6 +38,7 @@ To re-flash [u-boot](https://en.wikipedia.org/wiki/Das_U-Boot), you should boot 
 To switch the boot mode, short the Boot Select service pad to ```3.3V```. Marking of Boot Select pad depends on board:
 
 * for [[Ph3 Pro Gimbal Top board|WM320 Gimbal top board]], you have to short two pads - ```BT00``` and ```BT01```.
+* for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], the two pads are ```BTSEL00``` and ```BTSEL01```.
 * for GL300a Interface board (WM323_INTERFACE_V2 or P00928.??), the name is ```BTSELV```.
 * for GL300 HDMI board, the name is ```BTSEL```.
 * for [[Lightbridge Air Unit Encoder board|IG800 Video Encoder board]], the name is ```BSEL```, but markings are rarely printed.
@@ -130,9 +132,10 @@ Operation completed successfully.</pre>
 
 You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing - files ```ubl1.img``` and ```u-boot.img```. Depending on the board you're fixing, these are stored in appropriate modules within firmware update:
 
-* for [[GL300a board|GL300 Interface board]] (WM323_INTERFACE_V2 or P00928.??) and HDMI board, the module is [[m1300|Firmware m1300]]
-* for GL658 SDI board, the module is [[m1301|Firmware m1301]]
-* for [[WM320 Gimbal top board]], the module is [[m0800|Firmware m0800]]
+* for [[GL300a board|GL300 Interface board]] (WM323_INTERFACE_V2 or P00928.??) and HDMI board, the module is [[m1300|Firmware m1300]],
+* for GL658 SDI board, the module is [[m1301|Firmware m1301]],
+* for [[WM320 Gimbal top board]], the module is [[m0800|Firmware m0800]],
+* for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], the module is also [[m0800|Firmware m0800]],
 * for [[FC200 Live View Encoder board]] the images are not part of updates; you can get them directly [here](https://mega.nz/file/JccGAADT#7eyzET6MQF3-5-0mFWj2llZNHGtFxu62QxPdwTmVm-o).
 
 You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
@@ -215,11 +218,12 @@ Usually you will want to flash the primary kernel,  ```uImage```. For most board
 
 If your Recovery Kernel is also damaged, you may also flash the special recovery image ```uImage_recovery```. It is not a part of firmware update, so you need to find a proper image:
 
-* for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!sFdgABAa!Jgf20CbfdOfuxZDieGJMs0sm6BDR0bJEzy0nK0RkUPo).
-* for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!AJ1VyazJ!mVk6sNHxU24idvPQLQsqT5J7kcpnV5Vicy2JUpUBYXI).
-* for other boards, you're on your own
+* for GL300a board and HDMI board, you can get it [here](https://mega.nz/#!sFdgABAa!Jgf20CbfdOfuxZDieGJMs0sm6BDR0bJEzy0nK0RkUPo),
+* for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!AJ1VyazJ!mVk6sNHxU24idvPQLQsqT5J7kcpnV5Vicy2JUpUBYXI),
+* for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], it is [here](https://mega.nz/file/5FlwFLiJ#2bt8nGcVZqLjHSZBVVkpPEx4qS0NEyqdzoLSiqmnW3Y),
+* for other boards, you're on your own.
 
-You can also use the primary kernel image to flash both copies of kernel.
+It might be better to use the primary kernel image to flash both copies of kernel. The Recovery Kernel is different only because it is never updated automatically by DJI firmware updates - it stays as it was when going out of factory. This means the Recovery Kernel is just a very old version of the ordinary kernel.
 
 ### Preparations
 
@@ -337,10 +341,11 @@ The only viable option is to flash the new UbiFS image from Linux. To run Linux 
 You will also need a valid UbiFS Root Filesystem image. It is not a part of firmware update, so you need to find one:
 
 * for [[GL300a board and HDMI board|GL300 Interface board]], you can get it [here](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
-* for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!IAUVFIoD!UcisgZCMx-m9E8G1PX_5wetzlDtzNE_nQivByMwop5w).
-* for [[WM301 Live View Encoder board]], it is [here](https://mega.nz/#!8N1nxRzL!SFBupj4uDQkVQJmucuab6MGOTz9nNQ35L72IL-HByd0).
-* for [[FC200 Live View Encoder board]], it is [here](https://mega.nz/file/RIFEWSBC#iFZctjGHQBC8KDSuPwO5DeiUp_0vnXu7uN2RoSrXNdY).
-* for other boards, you're on your own
+* for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!IAUVFIoD!UcisgZCMx-m9E8G1PX_5wetzlDtzNE_nQivByMwop5w),
+* for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], [here](https://mega.nz/file/VF1ihBLC#czuI72GhqPGk8RLdiPmUxF71I3kkO0TF8P1ORT_rM7o) is a version which was never updated (factory FW), and [here](https://mega.nz/file/hQsGELpT#pTQzm2oVXwj0iRDv48bSBXMMp0YBVX8nyYTK6oeDcTg) is one that got some updates,
+* for [[WM301 Live View Encoder board]], it is [here](https://mega.nz/#!8N1nxRzL!SFBupj4uDQkVQJmucuab6MGOTz9nNQ35L72IL-HByd0),
+* for [[FC200 Live View Encoder board]], it is [here](https://mega.nz/file/RIFEWSBC#iFZctjGHQBC8KDSuPwO5DeiUp_0vnXu7uN2RoSrXNdY),
+* for other boards, you're on your own.
 
 Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice our primary kernel. To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
 <pre>mw.b 0x82000000 0xFF 0x400000
