@@ -215,6 +215,7 @@ Note that u-boot tries to load primary kernel after message ```Loading from nand
 Usually you will want to flash the primary kernel,  ```uImage```. For most boards, you can get it from firmware update (see [chapter about flashing bootloader](#flashing-u-boot-by-serial-port) for firmware module marking). For specific boards:
 
 * for [[Ph3 Pro Gimbal Top board|WM320 Gimbal top board]], you need to extract ```P3X_FW_V??.??.????.bin``` and then [[module m0800 from inside|WM320 Gimbal top board#programming]].
+* for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], extract ```WM610_FW_V??.??.????.bin``` and then [[module m0800 from inside|WM610 X5 Camera Live View Encoder board#programming]],
 * for [[GL300a board and HDMI board|GL300 Interface board]], extract ```C1_FW_v??.??.????.bin``` and then [[module m130? from inside|GL300 Interface board#programming]].
 * for [[WM301 Live View Encoder board]], firmware update only modifies [[Ambarella programming|Firmware m0100]], but you can get the image directly [here](https://mega.nz/file/lZN2TAJZ#4x-ST7km0JCEdjzZgjFhXzN_gt_yykP-0ih9kRqK4uo).
 * for [[FC200 Live View Encoder board]] the image is also not part of updates; you can get it directly [here](https://mega.nz/file/4cVAyKLQ#d5EnHCQq4WnQ2dAqAJWqo7YCxdxPur9dCn82Jm5d21Q).
