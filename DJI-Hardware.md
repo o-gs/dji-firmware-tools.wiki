@@ -192,6 +192,7 @@ Known boards of DJI Spark (WM100) are listed below:
 | [[Camera sensor board\|WM100 Camera sensor board]]     |             | gimbal w/camera   | Spark |
 | [[Forward VPS IR receiver board\|WM100 Forward VPS IR receiver board]] |  | quadcopter body | Spark |
 | [[Forward VPS IR LED daughter board\|WM100 Forward VPS IR daughter board]] |  | quadcopter body | Spark |
+| [[Down VPS IR sensor board\|WM100 Down VPS IR sensor board]] |  | quadcopter body | Spark |
 | [[GPS Module board\|WM100 GPS Module board]]           |             | quadcopter body   | Spark |
 | [[Main Processing Core Board\|WM100 Main Processing Core Board]] |   | quadcopter body   | Spark |
 | [[RC Main board\|GL100 Main board]]                    |             | remote controller | Spark |
