@@ -182,6 +182,7 @@ Known boards of DJI Mavic 2 (WM240) are listed below:
 | [[GPS Module board\|WM240 GPS Module board]]           |             | quadcopter body   | Mavic 2 P/Z |
 | [[Pro Camera sensor board\|WM240 Pro Camera sensor board]] |         | gimbal w/camera   | Mavic 2 Pro |
 | [[Core Board\|WM240 Core Board]]                       |             | quadcopter body   | Mavic 2 P/Z |
+| [[Battery Intelligent board\|WM240 Battery Intelligent Board]] |     | battery           | Mavic 2 (all) |
 
 ## Spark
 Known boards of DJI Spark (WM100) are listed below:
