@@ -10,9 +10,13 @@
 
 # Function
 
-The GPS module provides the Flight Controller with current GPS coordinates, while IMU and barometer are used to measure movement in space and height above starting point.
+The GPS module provides the Flight Controller with current [GNSS](https://en.wikipedia.org/wiki/GNSS) coordinates, while IMU and barometer are used to measure movement in space and height above starting point.
 
-The GPS Patch Antenna usually has factory cut-ins to improve impedance match. One corner of the antenna is also cut, to widen bandwidth.
+The GPS [Patch Antenna](https://en.wikipedia.org/wiki/Patch_antenna) usually has factory cut-ins to improve impedance match. One corner of the antenna is also cut, to widen bandwidth. The antenna is excited through a coaxial line, from other side of the board.
+
+The IMU chip is protected by silicone coating; this also eliminates any self-vibrations making the readings more stable.
+
+The barometer chip is covered by a sponge which acts as a filter, removing sudden spikes in pressure readings.
 
 # Variants
 
