@@ -10,7 +10,9 @@
 
 # Function
 
-The GPS module provides the Flight Controller with current GPS coordinates.
+The GPS module provides the Flight Controller with current [GNSS](https://en.wikipedia.org/wiki/GNSS) coordinates.
+
+The GPS [Patch Antenna](https://en.wikipedia.org/wiki/Patch_antenna) usually has factory cut-ins to improve impedance match. One corner of the antenna is also cut, to widen bandwidth. The antenna is excited through a coaxial line, from other side of the board.
 
 # Variants
 
