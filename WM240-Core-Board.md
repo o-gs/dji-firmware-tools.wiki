@@ -39,7 +39,7 @@ Several versions of the module are known.
 | 2.2 | 3 |  | Inductor |  |
 | 5436 TI 6? A28 | 1 |  |  |  |
 | FTRA 6024 M007001 8113J | 1 |  |  |  |
-| TI 84C0D31 LP8194k2C2 | 1 |  | Barely readable - marking possibly incorrect |  |
+| TI 84C0D31 LP8754k2C2 | 1 |  | Multiphase 6-Core Step-Down Converter | [description](https://www.ti.com/product/LP8754) |
 | NK8J JDG / NXAI JDG | 2 |  |  |  |
 | AFBJ | 1 |  |  |  |
 | K7K C3 | 1 |  |  |  |
