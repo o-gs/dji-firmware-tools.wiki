@@ -55,11 +55,19 @@ The following service pads exist on this board:
 
 Top of a P01616.07 board with P01938.04 and P01939.04 attached:
 
-[![WM610 X5 Camera Sensor board v2 A top](WM620-photos/WM620-PD-Center-boardv7a-top-mq.jpg)](WM620-photos/WM620-PD-Center-boardv7a-top.png)
+[![WM610 PD Center Board v7 A top](WM620-photos/WM620-PD-Center-boardv7a-top-mq.jpg)](WM620-photos/WM620-PD-Center-boardv7a-top.png)
 
 Bottom of the P01616.07 board:
 
-[![WM610 X5 Camera Sensor board v2 A bottom](WM620-photos/WM620-PD-Center-boardv7a-btm-mq.jpg)](WM620-photos/WM620-PD-Center-boardv7a-btm.png)
+[![WM610 PD Center Board v7 A bottom](WM620-photos/WM620-PD-Center-boardv7a-btm-mq.jpg)](WM620-photos/WM620-PD-Center-boardv7a-btm.png)
+
+Top of a P01616.08 board:
+
+[![WM610 PD Center Board v8 A top](WM620-photos/WM620-PD-Center-boardv8a-top-mq.jpg)](WM620-photos/WM620-PD-Center-boardv8a-top.png)
+
+Bottom of the P01616.08 board:
+
+[![WM610 PD Center Board v8 A bottom](WM620-photos/WM620-PD-Center-boardv8a-btm-mq.jpg)](WM620-photos/WM620-PD-Center-boardv8a-btm.png)
 
 # Schematics
 
