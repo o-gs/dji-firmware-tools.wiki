@@ -157,6 +157,13 @@ Known boards of DJI Mavic (WM220) are listed below:
 | [[RC Buttons board\|GL200 Buttons board]]              |             | remote controller | Mavic Pro |
 | [[RC Dial board\|GL200 Dial board]]                    |             | remote controller | Mavic Pro |
 
+## Inspire 2
+Known boards of DJI Inspire 2 (WM620) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[PD Center board\|WM620 PD Center board]]             |             | quadcopter body   | Inspire 2         |
+
 ## Mavic Air
 Known boards of DJI Mavic Air (WM230) are listed below:
 
