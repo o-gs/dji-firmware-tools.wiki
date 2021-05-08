@@ -192,12 +192,12 @@ Bottom of the P01298.05 board:
 
 Top of P01298.08 board:
 
-[![GL300c Main board v8 A top](P3X-photos/GL300c-Main-boardv8a-top-mq.jpg)](P3X-photos/GL300c-Main-boardv8a-top.png)
+[![GL300c Main board v8 A top](P3X-photos/GL300c-Main-boardv8a-top-mq.jpg)](P3X-photos/GL300c-Main-boardv8a-top.png)  
 *<sup>Photo donated by Jef Drones</sup>*
 
 Bottom of the P01298.08 board:
 
-[![GL300c Main board v8 A btm](P3X-photos/GL300c-Main-boardv8a-btm-mq.jpg)](P3X-photos/GL300c-Main-boardv8a-btm.png)
+[![GL300c Main board v8 A btm](P3X-photos/GL300c-Main-boardv8a-btm-mq.jpg)](P3X-photos/GL300c-Main-boardv8a-btm.png)  
 *<sup>Photo donated by Jef Drones</sup>*
 
 # Schematics
