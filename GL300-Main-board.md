@@ -68,7 +68,7 @@ Variants of the board itself:
 | Artosyn AR8001 549P501N | 1 |  | Video encoder |  |
 | NXP LPC1549JBD100 SCA352.1 30 ZSD15452A | 1 |  | Motion Control 32-bit Microcontroller based on ARM Cortex-M3 | [description](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1500-cortex-m3/motion-control-32-bit-microcontroller-based-on-arm-cortex-m3:LPC1549) |
 | CYUSB2014-BZX C 1543 A 33 PHI CYP 635498 squareC | 1 |  | SuperSpeed USB Controller | [description](http://www.cypress.com/part/cyusb2014-bzxc) |
-| CW2015CWAD | 1 |  | power estimating | [description](http://www.cellwise-semi.com/en/ProductView.asp?ID=154) |
+| CW2015CWAD | 1 |  | power estimating | [description](https://web.archive.org/web/20190201003814/http://www.cellwise-semi.com/en/ProductView.asp?ID=154) [datasheet](https://datasheetspdf.com/pdf-file/1347387/Cellwise/CW2015/1) |
 | S86C M57 | 1 |  |  |  |
 | AEUF | 1 |  |  |  |
 
@@ -189,6 +189,16 @@ Top of yet another P01298.05 board, with FFC connector damage:
 Bottom of the P01298.05 board:
 
 [![GL300c Main board v5 C btm](P3X-photos/GL300c-Main-boardv5c-btm-mq.jpg)](P3X-photos/GL300c-Main-boardv5c-btm.png)
+
+Top of P01298.08 board:
+
+[![GL300c Main board v8 A top](P3X-photos/GL300c-Main-boardv8a-top-mq.jpg)](P3X-photos/GL300c-Main-boardv8a-top.png)
+*<sup>Photo donated by Jef Drones</sup>*
+
+Bottom of the P01298.08 board:
+
+[![GL300c Main board v8 A btm](P3X-photos/GL300c-Main-boardv8a-btm-mq.jpg)](P3X-photos/GL300c-Main-boardv8a-btm.png)
+*<sup>Photo donated by Jef Drones</sup>*
 
 # Schematics
 
