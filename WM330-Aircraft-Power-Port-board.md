@@ -24,7 +24,7 @@ The known variants are listed below.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| 1/RXD4/TXD4 | 1 | 10-pos connector | MSD/MISTA 10pos 2.5mm pitch blade type power connector |  |
 
 # Programming
 
