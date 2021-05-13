@@ -10,7 +10,9 @@ Known firmware modules for DJI products are listed below:
 | [[m0605\|Firmware m0605]] |  | C1_FW | Radio |
 | [[m0700\|Firmware m0700]] | [[WM321 Gimbal top board]] | P3C_FW | Wi-Fi host |
 | [[m0800\|Firmware m0800]] | [[WM320 Gimbal top board]] | OSMO_FC550R_FW, OSMO_FC550_FW, OSMO_FW, P3X_FW, WM610_FC550_FW, WM610_FW | FPV feed in P3X |
+| [[m0801\|Firmware m0801]] | [[WM240 Core Board]] |  |  |
 | [[m0900\|Firmware m0900]] | [[P3X OFDM Receiver board]] | HG300_FW, LBTX_FW, MATRICE100_FW, MG1S_FW, OSMO_FC350Z_FW, OSMO_FC550R_FW, OSMO_FC550_FW, OSMO_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Lightbridge transmission control |
+| [[m0901\|Firmware m0901]] | [[WM240 Core Board]] |  |  |
 | [[m1100\|Firmware m1100]] | [[P3 Battery Intelligent board]] | MATRICE100_FW, MATRICE600PRO_FW, MATRICE600_FW, MG1S_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | Battery model 1 FW |
 | [[m1101\|Firmware m1101]] | [[P3 Battery Intelligent board]] | MATRICE600PRO_FW, MATRICE600_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW | Battery model 2 FW |
 | [[m1200\|Firmware m1200]] | [[ESC center board\|P3X ESC center board]] | A3_FW, AM603_FW, ESC_FW, MATRICE100_FW, MATRICE600PRO_FW, MATRICE600_FW, MG1S_FW, P3C_FW, P3S_FW, P3XW_FW, P3X_FW, WM610_FC350Z_FW, WM610_FC550_FW, WM610_FW | ESC firmware |
