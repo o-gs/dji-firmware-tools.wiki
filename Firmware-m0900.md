@@ -9,7 +9,7 @@
 
 # Target
 
-The firmware programs radio communication protocol (Lightbridge/Occusync) main controller. Location of this chip:
+The firmware programs radio communication protocol (Lightbridge) main controller. Location of this chip:
 - in P3X and P3S, Lightbridge MCU is STM32F103 micro-controller; it is on [[P3X OFDM Receiver board]]
 - in P3C and P3XW, the module is included even though Lightbridge is not supported; maybe it programs chip of different function
 - in WM330, Lightbridge MCU is STM32F103 micro-controller; it is on [[WM330 Receiver Main Processor 3-in-1 board]]
@@ -17,9 +17,9 @@ The firmware programs radio communication protocol (Lightbridge/Occusync) main c
 
 # Purpose
 
-The module is a MCU of specific communication system used within the drone.
-- For Lightbridge, it configures and drives both the FPGA array and WiMAX RF transceiver used for Lightbridge states encoding and transmission. The chip controls external components via SPI.
-- For Occusync, it configures internal LTE transceiver to be used for Occusync transmission and provides software-defined part of the operations. All stages of the Occusync transmission are closed within one chip.
+The module contains programming which controls Lightbridge. It configures and drives both the FPGA array and WiMAX RF transceiver used for Lightbridge states encoding and transmission. The chip controls external components via SPI.
+
+With the shift to OcuSync, the communication system stopped having a separate control system, radio system and encoder. One chip became responsible for all those functions. See [[m0907|Firmware m0907]] or [[m0901|Firmware m0901]] for details on that.
 
 # Versions
 
