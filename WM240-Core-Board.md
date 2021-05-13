@@ -25,7 +25,7 @@ Several versions of the module are known.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | H3 V10R03 1804 T0YC30 00A-1 | 1 |  |  |  |
-| Leadcore LC1860C T2F20518 423 TOWF35.00 ARM | 1 |  |  |  |
+| Leadcore LC1860C T2F20518 423 TOWF35.00 ARM | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
 | Leadcore LC1160 S2F2 0918 200 HEE663 | 1 |  |  |  |
 | Micron 8GA98 JWB30 9JPY | 1 |  |  |  |
 | SEC 807 B041 KLMAGIJETD | 1 |  |  |  |
