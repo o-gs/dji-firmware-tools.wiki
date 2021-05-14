@@ -25,6 +25,9 @@ Only one version of the module is known.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | Atmel ATSAME70Q21 CN ARM | 1 |  | Flight Controller MPU | [description](https://www.microchip.com/wwwproducts/en/ATSAME70Q21) [datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/SAM-E70-S70-V70-V71-Family-Data-Sheet-DS60001527D.pdf) |
+| MEAS 560702BA03 M837K | 1 | QFN-8 | MS5607-02BA03 barometer/pressure sensor, 10-1.2BAR | [datasheet](http://www.farnell.com/datasheets/1756127.pdf) |
+| T120 MhND | 1 | 4-lead SMD 3225 | Quartz oscillator, 12MHz |  |
+| PA 5fA | 1 | 3x3 UDFN/WSON | Mini Linear Regulator, DI AP7361ADJ; used to power uC and SD card slot | [datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) |
 
 # Programming
 
