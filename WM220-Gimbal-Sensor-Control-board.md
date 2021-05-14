@@ -26,10 +26,10 @@ Only one version of the module is known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| STM32F303CBT6 GH26R CHN GH1001 | 1 |  |  |  |
-| PA 7CA / PA 6JA | 2 |  |  |  |
+| STM32F303CBT6 GH26R CHN GH1001 | 1 | UFBGA | Arm Cortex-M4 32-bit MCU; for gimbal master control | [description](https://www.st.com/content/st_com/en/products/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus/stm32-mainstream-mcus/stm32f3-series/stm32f303/stm32f303cb.html) |
+| PA 7CA / PA 6JA | 2 | 3x3 UDFN/WSON | Mini Linear Regulator, DI AP7361ADJ; used to power uC and SD card slot | [datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) |
 | N24.0 R11 SC067A | 1 |  |  |  |
-| T120 PwA9 | 1 |  |  |  |
+| T120 PwA9 | 1 | 4-lead SMD 3225 | Quartz oscillator, 12MHz |  |
 | W1A 56 | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | AEUG | 1 |  |  |  |
 | AEKF | 1 | SOT23-8 | MAX3051EKA+T 1Mbps, Low-Supply-Current CAN Transceiver | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
