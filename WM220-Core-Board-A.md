@@ -25,12 +25,33 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| ACP ACPD4GD31D3 | 1 |  |  |  |
+| ACP ACPD4GD31D3 ED87458KB | 1 |  |  |  |
 | Skyworks 77814-1 87144.1 1605 MX | 1 | 24-pad MCM | SKY77814-11 Power Amplifier Module for LTE and AXGP bands | [description](http://www.skyworksinc.com/Product/1801/SKY77814-11) |
+| W1A 3A | 6 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | S 20 | 3 | 6-lead 1.5x1.5 QFN-33 | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
+| Elpida B8132B4PM-1D-F 16160R08500 | 1 | 168-ball 12×12 FBGA | Embedded LPDDR2 SDRAM for Ambarella | [description](https://www.micron.com/parts/dram/mobile-ddr2-sdram/edb8132b3pb-1d-f) |
+| Ambarella A9-A1-RH S1610 NA23X-KD ABM7N1 A9S75 | 1 | BGA | Ultra HD 4K Camera SoC | [brief](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
+| MXIC X161109 MX30LF2G18AC-XX1 68981505A1 | 1 | 63-ball 11x9 VFBGA | 3V SLC 2GBit NAND Flash memory; stores programming for A9S75 | [description](http://www.macronix.com/en-us/products/NAND-Flash/SLC-NAND-Flash/Pages/spec.aspx?p=MX30LF2G18AC) |
+| 4YE12 NQ283 | 1 | 63-ball 11x9 VFBGA | Micron MT29F2G08ABAEAH4 NAND Flash; stores programming for A9S75; is MX30LF2G replacement on some boards | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f2g08abaeah4-it) |
+| Movidius MA2100A 546-A2 300T | 1 |  |  |  |
 | 78B | 2 |  |  |  |
 | 3PEAK TP2274 QKFp | 1 |  |  |  |
 | MO58ZDN S13AD 2508802S-ZZ ARM | 1 |  |  |  |
+| GL850H 0MA0111 5179161 | 1 |  |  |  |
+| T120 PuHS | 1 |  | Quartz oscillator, 12MHz |  |
+| J1 F | 5 |  |  |  |
+| C3FGC | 2 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
+| LLTB | 1 |  |  |  |
+| KL2 B1 | 1 |  |  |  |
+| LWF 63 | 1 |  |  |  |
+| LN7B | 1 |  |  |  |
+| LLUB | 1 |  |  |  |
+| AR4 | 2 |  |  |  |
+| Leadcore LC1160 S2T2 5215 A00 H98308 | 1 |  |  |  |
+| Leadcore LC1860C T2F21316 123 THA918.00 ARM | 1 |  |  |  |
+| SEC 625 B213 KMFJ20005A S4CK6A9SC | 1 |  |  |  |
+| LCMXO2 1200HC 4MG1320 A6011RO2 0L24C33934011 | 1 |  |  |  |
+| 2058ZDH 613A0 2608B026-ZZ ARM | 1 |  |  |  |
 
 # Programming
 
