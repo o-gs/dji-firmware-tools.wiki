@@ -36,22 +36,24 @@ Several versions of the module are known.
 | Movidius MA2100A 546-A2 300T | 1 |  |  |  |
 | 78B | 2 |  |  |  |
 | 3PEAK TP2274 QKFp | 1 |  |  |  |
-| MO58ZDN S13AD 2508802S-ZZ ARM | 1 |  |  |  |
+| MO58ZDN S13AD 2508802S-ZZ ARM / M058ZDN 622AD 26196075-ZZ ARM | 1 |  |  |  |
 | GL850H 0MA0111 5179161 | 1 |  |  |  |
-| T120 PuHS | 1 |  | Quartz oscillator, 12MHz |  |
+| T120 PuHS | 2 |  | Quartz oscillator, 12MHz |  |
 | J1 F | 5 |  |  |  |
 | C3FGC | 2 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
 | LLTB | 1 |  |  |  |
 | KL2 B1 | 1 |  |  |  |
-| LWF 63 | 1 |  |  |  |
+| LFW 63 | 1 |  |  |  |
 | LN7B | 1 |  |  |  |
 | LLUB | 1 |  |  |  |
+| AEUG | 2 |  |  |  |
 | AR4 | 2 |  |  |  |
+| BR4 | 2 |  |  |  |
 | Leadcore LC1160 S2T2 5215 A00 H98308 | 1 |  |  |  |
 | Leadcore LC1860C T2F21316 123 THA918.00 ARM | 1 |  |  |  |
 | SEC 625 B213 KMFJ20005A S4CK6A9SC | 1 |  |  |  |
 | LCMXO2 1200HC 4MG1320 A6011RO2 0L24C33934011 | 1 |  |  |  |
-| 2058ZDH 613A0 2608B026-ZZ ARM | 1 |  |  |  |
+| N20 027 SC057B | 1 |  | Quartz oscillator |  |
 
 # Programming
 
