@@ -57,7 +57,7 @@ Several versions of the module are known.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| A9S75, EDB8132B, MX30LF2G/MT29F2G | [[m0100\|Firmware m0100]], [[m0101\|Firmware m0101]] | Takes care of video encoding. Controls SD card slot. Consists of loader (01) and application (00).  |
 
 # External interfaces
 
