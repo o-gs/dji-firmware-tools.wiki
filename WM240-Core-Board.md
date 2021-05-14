@@ -24,9 +24,9 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| H3 V10R03 1804 T0YC30 00A-1 | 1 |  |  |  |
+| H3 V10R03 1804 T0YC30 00A-1 | 1 | 347-balls FBGA 14x14 mm | Allwinner H3 quad-core OTT Box processor, Cortex-A7 CPU, Mali400MP2 GPU, TrustZone |  |
 | Leadcore LC1860C T2F20518 423 TOWF35.00 ARM | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
-| Leadcore LC1160 S2F2 0918 200 HEE663 | 1 |  |  |  |
+| Leadcore LC1160 S2F2 0918 200 HEE663 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
 | Micron 8GA98 JWB30 9JPY | 1 |  |  |  |
 | SEC 807 B041 KLMAGIJETD | 1 |  |  |  |
 | ACTIVE 8846QM JI 162 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
@@ -64,7 +64,7 @@ Several versions of the module are known.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| H3 | [[m0801\|Firmware m0801]] |  |
+| Allwinner H3 | [[m0801\|Firmware m0801]] |  |
 | LC1860C | [[m0901\|Firmware m0901]] | Radio communication and intelligent flight functions. |
 
 # External interfaces
