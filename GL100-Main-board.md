@@ -32,7 +32,7 @@ Variants of the board itself:
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| CON A5 IC1 FFC 8-lead | 2 | SMD |  [Flat Flex Cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) [ZIF](https://en.wikipedia.org/wiki/Zero_insertion_force) Rotary Backlock Connector; Valid replacement: Molex 503480-0800 |  |
+| 8G CON FFC | 2 | 8-lead SMD |  [Flat Flex Cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) [ZIF](https://en.wikipedia.org/wiki/Zero_insertion_force) Rotary Backlock Connector; Valid replacement: Molex 503480-0800 |  |
 | CON FFC 18-lead | 1 | SMD |  Omron XF2M-1815-1A; [Flat Flex Cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) [ZIF](https://en.wikipedia.org/wiki/Zero_insertion_force) Connector | [datasheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-xf3m_xf2m.pdf) |
 
 # Programming
