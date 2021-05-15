@@ -9,7 +9,7 @@
 
 # Target
 
-The firmware programs SoC which handles radio communication (OcuSync) and intelligent flight functions (obstacle avoidance). Location of this chip:
+The firmware programs SoC with LTE modem, which handles radio communication (OcuSync) and controls intelligent flight functions (obstacle avoidance). Location of this chip:
 - in WM220, LC1860C SoC; is on [[WM220 Core Board A]]
 - in WM240, LC1860C SoC; is on [[WM240 Core Board]]
 - in other products, the location is unknown
