@@ -25,13 +25,13 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |
+| H3 | 1 | 347-balls FBGA 14x14 mm | Allwinner H3 quad-core OTT Box processor, Cortex-A7 CPU, Mali400MP2 GPU, TrustZone |  |
 
 # Programming
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| Allwinner H3 | [[m0801\|Firmware m0801]] |  |
 
 # External interfaces
 
