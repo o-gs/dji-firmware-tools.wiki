@@ -49,8 +49,8 @@ Several versions of the module are known.
 | AEUG | 2 |  |  |  |
 | AR4 | 2 |  |  |  |
 | BR4 | 2 |  |  |  |
-| Leadcore LC1160 S2T2 5215 A00 H98308 | 1 |  |  |  |
-| Leadcore LC1860C T2F21316 123 THA918.00 ARM | 1 |  |  |  |
+| Leadcore LC1860C T2F21316 123 THA918.00 ARM | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
+| Leadcore LC1160 S2T2 5215 A00 H98308 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
 | SEC 625 B213 KMFJ20005A S4CK6A9SC | 1 |  |  |  |
 | LCMXO2 1200HC 4MG1320 A6011RO2 0L24C33934011 | 1 |  |  |  |
 | N20 027 SC057B | 1 |  | Quartz oscillator |  |
@@ -60,6 +60,7 @@ Several versions of the module are known.
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
 | A9S75, EDB8132B, MX30LF2G/MT29F2G | [[m0100\|Firmware m0100]], [[m0101\|Firmware m0101]] | Takes care of video encoding. Controls SD card slot. Consists of loader (01) and application (00).  |
+| LC1860C | [[m0801\|Firmware m0801]] | Radio communication and intelligent flight functions. |
 
 # External interfaces
 
