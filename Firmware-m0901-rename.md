@@ -10,7 +10,8 @@
 # Target
 
 The firmware programs SoC which handles video encoding and flight control. Location of this chip:
-- in WM240, Allwinner H3 SoC; is on [[WM240 Core Board]]
+- in WM230, Allwinner H3 SoC is on [[WM230 Main Core Processor board]]
+- in WM240, Allwinner H3 SoC is on [[WM240 Core Board]]
 - in other products, the location is unknown
 
 # Purpose
