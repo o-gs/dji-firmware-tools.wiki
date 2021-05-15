@@ -25,7 +25,23 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| K4 0101 S639 | 1 |  |  |  |
+| 152D | 2 |  | SMD inductor |  |
+| KL2 E3 | 1 |  |  |  |
+| KL3 | 1 |  |  |  |
+| W1A | 1 |  |  |  |
+| C3FGC | 2 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
+| F051 GH21N CHN ST | 1 |  | Marking barely visible |  |
+| P26.0 D710 | 1 |  | Quartz oscillator |  |
+| LF-6900E 6MG256C A632VV06 PJIL 1G34 DM54C32901012 | 1 |  |  |  |
+| Leadcore LC1160 S2F2 0517 200 HAH347 | 1 |  |  |  |
+| Leadcore LC1860C T2F2 1617 223 TPP232.00 ARM | 1 |  |  |  |
+| Micron 7GA98 JWB30 PG7C | 1 |  | NAND |  |
+| ACP ACPD10231D3 ED8L790KC | 1 |  |  |  |
+| 77814-1 16591.11601 KX | 1 |  |  |  |
+| SY17241 | 1 |  |  | Coaxial antenna connector |
+| 1268 EAF7 | 1 |  | Quartz oscillator |  |
+|  | 1 |  |  |  |
 
 # Programming
 
