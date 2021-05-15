@@ -11,6 +11,7 @@
 
 The firmware programs Vision Processing Unit which handles video analysis required for collision avoidance and intelligent functions. Location of this chip:
 - in WM220, Movidius MA2100A VPU; is on [[WM220 Core Board A]]
+- in WN004, Movidius MA2155 VPU; is on [[WM004 Main Processing Core Board]]
 - in other products, the location is unknown
 
 # Purpose
@@ -23,11 +24,11 @@ TODO
 
 # Structure
 
-TODO
+The firmware comes in a Myriad 2 specific container, with magic FourCC identifier `MA2x`. The content is encrypted.
 
 # OS and Libraries
 
-TODO
+The DJI firmware does not seem to use any of high level frameworks prepared by Movidius, it goes with bare metal programming instead.
 
 # Flashing
 
