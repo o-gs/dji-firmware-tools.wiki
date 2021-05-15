@@ -40,9 +40,8 @@ Several versions of the module are known.
 | ACP ACPD10231D3 ED8L790KC | 1 |  |  |  |
 | Skyworks 77814-1 16591.11601 KX | 1 | 24-pad MCM | SKY77814-11 Power Amplifier Module for LTE and AXGP bands | [description](http://www.skyworksinc.com/Product/1801/SKY77814-11) |
 | S 20 | 1 | 6-lead 1.5x1.5 QFN-33 | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
-| SY17241 | 1 |  |  | Coaxial antenna connector |
+| SY17241 | 1 |  | Coaxial antenna connector |  |
 | 1268 EAF7 | 1 |  | Quartz oscillator |  |
-|  | 1 |  |  |  |
 
 # Programming
 
