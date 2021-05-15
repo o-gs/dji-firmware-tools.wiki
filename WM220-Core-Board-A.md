@@ -18,8 +18,8 @@ Several versions of the module are known.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| P01549.07 | The first version. |
-| P01817.08 |  |
+| P01549.07 | The first version; lacks Leadcore pipeline, but integrates Atheros instead. Maybe pre-release Mavic was Wifi-only? |
+| P01817.08 | Most popular production board. |
 
 # Parts
 
