@@ -30,15 +30,16 @@ Several versions of the module are known.
 | KL2 E3 | 1 |  |  |  |
 | KL3 | 1 |  |  |  |
 | W1A | 1 |  |  |  |
-| C3FGC | 2 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
+| C3FGC | 1 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
 | F051 GH21N CHN ST | 1 |  | Marking barely visible |  |
 | P26.0 D710 | 1 |  | Quartz oscillator |  |
 | LF-6900E 6MG256C A632VV06 PJIL 1G34 DM54C32901012 | 1 |  |  |  |
-| Leadcore LC1160 S2F2 0517 200 HAH347 | 1 |  |  |  |
-| Leadcore LC1860C T2F2 1617 223 TPP232.00 ARM | 1 |  |  |  |
-| Micron 7GA98 JWB30 PG7C | 1 |  | NAND |  |
+| Leadcore LC1160 S2F2 0517 200 HAH347 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
+| Leadcore LC1860C T2F2 1617 223 TPP232.00 ARM | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
+| Micron 7GA98 JWB30 PG7C | 1 | 63-ball 11x9 VFBGA | NAND |  |
 | ACP ACPD10231D3 ED8L790KC | 1 |  |  |  |
-| 77814-1 16591.11601 KX | 1 |  |  |  |
+| Skyworks 77814-1 16591.11601 KX | 1 | 24-pad MCM | SKY77814-11 Power Amplifier Module for LTE and AXGP bands | [description](http://www.skyworksinc.com/Product/1801/SKY77814-11) |
+| S 20 | 1 | 6-lead 1.5x1.5 QFN-33 | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
 | SY17241 | 1 |  |  | Coaxial antenna connector |
 | 1268 EAF7 | 1 |  | Quartz oscillator |  |
 |  | 1 |  |  |  |
