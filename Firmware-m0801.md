@@ -26,7 +26,7 @@ TODO
 
 The `IM*H` module within FW update package is always encrypted, with AES, using platform-specific `PRAK` (WM220) or `UFIE` (WM240) key.
 
-Decrypted firmware is a JAR file, which when unzipped reveals typical Android boot images (`normal.img`, `recovery.img`), an a 2nd stage bootloader (`bootarea.img`). It also contains new content for system and/or vendor partitions, either as individual files (WM220) or as filesystem images (WM240).
+Decrypted firmware is a JAR file, which when unzipped reveals typical Android boot images (`normal.img`, `recovery.img`), an a 2nd stage bootloader (`bootarea.img`). It also contains new content for system and/or vendor partitions, either as individual files (WM220) or as [sparse filesystem images](https://forum.xda-developers.com/t/dev-sdat2img-1-1-img2sdat-1-7-o-unpack-re-pack-android-dat-files.2978952/) (WM240).
 
 # OS and Libraries
 
