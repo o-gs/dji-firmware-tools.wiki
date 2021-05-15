@@ -16,7 +16,9 @@ The firmware programs Vision Processing Unit which handles video analysis requir
 
 # Purpose
 
-TODO
+When used for collision avoidance and intelligent flight, the chip has several cameras connected and uses them to assess distance to surrounding obstacles, with amount of cameras and their direction dependent on specific product.
+
+Within WM004 the focus of this chip is different, as there it is used for flight control. That solution utilizes PWM outputs of the chip to control brushed motors, and the chip acts as both Flight Control and CMOS sensor driver.
 
 # Versions
 
