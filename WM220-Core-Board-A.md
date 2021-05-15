@@ -60,8 +60,8 @@ Several versions of the module are known.
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
 | A9S75, EDB8132B, MX30LF2G/MT29F2G | [[m0100\|Firmware m0100]], [[m0101\|Firmware m0101]] | Takes care of video encoding. Controls SD card slot. Consists of loader (01) and application (00).  |
-| LC1860C | [[m0801\|Firmware m0801]] | Radio communication and intelligent flight functions. |
-| MA2100A | [[m0802\|Firmware m0802]] | Collision avoidance and intelligent flight functions. |
+| LC1860C | [[m0801\|Firmware m0801]] | Radio communication and control of intelligent flight functions. |
+| MA2100A | [[m0802\|Firmware m0802]] | Collision avoidance and sensory support for intelligent flight functions. |
 
 # External interfaces
 
