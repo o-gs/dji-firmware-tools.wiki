@@ -24,13 +24,15 @@ TODO
 
 # Structure
 
-The `IM*H` module within FW update package is always encrypted, with AES, using platform-specific `UFIE` key.
+The `IM*H` module within FW update package is always encrypted, with AES, using platform-specific `PRAK` (WM220) or `UFIE` (WM240) key.
 
-Decrypted firmware is a JAR file, which when unzipped reveals typical Android partitions (normal, recovery, system, vendor), an a 2nd stage bootloader.
+Decrypted firmware is a JAR file, which when unzipped reveals typical Android boot images (`normal.img`, `recovery.img`), an a 2nd stage bootloader (`bootarea.img`). It also contains new content for system and/or vendor partitions, either as individual files (WM220) or as filesystem images (WM240).
 
 # OS and Libraries
 
-TODO
+The firmware is based on Android, though it is cut down and heavily modified version. 2nd stage bootloader is designed to support `IM*H` images, and boot images are supplied in form of such encrypted files. Part of the bootloader is also supplied as `IM*H` image. How much of it is encrypted changes between platforms.
+
+User space has the graphical interface part removed, and works like simple Linux distribution. There are several DJI-made native executables and libraries available within the file system. Some of them are running as services, performing designed functions of the module.
 
 # Flashing
 
