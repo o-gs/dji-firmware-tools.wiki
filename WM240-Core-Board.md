@@ -64,8 +64,8 @@ Several versions of the module are known.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| LC1860C | [[m0801\|Firmware m0801]] | Radio communication and intelligent flight functions. |
-| Allwinner H3 | [[m0901\|Firmware m0901]] |  |
+| LC1860C | [[m0901\|Firmware m0901]] | Radio communication and control of intelligent flight functions. |
+| Allwinner H3 | [[m0801\|Firmware m0801]] |  |
 
 # External interfaces
 
