@@ -40,7 +40,7 @@ Several versions of the module are known.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| MA2100A | m0000 | Collision avoidance and sensory support for intelligent flight functions. |
+| MA2100A | m0000 | Flight control and intelligent flight functions. |
 
 # External interfaces
 
