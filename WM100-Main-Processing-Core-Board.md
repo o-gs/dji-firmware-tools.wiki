@@ -35,14 +35,14 @@ Several versions of the module are known.
 | TSSF649 | 1 |  |  |  |
 | T120 MEGT | 3 |  |  |  |
 | GL850H OMA0111 7105861 | 1 |  |  |  |
-| Movidius MA2155 704-C1 532T | 1 |  |  |  |
+| Movidius MA2155 704-C1 532T | 1 |  | VF2BGA225 | Movidius Myriad VPU, 600MHz, PWM outputs; controls all cameras and intelligent functions of the drone | [description](https://ark.intel.com/content/www/us/en/ark/products/204771/intel-movidius-myriad-2-vision-processing-unit-1gb.html) |
 | T4 | 1 |  |  |  |
 | Micron 7GA98 JWB30 NH21 | 1 |  |  |  |
 | 26A0 711X | 1 |  |  |  |
 | V5 IIIO | 4 |  |  |  |
 | STM32F303 C8TB GH22Z 90 CHN GH 707 | 1 |  |  |  |
 | MPS1711 MP6536 H177542 | 2 |  |  |  |
-| 7C AQ C | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication? |  |
+| 7C AQ C | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication |  |
 | K7K E2 | 1 |  |  |  |
 | Atmel ATSAME70Q21 CN 1703C AF72VA ARM | 1 |  |  |  |
 | X1FA 3N | 1 |  |  |  |
