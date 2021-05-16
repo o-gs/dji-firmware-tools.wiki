@@ -30,7 +30,7 @@ Several versions of the module are known.
 | Micron 8GA98 JWB30 9JPY | 1 |  |  |  |
 | SEC 807 B041 KLMAGIJETD | 1 |  |  |  |
 | ACTIVE 8846QM JI 162 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
-| ACP ACPD4GD31D3 EDEG977KC | 1 |  |  |  |
+| ACP ACPD4GD31D3 EDEG977KC | 1 |  | ACP IRIS411 LTE Cat 4 Transceiver, with I/Q samples and control messages exchanged on a DigRF v4 serial interface | [description](https://web.archive.org/web/20170430232639/http://www.newacp.ch/products/4g-mobile-broadband-transceivers) |
 | JBO | 1 |  |  |  |
 | SKY 3330 | 2 |  |  |  |
 | 78X | 2 |  |  |  |
