@@ -35,9 +35,9 @@ Several versions of the module are known.
 | TSSF649 | 1 |  |  |  |
 | T120 MEGT | 3 |  |  |  |
 | GL850H OMA0111 7105861 | 1 |  |  |  |
-| Movidius MA2155 704-C1 532T | 1 |  | VF2BGA225 | Movidius Myriad VPU, 600MHz, PWM outputs; controls all cameras and intelligent functions of the drone | [description](https://ark.intel.com/content/www/us/en/ark/products/204771/intel-movidius-myriad-2-vision-processing-unit-1gb.html) |
+| Movidius MA2155 704-C1 532T | 1 | VF2BGA225 | Movidius Myriad VPU, 600MHz, PWM outputs; controls all cameras and intelligent functions of the drone | [description](https://ark.intel.com/content/www/us/en/ark/products/204771/intel-movidius-myriad-2-vision-processing-unit-1gb.html) |
 | T4 | 1 |  |  |  |
-| Micron 7GA98 JWB30 NH21 | 1 |  |  |  |
+| Micron 7GA98 JWB30 NH21 | 1 | FBGA137 | Micron MT29C4G48MA 4GB NAND |  |
 | 26A0 711X | 1 |  |  |  |
 | V5 IIIO | 4 |  |  |  |
 | STM32F303 C8TB GH22Z 90 CHN GH 707 | 1 |  |  |  |
