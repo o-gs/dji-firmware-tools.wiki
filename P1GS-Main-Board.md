@@ -33,7 +33,7 @@ Several versions of the module are known.
 | C3FGC | 1 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
 | F051 GH21N CHN ST | 1 |  | Marking barely visible |  |
 | P26.0 D710 | 1 |  | Quartz oscillator |  |
-| LF-6900E 6MG256C A632VV06 PJIL 1G34 DM54C32901012 | 1 |  |  |  |
+| LF-6900E 6MG256C A632VV06 PJIL 1G34 DM54C32901012 | 1 | 256-lead csfBGA | Lattice LCMXO3L-6900E-6MG256C MachXO3LF FPGA with 6900 Look-Up Tables, 1.2 V supply, high speed grade | [datasheet](http://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MachXO23/FPGA-DS-02032-2-4-MachXO3-Family-Data-Sheet.ashx?document_id=50121) |
 | Leadcore LC1160 S2F2 0517 200 HAH347 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
 | Leadcore LC1860C T2F2 1617 223 TPP232.00 ARM | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
 | Micron 7GA98 JWB30 PG7C | 1 | 63-ball 11x9 VFBGA | NAND |  |
