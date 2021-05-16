@@ -31,7 +31,8 @@ Several versions of the module are known.
 | SKY85809 708TV 1708 MY | 1 |  |  |  |
 | Atheros AR1021X-CL3D FK70334K 1703 Taiwan | 1 |  |  |  |
 | R010 | 1 |  | Current sense resistor |  |
-| LEADCORE LC1160 S2F2 1017 300 HAK235 | 1 |  |  |  |
+| Leadcore LC1860C T2F2 1217 D23 TPC914.00 | 1 |  |  |  |
+| Leadcore LC1160 S2F2 1017 300 HAK235 | 1 |  |  |  |
 | TSSF649 | 1 |  |  |  |
 | T120 MEGT | 3 |  |  |  |
 | GL850H OMA0111 7105861 | 1 |  |  |  |
