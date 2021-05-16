@@ -29,19 +29,19 @@ Several versions of the module are known.
 | BGTAE FDMC 6679AZ | 1 |  |  |  |
 | 17578 TI 72E ME4E | 4 |  |  |  |
 | SKY85809 708TV 1708 MY | 1 |  |  |  |
-| Atheros AR1021X-CL3D FK70334K 1703 Taiwan | 1 |  |  |  |
+| Atheros AR1021X-CL3D FK70334K 1703 Taiwan | 1 |  | Long Range 802.11A/N USB WiFi Module |  |
 | R010 | 1 |  | Current sense resistor |  |
-| Leadcore LC1860C T2F2 1217 D23 TPC914.00 | 1 |  |  |  |
-| Leadcore LC1160 S2F2 1017 300 HAK235 | 1 |  |  |  |
+| Leadcore LC1860C T2F2 1217 D23 TPC914.00 | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
+| Leadcore LC1160 S2F2 1017 300 HAK235 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
 | TSSF649 | 1 |  |  |  |
-| T120 MEGT | 3 |  |  |  |
+| T120 MEGT | 3 | 4-lead SMD 3225 | Quartz oscillator, 12MHz |  |
 | GL850H OMA0111 7105861 | 1 |  |  |  |
 | Movidius MA2155 704-C1 532T | 1 | VF2BGA225 | Movidius Myriad VPU, 600MHz, PWM outputs; controls all cameras and intelligent functions of the drone | [description](https://ark.intel.com/content/www/us/en/ark/products/204771/intel-movidius-myriad-2-vision-processing-unit-1gb.html) |
 | T4 | 1 |  |  |  |
 | Micron 7GA98 JWB30 NH21 | 1 | FBGA137 | Micron MT29C4G48MA 4GB NAND |  |
 | 26A0 711X | 1 |  |  |  |
 | V5 IIIO | 4 |  |  |  |
-| STM32F303 C8TB GH22Z 90 CHN GH 707 | 1 |  |  |  |
+| STM32F303 C8TB GH22Z 90 CHN GH 707 | 1 | UFBGA | Arm Cortex-M4 32-bit MCU; for gimbal master control | [description](https://www.st.com/content/st_com/en/products/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus/stm32-mainstream-mcus/stm32f3-series/stm32f303/stm32f303cb.html) |
 | MPS1711 MP6536 H177542 | 2 |  |  |  |
 | 7C AQ C | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication |  |
 | K7K E2 | 1 |  |  |  |
@@ -50,7 +50,7 @@ Several versions of the module are known.
 | X0KX 12 | 1 |  |  |  |
 | AEUG | 2 |  |  |  |
 | AEUH | 4 |  |  |  |
-| PA 7CA | 1 | 3x3 UDFN/WSON | Mini Linear Regultor; part used is DI AP7361ADJ | [DI datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) |
+| PA 7CA | 1 | 3x3 UDFN/WSON | Mini Linear Regulator, DI AP7361ADJ | [DI datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) |
 | 2.2 | 2 |  | Inductor for Switching Regulator |  |
 | 2R2 1702 | 1 |  | Inductor for Switching Regulator |  |
 | T4 | 3 |  |  |  |
