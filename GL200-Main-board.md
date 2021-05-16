@@ -32,20 +32,20 @@ Variants of the board itself:
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| 77614-1 89193.1 | 1 |  |  |  |
+| Skyworks 77814-1 89193.1 | 1 | 24-pad MCM | SKY77814-11 Power Amplifier Module for LTE and AXGP bands | [description](http://www.skyworksinc.com/Product/1801/SKY77814-11) |
 | 78x | 1 |  |  |  |
 | ACPD4GD21D3 EDA5167KB | 1 |  |  |  |
 | W1A 6o | 17 |  | PMST3904 NPN switching transistor; used for LED driving | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
-| Leadcore LC1160 S259x8916 403 HA6956 | 1 |  |  |  |
-| Leadcore LC1860C 2F21716-323 HM842 08 ARM | 1 |  |  |  |
-| 7AA98 JWB30 19TY | 1 |  |  |  |
+| Leadcore LC1160 S259x8916 403 HA6956 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
+| Leadcore LC1860C 2F21716-323 HM842 08 ARM | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
+| 7AA98 JWB30 19TY | 1 | 63-ball 11x9 VFBGA | Micron NAND Flash |  |
 | WM9 6b / WM9 71 | 11 |  |  |  |
 | PA 6uE | 1 |  |  |  |
 | P26.0 D652 | 1 |  |  |  |
 | S20 | 1 |  |  |  |
 | C3NGC | 1 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
 | STM32 F051K86 GH25Y9U CHN 697 | 1 |  |  |  |
-| T120 MBMN | 1 |  |  |  |
+| T120 MBMN | 1 |  | Quartz oscillator, 12MHz |  |
 | KL2 | 2 |  |  |  |
 | KL3 ON | 2 |  |  |  |
 | KJE ON | 2 |  |  |  |
@@ -60,7 +60,9 @@ Variants of the board itself:
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| LC1860C |  |  |
 
 # External interfaces
 
