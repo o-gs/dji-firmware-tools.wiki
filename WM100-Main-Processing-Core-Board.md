@@ -28,7 +28,7 @@ Several versions of the module are known.
 | B025700 TI 718 A3Y2 | 1 |  |  |  |
 | BGTAE FDMC 6679AZ | 1 |  |  |  |
 | 17578 TI 72E ME4E | 4 |  |  |  |
-| SKY85809 708TV 1708 MY | 1 |  |  |  |
+| SKY85809 708TV 1708 MY | 1 | QFN 4x3 | WLAN RF front-end module; provides functionality of a power amplifier, filtering, power detector, transmit/receive (T/R) switch, diplexer, and associated matching | [description](https://www.skyworksinc.com/en/Products/Front-end-Modules/SKY85809-11) |
 | Atheros AR1021X-CL3D FK70334K 1703 Taiwan | 1 |  | Long Range 802.11A/N USB WiFi Module |  |
 | R010 | 1 |  | Current sense resistor |  |
 | Leadcore LC1860C T2F2 1217 D23 TPC914.00 | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
