@@ -46,7 +46,7 @@ Several versions of the module are known.
 | B 70 | 1 |  |  |  |
 | ADJRJA | 1 |  |  |  |
 | CES | 2 |  |  |  |
-| LF-2100E 5MG256C A817VV05 PHIL 1819 DL54C4920301A9 | 1 |  |  |  |
+| LF-2100E 5MG256C A817VV05 PHIL 1819 DL54C4920301A9 | 1 | 256-ball csfBGA | Lattice LCMXO3L-2100E-5MG256C MachXO3LF FPGA with 2100 Look-Up Tables, 1.2 V supply, slow speed grade | [datasheet](http://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MachXO23/FPGA-DS-02032-2-4-MachXO3-Family-Data-Sheet.ashx?document_id=50121) |
 | XDPV 1C | 1 |  |  |  |
 | 2555 TI 60 | 1 |  |  |  |
 | GL850H ONA0111 7380021 | 1 |  |  |  |
