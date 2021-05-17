@@ -29,7 +29,7 @@ Several versions of the module are known.
 | 152D | 2 |  | SMD inductor |  |
 | KL2 E3 | 1 |  |  |  |
 | KL3 | 1 |  |  |  |
-| W1A | 1 |  |  |  |
+| W1A 3A | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | C3FGC | 1 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
 | F051 GH21N CHN ST | 1 |  | Marking barely visible |  |
 | P26.0 D710 | 1 |  | Quartz oscillator |  |
