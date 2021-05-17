@@ -28,7 +28,7 @@ Several versions of the module are known.
 | Leadcore LC1860C T2F20518 423 TOWF35.00 ARM | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
 | Leadcore LC1160 S2F2 0918 200 HEE663 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
 | Micron 8GA98 JWB30 9JPY | 1 | 63-ball 11x9 VFBGA | Micron MT29TZZZ4D4BKERL-125  | [description](https://www.micron.com/products/multichip-packages/emmc-based-mcp/part-catalog/mt29tzzz4d4bkerl-125-w) |
-| SEC 807 B041 KLMAGIJETD | 1 |  |  |  |
+| SEC 807 B041 KLMAG1JETD | 1 | 153FBGA 11.5x13 | Samsung KLMAG1JETD-B041 eMMC 128Gbit, eMMC5.1 JEDEC Standard support | [description](https://www.samsung.com/semiconductor/estorage/emmc/KLMAG1JETD-B041/) [datasheet](https://datasheetspdf.com/pdf/1299741/Samsung/KLMAG1JETD-B041/1) |
 | ACTIVE 8846QM JI 162 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
 | ACP ACPD4GD31D3 EDEG977KC | 1 |  | ACP IRIS411 LTE Cat 4 Transceiver, with I/Q samples and control messages exchanged on a DigRF v4 serial interface | [description](https://web.archive.org/web/20170430232639/http://www.newacp.ch/products/4g-mobile-broadband-transceivers) |
 | JBO | 1 |  |  |  |
