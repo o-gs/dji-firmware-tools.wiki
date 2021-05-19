@@ -25,7 +25,7 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| H3 | 1 | 347-balls FBGA 14x14 mm | Allwinner H3 quad-core OTT Box processor, Cortex-A7 CPU, Mali400MP2 GPU, TrustZone |  |
+| H3 | 1 | FBGA | "Eagle", Custom ASIC based [Imagination Technologies](https://en.wikipedia.org/wiki/Imagination_Technologies) IP, Cortex-A7 CPU, TrustZone |  |
 
 # Programming
 
