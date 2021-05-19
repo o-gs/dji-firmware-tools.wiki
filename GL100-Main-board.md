@@ -59,7 +59,11 @@ Variants of the board itself:
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| AR9342 |  |  |
+| STM32F051K8 |  |  |
+| BQ24259 |  |  |
 
 # External interfaces
 
