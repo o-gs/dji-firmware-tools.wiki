@@ -42,7 +42,7 @@ Variants of the board itself:
 | SJ7JH | 1 | 6-pin SOT-23 |  |  |
 | ?407. | 1 | 3-pin SOT-23 |  |  |
 | K38 G5 | 2 | 3-pin SOT-23 |  |  |
-| BQ24259 TI 788 A84P | 1 | 24-pin QFN-6666 |  |  |
+| BQ24259 TI 788 A84P | 1 | 24-pin QFN-6666 | I2C controlled 2A single cell USB NVDC-1 charger with adjustable voltage USB OTG | [description](https://www.ti.com/product/BQ24259) |
 | ESMT M14D5121632A AZK1 -2.5B P89HY 838 | 1 | BGA |  |  |
 | Atheros AR9342-DL3A FK9016CJ 1901 TAIWAN | 1 | QFN |  |  |
 | 213 GAD | 1 | 6-pin DFN-33 |  |  |
@@ -51,11 +51,14 @@ Variants of the board itself:
 | .17 | 1 | 4-pin DFN-22 |  |  |
 | BN40.0 D939 | 1 | 4-pin DFN-22 | quartz oscillator |  |
 | FS250084 F2TFJT1820 | 1 | 8-pin SOP-8 |  |  |
-| SKY 746 2N01C | 1 | 16-pin QFN-4444 | high requency amplifier used in FCC version |  |
+| SKY 746 2N01C | 1 | 16-pin QFN-4444 | high frequency amplifier used in FCC version |  |
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| AR9342 |  |  |
+| BQ24259 |  |  |
 
 # External interfaces
 
