@@ -35,7 +35,7 @@ Variants of the board itself:
 | 8G CON FFC | 2 | 8-lead SMD |  [Flat Flex Cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) [ZIF](https://en.wikipedia.org/wiki/Zero_insertion_force) Rotary Backlock Connector; Valid replacement: Molex 503480-0800 |  |
 | CON FFC 18-lead | 1 | SMD |  Omron XF2M-1815-1A; [Flat Flex Cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) [ZIF](https://en.wikipedia.org/wiki/Zero_insertion_force) Connector | [datasheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-xf3m_xf2m.pdf) |
 | QCA6006X-AD3A FU723229 1723 CHINA | 1 |  |   |  |
-| S 17 | 1 |  |   |  |
+| S 17 | 1 |  | Skyworks amp? |  |
 | T400 PH65 | 2 |  | Quartz oscillator, 40 MHz |  |
 | T120 PHFU | 2 |  | Quartz oscillator, 12 MHz |  |
 | WM9 77 | 2 |  |   |  |
@@ -43,7 +43,7 @@ Variants of the board itself:
 | WM | 1 |  |   |  |
 | 2R2 | 1 |  | Inductor |  |
 | IAANH | 1 |  |   |  |
-| HYDZ | 1 |  | Piezo speaker |  |
+| HYDZ | 1 |  | Piezoelectric speaker |  |
 | GL8506 KJE0637 7242002 | 1 |  |   |  |
 | SBK TI 771 CRQE | 1 |  |   |  |
 | 10011B TI 788 A2YZ | 1 |  |   |  |
@@ -51,10 +51,10 @@ Variants of the board itself:
 | winbond 250640VSIQ 1799 | 1 |  |  |  |
 | winbond W9751G6KB-25 671791200042 731HUA TWN | 1 |  |  |  |
 | 2015CS AD8180 | 1 |  |  |  |
-| BQ24259 TI 778 A956 | 1 |  |  |  |
+| BQ24259 TI 778 A956 | 1 | VQFN | I2C controlled 2A single cell USB NVDC-1 charger with adjustable voltage USB OTG | [description](https://www.ti.com/product/BQ24259) |
 | F051K86 GH23Z9U CHN 726 ST e3 B | 1 | 32-pad UFQFPN32 | STM32F051K8 ARM-based 32-bit MCU, 64KB Flash, 11 timers, ADC, DAC and communication interfaces, 2.0-3.6 V | [datasheet](https://www.st.com/resource/en/datasheet/dm00039193.pdf) |
 | TE 0UH | 1 |  |  |  |
-| SKY85809 732ST 1732 MY | 1 |  |  |  |
+| SKY85809 732ST 1732 MY | 1 | 4x3mm QFN | Skyworks SKY85809-11 Dual-Band 802.11a/g/n/ac Wireless LAN Front End | [description](https://www.skyworksinc.com/en/Products/Front-end-Modules/SKY85809-11) |
 | Atheros AR9342-BL1A EK721PTG 1721 TAIWAN | 1 |  |  |  |
 
 # Programming
