@@ -39,7 +39,7 @@ Variants of the board itself:
 | T400 PH65 | 2 |  | Quartz oscillator, 40 MHz |  |
 | T120 PHFU | 2 |  | Quartz oscillator, 12 MHz |  |
 | WM9 77 | 2 |  |   |  |
-| W1A 73 | 2 |  |   |  |
+| W1A 73 | 2 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | WM | 1 |  |   |  |
 | 2R2 | 1 |  | Inductor |  |
 | IAANH | 1 |  |   |  |
