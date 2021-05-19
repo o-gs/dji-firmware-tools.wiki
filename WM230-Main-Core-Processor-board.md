@@ -31,7 +31,7 @@ Several versions of the module are known.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| Allwinner H3 | [[m0801\|Firmware m0801]] |  |
+| Imgtec H3 Eagle | [[m0801\|Firmware m0801]] |  |
 
 # External interfaces
 
