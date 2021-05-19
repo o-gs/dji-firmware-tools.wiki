@@ -10,8 +10,8 @@
 # Target
 
 The firmware programs SoC which handles video encoding and flight control. Location of this chip:
-- in WM230, Imgtec H3 Eagle SoC is on [[WM230 Main Core Processor board]]
-- in WM240, Imgtec H3 Eagle SoC is on [[WM240 Core Board]]
+- in WM230, H3 Eagle SoC is on [[WM230 Main Core Processor board]]
+- in WM240, H3 Eagle SoC is on [[WM240 Core Board]]
 - in other products, the location is unknown
 
 Note that within WM220, the m0801 module identifier is used to store something different - there's [[m0901|Firmware m0901]] instead. So the information on this page does not apply to WM220.
