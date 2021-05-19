@@ -14,7 +14,7 @@ The firmware programs SoC with LTE modem, which handles radio communication (Ocu
 - in WM240, LC1860C SoC is on [[WM240 Core Board]]
 - in other products, the location is unknown
 
-This module flips its number between platforms. On WM220 it's m0801, while on later platforms, it's m0901. The inconsistency happened because [[m0801|Firmware m0801]] was used for different SoC (Allwinner H3) in WM230, and then WM240 included both of these chips - so naming from WM230 was retained.
+This module flips its number between platforms. On WM220 it's m0801, while on later platforms, it's m0901. The inconsistency happened because [[m0801|Firmware m0801]] was used for different SoC (custom ASIC) in WM230, and then WM240 included both of these chips - so naming from WM230 was retained.
 
 # Purpose
 
