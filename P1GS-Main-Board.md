@@ -31,7 +31,7 @@ Several versions of the module are known.
 | KL3 | 1 |  |  |  |
 | W1A 3A | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | C3FGC | 1 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
-| F051 GH21N CHN ST | 1 |  | STM32F051? Marking barely visible |  |
+| F051K86 GH21N CHN ST | 1 | 32-pad UFQFPN32 | STM32F051K8 ARM-based 32-bit MCU, 64KB Flash, 11 timers, ADC, DAC and communication interfaces, 2.0-3.6 V | [datasheet](https://www.st.com/resource/en/datasheet/dm00039193.pdf) |
 | P26.0 D710 | 1 |  | Quartz oscillator |  |
 | LF-6900E 6MG256C A632VV06 PJIL 1G34 DM54C32901012 | 1 | 256-ball csfBGA | Lattice LCMXO3L-6900E-6MG256C MachXO3LF FPGA with 6900 Look-Up Tables, 1.2 V supply, high speed grade | [datasheet](http://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MachXO23/FPGA-DS-02032-2-4-MachXO3-Family-Data-Sheet.ashx?document_id=50121) |
 | Leadcore LC1160 S2F2 0517 200 HAH347 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
