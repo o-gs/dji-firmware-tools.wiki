@@ -24,7 +24,7 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| ACTIVE 8846QM CK092 | 1 |  |  |  |
+| ACTIVE 8846QM CK092 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
 | Q 4206 6Y59 | 1 |  |  |  |
 | L6 | 3 |  | diodes, IC protection? |  |
 | 3407. | 3 |  |  |  |
@@ -32,8 +32,8 @@ Several versions of the module are known.
 | 82800 | 1 |  |  |  |
 | 1VE | 3 |  | barely visible |  |
 | 06035 | 1 |  |  |  |
-| 2R2 | 1 |  | inductor |  |
-| 4R7 | 1 |  | inductor |  |
+| 2R2 | 1 |  | inductor for Buck Converter |  |
+| 4R7 | 1 |  | inductor for Buck Converter |  |
 | SN 1708031 | 1 | QFN | Texas Instruments chip, VPS? |  |
 | .dkBUC | 1 |  |  |  |
 | SEC 946 B041 KLMAG1JETD SABH66KK0 | 1 |  |  |  |
@@ -41,7 +41,7 @@ Several versions of the module are known.
 | AF8J | 1 |  |  |  |
 | qHBWE | 3 |  |  |  |
 | S1 V10R02 2004 N39W05.09 | 1 |  |  |  |
-| H6 V100 1949 PPNP41,00S-1 Laputa V100 20 111J21 | 1 |  |  |  |
+| H6 V100 1949 PPNP41,00S-1 Laputa V100 20 111J21 | 1 | FBGA | Custom ASIC based [Imagination Technologies](https://en.wikipedia.org/wiki/Imagination_Technologies) IP, Cortex-A7 CPU, PowerVR e5500 encoder, TrustZone |  |
 
 # Programming
 
