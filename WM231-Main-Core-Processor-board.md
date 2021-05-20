@@ -40,7 +40,7 @@ Several versions of the module are known.
 | SKhynix H9HCNNN8KUML HRNME 003A VTCHBM27HA1 | 1 |  |  |  |
 | AF8J | 1 |  |  |  |
 | qHBWE | 3 |  |  |  |
-| S1 V10R02 2004 N39W05.09 | 1 |  |  |  |
+| S1 V10R02 2004 N39W05.09 | 1 |  | "Sparrow", Cortex-M, SDR |  |
 | H6 V100 1949 PPNP41,00S-1 Laputa V100 20 111J21 | 1 | FBGA | Custom ASIC based [Imagination Technologies](https://en.wikipedia.org/wiki/Imagination_Technologies) IP, Cortex-A7 CPU, PowerVR e5500 encoder, TrustZone |  |
 
 # Programming
