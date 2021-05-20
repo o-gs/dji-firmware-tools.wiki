@@ -24,7 +24,24 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |
+| ACTIVE 8846QM CK092 | 1 |  |  |  |
+| Q 4206 6Y59 | 1 |  |  |  |
+| L6 | 3 |  | diodes, IC protection? |  |
+| 3407. | 3 |  |  |  |
+| IE1000 N38M59.00 1949 | 1 |  |  |  |
+| 82800 | 1 |  |  |  |
+| 1VE | 3 |  | barely visible |  |
+| 06035 | 1 |  |  |  |
+| 2R2 | 1 |  | inductor |  |
+| 4R7 | 1 |  | inductor |  |
+| SN 1708031 | 1 | QFN | Texas Instruments chip, VPS? |  |
+| .dkBUC | 1 |  |  |  |
+| SEC 946 B041 KLMAG1JETD SABH66KK0 | 1 |  |  |  |
+| SKhynix H9HCNNN8KUML HRNME 003A VTCHBM27HA1 | 1 |  |  |  |
+| AF8J | 1 |  |  |  |
+| qHBWE | 3 |  |  |  |
+| S1 V10R02 2004 N39W05.09 | 1 |  |  |  |
+| H6 V100 1949 PPNP41,00S-1 Laputa V100 20 111J21 | 1 |  |  |  |
 
 # Programming
 
