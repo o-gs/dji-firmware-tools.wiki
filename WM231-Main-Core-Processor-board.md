@@ -36,7 +36,7 @@ Several versions of the module are known.
 | 4R7 | 1 |  | inductor for Buck Converter |  |
 | SN 1708031 | 1 | QFN | Texas Instruments chip, VPS? |  |
 | .dkBUC | 1 |  |  |  |
-| SEC 946 B041 KLMAG1JETD SABH66KK0 | 1 |  |  |  |
+| SEC 946 B041 KLMAG1JETD SABH66KK0 | 1 | 153FBGA 11.5x13 | Samsung KLMAG1JETD-B041 eMMC 128Gbit, eMMC5.1 JEDEC Standard support | [description](https://www.samsung.com/semiconductor/estorage/emmc/KLMAG1JETD-B041/) [datasheet](https://datasheetspdf.com/pdf/1299741/Samsung/KLMAG1JETD-B041/1) |
 | SKhynix H9HCNNN8KUML HRNME 003A VTCHBM27HA1 | 1 |  |  |  |
 | AF8J | 1 |  |  |  |
 | qHBWE | 3 |  |  |  |
