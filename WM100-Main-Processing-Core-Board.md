@@ -35,7 +35,7 @@ Several versions of the module are known.
 | Leadcore LC1160 S2F2 1017 300 HAK235 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
 | TSSF649 | 1 |  |  |  |
 | T120 MEGT | 3 | 4-lead SMD 3225 | Quartz oscillator, 12MHz |  |
-| GL850H OMA0111 7105861 | 1 |  |  |  |
+| GL850H OMA0111 7105861 | 1 | 64-Pin LQFP | Genesys Logic GL850, USB 2.0 4-port HUB Controller | [description](https://web.archive.org/web/20040604102707/http://www.genesyslogic.com/econtents/product02.asp?minicidx=5&lastcidx=11&SN=56) |
 | Movidius MA2155 704-C1 532T | 1 | VF2BGA225 | Movidius Myriad VPU, 600MHz, PWM outputs; controls all cameras and intelligent functions of the drone | [description](https://ark.intel.com/content/www/us/en/ark/products/204771/intel-movidius-myriad-2-vision-processing-unit-1gb.html) |
 | T4 | 1 |  |  |  |
 | Micron 7GA98 JWB30 NH21 | 1 | FBGA137 | Micron MT29C4G48MA 4GB NAND |  |
