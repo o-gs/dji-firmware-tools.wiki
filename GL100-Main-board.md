@@ -55,7 +55,7 @@ Variants of the board itself:
 | F051K86 GH23Z9U CHN 726 ST e3 B | 1 | 32-pad UFQFPN32 | STM32F051K8 ARM-based 32-bit MCU, 64KB Flash, 11 timers, ADC, DAC and communication interfaces, 2.0-3.6 V | [datasheet](https://www.st.com/resource/en/datasheet/dm00039193.pdf) |
 | TE 0UH | 1 |  |  |  |
 | SKY85809 732ST 1732 MY | 1 | 4x3mm QFN | Skyworks SKY85809-11 Dual-Band 802.11a/g/n/ac Wireless LAN Front End | [description](https://www.skyworksinc.com/en/Products/Front-end-Modules/SKY85809-11) |
-| Atheros AR9342-BL1A EK721PTG 1721 TAIWAN | 1 |  |  |  |
+| Atheros AR9342-BL1A EK721PTG 1721 TAIWAN | 1 |  | AR9003 family, Highly-Integrated and Feature-Rich IEEE 802.11n 2x2 2.4/5 GHz Premium SoC for Advanced WLAN Platforms | [similar datasheet](https://www.alldatasheet.com/datasheet-pdf/pdf/1132434/ETC2/AR9344.html) |
 
 # Programming
 
