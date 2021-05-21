@@ -43,13 +43,13 @@ Variants of the board itself:
 | WM | 1 |  |   |  |
 | 2R2 | 1 |  | Inductor |  |
 | IAANH | 1 |  |   |  |
-| HYDZ | 1 |  | Piezoelectric speaker |  |
+| HYDZ | 1 |  | Piezoelectric buzzer |  |
 | GL8506 KJE0637 7242002 | 1 | 64-Pin LQFP | Genesys Logic GL850, USB 2.0 4-port HUB Controller | [description](https://web.archive.org/web/20040604102707/http://www.genesyslogic.com/econtents/product02.asp?minicidx=5&lastcidx=11&SN=56) |
 | SBK TI 771 CRQE | 1 |  |   |  |
 | 10011B TI 788 A2YZ | 1 |  |   |  |
 | PA 7jF | 1 |  |  |  |
-| winbond 250640VSIQ 1799 | 1 |  |  |  |
-| winbond W9751G6KB-25 671791200042 731HUA TWN | 1 |  |  |  |
+| winbond 25Q64JVSIQ 1799 | 1 |  | 64M-bit Serial NOR Flash Memory with uniform 4KB sectors and Dual/Quad SPI | [description](https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q64JV) |
+| winbond W9751G6KB-25 671791200042 731HUA TWN | 1 |  | 512Mbit DDR2 SDRAM | [description](https://www.winbond.com/hq/product/specialty-dram/ddr2-sdram/?__locale=en&partNo=W9751G6KB) |
 | 2015CS AD8180 | 1 |  |  |  |
 | BQ24259 TI 778 A956 | 1 | VQFN | I2C controlled 2A single cell USB NVDC-1 charger with adjustable voltage USB OTG | [description](https://www.ti.com/product/BQ24259) |
 | F051K86 GH23Z9U CHN 726 ST e3 B | 1 | 32-pad UFQFPN32 | STM32F051K8 ARM-based 32-bit MCU, 64KB Flash, 11 timers, ADC, DAC and communication interfaces, 2.0-3.6 V | [datasheet](https://www.st.com/resource/en/datasheet/dm00039193.pdf) |
