@@ -49,7 +49,7 @@ Several versions of the module are known.
 | LF-2100E 5MG256C A817VV05 PHIL 1819 DL54C4920301A9 | 1 | 256-ball csfBGA | Lattice LCMXO3L-2100E-5MG256C MachXO3LF FPGA with 2100 Look-Up Tables, 1.2 V supply, slow speed grade | [datasheet](http://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MachXO23/FPGA-DS-02032-2-4-MachXO3-Family-Data-Sheet.ashx?document_id=50121) |
 | XDPV 1C | 1 |  |  |  |
 | 2555 TI 60 | 1 |  |  |  |
-| GL850H ONA0111 7380021 | 1 |  |  |  |
+| GL850H ONA0111 7380021 | 1 | 64-Pin LQFP | Genesys Logic GL850, USB 2.0 4-port HUB Controller | [description](https://web.archive.org/web/20040604102707/http://www.genesyslogic.com/econtents/product02.asp?minicidx=5&lastcidx=11&SN=56) |
 | 12.000 826 | 1 |  | Quartz oscillator |  |
 | 54335A TI 811 CC85 | 1 |  |  |  |
 | 974 QK | 1 |  |  | Barely readable |
