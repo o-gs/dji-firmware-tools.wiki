@@ -26,8 +26,8 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| STM32F407 | 1 |  |  |  |
-| DSPIC32 | 1 |  |  |  |
+| STM32F407 | 1 |  | High-performance foundation line, ARM Cortex-M4 core with DSP and FPU, 1 Mbyte Flash, 168 MHz CPU, ART Accelerator, Ethernet, FSMC | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32-high-performance-mcus/stm32f4-series/stm32f407-417/stm32f407ig.html) |
+| DSPIC32 | 1 |  | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; motor control MCU | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
 | Micron 5GM12 D9NLC D8VC | 1 | 60-ball FBGA | MT46V16M16CY-5B:M Automotive DDR SDRAM, 4 Meg x 16 x 4 banks | [description](https://www.micron.com/parts/dram/ddr-sdram/mt46v16m16cy-5b-ait) |
 | Atheros AR9312 8B1A | 1 |  |  |  |
 | Winbond 25Q64FVSIG 1452 | 1 |  | 64MBit Serial NOR Flash Memory | [description](http://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q64FV) |
