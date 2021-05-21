@@ -44,7 +44,7 @@ Variants of the board itself:
 | 2R2 | 1 |  | Inductor |  |
 | IAANH | 1 |  |   |  |
 | HYDZ | 1 |  | Piezoelectric speaker |  |
-| GL8506 KJE0637 7242002 | 1 |  |   |  |
+| GL8506 KJE0637 7242002 | 1 | 64-Pin LQFP | Genesys Logic GL850, USB 2.0 4-port HUB Controller | [description](https://web.archive.org/web/20040604102707/http://www.genesyslogic.com/econtents/product02.asp?minicidx=5&lastcidx=11&SN=56) |
 | SBK TI 771 CRQE | 1 |  |   |  |
 | 10011B TI 788 A2YZ | 1 |  |   |  |
 | PA 7jF | 1 |  |  |  |
