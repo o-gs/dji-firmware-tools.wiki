@@ -24,7 +24,10 @@ Known versions of the board are listed below. Additinally, the board is very sim
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| ADV7610 66C2-P =5116 |  |  | barely readable |  |
+| TI DM368ZCED ? 570 |  |  |  |  |
+| ISSI 1519 IS43DR160408 ??SDRLI K003 |  |  |  |  |
+| Micron ???? ???? |  |  | NAND; barely readable |  |
 
 # Programming
 
