@@ -100,7 +100,7 @@ The binary was most likely generated using [IAR Embedded Workbench](https://www.
 
 ## For platforms based on ATSAME70Q21
 
-All konwn firmwares are double-encrypted. Not only are they closed within encrypted `IM*H` file, but the image inside is encrypted a second time, also using AES, but with different container.
+All known firmwares are double-encrypted. Not only are they closed within encrypted `IM*H` file, but the image inside is encrypted a second time, also using AES, but with different container.
 
 The unencrypted firmware is a memory image of ARM binary. During startup, it is being loaded into memory at address 0x420000 and executed by [[the loader|Firmware m0305]]. Such memory images are usually prepared by first linking the file with all libraries, and then using ```objcopy -O binary``` to get the final file without ELF header. The ELF header can be re-created if the address and boundaries of sections are known.
 
@@ -110,7 +110,7 @@ The binary was most likely generated using [IAR Embedded Workbench](https://www.
 
 The image is based on [uC/OS-III real time operating system](https://doc.micrium.com/display/osiiidoc/Preface).
 
-Implementations using Atmel MCU contain code from [at91lib SAM softpack](http://www.at91.com/viewtopic.php?t=5420).
+Implementations using Atmel MCU contain code from [at91lib SAM softpack](http://www.at91.com/viewtopic.php?t=5420). These implementations also use [parts of u-boot code](https://gist.github.com/mefistotelis/ee88b8c5a213e78f6f0467573d28b970) for SD-card support.
 
 No signatures of common libraries were found in the code.
 
