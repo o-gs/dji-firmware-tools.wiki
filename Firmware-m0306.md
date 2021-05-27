@@ -11,13 +11,16 @@
 
 The firmware programs application part of a micro-controller. MCU model depends on device generation:
 - P3X, P3S, P3C, P3XW, WM330, WM610 use STM32F427 chip
-- WM220 use ATSAME70Q21 chip
+- WM100, WM220 use ATSAME70Q21 chip
 
 Location of this chip:
 - in P3X, P3S, P3C and P3XW it is on [[P3 Flight Controller board|P3 Flight Controller aka MC]]
+- in WM100, it is on [[WM100 Main Processing Core Board]]
 - in WM220, it is on [[WM220 Flight Controller and IMU board]]
 - in WM330, it is on [[WM330 Flight Controller board]]
 - in other products, it is placed on their respective flight controller boards
+
+In products which make use of [ARM TrustZone](https://en.wikipedia.org/?title=TrustZone&redirect=no), FC firmware is no longer a separate module; it is instead part of the module which contains the TrustZone.
 
 # Purpose
 
