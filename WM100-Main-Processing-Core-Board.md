@@ -29,7 +29,7 @@ Several versions of the module are known.
 | BGTAE FDMC 6679AZ | 1 |  |  |  |
 | 17578 TI 72E ME4E | 4 |  |  |  |
 | SKY85809 708TV 1708 MY | 1 | QFN 4x3 | WLAN RF front-end module; provides functionality of a power amplifier, filtering, power detector, transmit/receive (T/R) switch, diplexer, and associated matching | [description](https://www.skyworksinc.com/en/Products/Front-end-Modules/SKY85809-11) |
-| Atheros AR1021X-CL3D FK70334K 1703 Taiwan | 1 |  | Long Range 802.11A/N USB WiFi Module |  |
+| Atheros AR1021X-CL3D FK70334K 1703 Taiwan | 1 |  | Long Range 802.11A/N USB WiFi Module; dual-band 2.45 and 5.8 GHz, 2x2 MMIO |  |
 | R010 | 1 |  | Current sense resistor |  |
 | Leadcore LC1860C T2F2 1217 D23 TPC914.00 | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
 | Leadcore LC1160 S2F2 1017 300 HAK235 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
@@ -38,14 +38,14 @@ Several versions of the module are known.
 | GL850H OMA0111 7105861 | 1 | 64-Pin LQFP | Genesys Logic GL850, USB 2.0 4-port HUB Controller | [description](https://web.archive.org/web/20040604102707/http://www.genesyslogic.com/econtents/product02.asp?minicidx=5&lastcidx=11&SN=56) |
 | Movidius MA2155 704-C1 532T | 1 | VF2BGA225 | Movidius Myriad VPU, 600MHz, PWM outputs; controls all cameras and intelligent functions of the drone | [description](https://ark.intel.com/content/www/us/en/ark/products/204771/intel-movidius-myriad-2-vision-processing-unit-1gb.html) |
 | T4 | 1 |  |  |  |
-| Micron 7GA98 JWB30 NH21 | 1 | FBGA137 | Micron MT29C4G48MA 4GB NAND |  |
+| Micron 7GA98 JWB30 NH21 | 1 | FBGA221 | Micron MT29TZZZ4D4BKERL, 4GB eMMC and 4Gb LPDDR3; used as RAM and storage for LC1860C | [description](https://www.micron.com/products/multichip-packages/emmc-based-mcp/part-catalog/mt29tzzz4d4bkerl-125-w) |
 | 26A0 711X | 1 |  |  |  |
 | V5 IIIO | 4 |  |  |  |
 | STM32F303 C8TB GH22Z 90 CHN GH 707 | 1 | UFBGA | Arm Cortex-M4 32-bit MCU; for gimbal master control | [description](https://www.st.com/content/st_com/en/products/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus/stm32-mainstream-mcus/stm32f3-series/stm32f303/stm32f303cb.html) |
-| MPS1711 MP6536 H177542 | 2 |  |  |  |
+| MPS1711 MP6536 H177542 | 2 |  | 3-channel half-bridge driver for 3-phase brushless motor |  |
 | 7C AQ C | 1 | 8-lead | Atmel ATSHA204 CryptoAuthentication |  |
 | K7K E2 | 1 |  |  |  |
-| Atmel ATSAME70Q21 CN 1703C AF72VA ARM | 1 |  |  |  |
+| Atmel ATSAME70Q21 CN 1703C AF72VA ARM | 1 |  | ARM Cortex-M7 CPU; up to 300MHz, 16Kb ICache and DCache with ECC, Single- and double-precision FPU, Memory Protection Unit, DSP and Thumb-2 Instructions; used as flight controller | [description](https://www.microchip.com/wwwproducts/en/ATSAME70Q21) |
 | X1FA 3N | 1 |  |  |  |
 | X0KX 12 | 1 |  |  |  |
 | AEUG | 2 |  |  |  |
