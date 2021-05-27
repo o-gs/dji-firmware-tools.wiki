@@ -71,8 +71,10 @@ Several versions of the module are known.
 # Programming
 
 | Chips | Firmware | Description |
-| --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| ----- | -------- | ----------- |
+| ATSAME70Q21 | [[m0305\|Firmware m0305]], [[m0306\|Firmware m0306]] | Flight controller (MC) programming, loader(05) and application(06). |
+| LC1860C | m0801, but see [[m0901\|Firmware m0901]] | Radio communication and control of intelligent flight functions. The module identifier is m0801, but in later platforms was renamed to m0901. |
+| MA2100A | [[m0802\|Firmware m0802]] | Collision avoidance and sensory support for intelligent flight functions. |
 
 # External interfaces
 
