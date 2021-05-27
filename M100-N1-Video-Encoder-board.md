@@ -14,7 +14,7 @@ The Air Side Video Encoder board does real-time digital video stream compression
 
 # Variants
 
-Known versions of the board are listed below. Additinally, the board is very similar to [[IG800 Video Encoder board]].
+Known versions of the board are listed below. Additionally, the board is very similar to [[IG800 Video Encoder board]].
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
