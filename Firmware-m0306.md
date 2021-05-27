@@ -112,17 +112,33 @@ Since this firmware is used on many various products, some of the flashing metho
 
 This method requires a working communication between the camera module and Flight Controller. Ambarella FW within camera and FC bootloader must be in working order.
 
+Platforms which allow this method: P3X, P3S, P3C, P3XW, WM610.
+
 See [[Flashing firmware via SD-card by official package in camera|Flashing-firmware-via-SD-card#by-official-package-in-camera]] for details.
 
 ## By firmware module in camera
 
 This method requires a working communication between the camera module and Flight Controller. Ambarella FW within camera and FC bootloader must be in working order. It also works properly only if the new firmware is unencrypted.
 
+It is only supported on platforms which also allow updating by official package in camera.
+
 See [[Flashing firmware via SD-card by firmware module in camera|Flashing-firmware-via-SD-card#by-firmware-module-in-camera]] for details.
+
+## By Assistant app on PC
+
+The drone needs to be connected to PC via USB cable, and Dji Assistant in a flavor for the specific model needs to be installed on the PC.
+
+All platforms which have a version of Dji Assistant can be updated using this method.
+
+## By Dji app on mobile device
+
+On newer platforms this is the standard way of updating, and all it requires a connection to RC. But on WM330 it requires USB cable to be connected to the drone first and then to RC (to update FW on both), and on P3X and P3S only the RC can be updated this way.
 
 ## By hardware programmer
 
-The most independent and direct way of flashing is to connect STM STLink USB Programmer to proper pins of the Flight Controller board (SWD, SWDCLK, RES, GND, POWER), and do the flashing from PC using ST-LINK utility.
+The most independent and direct way of flashing is to connect a programmer board to the chip. For STMicroelectronics MCU, the STM STLink USB Programmer can be connected to proper pins of the Flight Controller board (SWD, SWDCLK, RES, GND, POWER), which allows flashing from PC using ST-LINK utility.
+
+For Atmel MCUs, the OEM programmer is ATATMEL-ICE.
 
 # Interfaces
 
