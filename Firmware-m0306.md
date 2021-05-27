@@ -112,7 +112,7 @@ The image is based on [uC/OS-III real time operating system](https://doc.micrium
 
 Implementations using Atmel MCU contain code from [at91lib SAM softpack](http://www.at91.com/viewtopic.php?t=5420). These implementations also use [parts of u-boot code](https://gist.github.com/mefistotelis/ee88b8c5a213e78f6f0467573d28b970) for SD-card support.
 
-No signatures of common libraries were found in the code.
+No signatures of other common libraries were found in the code.
 
 # Flashing
 
