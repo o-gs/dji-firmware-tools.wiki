@@ -88,9 +88,21 @@ There are two separate firmware version lines for different products, both runni
 
 # Structure
 
+The structure depends on the target micro-controller.
+
+## For platforms based on STM32F427
+
 Most of the known firmwares are encrypted, but there are a few versions published without encryption.
 
-The unencrypted firmware is a memory image of ARM binary. During startup, it is being loaded into memory at address 0x8020000 and executed by a loader. Such memory images are usually prepared by first linking the file with all libraries, and then using ```objcopy -O binary``` to get the final file without ELF header. The ELF header can be re-created if the address and boundaries of sections are known.
+The unencrypted firmware is a memory image of ARM binary. During startup, it is being loaded into memory at address 0x8020000 and executed by [[the loader|Firmware m0305]]. Such memory images are usually prepared by first linking the file with all libraries, and then using ```objcopy -O binary``` to get the final file without ELF header. The ELF header can be re-created if the address and boundaries of sections are known.
+
+The binary was most likely generated using [IAR Embedded Workbench](https://www.iar.com/iar-embedded-workbench/#!?architecture=Arm).
+
+## For platforms based on ATSAME70Q21
+
+All konwn firmwares are double-encrypted. Not only are they closed within encrypted `IM*H` file, but the image inside is encrypted a second time, also using AES, but with different container.
+
+The unencrypted firmware is a memory image of ARM binary. During startup, it is being loaded into memory at address 0x420000 and executed by [[the loader|Firmware m0305]]. Such memory images are usually prepared by first linking the file with all libraries, and then using ```objcopy -O binary``` to get the final file without ELF header. The ELF header can be re-created if the address and boundaries of sections are known.
 
 The binary was most likely generated using [IAR Embedded Workbench](https://www.iar.com/iar-embedded-workbench/#!?architecture=Arm).
 
