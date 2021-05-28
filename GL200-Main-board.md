@@ -24,6 +24,7 @@ Variants of the board itself:
 
 | Marking | Overview |
 | ------- | ---------------------- |
+| P01831.03 |  |
 | P01831.06 |  |
 
 # Parts
@@ -81,6 +82,14 @@ The following service pads exist on this board:
 | TODO |  |
 
 # Board view
+
+Top of a P01831.03 board, with green mask layer:
+
+[![GL200a Main board v3 A top](WM220-photos/GL200a-Main-boardv3a-top-mq.jpg)](WM220-photos/GL200a-Main-boardv3a-top.png)
+
+Bottom of the P01831.03 board:
+
+[![GL200a Main board v3 A btm](WM220-photos/GL200a-Main-boardv3a-btm-mq.jpg)](WM220-photos/GL200a-Main-boardv3a-btm.png)
 
 Top of a P01831.06 board:
 
