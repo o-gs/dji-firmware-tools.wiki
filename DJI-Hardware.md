@@ -179,6 +179,7 @@ Known boards of DJI Mavic Air 2 (WM231) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[GPS Module board\|WM231 GPS Module board]]           |             | quadcopter body   | Mavic Air 2 |
 | [[Main Core Processor board\|WM231 Main Core Processor board]] |     | quadcopter body   | Mavic Air 2 |
 
 ## Mavic 2 Pro/Zoom
