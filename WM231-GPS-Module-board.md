@@ -20,7 +20,8 @@ There are multiple versions of the board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| PP001374.05 | The first version. |
+| PP001773.02 | The first ADS-B version. |
+| PP001374.05 | The first non-ADS-B version. |
 
 # Parts
 
@@ -61,6 +62,14 @@ Top of a PP001374.05 board, antenna visible:
 Bottom of the PP001374.05 board, SMD components visible:
 
 [![GPS Module board v5 bottom](WM231-photos/WM231-GPS-Module-boardv5a-btm-mq.jpg)](WM231-photos/WM231-GPS-Module-boardv5a-btm.png)
+
+Top of a PP001773.02 board, antenna visible:
+
+[![GPS Module board v2 top](WM231-photos/WM231-GPS-ADSB-Module-boardv2a-top-mq.jpg)](WM231-photos/WM231-GPS-ADSB-Module-boardv2a-top.png)
+
+Bottom of the PP001773.02 board, ADS-B chip visible:
+
+[![GPS Module board v2 bottom](WM231-photos/WM231-GPS-ADSB-Module-boardv2a-btm-mq.jpg)](WM231-photos/WM231-GPS-ADSB-Module-boardv2a-btm.png)
 
 # Schematics
 
