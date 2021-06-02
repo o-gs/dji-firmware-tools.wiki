@@ -65,16 +65,16 @@ Here is the connector pinout:
 
 | Pin | Function |
 | --- | --- |
-| 1 | ? |
-| 2 | HND |
+| 1 | unkn/data? |
+| 2 | GND |
 | 3 | GND |
 | 4 | PACK+ (12.92V) |
 | 5 | PACK+ (12.92V) |
 | 6 | PACK+ (12.92V) |
 | 7 | PACK+ (12.92V) |
-| 8 | HND |
+| 8 | GND |
 | 9 | GND |
-| 10 | ? |
+| 10 | unkn/data? |
 
 # Service interfaces
 
