@@ -37,7 +37,9 @@ Known versions of the board are listed below. Additinally, the board is very sim
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| cy7c68013a | [[m1500\|Firmware m1500]] | Provides communication with camera module, including video transmission. |
+| Altera Cyclone 5 E + ATH542 | [[m1900\|Firmware m1900]] | Lightbridge FPGA air part; NAND flash memory stores the programming and the FPGA chip reads it during each startup. |
+| NXP LPC1549 |  | Lightbridge MCU; configures and drives FPGA and transciever. |
 
 # External interfaces
 
