@@ -57,7 +57,24 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| 10-slab EXT PWR | External connector of the battery; provides power input and output, and serial interface. |
+
+## External connector of the battery
+
+Here is the connector pinout:
+
+| Pin | Function |
+| --- | --- |
+| 1 | ? |
+| 2 | HND |
+| 3 | GND |
+| 4 | PACK+ (12.92V) |
+| 5 | PACK+ (12.92V) |
+| 6 | PACK+ (12.92V) |
+| 7 | PACK+ (12.92V) |
+| 8 | HND |
+| 9 | GND |
+| 10 | ? |
 
 # Service interfaces
 
