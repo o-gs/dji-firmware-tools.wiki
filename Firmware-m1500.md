@@ -10,12 +10,18 @@
 # Target
 
 The module programs the Cypress CY7C68013A firmware. Location of this chip:
+- in IG800, it is on [[IG800 Air OFDM Transceiver board]]
 - in P3X and P3S, it is on [[P3X OFDM Receiver board]]
 - in other products, the location is unknown
 
 # Purpose
 
-The Cypress USB Controller acts as a deserializer of the video data transferred from [[Gibal top board|WM320 Gimbal top board]] to the [[OFDM Receiver board|P3X OFDM Receiver board]]. The data comes in wrapped into [USB](https://en.wikipedia.org/wiki/USB) protocol, so everything is serialized and received via single wire. The Cypress chip reads the data, and splits it into many parallel lines which can then be provided as inputs for FPGA.
+The Cypress USB Controller acts as a deserializer of the video data transferred from video encoder chip to the parallel inputs of Lightbridge channel encoder (Altera [FPGA](https://en.wikipedia.org/wiki/Field-programmable_gate_array) or Artosyn [ASIC](https://en.wikipedia.org/wiki/Application-specific_integrated_circuit)). The data comes in wrapped into [USB](https://en.wikipedia.org/wiki/USB) protocol, so everything is serialized and received via only two wires. The Cypress chip reads the data, and splits it into many parallel lines which can then be provided as inputs for FPGA.
+
+The video data at input comes from:
+- in IG800, from [[Video Encoder board|IG800 Video Encoder board]] through connector between boards,
+- in P3X and P3S, from [[Gibal top board|WM320 Gimbal top board]] through ribbon cable,
+- in other products, the source is unknown
 
 # Versions
 
