@@ -24,7 +24,14 @@ Known versions of the board are listed below. Additinally, the board is very sim
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| CY7C68013A-56 LTXC 1819 B 04 PHI CYP 615684 squareC 171 | 2 | 56-lead 8x8 QFN | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; Lightbridge deserializer; receives H.264 encoded video data stream from USB input and deserializes it for Lightbridge digital data scrambler | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
+| Xlat 24.000 64 VP JI | 1 |  | quartz oscillator, 24 MHz |  |
+| VUBI TI 61 A288 | 3 | 16-pin 3x3 QFN-4444 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter | [description](http://www.ti.com/product/TLV62130) |
+| Altera Cyclone V 5CEFA4U19I7N CABAU15A3A KOREA MAUAU34932 301FA5UOC e1 | 1 | 484-ball UFBGA | FPGA; Cyclone V E model 5CEA4, temp. range -40 to 100 deg C; Lightbridge digital data scrambler; handles input and output data streams of the RF transceiver | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
+| 25Q064A 13E40 60 CHN 51715J | 1 | 8-pin 4x5 SOP | Micron Serial NOR Flash Memory; 64Mb, 1.8V, Multiple I/O, 4KB Sector Erase | [datasheet](https://www.micron.com/~/media/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_64mb_1_8v_65nm.pdf) |
+| PA 5206 WSYJ | 1 |  | HF amp |  |
+| AD9363 BBCZ #1609 3427350.1 Singapore | 1 | 144-ball 10x10 CSP-BGA | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF transciever | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
+
 
 # Programming
 
