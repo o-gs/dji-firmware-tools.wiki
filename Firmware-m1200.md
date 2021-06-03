@@ -49,11 +49,15 @@ There are multiple versions, usually encrypted.
 
 # Structure
 
-TODO
+The unencrypted firmware in most platforms has 64-byte header, mostly filled with zeros. The header starts with `7F 00`, then contains 32-bit firmware version marking, followed by release number (an integer which increases with each firmware release).
+
+After the header, code part starts. That code is loaded at constant offset by a bootloader which resides in ROM programmed during chip production.
 
 # OS and Libraries
 
-TODO
+No signatures of known libraries were found in the code.
+
+Many ESC firmwares contain "Hello,world!" string, written backwards.
 
 # Flashing
 
