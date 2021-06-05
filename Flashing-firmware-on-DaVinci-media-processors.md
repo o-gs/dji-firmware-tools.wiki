@@ -359,9 +359,15 @@ You will need a valid UbiFS Root Filesystem image, the one we want to recover. I
 * for [[FC200 Live View Encoder board]], it is [here](https://mega.nz/file/RIFEWSBC#iFZctjGHQBC8KDSuPwO5DeiUp_0vnXu7uN2RoSrXNdY),
 * for other boards, you're on your own.
 
+Keep the image handy - we will need it after we'll manage to boot Linux.
+
+### Flashing Recovery Root Filesystem
+
 Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice something else. For most boards, the best candidate is our primary kernel - it will be easy to recover it later, and it is far from encrypted partition which we don't want to accidentally overwrite.
 
-### Flashing Recovery Root Filesystem on typical NAND memory map
+If you don't understand the commands, or want to use serial instead of USB, read [flashing kernel](#flashing-kernel) section.
+
+#### Flashing Recovery Root Filesystem on typical NAND memory map
 
 To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
 <pre>mw.b 0x82000000 0xFF 0x400000
@@ -373,7 +379,7 @@ That will place the Recovery Root FS image in DRAM (you may also do the same usi
 <pre>nand erase 0x04a0000 0x400000
 nand write 0x82000000 0x04a0000 0x400000</pre>
 
-### Flashing Recovery Root Filesystem on FC200
+#### Flashing Recovery Root Filesystem on FC200
 
 For FC200 camera from P2V with different memory map, flashing Recovery Root Filesystem will overwrite both kernels. To do that, insert USB stick with the partition image, boot to u-boot Console and execute:
 <pre>mw.b 0x82000000 0xFF 0x400000
@@ -387,11 +393,23 @@ nand write 0x82000000 0x0680000 0x400000</pre>
 
 Now you have no valid kernel on the NAND. So to boot Linux, you need to write a third kernel somewhere further, I'd suggest at 0x0a80000. See chapter on flashing kernel.
 
-### Flashing Recovery Root Filesystem on RC001
+#### Flashing Recovery Root Filesystem on RC001
 
-If you are fixing Inspire 2 RC board, there is no recovery kernel - only primary. The place for kernel is large enough to store Recovery Root FS - we will place it there. And the kernel should fit into _U-boot logo_ area - flash it with the kernel, the logo partition is empty anyway.
+If you are fixing Inspire 2 RC board, there is no recovery kernel - only primary. But the place for kernel is large enough to store Recovery Root FS, and  we also have the logo partition which is empty, so there is a way to fit both the kernel and the Recovery Root FS on the NAND:
+* flash Recovery Root FS into kernel partition
+* flash the kernel into _U-boot logo_ partition
 
-If you don't understand the above commands, or want to use serial instead of USB, read [flashing kernel](#flashing-kernel) section.
+To start, insert USB stick with the Recovery Root Filesystem image, boot to u-boot Console and execute:
+<pre>mw.b 0x82000000 0xFF 0x400000
+usb start
+usb storage
+fatload usb 0 0x82000000 dm365_recovery_rootfs.bin</pre>
+
+That will place the Recovery Root FS image in DRAM (you may also do the same using serial transfer). Next, you want to flash it, sacrificing the kernel:
+<pre>nand erase 0x0580000 0x400000
+nand write 0x82000000 0x0580000 0x400000</pre>
+
+Now you have no valid kernel on the NAND. So to boot Linux, you need to overwrite _U-boot logo_ at 0x0280000. See chapter on flashing kernel.
 
 ### Booting to Linux with Recovery Root FS
 
