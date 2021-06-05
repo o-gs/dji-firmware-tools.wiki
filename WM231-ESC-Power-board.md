@@ -31,7 +31,7 @@ There are multiple versions of the board:
 | 220 | 4 |  | SMD Resistor, 2.2 Ohm |  |
 | 100 | 2 |  | SMD Resistor, 1 Ohm |  |
 | R004 | 12 |  | SMD Resistor, 0.004 Ohm |  |
-| 7934 NL935F | 12 |  | MOSFET |  |
+| 7934 NL935F | 12 | DFN3x3A-8L_EP | AON7934, 30V Dual Asymmetric N-Channel MOSFET |  |
 | Dji IESC1000 C#JH235 | 4 |  | TMS320F280 |  |
 | Dji IESC3000 C#RD30 ??940 | 4 |  | TMS320F280 |  |
 | 47 76K2R C | 2 |  |  |  |
