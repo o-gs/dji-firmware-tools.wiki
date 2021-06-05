@@ -381,7 +381,7 @@ That will place the Recovery Root FS image in DRAM (you may also do the same usi
 <pre>nand erase 0x04a0000 0x400000
 nand write 0x82000000 0x04a0000 0x400000</pre>
 
-That's it - now we should be able to boot. Read _Booting_ chapter below.
+That's it - now we should be able to boot. Read _Booting to Linux_ chapter below.
 
 #### Flashing Recovery Root Filesystem on FC200
 
@@ -403,7 +403,7 @@ nand erase 0x0a80000 0x300000
 nand write 0x80008000 0x0a80000 0x300000</pre>
 For more info on these commands, see chapter on _Flashing kernel_.
 
-After the kernel is flashed, we should be able to boot. Read _Booting_ chapter below.
+After the kernel is flashed, we should be able to boot. Read _Booting to Linux_ chapter below.
 
 #### Flashing Recovery Root Filesystem on RC001
 
@@ -427,18 +427,36 @@ nand erase 0x0280000 0x300000
 nand write 0x80008000 0x0280000 0x300000</pre>
 For more info on these commands, see chapter on _Flashing kernel_.
 
-After the kernel is flashed, we should be able to boot. Read _Booting_ chapter below.
+After the kernel is flashed, we should be able to boot. Read _Booting to Linux_ chapter below.
 
 ### Booting to Linux with Recovery Root FS
 
-Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel partition for Root Filesystem location. But if started normally, the u-boot will set the kernel parameters so that they point to original Root Filesystem. To change the Root Filesystem location in kernel parameters and start the kernel, boot to u-boot Console and execute:
+Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel partition for Root Filesystem location. But if started normally, the u-boot will set the kernel parameters so that they point to original Root Filesystem. We need to land in U-boot console, and there change the Root Filesystem location in kernel parameters before starting the kernel:
+
+#### Booting with Recovery Root FS on typical NAND memory map
+
+To start recovery kernel with rootfs placed on primary kernel partition, boot to u-boot Console and execute:
 
 <pre>env set bootargs 'console=ttyS0,115200n8 rw dm365_imp.oper_mode=0 video=davincifb:vid0=0,10K:vid1=0,10K:osd0=1920x1080X16,8100K mem=96MB davinci_enc_mngr.ch0_output=COMPOSITE loglevel=8 davinci_enc_mngr.ch0_mode=pal root=/dev/mtdblock1 rootfstype=cramfs ip=off lpj=1077248'
 nboot 80700000 0 900000
 bootm 80700000</pre>
-For FC200 camera from P2V, you need to mind the [memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m0800#structure) and instead boot to your third kernel:
+
+#### Booting with Recovery Root FS on FC200
+
+To start your third kernel with rootfs placed on primary kernel partition, boot to u-boot Console and execute:
+
 <pre>env set bootargs 'console=ttyS0,115200n8 rw dm365_imp.oper_mode=0 video=davincifb:vid0=OFF:vid1=OFF:osd0=480x272x16,4050K mem=96MB davinci_enc_mngr.ch0_output=LCD davinci_enc_mngr.ch0_mode=480x272 loglevel=8 root=/dev/mtdblock2 rootfstype=cramfs ip=192.168.1.10:192.168.1.5:192.168.2.2:255.255.255.0::eth0:off'
-nboot 80700000 0 a80000
+dcache on
+nand read.os 0x80007fc0 0x00280000 0x300000
+dcache off
+bootm 0x80007fc0</pre>
+
+#### Booting with Recovery Root FS on RC001
+
+To start your kernel from _U-boot logo_ partiton with rootfs placed on kernel partition, boot to u-boot Console and execute:
+
+<pre>env set bootargs 'console=ttyO0,115200n8 rw mem=128M rootwait=1 rw ubi.mtd=5,2048 rootfstype=ubifs root=ubi0:rootfs notifyk.vpssm3_sva=0xbffd0000 ddr_mem=512M vram=32M lpj=2998272 loglevel=8 root=/dev/mtdblock3 rootfstype=cramfs ip=192.168.1.10:192.168.1.5:192.168.2.2:255.255.255.0::eth0:off'
+nboot 80700000 0 280000
 bootm 80700000</pre>
 
 ### The actual Root Filesystem flash operation
