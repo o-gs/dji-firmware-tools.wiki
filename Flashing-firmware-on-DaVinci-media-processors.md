@@ -448,7 +448,7 @@ After the kernel is flashed, we should be able to boot. Read _Booting to Linux_ 
 
 ### Booting to Linux with Recovery Root FS
 
-Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel partition for Root Filesystem location. But if started normally, the u-boot will set the kernel parameters so that they point to original Root Filesystem. We need to land in U-boot console, and there change the Root Filesystem location in kernel parameters before starting the kernel:
+Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel partition for Root Filesystem location. But if started normally, the u-boot would set the kernel parameters so that they point to original Root Filesystem. We need to land in U-boot console, and there change the Root Filesystem location in kernel parameters before starting the kernel.
 
 #### Booting with Recovery Root FS on typical NAND memory map
 
