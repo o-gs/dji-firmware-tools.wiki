@@ -299,22 +299,39 @@ Dji-Pro #</pre>
 ### Flashing the kernel from DRAM
 
 Be careful, you are now going to make changes to your NAND memory. Do not lose or add any zeros in the offsets.
+Select one of the following chapters, based on memory map used in your device.
+
+#### Flashing the kernel from DRAM on typical NAND memory map
 
 To write Primary Kernel, execute the following commands:
 <pre>Dji-Pro # nand erase 0x04a0000 0x460000
 Dji-Pro # nand write 0x80008000 0x04a0000 0x460000</pre>
-The first use of DM36x by Dji, FC200 camera from P2V, has a bit different [memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m0800#structure) and requires different addresses; kernel is also compressed there and therefore smaller:
-<pre>Dji-Pro # nand erase 0x0680000 0x300000
-Dji-Pro # nand write 0x80008000 0x0680000 0x300000</pre>
 
 In case you are writing Recovery Kernel, run the commands below instead:
 <pre>Dji-Pro # nand erase 0x0900000 0x460000
 Dji-Pro # nand write 0x80008000 0x0900000 0x460000</pre>
-Or instead, to write Recovery Kernel on the FC200 camera:
+
+You can write the same kernel image over the two locations. But if the recovery kernel works, there is no reason to overwrite it.
+
+#### Flashing the kernel from DRAM on FC200
+
+The first use of DM36x by Dji, FC200 camera from P2V, has a bit different [memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m0800#structure) and requires different addresses; kernel is also compressed there, and therefore smaller:
+<pre>Dji-Pro # nand erase 0x0680000 0x300000
+Dji-Pro # nand write 0x80008000 0x0680000 0x300000</pre>
+
+In case you are writing Recovery Kernel, run the commands below instead:
 <pre>Dji-Pro # nand erase 0x0980000 0x300000
 Dji-Pro # nand write 0x80008000 0x0980000 0x300000</pre>
 
 You can write the same kernel image over the two locations. But if the recovery kernel works, there is no reason to overwrite it.
+
+#### Flashing the kernel from DRAM on RC001
+
+The [memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m1301#structure) within Inspire 2 RC has a different layout; kernel is usually smaller, but there is no reason not to rewrite the whole partition:
+<pre>Dji-Pro # nand erase 0x0580000 0x400000
+Dji-Pro # nand write 0x80008000 0x0580000 0x400000</pre>
+
+There is no recovery kernel partition for this product, so that is all.
 
 ## Flashing encrypted partition
 
