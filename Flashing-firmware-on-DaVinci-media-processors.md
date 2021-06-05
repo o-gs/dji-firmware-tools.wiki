@@ -299,7 +299,7 @@ Dji-Pro #</pre>
 ### Flashing the kernel from DRAM
 
 Be careful, you are now going to make changes to your NAND memory. Do not lose or add any zeros in the offsets.
-Select one of the following chapters, based on memory map used in your device.
+Select one of the following chapters, based on memory map used in your device. DaVinci modules in most products use the [[typical memory map|Firmware m1300#structure]].
 
 #### Flashing the kernel from DRAM on typical NAND memory map
 
@@ -327,7 +327,7 @@ You can write the same kernel image over the two locations. But if the recovery 
 
 #### Flashing the kernel from DRAM on RC001
 
-The [memory map](https://github.com/o-gs/dji-firmware-tools/wiki/Firmware-m1301#structure) within Inspire 2 RC has a different layout; kernel is usually smaller, but there is no reason not to rewrite the whole partition:
+The [[memory map|Firmware m1301#structure]] within Inspire 2 RC has a different layout; kernel is usually smaller, but there is no reason not to rewrite the whole partition:
 <pre>Dji-Pro # nand erase 0x0580000 0x400000
 Dji-Pro # nand write 0x80008000 0x0580000 0x400000</pre>
 
