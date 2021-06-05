@@ -24,7 +24,9 @@ Only one version of the module is known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| 7934 GV842Y | 12 | DFN3x3A-8L_EP | AON7934, 30V Dual Asymmetric N-Channel MOSFET |  |
+| Dji IESC3000 DH1244 | 1 |  | TMS320F280 |  |
+| 3816 BA950 | 1 |  | AON3816? barely readable |  |
 
 # Programming
 
