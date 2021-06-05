@@ -345,7 +345,7 @@ The UbiFS partitions cannot be just written by ```nand write``` as all the other
 
 While u-boot has UbiFS support, it is unfinished in the old version provided in firmwares. Do not use it - it will damage your UbiFS even further.
 
-The only viable option is to flash the new UbiFS image from Linux. To run Linux independently of the UbiFS Root Filesystem, will need another root - Recovery Root Filesystem. It needs to be as small as possible, but still have all the tools required to work with UBI partitions. You can get it [here](https://mega.nz/#!JdcWkSjI!zDNwM8kDAb3DEfHnj5ehAdZJiFezTByeadWnvHKC_1k).
+The only viable option is to flash the new UbiFS image from Linux. To run Linux independently of the UbiFS Root Filesystem, we will need another root - Recovery Root Filesystem. It needs to be as small as possible, but still have all the tools required to work with UBI partitions. You can get it [here](https://mega.nz/#!JdcWkSjI!zDNwM8kDAb3DEfHnj5ehAdZJiFezTByeadWnvHKC_1k).
 
 ### Getting a Root Filesystem image
 
@@ -369,19 +369,25 @@ If you don't understand the commands, or want to use serial instead of USB, read
 
 #### Flashing Recovery Root Filesystem on typical NAND memory map
 
-To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
+We will now overwrite the primary kernel with our Recovery Root Filesystem.
+
+To load the Recovery Root FS, insert USB stick with the partition image, boot to u-boot Console and execute:
 <pre>mw.b 0x82000000 0xFF 0x400000
 usb start
 usb storage
 fatload usb 0 0x82000000 dm365_recovery_rootfs.bin</pre>
 
-That will place the Recovery Root FS image in DRAM (you may also do the same using serial transfer). Next, you want to flash it:
+That will place the Recovery Root FS image in DRAM (you may also do the same using serial transfer). Next, you want to flash it, sacrificing primary kernel:
 <pre>nand erase 0x04a0000 0x400000
 nand write 0x82000000 0x04a0000 0x400000</pre>
 
+That's it - now we should be able to boot.
+
 #### Flashing Recovery Root Filesystem on FC200
 
-For FC200 camera from P2V with different memory map, flashing Recovery Root Filesystem will overwrite both kernels. To do that, insert USB stick with the partition image, boot to u-boot Console and execute:
+For FC200 camera from P2V, with its specific memory map, flashing Recovery Root Filesystem will overwrite both kernels. We will have to deal with that.
+
+To load the Recovery Root FS, insert USB stick with the partition image, boot to u-boot Console and execute:
 <pre>mw.b 0x82000000 0xFF 0x400000
 usb start
 usb storage
@@ -393,13 +399,15 @@ nand write 0x82000000 0x0680000 0x400000</pre>
 
 Now you have no valid kernel on the NAND. So to boot Linux, you need to write a third kernel somewhere further, I'd suggest at 0x0a80000. See chapter on flashing kernel.
 
+After the kernel is flashed, we should be able to boot.
+
 #### Flashing Recovery Root Filesystem on RC001
 
 If you are fixing Inspire 2 RC board, there is no recovery kernel - only primary. But the place for kernel is large enough to store Recovery Root FS, and  we also have the logo partition which is empty, so there is a way to fit both the kernel and the Recovery Root FS on the NAND:
-* flash Recovery Root FS into kernel partition
+* flash Recovery Root FS into _Kernel_ partition
 * flash the kernel into _U-boot logo_ partition
 
-To start, insert USB stick with the Recovery Root Filesystem image, boot to u-boot Console and execute:
+To load the Recovery Root FS, insert USB stick with the partition image, boot to u-boot Console and execute:
 <pre>mw.b 0x82000000 0xFF 0x400000
 usb start
 usb storage
@@ -410,6 +418,8 @@ That will place the Recovery Root FS image in DRAM (you may also do the same usi
 nand write 0x82000000 0x0580000 0x400000</pre>
 
 Now you have no valid kernel on the NAND. So to boot Linux, you need to overwrite _U-boot logo_ at 0x0280000. See chapter on flashing kernel.
+
+After the kernel is flashed, we should be able to boot.
 
 ### Booting to Linux with Recovery Root FS
 
