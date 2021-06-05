@@ -27,13 +27,23 @@ There are multiple versions of the board:
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| 330 | 4 |  | SMD Resistor, 3.3 Ohm |  |
+| 220 | 4 |  | SMD Resistor, 2.2 Ohm |  |
+| 100 | 2 |  | SMD Resistor, 1 Ohm |  |
+| R004 | 12 |  | SMD Resistor, 0.004 Ohm |  |
+| 7934 NL935F | 12 |  | MOSFET |  |
+| Dji IESC1000 C#JH235 | 4 |  | TMS320F280 |  |
+| Dji IESC3000 C#RD30 ??940 | 4 |  | TMS320F280 |  |
+| 47 76K2R C | 2 |  |  |  |
+| 1D030E 1930 D2 0772 | 1 |  |  |  |
+| 16T4 7 | 2 |  |  |  |
+| H1A | 1 |  |  |  |
 
 # Programming
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| IESC1000 (TMS320F280) | [[m1200\|Firmware m1200]]-[[m1203\|Firmware m1200]] | Electronic speed control programming. |
+| IESC1000/IESC3000 (TMS320F280) | [[m1200\|Firmware m1200]]-[[m1203\|Firmware m1200]] | Electronic speed control programming. |
 
 # External interfaces
 
