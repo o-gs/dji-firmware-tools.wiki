@@ -381,7 +381,7 @@ That will place the Recovery Root FS image in DRAM (you may also do the same usi
 <pre>nand erase 0x04a0000 0x400000
 nand write 0x82000000 0x04a0000 0x400000</pre>
 
-That's it - now we should be able to boot.
+That's it - now we should be able to boot. Read _Booting_ chapter below.
 
 #### Flashing Recovery Root Filesystem on FC200
 
@@ -397,9 +397,13 @@ That will place the Recovery Root FS image in DRAM (you may also do the same usi
 <pre>nand erase 0x0680000 0x400000
 nand write 0x82000000 0x0680000 0x400000</pre>
 
-Now you have no valid kernel on the NAND. So to boot Linux, you need to write a third kernel somewhere further, I'd suggest at 0x0a80000. See chapter on flashing kernel.
+Now you have no valid kernel on the NAND. So to boot Linux, you need to write a third kernel somewhere further, I'd suggest just after the Recovery Root FS, at 0x0a80000. To load and flash the kernel, execute:
+<pre>fatload usb 0 0x80008000 uImage
+nand erase 0x0a80000 0x300000
+nand write 0x80008000 0x0a80000 0x300000</pre>
+For more info on these commands, see chapter on _Flashing kernel_.
 
-After the kernel is flashed, we should be able to boot.
+After the kernel is flashed, we should be able to boot. Read _Booting_ chapter below.
 
 #### Flashing Recovery Root Filesystem on RC001
 
@@ -417,9 +421,13 @@ That will place the Recovery Root FS image in DRAM (you may also do the same usi
 <pre>nand erase 0x0580000 0x400000
 nand write 0x82000000 0x0580000 0x400000</pre>
 
-Now you have no valid kernel on the NAND. So to boot Linux, you need to overwrite _U-boot logo_ at 0x0280000. See chapter on flashing kernel.
+Now you have no valid kernel on the NAND. So to boot Linux, you need to overwrite _U-boot logo_ at 0x0280000. To load and flash the kernel, execute:
+<pre>fatload usb 0 0x80008000 uImage
+nand erase 0x0280000 0x300000
+nand write 0x80008000 0x0280000 0x300000</pre>
+For more info on these commands, see chapter on _Flashing kernel_.
 
-After the kernel is flashed, we should be able to boot.
+After the kernel is flashed, we should be able to boot. Read _Booting_ chapter below.
 
 ### Booting to Linux with Recovery Root FS
 
