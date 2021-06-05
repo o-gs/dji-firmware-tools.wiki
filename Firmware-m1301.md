@@ -41,7 +41,7 @@ There are multiple versions, always without package-related encryption. But insi
 
 The structure is similar to [[module m1300|Firmware m1300#structure]]. OpenSSL salted format is used, with the same encryption method and password.
 
-The files included in firmware update are written in appropriate places of the 128MB NAND flash memory. Map of the flash memory is as follows:
+The files included in firmware update are written in appropriate places of the 128MB NAND flash memory. Map of the flash memory, taken from RC001, is as follows:
 
 | Offset | Description | Content |
 | ------ | ------- | ------- |
