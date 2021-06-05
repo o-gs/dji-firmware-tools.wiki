@@ -327,7 +327,7 @@ If this happens, you may want to reflash this partition. It is not a part of fir
 * for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], [here](https://mega.nz/file/RE1AwDrY#JuIUOWiDbo4ipriJFXB16w1z6c1dc4yUHwves3MAHQ8) is one, and [here](https://mega.nz/file/sV8EVZjS#-MQpU5gdENRada8VJ_3yvgaljIcmNJGw7qowU4CoTEc) different one from another board,
 * for other boards, you're on your own - but one of the images above will probably work
 
-Note: this partition is different for every specific board instance; do not reflash it unless you are having issues you know are related to it! Products of P2 series do not have that partition at all.
+Note: this partition is different for every specific board instance; do not reflash it unless you are having issues you know are related to it! Some products (P2 series, Inspire RC001) do not have that partition at all.
 
 The procedure is almost the same as for [flashing kernel](#flashing-kernel), so it will not be explained in detail. Commands:
 <pre>mw.b 0x80008000 0xFF 0xa0000
@@ -350,13 +350,14 @@ The only viable option is to flash the new UbiFS image from Linux. To run Linux 
 You will also need a valid UbiFS Root Filesystem image. It is not a part of firmware update, so you need to find one:
 
 * for [[GL300a board and HDMI board|GL300 Interface board]], you can get it [here](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
+* for [[Inspire 2 RC001 HDMI board|RC001 Interface board]], you can get it [here](https://mega.nz/file/JAdnBQzI#LAEdHbadgFXTu_MFaXJs0MRUNQj-0POMnZND-J_cuTA).
 * for [[WM320 Gimbal top board]], it is [here](https://mega.nz/#!IAUVFIoD!UcisgZCMx-m9E8G1PX_5wetzlDtzNE_nQivByMwop5w),
 * for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], [here](https://mega.nz/file/VF1ihBLC#czuI72GhqPGk8RLdiPmUxF71I3kkO0TF8P1ORT_rM7o) is a version which was never updated (factory FW), and [here](https://mega.nz/file/hQsGELpT#pTQzm2oVXwj0iRDv48bSBXMMp0YBVX8nyYTK6oeDcTg) is one that got some updates,
 * for [[WM301 Live View Encoder board]], it is [here](https://mega.nz/#!8N1nxRzL!SFBupj4uDQkVQJmucuab6MGOTz9nNQ35L72IL-HByd0),
 * for [[FC200 Live View Encoder board]], it is [here](https://mega.nz/file/RIFEWSBC#iFZctjGHQBC8KDSuPwO5DeiUp_0vnXu7uN2RoSrXNdY),
 * for other boards, you're on your own.
 
-Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice our primary kernel. To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
+Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice something else. For most boards, the best candidate is our primary kernel - it will be easy to recover it later, and it is far from encrypted partition which we don't want to accidentally overwrite. To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
 <pre>mw.b 0x82000000 0xFF 0x400000
 usb start
 usb storage
@@ -366,7 +367,10 @@ nand write 0x82000000 0x04a0000 0x400000</pre>
 For FC200 camera from P2V with different memory map, the last two commands needs to be changed, and will overwrite both kernels:
 <pre>nand erase 0x0680000 0x400000
 nand write 0x82000000 0x0680000 0x400000</pre>
-If you are fixing FC200 board, you need to write a third kernel somewhere further, I'd suggest at 0x0a80000.
+
+If you are fixing FC200 board, the recovery image will overwrite both your primary and recovery kernel. So for it to work, you need to write a third kernel somewhere further, I'd suggest at 0x0a80000.
+
+If you are fixing Inspire 2 RC board, there is no recovery kernel - only primary. The place for kernel is large enough to store Recovery Root FS - place it there. And the kernel should fit into _U-boot logo_ area - flash it with the kernel, the logo partition is empty anyway.
 
 If you don't understand the above commands, or want to use serial instead of USB, read [flashing kernel](#flashing-kernel) section.
 
