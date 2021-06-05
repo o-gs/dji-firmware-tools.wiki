@@ -137,7 +137,7 @@ Operation completed successfully.</pre>
 You will need the unencrypted images of TI DaVinci Linux and the U-boot bootloader to do the flashing - files ```ubl1.img``` and ```u-boot.img```. Depending on the board you're fixing, these are stored in appropriate modules within firmware update:
 
 * for [[GL300a board|GL300 Interface board]] (WM323_INTERFACE_V2 or P00928.??) and HDMI board, the module is [[m1300|Firmware m1300]],
-* for GL658 SDI board, the module is [[m1301|Firmware m1301]],
+* for Inspire 1 GL658 SDI board and Inspire 2 [[RC001 Interface board]], the module is [[m1301|Firmware m1301]],
 * for [[WM320 Gimbal top board]], the module is [[m0800|Firmware m0800]],
 * for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], the module is also [[m0800|Firmware m0800]],
 * for [[FC200 Live View Encoder board]] the images are not part of updates; you can get them directly [here](https://mega.nz/file/JccGAADT#7eyzET6MQF3-5-0mFWj2llZNHGtFxu62QxPdwTmVm-o).
@@ -210,13 +210,14 @@ ERROR: can't get kernel image!
 Dji-Pro #
 </pre>
 
-Note that u-boot tries to load primary kernel after message ```Loading from nand0, offset 0x4a0000```, and recovery kernel is tried only if primary failed, with message ```Loading from nand0, offset 0x900000```.
+Note that u-boot tries to load primary kernel after message ```Loading from nand0, offset 0x4a0000```, and recovery kernel is tried only if primary failed, with message ```Loading from nand0, offset 0x900000```. The offsets at which kernel images are located inside NAND, depend on memory map used within specific product. There are also some products which do not have recovery kernel, and there is only one kernel. For these platforms, u-boot will only show one message about ```Loading from nand0```.
 
 Usually you will want to flash the primary kernel,  ```uImage```. For most boards, you can get it from firmware update (see [chapter about flashing bootloader](#flashing-u-boot-by-serial-port) for firmware module marking). For specific boards:
 
 * for [[Ph3 Pro Gimbal Top board|WM320 Gimbal top board]], you need to extract ```P3X_FW_V??.??.????.bin``` and then [[module m0800 from inside|WM320 Gimbal top board#programming]].
 * for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], extract ```WM610_FW_V??.??.????.bin``` and then [[module m0800 from inside|WM610 X5 Camera Live View Encoder board#programming]],
 * for [[GL300a board and HDMI board|GL300 Interface board]], extract ```C1_FW_v??.??.????.bin``` and then [[module m130? from inside|GL300 Interface board#programming]].
+* for [[Inspire 2 RC Interface board|RC001 Interface board]], extract ```RC001_FW_V??.??.????.bin``` and then [[module m1301 from inside|RC001 Interface board#programming]],
 * for [[WM301 Live View Encoder board]], firmware update only modifies [[Ambarella programming|Firmware m0100]], but you can get the image directly [here](https://mega.nz/file/lZN2TAJZ#4x-ST7km0JCEdjzZgjFhXzN_gt_yykP-0ih9kRqK4uo).
 * for [[FC200 Live View Encoder board]] the image is also not part of updates; you can get it directly [here](https://mega.nz/file/4cVAyKLQ#d5EnHCQq4WnQ2dAqAJWqo7YCxdxPur9dCn82Jm5d21Q).
 * for other boards, you're on your own
