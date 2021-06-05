@@ -10,8 +10,8 @@
 # Target
 
 The module programs DaVinci video transcoder firmware. Location of this chip:
-* in GL300 RC, the TMS320DM368 chip is on [[GL300 Interface board]],
-* in RC001 RC, the TMS320DM368 chip is on [[RC001 Interface board]],
+* in Phantom 3/4 RC, the TMS320DM368 chip is on [[GL300 Interface board]],
+* in Inspire 2 RC, the TMS320DM368 chip is on [[RC001 Interface board]],
 
 # Purpose
 
@@ -39,7 +39,19 @@ There are multiple versions, always without package-related encryption. But insi
 
 # Structure
 
-The structure is the same as for [[module m1300|Firmware m1300]].
+The structure is similar to [[module m1300|Firmware m1300#structure]]. OpenSSL salted format is used, with the same encryption method and password.
+
+The files included in firmware update are written in appropriate places of the 128MB NAND flash memory. Map of the flash memory is as follows:
+
+| Offset | Description | Content |
+| ------ | ------- | ------- |
+| 0000000 | U-boot init | ubl?.img; initial startup code for u-boot |
+| 0020000 | U-boot app | u-boot.img; main part of the u-boot bootloader |
+| 0260000 | U-boot env | environment variables for the u-boot bootloader; usually not set |
+| 0280000 | U-boot logo | 8bpp image data |
+| 0580000 | Kernel | uImage; the Linux Kernel normally used for booting |
+| 09c0000 | Root Filesystem | ubifs-partition.ubi; Linux Root Filesystem, using UbiFS; contains kernel modules, tools and applications |
+| 7f00000 | End of flash | also end of Root Filesystem partition |
 
 # OS and Libraries
 
