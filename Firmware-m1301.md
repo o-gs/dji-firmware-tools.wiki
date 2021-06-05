@@ -9,8 +9,9 @@
 
 # Target
 
-The module programs the TMS320DM385 firmware. Location of this chip is [[GL300 Interface board]].
-It also contains support of DM8107; whether it is used is unknown.
+The module programs DaVinci video transcoder firmware. Location of this chip:
+* in GL300 RC, the TMS320DM368 chip is on [[GL300 Interface board]],
+* in RC001 RC, the TMS320DM368 chip is on [[RC001 Interface board]],
 
 # Purpose
 
