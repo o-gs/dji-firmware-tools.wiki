@@ -142,7 +142,9 @@ You will need the unencrypted images of TI DaVinci Linux and the U-boot bootload
 * for [[Inspire X5 Camera Live View Encoder board|WM610 X5 Camera Live View Encoder board]], the module is also [[m0800|Firmware m0800]],
 * for [[FC200 Live View Encoder board]] the images are not part of updates; you can get them directly [here](https://mega.nz/file/JccGAADT#7eyzET6MQF3-5-0mFWj2llZNHGtFxu62QxPdwTmVm-o).
 
-You can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
+Download the correct firmware package, and extract it with the tools provided within _dji-firmware-tools_ repository.
+
+For more sources of information, you can look at the [description of the flashing procedure for Lightbridge](http://www.phantompilots.com/threads/lightbridge-firmware-problem-and-solution-firmware-version-not-found-by-dji-assistant-tool.77073/) for some details.
 There is also a P3X-specific tutorial for Gimbal Top board, created by SunsetCatcher; you should be able to find [links to his ph3pns.zip archive on PhantomPilots](https://phantompilots.com/threads/no-image-transmission-signal-p3p.116019/).
 
 ### TI Serial Flashing tool
@@ -210,7 +212,7 @@ ERROR: can't get kernel image!
 Dji-Pro #
 </pre>
 
-Note that u-boot tries to load primary kernel after message ```Loading from nand0, offset 0x4a0000```, and recovery kernel is tried only if primary failed, with message ```Loading from nand0, offset 0x900000```. The offsets at which kernel images are located inside NAND, depend on memory map used within specific product. There are also some products which do not have recovery kernel, and there is only one kernel. For these platforms, u-boot will only show one message about ```Loading from nand0```.
+Note that u-boot tries to load primary kernel after message ```Loading from nand0, offset 0x4a0000```, and recovery kernel is tried only if primary failed, with message ```Loading from nand0, offset 0x900000```. The offsets at which kernel images are located inside NAND, depend on memory map used within specific product - see pages about your module ([[m0800|Firmware m0800#structure]]/[[m1300|Firmware m1300#structure]]/[[m1301|Firmware m1301#structure]]) for proper memory map. There are some products which do not have recovery kernel, and there is only one kernel. For these platforms, u-boot will only show one message about ```Loading from nand0```.
 
 Usually you will want to flash the primary kernel,  ```uImage```. For most boards, you can get it from firmware update (see [chapter about flashing bootloader](#flashing-u-boot-by-serial-port) for firmware module marking). For specific boards:
 
