@@ -446,18 +446,18 @@ bootm 80700000</pre>
 To start your third kernel with rootfs placed on primary kernel partition, boot to u-boot Console and execute:
 
 <pre>env set bootargs 'console=ttyS0,115200n8 rw dm365_imp.oper_mode=0 video=davincifb:vid0=OFF:vid1=OFF:osd0=480x272x16,4050K mem=96MB davinci_enc_mngr.ch0_output=LCD davinci_enc_mngr.ch0_mode=480x272 loglevel=8 root=/dev/mtdblock2 rootfstype=cramfs ip=192.168.1.10:192.168.1.5:192.168.2.2:255.255.255.0::eth0:off'
-dcache on
-nand read.os 0x80007fc0 0x00280000 0x300000
-dcache off
-bootm 0x80007fc0</pre>
+nboot 80700000 0 a80000
+bootm 80700000</pre>
 
 #### Booting with Recovery Root FS on RC001
 
 To start your kernel from _U-boot logo_ partiton with rootfs placed on kernel partition, boot to u-boot Console and execute:
 
 <pre>env set bootargs 'console=ttyO0,115200n8 rw mem=128M rootwait=1 rw ubi.mtd=5,2048 rootfstype=ubifs root=ubi0:rootfs notifyk.vpssm3_sva=0xbffd0000 ddr_mem=512M vram=32M lpj=2998272 loglevel=8 root=/dev/mtdblock3 rootfstype=cramfs ip=192.168.1.10:192.168.1.5:192.168.2.2:255.255.255.0::eth0:off'
-nboot 80700000 0 280000
-bootm 80700000</pre>
+dcache on
+nand read.os 0x80007fc0 0x00280000 0x300000
+dcache off
+bootm 0x80007fc0</pre>
 
 ### The actual Root Filesystem flash operation
 
