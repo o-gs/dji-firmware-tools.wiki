@@ -347,7 +347,9 @@ While u-boot has UbiFS support, it is unfinished in the old version provided in 
 
 The only viable option is to flash the new UbiFS image from Linux. To run Linux independently of the UbiFS Root Filesystem, will need another root - Recovery Root Filesystem. It needs to be as small as possible, but still have all the tools required to work with UBI partitions. You can get it [here](https://mega.nz/#!JdcWkSjI!zDNwM8kDAb3DEfHnj5ehAdZJiFezTByeadWnvHKC_1k).
 
-You will also need a valid UbiFS Root Filesystem image. It is not a part of firmware update, so you need to find one:
+### Getting a Root Filesystem image
+
+You will need a valid UbiFS Root Filesystem image, the one we want to recover. It is not a part of firmware update, so you need to find one:
 
 * for [[GL300a board and HDMI board|GL300 Interface board]], you can get it [here](https://mega.nz/#!kMNG0aZJ!4BUpubhBGvQsFkAyVTGSoH-haQSiwmHY1BljSHPkYwA).
 * for [[Inspire 2 RC001 HDMI board|RC001 Interface board]], you can get it [here](https://mega.nz/file/JAdnBQzI#LAEdHbadgFXTu_MFaXJs0MRUNQj-0POMnZND-J_cuTA).
@@ -357,22 +359,41 @@ You will also need a valid UbiFS Root Filesystem image. It is not a part of firm
 * for [[FC200 Live View Encoder board]], it is [here](https://mega.nz/file/RIFEWSBC#iFZctjGHQBC8KDSuPwO5DeiUp_0vnXu7uN2RoSrXNdY),
 * for other boards, you're on your own.
 
-Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice something else. For most boards, the best candidate is our primary kernel - it will be easy to recover it later, and it is far from encrypted partition which we don't want to accidentally overwrite. To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
+Since we have no unused space on the disk to fit our partition, we will have to temporarily sacrifice something else. For most boards, the best candidate is our primary kernel - it will be easy to recover it later, and it is far from encrypted partition which we don't want to accidentally overwrite.
+
+### Flashing Recovery Root Filesystem on typical NAND memory map
+
+To overwrite the primary kernel with our Recovery Root Filesystem, insert USB stick with the partition image, boot to u-boot Console and execute:
 <pre>mw.b 0x82000000 0xFF 0x400000
 usb start
 usb storage
-fatload usb 0 0x82000000 dm365_recovery_rootfs.bin
-nand erase 0x04a0000 0x400000
+fatload usb 0 0x82000000 dm365_recovery_rootfs.bin</pre>
+
+That will place the Recovery Root FS image in DRAM (you may also do the same using serial transfer). Next, you want to flash it:
+<pre>nand erase 0x04a0000 0x400000
 nand write 0x82000000 0x04a0000 0x400000</pre>
-For FC200 camera from P2V with different memory map, the last two commands needs to be changed, and will overwrite both kernels:
+
+### Flashing Recovery Root Filesystem on FC200
+
+For FC200 camera from P2V with different memory map, flashing Recovery Root Filesystem will overwrite both kernels. To do that, insert USB stick with the partition image, boot to u-boot Console and execute:
+<pre>mw.b 0x82000000 0xFF 0x400000
+usb start
+usb storage
+fatload usb 0 0x82000000 dm365_recovery_rootfs.bin</pre>
+
+That will place the Recovery Root FS image in DRAM (you may also do the same using serial transfer). Next, you want to flash it, sacrificing both kernels:
 <pre>nand erase 0x0680000 0x400000
 nand write 0x82000000 0x0680000 0x400000</pre>
 
-If you are fixing FC200 board, the recovery image will overwrite both your primary and recovery kernel. So for it to work, you need to write a third kernel somewhere further, I'd suggest at 0x0a80000.
+Now you have no valid kernel on the NAND. So to boot Linux, you need to write a third kernel somewhere further, I'd suggest at 0x0a80000. See chapter on flashing kernel.
 
-If you are fixing Inspire 2 RC board, there is no recovery kernel - only primary. The place for kernel is large enough to store Recovery Root FS - place it there. And the kernel should fit into _U-boot logo_ area - flash it with the kernel, the logo partition is empty anyway.
+### Flashing Recovery Root Filesystem on RC001
+
+If you are fixing Inspire 2 RC board, there is no recovery kernel - only primary. The place for kernel is large enough to store Recovery Root FS - we will place it there. And the kernel should fit into _U-boot logo_ area - flash it with the kernel, the logo partition is empty anyway.
 
 If you don't understand the above commands, or want to use serial instead of USB, read [flashing kernel](#flashing-kernel) section.
+
+### Booting to Linux with Recovery Root FS
 
 Now we are able to boot our Recovery Kernel, pointing it to our Primary Kernel partition for Root Filesystem location. But if started normally, the u-boot will set the kernel parameters so that they point to original Root Filesystem. To change the Root Filesystem location in kernel parameters and start the kernel, boot to u-boot Console and execute:
 
@@ -384,7 +405,9 @@ For FC200 camera from P2V, you need to mind the [memory map](https://github.com/
 nboot 80700000 0 a80000
 bootm 80700000</pre>
 
-When the Linux is started, you can format the UbiFS partition with new image. The commands below assume that UbiFS partition is visible as ```mtd2``` - make sure it is the case before executing the commands:
+### The actual Root Filesystem flash operation
+
+When the Linux is started with different rootfs, you can format the UbiFS partition with new image. The commands below assume that UbiFS partition is visible as ```mtd2``` - make sure it is the case before executing the commands:
 
 <pre>cd /tmp; mkdir sdcard
 mount /dev/sda sdcard
