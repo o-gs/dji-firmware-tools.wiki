@@ -30,7 +30,7 @@ Only one version of the module is known.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| IESC3000 (TMS320F280) | [[m1200\|Firmware m1200]]-[[m1203\|Firmware m1200]] | Electronic speed control programming. |
 
 # External interfaces
 

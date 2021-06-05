@@ -28,7 +28,9 @@ The known variants are listed below.
 
 # Programming
 
-TODO
+| Chips | Firmware | Description |
+| --------------------- | ---------------------- | --------------- |
+| IESC1000 (TMS320F280) | [[m1200\|Firmware m1200]]-[[m1203\|Firmware m1200]] | Electronic speed control programming. |
 
 # External interfaces
 
