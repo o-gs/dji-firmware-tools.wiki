@@ -453,7 +453,7 @@ bootm 80700000</pre>
 
 To start your kernel from _U-boot logo_ partiton with rootfs placed on kernel partition, boot to u-boot Console and execute:
 
-<pre>env set bootargs 'console=ttyO0,115200n8 rw mem=128M rootwait=1 rw ubi.mtd=5,2048 rootfstype=ubifs root=ubi0:rootfs notifyk.vpssm3_sva=0xbffd0000 ddr_mem=512M vram=32M lpj=2998272 loglevel=8 root=/dev/mtdblock3 rootfstype=cramfs ip=192.168.1.10:192.168.1.5:192.168.2.2:255.255.255.0::eth0:off'
+<pre>env set bootargs 'console=ttyO0,115200n8 rw mem=128M rw notifyk.vpssm3_sva=0xbffd0000 ddr_mem=512M vram=32M lpj=2998272 loglevel=8 root=/dev/mtdblock3 rootfstype=cramfs ip=192.168.1.10:192.168.1.5:192.168.2.2:255.255.255.0::eth0:off'
 dcache on
 nand read.os 0x80007fc0 0x00280000 0x300000
 dcache off
