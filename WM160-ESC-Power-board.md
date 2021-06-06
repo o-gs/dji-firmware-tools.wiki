@@ -18,7 +18,8 @@ Only one version of the module is known.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| PP0013xx.0x | The first version. |
+| PP001363.02 | The first version. |
+| PP001363.03 |  |
 
 # Parts
 
@@ -49,6 +50,14 @@ The following service pads exist on this board:
 | TODO  |  |
 
 # Board view
+
+Top of a PP001363.02 board:
+
+[![WM160 ESC and Power board v2 A top](WM160-photos/WM160-ESC-Power-boardv2a-top-mq.jpg)](WM160-photos/WM160-ESC-Power-boardv2a-top.png)
+
+Bottom of the PP001363.02 board:
+
+[![WM160 ESC and Power board v2 A btm](WM160-photos/WM160-ESC-Power-boardv2a-btm-mq.jpg)](WM160-photos/WM160-ESC-Power-boardv2a-btm.png)
 
 Top of a PP0013xx.0x board:
 
