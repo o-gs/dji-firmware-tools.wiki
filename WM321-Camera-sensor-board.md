@@ -30,7 +30,7 @@ The known variants are listed below.
 | 25R2 | 2 | 5-lead |  |  |
 | CEG 401 CKE9 | 1 | VSON-10 | TI TPS74701 500-mA Low-Dropout Linear Regulator With Programmable Soft-Start | [description](http://www.ti.com/product/TPS74701#) |
 | M160A 15191 607AA | 1 |  | MAX21100 6-axis MEMS digital gyro + accelerometer | [guide](https://www.maximintegrated.com/en/app-notes/index.mvp/id/6192) [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX21100.pdf) |
-| MP66 923LA1 L1650 | 1 |  | InvenSense accelerometer/gyroscope device (MPU-6600? or MPU-6500 clone?) |  |
+| MP66 923LA1 L1650 | 1 |  | MPU-6600 InvenSense accelerometer/gyroscope device (very similar to MPU-6500) | [MPU-6500 datasheet](http://3cfeqx1hf82y3xcoull08ihx-wpengine.netdna-ssl.com/wp-content/uploads/2020/06/PS-MPU-6500A-01-v1.3.pdf) |
 
 # Programming
 

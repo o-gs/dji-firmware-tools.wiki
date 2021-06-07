@@ -24,7 +24,7 @@ The known variants have only minor differences.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| MP66 H39LD1 L2003 | 1 | QFN-6666 3x3 | MPU-6600 InvenSense 6-axis MotionTracking device that combines a 3-axis gyroscope, 3-axis accelerometer, and a Digital MotionProcessor (very similar to MPU-6500) | [MPU-6500 datasheet](http://3cfeqx1hf82y3xcoull08ihx-wpengine.netdna-ssl.com/wp-content/uploads/2020/06/PS-MPU-6500A-01-v1.3.pdf) |
 
 # Programming
 
@@ -49,6 +49,7 @@ The following service pads exist on this board:
 Bottom of the unknown board:
 
 [![WM161 Camera sensor board vX A bottom](WM161-photos/WM161-Camera-Sensor-boardvXa-btm-mq.jpg)](WM161-photos/WM161-Camera-Sensor-boardvXa-btm.png)
+*<sup>Photo donated by Jef Drones</sup>*
 
 # Schematics
 

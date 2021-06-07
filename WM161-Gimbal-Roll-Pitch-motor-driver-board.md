@@ -24,7 +24,7 @@ The yaw arm of 3-axis gimbal is placed on separate [[yaw board|WM161 Gimbal Yaw 
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-|  TODO | 1 |  |  |  |
+|  MPS1936 MP6536 IK777871 | 2 |  | 3-channel half-bridge driver for 3-phase brushless motor |  |
 
 # Programming
 
@@ -47,10 +47,12 @@ TODO
 Top of a P01330.05 board:
 
 [![WM161 Gimbal driver pitch v6 top](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-top-mq.jpg)](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-top.png)
+*<sup>Photo donated by Jef Drones</sup>*
 
 Bottom of the P01330.05 board:
 
 [![WM161 Gimbal driver pitch v6 bottom](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-btm-mq.jpg)](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-btm.png)
+*<sup>Photo donated by Jef Drones</sup>*
 
 # Schematics
 
