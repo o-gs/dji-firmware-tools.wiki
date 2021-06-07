@@ -230,3 +230,12 @@ Known boards of DJI Mavic Mini (WM160) are listed below:
 | [[GPS and IMU board\|WM160 GPS and IMU board]]           |             | quadcopter body   | Mavic Mini |
 | [[Main Processing Core Board\|WM160 Main Processing Core Board]] |   | quadcopter body   | Mavic Mini |
 | [[RC Main board\|MR1S Main board]]                     |             | remote controller | Mavic Mini |
+
+## Mini 2
+Known boards of DJI Mini 2 (WM161) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Camera sensor board\|WM161 Camera sensor board]]     |             | gimbal w/camera   | Mini 2 |
+| [[Gimbal roll/pitch motor driver board\|WM161 Gimbal Roll Pitch motor driver board]] | | gimbal w/camera   | Mini 2 |
+| [[Gimbal yaw motor driver board\|WM161 Gimbal Yaw motor driver board]] | | gimbal w/camera   | Mini 2 |

@@ -1,0 +1,57 @@
+### Table of Contents
+[Function](#function)  
+[Variants](#variants)  
+[Parts](#parts)  
+[Programming](#programming)  
+[External interfaces](#external-interfaces)  
+[Service interfaces](#service-interfaces)  
+[Board view](#board-view)  
+[Schematics](#schematics)  
+
+# Function
+
+The Gimbal Yaw motor driver board contains ICs to drive the brushless motors, and a body of the motor.
+
+The roll and pitch arms of 3-axis gimbal are placed on separate [[roll/pitch board|WM161 Gimbal Roll Pitch motor driver board].
+
+# Variants
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| P01327.05             |  |
+
+# Parts
+
+| Marking               | Amt. | Pkg. | Function | Specification |
+| --------------------- | ----:| ---- | -------- | ------------- |
+|  TODO | 1 |  |  |  |
+
+# Programming
+
+TODO
+
+# External interfaces
+
+Connectors on the board:
+
+| Marking               | Overview |
+| --------------------- | ---------------------- |
+| TODO |  |
+
+# Service interfaces
+
+TODO
+
+# Board view
+
+Top of a P01327.05 board:
+
+[![WM161 Gimbal driver pitch v6 top](WM161-photos/WM161-Gimbal-Yaw-motor-driver-boardv5a-top-mq.jpg)](WM161-photos/WM161-Gimbal-Yaw-motor-driver-boardv5a-top.png)
+
+Bottom of the P01327.05 board:
+
+[![WM161 Gimbal driver pitch v6 bottom](WM161-photos/WM161-Gimbal-Yaw-motor-driver-boardv5a-btm-mq.jpg)](WM161-photos/WM161-Gimbal-Yaw-motor-driver-boardv5a-btm.png)
+
+# Schematics
+
+No schematics available.
