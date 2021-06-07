@@ -9,17 +9,21 @@
 
 # Target
 
-The module programs the TMS320DM368 firmware. Location of this chip is [[GL300 Interface board]].
+The module programs video transcoding chip firmware. Location of this chip is [[GL300 Interface board]].
 
-Complementary DM36x chip exists within the drone gimbal; the air part is programmed by module [[m0800|Firmware m0800]].
+The specific chip:
+* for stock GL300a, or GL300a/b/c RC with HDMI output upgrade, DaVinci TMS320DM368 is located on [[GL300 Interface board]],
+* for GL300e RC, RockChip RK3288 is located on unknown board,
 
-The firmware is used on all boards with HDMI output, and on GL300a boards even if no HDMI output is present. Other RC models have the DM368 chip removed, so the firmware is not used.
+Complementary chip exists within the drone gimbal; the air part is programmed by module [[m0800|Firmware m0800]].
+
+Within GL300a/b/c RCs, this module is used on all boards with HDMI output, and on GL300a boards even if no HDMI output is present. GL300b/c RC models have the DM368 chip removed, so the firmware is not used; on these devices, USB output is handled directly by [[Cypress serializer|Firmware m1600]].
 
 # Purpose
 
-The DaVinci firmware forwards video signal from [[Cypress serializer|Firmware m1600]] to the USB port for mobile app. In boards with HDMI output, it also transcodes the video signal for that output. In addition, it allows to handle RC firmware upgrades via USB Thumb Drive.
+The DaVinci firmware forwards video signal from [[Cypress serializer|Firmware m1600]] to the USB port for mobile app. In boards with HDMI output, it also transcodes the video signal for that output. In addition, it allows to handle RC firmware upgrades via USB Thumb Drive. RC versions without this chip cannot upgrade firmware via USB Thumb Drive, because Cypress controller is not capable of such tasks.
 
-RC versions without this chip cannot upgrade firmware via USB Thumb Drive, because Cypress controller is not capable of such tasks.
+The RockChip firmware probably has similar function - it wasn't analyzed in detail.
 
 # Versions
 
@@ -40,6 +44,8 @@ Older Phantom 3 firmwares contained both AC and RC upgrade in one file; after `P
 | 02.32.0000 | C1_FW_V01.01.0093  C1_FW_v01.07.0060 | 2016-11-10 ... 2016-12-29 |  |
 
 # Structure
+
+## DaVinci firmware
 
 The module is encrypted using [OpenSSL salted format](http://justsolve.archiveteam.org/wiki/OpenSSL_salted_format). Password is "Dji123456". Here is an example decryption command:
 <pre>openssl des3 -md md5 -d -k Dji123456 -in C1_FW_V01.06.0000_m1300.bin -out C1_FW_V01.06.0000_m1300_decrypted.tar.gz</pre>
@@ -69,11 +75,21 @@ This memory map corresponds to the u-boot environment configuration which can be
 env set mtdparts 'mtdparts=davinci_nand.0:4736k(bootloader)ro,4480k(kernel),4480k(kernel_recv),640k(secret),114m(filesystem)'
 mtdparts</pre>
 
+## RockChip firmware
+
+The module is a container with `RKFW` magic fourcc in header. After [extracrtion](https://github.com/neo-technologies/rkflashtool/), standard Android update files are revealed: `loader.bin`, `boot.img` for initial booting, and `system.img`, `recovery.img`, `misc.img` Android partitions for OS startup.
+
 # OS and Libraries
+
+## DaVinci firmware
 
 The firmware consists of U-Boot boot loader and DaVinci Linux as OS.
 
 Additional Kernel Modules and User Mode Applications are providing communication to Cypress USB Controller and video transcode functions.
+
+## RockChip firmware
+
+TODO
 
 # Flashing
 
