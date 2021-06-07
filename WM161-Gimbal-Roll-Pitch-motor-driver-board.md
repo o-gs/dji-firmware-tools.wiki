@@ -12,7 +12,7 @@
 
 The Gimbal Roll/Pitch motor driver board contains ICs to drive both these motors, and a body of one of them mounted in its center.
 
-The yaw arm of 3-axis gimbal is placed on separate [[yaw board|WM161 Gimbal Yaw motor driver board].
+The yaw arm of 3-axis gimbal is placed on separate [[yaw board|WM161 Gimbal Yaw motor driver board]].
 
 # Variants
 
