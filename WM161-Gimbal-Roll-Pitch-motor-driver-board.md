@@ -46,12 +46,12 @@ TODO
 
 Top of a P01330.05 board:
 
-[![WM161 Gimbal driver pitch v6 top](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-top-mq.jpg)](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-top.png)
+[![WM161 Gimbal driver pitch v6 top](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-top-mq.jpg)](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-top.png)  
 *<sup>Photo donated by Jef Drones</sup>*
 
 Bottom of the P01330.05 board:
 
-[![WM161 Gimbal driver pitch v6 bottom](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-btm-mq.jpg)](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-btm.png)
+[![WM161 Gimbal driver pitch v6 bottom](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-btm-mq.jpg)](WM161-photos/WM161-Gimbal-Roll-Pitch-motor-driver-boardv5a-btm.png)  
 *<sup>Photo donated by Jef Drones</sup>*
 
 # Schematics

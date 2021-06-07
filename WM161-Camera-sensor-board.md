@@ -48,7 +48,7 @@ The following service pads exist on this board:
 
 Bottom of the unknown board:
 
-[![WM161 Camera sensor board vX A bottom](WM161-photos/WM161-Camera-Sensor-boardvXa-btm-mq.jpg)](WM161-photos/WM161-Camera-Sensor-boardvXa-btm.png)
+[![WM161 Camera sensor board vX A bottom](WM161-photos/WM161-Camera-Sensor-boardvXa-btm-mq.jpg)](WM161-photos/WM161-Camera-Sensor-boardvXa-btm.png)  
 *<sup>Photo donated by Jef Drones</sup>*
 
 # Schematics
