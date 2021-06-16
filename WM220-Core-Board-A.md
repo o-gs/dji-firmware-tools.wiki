@@ -52,7 +52,7 @@ Several versions of the module are known.
 | Leadcore LC1860C T2F21316 123 THA918.00 ARM | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
 | Leadcore LC1160 S2T2 5215 A00 H98308 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
 | SEC 625 B213 KMFJ20005A S4CK6A9SC | 1 |  |  |  |
-| LCMXO2 1200HC 4MG1320 A6011RO2 0L24C33934011 | 1 |  | Lattice MachXO2, Flexible Interface Bridging FPGA | [description](https://www.latticesemi.com/Products/FPGAandCPLD/MachXO2) |
+| LCMXO2 1200HC 4MG1320 A6011RO2 0L24C33934011 | 1 |  | Lattice MachXO2, Flexible Interface Bridging FPGA | [description](https://www.latticesemi.com/Products/FPGAandCPLD/MachXO2) [datasheet](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MachXO23/FPGA-DS-02032-2-4-MachXO3-Family-Data-Sheet.ashx?document_id=50121) |
 | N20 027 SC057B | 1 |  | Quartz oscillator |  |
 
 # Programming
