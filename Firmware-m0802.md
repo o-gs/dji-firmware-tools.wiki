@@ -9,7 +9,7 @@
 
 # Target
 
-The firmware programs Vision Processing Unit which handles video analysis required for collision avoidance and intelligent functions. Location of this chip:
+The firmware programs Vision Processing Unit which handles video analysis required for collision avoidance and intelligent functions (within Tello, it does everything the drone can do). Location of this chip:
 - in WM220, Movidius MA2100A VPU; is on [[WM220 Core Board A]]
 - in WM004, Movidius MA2155 VPU; is on [[WM004 Main Processing Core Board]]
 - in other products, the location is unknown
