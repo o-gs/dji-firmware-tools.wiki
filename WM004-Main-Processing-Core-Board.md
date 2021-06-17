@@ -29,7 +29,7 @@ Several versions of the module are known.
 | SN 1708031 TI 8B8 A0HF | 1 | QFN | Texas Instruments chip, VPS? |  |
 | BQ24259 TI 7A8 AD1R | 1 | QFN | BQ24259 I2C Controlled 2A Single Cell USB Charger | [datasheet](https://www.ti.com/lit/ds/symlink/bq24259.pdf) |
 | ACTIVE 8846QM JH 381 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
-| G AJ1826 25LC640WIG C7T892 | 1 | TSSOP-44 | 25LC640 64K SPI Bus Serial EEPROM |  |
+| G AJ1826 25LC640WIG C7T892 | 1 | TSSOP-44 | GigaDevice 25LC640 64K SPI Bus Serial NOR EEPROM | [description](https://www.gigadevice.com/products/memory/flash/spi-nor/) |
 | 2R2 | 2 |  | Inductor for Buck Converter |  |
 | 3R3 | 4 |  | Inductor for Buck Converter |  |
 | T120 PF9U | 1 |  |  |  |
