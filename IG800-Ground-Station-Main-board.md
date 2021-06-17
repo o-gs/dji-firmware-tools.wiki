@@ -24,7 +24,9 @@ Known versions of the board are listed below.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| AD9363 |  |  |  |  |
+| TMS320DM368 |  |  |  |  |
+| BQ24170 |  |  |  |  |
 
 # Programming
 
