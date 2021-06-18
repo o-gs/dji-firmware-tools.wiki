@@ -24,8 +24,8 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| P1 02 V10R01 2053 IBGS89.00 | 1 |  |  |  |
-| H6 V100 2044 PV7K87.00S-1 | 1 |  |  |  |
+| P1 02 V10R01 2053 IBGS89.00 | 1 |  | "Sparrow", Cortex-M, SDR |  |
+| H6 V100 2044 PV7K87.00S-1 | 1 | FBGA | Custom ASIC based [Imagination Technologies](https://en.wikipedia.org/wiki/Imagination_Technologies) IP, Cortex-A7 CPU, PowerVR e5500 encoder, TrustZone |  |
 | SEC 043 B041 KLMAG1JETD NNAHRRGVS | 1 | 153FBGA 11.5x13 | Samsung KLMAG1JETD-B041 eMMC 128Gbit, eMMC5.1 JEDEC Standard support | [description](https://www.samsung.com/semiconductor/estorage/emmc/KLMAG1JETD-B041/) [datasheet](https://datasheetspdf.com/pdf/1299741/Samsung/KLMAG1JETD-B041/1) |
 | OPT 3101 TI 086 A212 | 1 | QFN | Texas Instruments OPT3101 ToF-based long-range proximity and distance sensor analog front end | [description](https://www.ti.com/product/OPT3101) |
 | 213 GAZ | 2 |  |  |  |
