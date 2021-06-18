@@ -26,7 +26,9 @@ TODO
 
 # Structure
 
-The firmware comes in a Myriad 2 specific container, with magic FourCC identifier `MA2x`. The content is encrypted.
+The firmware comes in a Myriad 2 specific container, with magic FourCC identifier `MA2x`. Within other Myriad 2 firmware packages, such files typically have `mvcmd` extension. They are generated using `moviConvert` tool from _Myriad Development Kit_.
+
+While typically `mvcmd` files are plaintext code and data, for DJI firmwares the content is encrypted.
 
 # OS and Libraries
 
