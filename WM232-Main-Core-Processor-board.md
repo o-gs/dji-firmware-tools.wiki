@@ -25,7 +25,7 @@ Several versions of the module are known.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | P1 02 V10R01 2053 IBGS89.00 | 1 |  | "Sparrow", Cortex-M, SDR |  |
-| H6 V100 2044 PV7K87.00S-1 | 1 | FBGA | Custom ASIC based [Imagination Technologies](https://en.wikipedia.org/wiki/Imagination_Technologies) IP, Cortex-A7 CPU, PowerVR e5500 encoder, TrustZone |  |
+| H6 V100 2044 PV7K87.00S-1 | 1 | FBGA | Custom ASIC based on [Imagination Technologies](https://en.wikipedia.org/wiki/Imagination_Technologies) IP, Cortex-A7 CPU, PowerVR e5500 encoder, TrustZone |  |
 | SEC 043 B041 KLMAG1JETD NNAHRRGVS | 1 | 153FBGA 11.5x13 | Samsung KLMAG1JETD-B041 eMMC 128Gbit, eMMC5.1 JEDEC Standard support | [description](https://www.samsung.com/semiconductor/estorage/emmc/KLMAG1JETD-B041/) [datasheet](https://datasheetspdf.com/pdf/1299741/Samsung/KLMAG1JETD-B041/1) |
 | OPT 3101 TI 086 A212 | 1 | QFN | Texas Instruments OPT3101 ToF-based long-range proximity and distance sensor analog front end | [description](https://www.ti.com/product/OPT3101) |
 | 213 GAZ | 2 |  |  |  |
@@ -38,7 +38,7 @@ Several versions of the module are known.
 | 1A w0d | 2 | 6-pin DFN-33 |  |  |
 | 4200 | 1 | 6-pin SOT |  |  |
 | R100 | 1 |  | SMD Resistor |  |
-| IE1000 N40G66.00 2044 | 2 |  | ESC |  |
+| IE1000 N40G66.00 2044 | 2 |  |  |  |
 | Micron 0XB77 D9WRB IRTI | 2 |  | Micron MT53E256M32D2DS-053 WT:B 8Gb LPDDR4-3733 | [description](https://www.micron.com/products/dram/lpdram/part-catalog/mt53e256m32d2ds-053-wt) |
 | ACTIVE 8846QM J02CHL | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
 
