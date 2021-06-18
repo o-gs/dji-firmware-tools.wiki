@@ -24,7 +24,13 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| W1A 06 | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
+| 1A w89 | 1 | 6-pin DFN-33 |  |  |
+| 4200 | 1 | 6-pin SOT |  |  |
+| R100 | 1 |  | SMD Resistor |  |
+| IE1000 N40G66.00 2044 | 2 |  | ESC |  |
+| Micron 0XB77 D9WRB IRTI | 1 |  | Micron MT53E256M32D2DS-053 WT:B 8Gb LPDDR4-3733 | [description](https://www.micron.com/products/dram/lpdram/part-catalog/mt53e256m32d2ds-053-wt) |
+| ACTIVE 8846QM J02CHL | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
 
 # Programming
 
