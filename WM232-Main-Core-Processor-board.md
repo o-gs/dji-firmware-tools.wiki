@@ -30,6 +30,10 @@ Several versions of the module are known.
 | OPT 3101 TI 086 A212 | 1 | QFN | Texas Instruments OPT3101 ToF-based long-range proximity and distance sensor analog front end | [description](https://www.ti.com/product/OPT3101) |
 | 213 GAZ | 2 |  |  |  |
 | 513 GAK | 2 |  | Not sure if separate chips, or just barely readable 213 GAZ |  |
+| 566235 ?081 ? 20 | 2 |  | barely readable |  |
+| BN52.0 D045 | 1 |  | Quartz Oscillator |  |
+| R0.03 D041 | 1 |  | Quartz Oscillator |  |
+| XP38K D041 | 1 |  | Quartz Oscillator; barely readable |  |
 | W1A 06 | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | 1A w0d | 2 | 6-pin DFN-33 |  |  |
 | 4200 | 1 | 6-pin SOT |  |  |
