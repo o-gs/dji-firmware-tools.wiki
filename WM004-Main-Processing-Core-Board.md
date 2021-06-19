@@ -34,7 +34,7 @@ Several versions of the module are known.
 | 3R3 | 4 |  | Inductor for Buck Converter powering each motor |  |
 | T120 PF9U | 1 |  | Quartz oscillator |  |
 | SV4 ED / S34 | 4 |  |  |  |
-| 1C w7o | 4 |  | MOSFET power transistor; one for each motor |  |
+| 1C w7o | 4 | DFN-8 | MOSFET power transistor; one for each motor |  |
 
 # Programming
 
