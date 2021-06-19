@@ -31,10 +31,10 @@ Several versions of the module are known.
 | ACTIVE 8846QM JH 381 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
 | G AJ1826 25LC640WIG C7T892 | 1 | TSSOP-44 | GigaDevice 25LC640 64K SPI Bus Serial NOR EEPROM | [description](https://www.gigadevice.com/products/memory/flash/spi-nor/) |
 | 2R2 | 2 |  | Inductor for Buck Converter |  |
-| 3R3 | 4 |  | Inductor for Buck Converter |  |
-| T120 PF9U | 1 |  |  |  |
+| 3R3 | 4 |  | Inductor for Buck Converter powering each motor |  |
+| T120 PF9U | 1 |  | Quartz oscillator |  |
 | SV4 ED / S34 | 4 |  |  |  |
-| 1C w7o | 4 |  |  |  |
+| 1C w7o | 4 |  | MOSFET power transistor; one for each motor |  |
 
 # Programming
 
