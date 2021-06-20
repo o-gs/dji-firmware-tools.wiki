@@ -26,10 +26,11 @@ Both the boards are used for WM160 and WM161.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 |  MPS1936 MP6536 IK777871 | 2 |  | Monolithic Power Systems 3-channel half-bridge driver for 3-phase brushless motor; 26V, 5.5A | [description](https://www.monolithicpower.com/en/mp6536.html) |
+|  2862 ENYh | 1 |  |  |  |
 
 # Programming
 
-TODO
+No programmable components exist on the board.
 
 # External interfaces
 
