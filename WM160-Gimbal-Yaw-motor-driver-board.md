@@ -29,7 +29,7 @@ Both the boards are used for WM160 and WM161.
 
 # Programming
 
-TODO
+No programmable components exist on the board.
 
 # External interfaces
 
