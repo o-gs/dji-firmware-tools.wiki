@@ -24,7 +24,7 @@ The roll and pitch arms of 3-axis gimbal are placed on separate [[roll/pitch boa
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-|  MPS1936 MP6536 IK777871 | 1 |  | 3-channel half-bridge driver for 3-phase brushless motor |  |
+|  MPS1936 MP6536 IK777871 | 1 |  | Monolithic Power Systems 3-channel half-bridge driver for 3-phase brushless motor; 26V, 5.5A | [description](https://www.monolithicpower.com/en/mp6536.html) |
 
 # Programming
 
