@@ -12,7 +12,8 @@
 
 The Gimbal Roll/Pitch motor driver board contains ICs to drive both these motors, and a body of one of them mounted in its center.
 
-The yaw arm of 3-axis gimbal is placed on separate [[yaw board|WM161 Gimbal Yaw motor driver board]].
+The yaw arm of 3-axis gimbal is placed on separate [[yaw board|WM160 Gimbal Yaw motor driver board]].
+Both the boards are used for WM160 and WM161.
 
 # Variants
 
@@ -24,7 +25,7 @@ The yaw arm of 3-axis gimbal is placed on separate [[yaw board|WM161 Gimbal Yaw 
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-|  MPS1936 MP6536 IK777871 | 2 |  | 3-channel half-bridge driver for 3-phase brushless motor |  |
+|  MPS1936 MP6536 IK777871 | 2 |  | Monolithic Power Systems 3-channel half-bridge driver for 3-phase brushless motor; 26V, 5.5A | [description](https://www.monolithicpower.com/en/mp6536.html) |
 
 # Programming
 
