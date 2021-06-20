@@ -12,7 +12,8 @@
 
 The Gimbal Yaw motor driver board contains ICs to drive the brushless motors, and a body of the motor.
 
-The roll and pitch arms of 3-axis gimbal are placed on separate [[roll/pitch board|WM161 Gimbal Roll Pitch motor driver board]].
+The roll and pitch arms of 3-axis gimbal are placed on separate [[roll/pitch board|WM160 Gimbal Roll Pitch motor driver board]].
+Both the boards are used for WM160 and WM161.
 
 # Variants
 
