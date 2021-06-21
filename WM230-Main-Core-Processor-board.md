@@ -25,7 +25,16 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| H3 | 1 | FBGA | "Eagle", Custom ASIC based [Imagination Technologies](https://en.wikipedia.org/wiki/Imagination_Technologies) IP, Cortex-A7 CPU, PowerVR e5500 encoder, TrustZone |  |
+| H3 V10R02 1736 T04F69.00A-1 | 1 | FBGA | "Eagle", Custom ASIC based [Imagination Technologies](https://en.wikipedia.org/wiki/Imagination_Technologies) IP, Cortex-A7 CPU, PowerVR e5500 encoder, TrustZone |  |
+| DRV8313 TI 781 AHQP G4 | 3 |  |  |  |
+| Atmel ATSAME70N10 3N 1735C A AFN4KA ARM | 1 |  |  |  |
+| SKhynix H5AN4G6NAFR UHC 740A NWMFU730XH1 | 2 |  |  |  |
+| 85331-11 293042.1 1737 MX Sky | 2 |  |  |  |
+| Atheros AR1021X-CL3D FU72929F 1729 CHINA | 1 |  |  |  |
+| TI 79C8D7I 65961B3D0 | 1 |  |  |  |
+| SEC 728 B041 KLMAG1JENB SX9HMGKS | 1 |  |  |  |
+| CAXMHY | 1 |  |  |  |
+| DF8 | 1 |  |  |  |
 
 # Programming
 
