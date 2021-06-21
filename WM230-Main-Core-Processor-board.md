@@ -32,7 +32,7 @@ Several versions of the module are known.
 | 85331-11 293042.1 1737 MX Sky | 2 |  |  |  |
 | Atheros AR1021X-CL3D FU72929F 1729 CHINA | 1 |  |  |  |
 | TI 79C8D7I 65961B3D0 | 1 |  |  |  |
-| SEC 728 B041 KLMAG1JENB SX9HMGKS | 1 |  |  |  |
+| SEC 728 B041 KLMAG1JENB SX9HMGKS | 1 | 153FBGA 11.5x13 | Samsung KLMAG1JENB-B041 eMMC 128Gbit, eMMC5.1 | [description](https://www.samsung.com/semiconductor/estorage/emmc/KLMAG1JENB-B041/) |
 | CAXMHY | 1 |  |  |  |
 | DF8 | 1 |  |  |  |
 
