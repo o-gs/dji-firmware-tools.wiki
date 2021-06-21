@@ -26,11 +26,11 @@ Several versions of the module are known.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | H3 V10R02 1736 T04F69.00A-1 | 1 | FBGA | "Eagle", Custom ASIC based [Imagination Technologies](https://en.wikipedia.org/wiki/Imagination_Technologies) IP, Cortex-A7 CPU, PowerVR e5500 encoder, TrustZone |  |
-| DRV8313 TI 781 AHQP G4 | 3 |  |  |  |
-| Atmel ATSAME70N10 3N 1735C A AFN4KA ARM | 1 |  |  |  |
+| DRV8313 TI 781 AHQP G4 | 3 |  | 2.5A Three Phase Brushless DC Motor Driver (PWM Ctrl) | [description](http://www.ti.com/product/DRV8313) |
+| Atmel ATSAME70N10 3N 1735C A AFN4KA ARM | 1 |  | ARM Cortex-M7 CPU; up to 300MHz, 16Kb ICache and DCache with ECC, Single- and double-precision FPU, Memory Protection Unit, DSP and Thumb-2 Instructions; used as flight controller | [description](https://www.microchip.com/wwwproducts/en/ATSAME70Q21) |
 | SKhynix H5AN4G6NAFR UHC 740A NWMFU730XH1 | 2 |  |  |  |
 | 85331-11 293042.1 1737 MX Sky | 2 |  |  |  |
-| Atheros AR1021X-CL3D FU72929F 1729 CHINA | 1 |  |  |  |
+| Atheros AR1021X-CL3D FU72929F 1729 CHINA | 1 | QFN | IEEE 802.11a/b/g/n 2.4 to 5.8GHz 2T2R WiFi SoC with internal PA and LNA | [related spec](https://datasheetspdf.com/pdf-file/1250040/NATER/AR1021X-ITM-UB20-S15PXX0000NV2/1) |
 | TI 79C8D7I 65961B3D0 | 1 |  |  |  |
 | SEC 728 B041 KLMAG1JENB SX9HMGKS | 1 | 153FBGA 11.5x13 | Samsung KLMAG1JENB-B041 eMMC 128Gbit, eMMC5.1 | [description](https://www.samsung.com/semiconductor/estorage/emmc/KLMAG1JENB-B041/) |
 | CAXMHY | 1 |  |  |  |
