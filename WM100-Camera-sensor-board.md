@@ -24,7 +24,7 @@ The known variants have only minor differences.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| IMX377 | 1 | 98-pin ceramic | Diagonal 7.81 mm (Type 1/2.3) CMOS Image Sensor with Square Pixel for Color Cameras with 12.35 M effective pixels and 12-bit digital output | [description](https://www.sony-semicon.co.jp/e/products/IS/camera/product.html) |
 
 # Programming
 
