@@ -48,7 +48,9 @@ Each version of the board has capability of soldering two RF last stage amplifie
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| Ambarella H22 | [[m0100\|Firmware m0100]] | Camera capture and encoding. |
+| MIMXRT1061 | [[m0306\|Firmware m0306]] | Flight control. |
+| Atheros AR1021X | [[m0905\|Firmware m0905]] | Wi-Fi transmission. |
 
 # External interfaces
 
