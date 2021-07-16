@@ -36,7 +36,17 @@ Boot partitions (`normal.img`, `recovery.img`) are encrypted with `TBIE` key, an
 
 # OS and Libraries
 
-TODO
+The software is divided into normal part and trusted part. Normal part runs directly on the ARM CPU, while trusted part is executed within hardware-accelerated ARM TrustZone.
+
+## Normal part
+
+This software uses Android-based operating system, stripped to command line level. DJI-specific tools and services are introduced to perform various operations.
+
+## Trusted part
+
+The software is based on [OP-TEE OS](https://optee.readthedocs.io/en/latest/general/about.html) which is stored within boot images (`normal.img`, `recovery.img`).
+
+Since WM230, encryption algorithms are hardware-accelerated using [CryptoCell 310 SDK library](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v12.2.0/lib_cryptocell.html) provided by Nordic Semiconductor.
 
 # Flashing
 
