@@ -40,7 +40,9 @@ Since WM230, the software is divided into normal part and trusted part. Normal p
 
 ### Normal part
 
-This part uses Android-based operating system, stripped to command line level. DJI-specific tools and services are introduced to perform various operations. Some tools, like `dji_fw_verify` (used to verify and decrypt firmware updates), are relaying encryption-related operations to TrustZone.
+The firmware is based on Android, though it is cut down and heavily modified version. Internal 1st stage bootloader is designed to support `IM*H` images, and boot images are supplied in form of such encrypted files. The 2nd stage bootloader is also supplied as `IM*H` image, preceded by public RSA key (`PRAK`) used to sign its header. Note that 1st stage bootloader is not loaded from eMMC - it is within internal ROM of the chip.
+
+User space has the graphical interface part removed, and works like simple Linux distribution. There are several DJI-made native executables and libraries available within the file system. Some of them are running as services, performing designed functions of the module. Some tools, like `dji_fw_verify` (used to verify and decrypt firmware updates), are relaying encryption-related operations to TrustZone.
 
 ### Trusted part
 
