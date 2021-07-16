@@ -30,7 +30,7 @@ The `IM*H` module within FW update package is always encrypted, with AES, using 
 
 Decrypted firmware is a JAR file, which when unzipped reveals typical Android boot images (`normal.img`, `recovery.img`), and a 2nd stage bootloader (`bootarea.img`). It also contains new content for system and vendor partitions, as [sparse filesystem images](https://forum.xda-developers.com/t/dev-sdat2img-1-1-img2sdat-1-7-o-unpack-re-pack-android-dat-files.2978952/) (`*.new.dat`, `*.transfer.list`).
 
-The `bootarea.img` has the bootloader encrypted with `TBIE` key. Like the whole firmware file, it has `IM*H` format, though within the bootloader that part is preceded by a little chunk of unencrypted code.
+The `bootarea.img` has the bootloader encrypted with `TBIE` key. Like the whole firmware file, it has `IM*H` format, though within the bootloader that part is preceded by a little chunk of unencrypted data, usually public part of `PRAK` RSA key.
 
 Boot partitions (`normal.img`, `recovery.img`) are encrypted with `TBIE` key, and have `IM*H` format as well.
 
@@ -40,7 +40,7 @@ Since WM230, the software is divided into normal part and trusted part. Normal p
 
 ### Normal part
 
-The firmware is based on Android, though it is cut down and heavily modified version. Internal 1st stage bootloader is designed to support `IM*H` images, and boot images are supplied in form of such encrypted files. The 2nd stage bootloader is also supplied as `IM*H` image, preceded by public RSA key (`PRAK`) used to sign its header. Note that 1st stage bootloader is not loaded from eMMC - it is within internal ROM of the chip.
+The firmware is based on Android, though it is cut down and heavily modified version. Internal 1st stage bootloader is designed to support `IM*H` images, and boot images are supplied in form of such encrypted files. The 2nd stage bootloader is also supplied as `IM*H` image, preceded by public RSA key used to sign its header. Note that 1st stage bootloader is not loaded from eMMC - it is within internal ROM of the chip.
 
 User space has the graphical interface part removed, and works like simple Linux distribution. There are several DJI-made native executables and libraries available within the file system. Some of them are running as services, performing designed functions of the module. Some tools, like `dji_fw_verify` (used to verify and decrypt firmware updates), are relaying encryption-related operations to TrustZone.
 
