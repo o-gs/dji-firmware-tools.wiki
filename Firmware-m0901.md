@@ -11,10 +11,11 @@
 
 The firmware programs SoC with LTE modem, which handles radio communication (OcuSync) and controls intelligent flight functions (obstacle avoidance). Location of this chip:
 - in WM220, LC1860C SoC is on [[WM220 Core Board A]]
+- in WM100, LC1860C SoC is on [[WM100 Main Processing Core Board]]
 - in WM240, LC1860C SoC is on [[WM240 Core Board]]
 - in other products, the location is unknown
 
-This module flips its number between platforms. On WM220 it's m0801, while on later platforms, it's m0901. The inconsistency happened because [[m0801|Firmware m0801]] was used for different SoC (custom ASIC) in WM230, and then WM240 included both of these chips - so naming from WM230 was retained.
+This module flips its number between platforms. On WM220 and WM100 it's m0801, while on later platforms, it's m0901. The inconsistency happened because [[m0801|Firmware m0801]] was used for different SoC (custom ASIC) in WM230, and then WM240 included both of these chips - so naming from WM230 was retained.
 
 # Purpose
 
