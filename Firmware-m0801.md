@@ -36,17 +36,17 @@ Boot partitions (`normal.img`, `recovery.img`) are encrypted with `TBIE` key, an
 
 # OS and Libraries
 
-The software is divided into normal part and trusted part. Normal part runs directly on the ARM CPU, while trusted part is executed within hardware-accelerated ARM TrustZone.
+Since WM230, the software is divided into normal part and trusted part. Normal part runs directly on the ARM CPU, while trusted part is executed within hardware-accelerated [ARM TrustZone](https://developer.arm.com/ip-products/security-ip/trustzone).
 
-## Normal part
+### Normal part
 
-This software uses Android-based operating system, stripped to command line level. DJI-specific tools and services are introduced to perform various operations.
+This part uses Android-based operating system, stripped to command line level. DJI-specific tools and services are introduced to perform various operations. Some tools, like `dji_fw_verify` (used to verify and decrypt firmware updates), are relaying encryption-related operations to TrustZone.
 
-## Trusted part
+### Trusted part
 
-The software is based on [OP-TEE OS](https://optee.readthedocs.io/en/latest/general/about.html) which is stored within boot images (`normal.img`, `recovery.img`).
+This part is based on [OP-TEE OS](https://optee.readthedocs.io/en/latest/general/about.html) which is stored within boot images (`normal.img`, `recovery.img`).
 
-Since WM230, encryption algorithms are hardware-accelerated using [CryptoCell 310 SDK library](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v12.2.0/lib_cryptocell.html) provided by Nordic Semiconductor.
+Encryption algorithms are hardware-accelerated using [CryptoCell 310 SDK library](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v12.2.0/lib_cryptocell.html) provided by Nordic Semiconductor.
 
 # Flashing
 
