@@ -61,8 +61,8 @@ Variants of the board itself:
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| AR9342 |  |  |
-| STM32F051K8 |  |  |
+| AR9342 | [[m2700\|Firmware m2700]] |  |
+| STM32F051K8 | [[m0600\|Firmware m0600]] |  |
 | BQ24259 |  |  |
 
 # External interfaces
