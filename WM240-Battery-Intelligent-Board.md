@@ -40,7 +40,7 @@ There are multiple versions of the board.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| BQ9003 |  | Battery control chip; it has firmware, but that is not publicly available. |
+| BQ9003 | [[m1100\|Firmware m1100]] | Battery Management System chip firmware. |
 
 # External interfaces
 
