@@ -9,8 +9,12 @@
 
 # Target
 
-The module programs application part of battery micro-controller. Location of this chip:
-- in P3X, P3S, P3C and P3XW, it is on [[P3 Battery Intelligent board]]
+The module contains battery firmware. Depending on hardware generation, the module programs either the Battery Management System chip itself, or application part of a small micro-controller connected to the BMS chip.
+
+When a platform supports several types of batteries, or firmware for both BMS and uC is provided, then more `m11??` modules can exist.
+
+Location of target chip:
+- in P3X, P3S, P3C and P3XW, the target MSP430 uC is on [[P3 Battery Intelligent board]]
 - in other products, it is also within case containing battery cells
 
 # Purpose
