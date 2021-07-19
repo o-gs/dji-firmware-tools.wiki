@@ -15,11 +15,26 @@ When a platform supports several types of batteries, or firmware for both BMS an
 
 Location of target chip:
 - in P3X, P3S, P3C and P3XW, the target MSP430 uC is on [[P3 Battery Intelligent board]]
+- in WM240, the target MSP430 uC is on [[WM220 Battery Intelligent Board]]
+- in WM610, the target MSP430 uC is on [[WM610_TB47 Battery Intelligent board]]
+- in WM240, the target BQ9003 BMS is on [[WM240 Battery Intelligent Board]]
 - in other products, it is also within case containing battery cells
 
 # Purpose
 
-The programming monitors the battery by reading temperature sensor and measuring cell voltages. It also remembers history of the battery, like the amount of discharges. These information are sent on request to the flight controller via serial interface.
+The Battery Management System chip monitors the battery, gathers information about its state and statistics, controls its turning on an off, as well as controls the charging process and cells balancing.
+
+To allow turning the battery on and off, the BMS is connected to high power MOSFET transistors which allow to switch access to battery cells. When the battery is switched on, or when charging voltage is detected and the cells can accept charge, the BMS closes the MOSFETs. When there is danger of over-discharge, or measured values suggest that the battery is damaged - BMS will open the MOSFETs, cutting off power (it register either recoverable failure or permanent failure when doing so).
+
+To help with monitoring battery state, temperature sensor touches the cells. Based on it, and current flow measurements, BMS chip estimates temperatures of single cells, as well as temperature of electronics. The temperature status is shared with the connected device, and when temperature reaches dangerous levels, BMS chip cuts off the power.
+
+To make the battery cells store the same amounts of charge, a balancer circuit is also included. It forces the cells to charge evenly, by routing some of the charging current outside of cells which report highest voltage.
+
+To limit the amount of hydrogen released from electrolyte of lithium-polymer cells, such batteries also have a discharge circuit. When the battery is kept fully charged for too long, the BMS chip connects internal load to the battery, discharging it to 50%.
+
+To share battery state and statistics, the BMS chip sends reports to its SMBus interface. These include current alarms, current state of charge, but also long term usage statistics like the amount of discharges since the battery was produced.
+
+Depending on platform, SMBus interface is either directly accessible on battery contacts, or the state and statistics information is sent to small micro-controller which on request routes the data further to the flight controller via serial interface.
 
 # Versions
 
