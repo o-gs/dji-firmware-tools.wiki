@@ -62,7 +62,7 @@ Platforms which have BMS firmware unmodified (as released by Texas Instruments),
 
 ### Structure of BMS firmware
 
-TODO
+The unencrypted firmware data consists of 34-byte packets which update the Instruction Flash of BMS using SMBus. Each packet has 5-byte header and 1-byte footer, the rest is the data actually written.
 
 ### Structure of uC firmware
 
