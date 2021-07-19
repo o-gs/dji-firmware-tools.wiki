@@ -72,7 +72,15 @@ The binary was most likely generated using [IAR Embedded Workbench](https://www.
 
 # OS and Libraries
 
-TODO
+Different software is used within MBS chip and the additional uC.
+
+### OS and Libs in BMS firmware
+
+The firmware is based on SDK provided by Texas Instruments. Platforms which do not use additional uC, have some new SMBus commands added and some functionalities altered. The BQ firmware SDK is provided by TI only to selected business partners under strict NDA.
+
+### OS and Libs in uC firmware
+
+The firmware uses Kinetis Software Development Kit v1.2.0. It incorporated drivers for KL26Z4 clock, UART, TPM and PIT driver.
 
 # Flashing
 
