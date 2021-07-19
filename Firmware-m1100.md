@@ -32,7 +32,7 @@ To make the battery cells store the same amounts of charge, a balancer circuit i
 
 To limit the amount of hydrogen released from electrolyte of lithium-polymer cells, such batteries also have a discharge circuit. When the battery is kept fully charged for too long, the BMS chip connects internal load to the battery, discharging it to 50%.
 
-To share battery state and statistics, the BMS chip sends reports to its SMBus interface. These include current alarms, current state of charge, but also long term usage statistics like the amount of discharges since the battery was produced.
+To share battery state and statistics, the BMS chip sends reports to its SMBus interface. These include active alarms, current state of charge, but also long-term usage statistics like the amount of discharges since the battery was produced.
 
 Depending on platform, SMBus interface is either directly accessible on battery contacts, or the state and statistics information is sent to small micro-controller which on request routes the data further to the flight controller via serial interface.
 
@@ -57,6 +57,8 @@ There are multiple versions, always unencrypted.
 | 03.09.0000 | MATRICE100_FW_V01.03.01.00_pc  MATRICE100_FW_V01.03.02.55_pc  WM610_FC350Z_FW_V01.09.01.40  WM610_FC550_FW_V01.08.00.92  WM610_FW_V01.08.00.92 | 2016-03-24 ... 2016-11-09 |  |
 
 # Structure
+
+Platforms which have BMS firmware unmodified (as released by Texas Instruments), use the additional micro-controller to introduce DJI-specific behaviors to the battery. Since Spark, DJI introduces such changes directly to BMS firmware, so additional micro-controller is rarely required.
 
 TODO
 
