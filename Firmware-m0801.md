@@ -14,7 +14,7 @@ The firmware programs SoC which handles video encoding and flight control. Locat
 - in WM240, H3 Eagle SoC is on [[WM240 Core Board]]
 - in other products, the location is unknown
 
-Note that within WM220, the m0801 module identifier is used to store something different - there's [[m0901|Firmware m0901]] instead. So the information on this page does not apply to WM220.
+Note that within WM220 and WM100, the m0801 module identifier is used to store something different - there's [[m0901|Firmware m0901]] instead. So the information on this page does not apply to these platforms.
 
 # Purpose
 
@@ -50,7 +50,7 @@ This part is based on [OP-TEE OS](https://optee.readthedocs.io/en/latest/general
 
 Encryption algorithms are hardware-accelerated using [CryptoCell 310 SDK library](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v12.2.0/lib_cryptocell.html) provided by Nordic Semiconductor.
 
-The Normal part sends commands to Trusted Part using Secure Monitor Calls. Besides generic OP-TEE commands, the firmware also defines few custom commands.
+The Normal part sends commands to Trusted Part using Secure Monitor Calls. Besides generic SMC commands from OP-TEE, the DJI firmware also defines few custom commands.
 
 # Flashing
 
