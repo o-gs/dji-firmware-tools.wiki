@@ -240,6 +240,7 @@ Known boards of DJI Mavic Mini (WM160) are listed below:
 | [[Gimbal roll/pitch motor driver board\|WM160 Gimbal Roll Pitch motor driver board]] | | gimbal w/camera   | Mini, Mini 2 |
 | [[Gimbal yaw motor driver board\|WM160 Gimbal Yaw motor driver board]] | | gimbal w/camera   | Mini, Mini 2 |
 | [[RC Main board\|MR1S Main board]]                     |             | remote controller | Mavic Mini |
+| [[Battery Intelligent board\|WM160 Battery Intelligent Board]] |     | battery           | Mavic Mini |
 
 ## Mini 2
 Known boards of DJI Mini 2 (WM161) are listed below:

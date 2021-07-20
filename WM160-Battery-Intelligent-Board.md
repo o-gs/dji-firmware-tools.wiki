@@ -12,7 +12,7 @@
 
 TODO
 
-DJI Intelligent Flight Battery for XXX is a 3850mAh, 15.4V LiPo-4s battery, supporting up to 31 minutes of flight time. The battery also has built-in sensors and LEDs which let you know the status and remaining power. It contains automatic discharge feature to avoid swelling (fully charged LiPo cells release hydrogen), and Permanent Failure feature which disables the battery in case of damage or unexpected behavior of cells.
+DJI Intelligent Flight Battery for Mavic Mini is a 2400mAh, 7.2V LiIon-2s battery, supporting up to 30 minutes of flight time. The battery also has built-in sensors which let you know the status and remaining power. It contains Permanent Failure feature which disables the battery in case of damage or unexpected behavior of cells.
 
 The battery management system chip (TI BQ9003) communicates with FC directly, through [Smart Battery System protocol](https://en.wikipedia.org/wiki/Smart_Battery_System), with some small modifications introduced by DJI.
 
@@ -24,7 +24,7 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-TODO |  |
+| TODO |  |
 
 # Parts
 
