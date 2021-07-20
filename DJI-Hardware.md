@@ -127,6 +127,7 @@ Known boards of DJI Phantom 4 (sometimes called Ph4 Standard) are listed below:
 | [[RC Main board\|GL300 Main board]]                    | P4-18       | remote controller | Ph3 Pro/Adv, Ph4 |
 | [[RC Interface board\|GL300 Interface board]]          | P4-18       | remote controller | Ph3 Pro/Adv, Ph4 |
 | [[RC 5G8 RF board\|GL300 5G8 RF board]]                | P4-18       | remote controller | Ph3 Pro/Adv, Ph4 |
+| [[Battery Intelligent board\|WM330 Battery Intelligent Board]] |     | battery           | Ph3 Pro/Adv, Ph4 |
 
 ## Inspire 1
 Known boards of DJI Inspire 1 (WM610) are listed below:
