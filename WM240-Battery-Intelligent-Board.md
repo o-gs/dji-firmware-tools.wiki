@@ -10,7 +10,7 @@
 
 # Function
 
-DJI Intelligent Flight Battery for Mavic is a 3850mAh, 15.4V LiPo-4s battery, supporting up to 31 minutes of flight time. The battery also has built-in sensors and LEDs which let you know the status and remaining power. It contains automatic discharge feature to avoid swelling (fully charged LiPo cells release hydrogen), and Permanent Failure feature which disables the battery in case of damage or unexpected behavior of cells.
+DJI Intelligent Flight Battery for Mavic 2 is a 3850mAh, 15.4V LiPo-4s battery, supporting up to 31 minutes of flight time. The battery also has built-in sensors and LEDs which let you know the status and remaining power. It contains automatic discharge feature to avoid swelling (fully charged LiPo cells release hydrogen), and Permanent Failure feature which disables the battery in case of damage or unexpected behavior of cells.
 
 The battery management system chip (TI BQ9003) communicates with FC directly, through [Smart Battery System protocol](https://en.wikipedia.org/wiki/Smart_Battery_System), with some small modifications introduced by DJI.
 
@@ -35,7 +35,7 @@ There are multiple versions of the board.
 | 102 | 1 | | SMD Resistors |  |
 | 2m0 | 2 | | SMD Resistors |  |
 | CD | 1 | |  |  |
-| CON | 1 | | MSD-DB05M-10P, MISTA Pitch 2.5mm 10Pin connector |  |
+| CON | 1 | | MSD-DB05F-10P, MISTA Pitch 2.5mm 10Pin connector | [description](http://www.mista-connector.com/pd.jsp?id=8) |
 
 # Programming
 
