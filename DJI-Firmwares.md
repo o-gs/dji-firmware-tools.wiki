@@ -10,7 +10,7 @@ Known firmware modules for DJI products are listed below:
 | [[m0605\|Firmware m0605]] |  | C1_FW | Radio |
 | [[m0700\|Firmware m0700]] | [[WM321 Gimbal top board]] | P3C_FW | Wi-Fi host |
 | [[m0800\|Firmware m0800]] | [[WM320 Gimbal top board]] | OSMO_FC550R_FW, OSMO_FC550_FW, OSMO_FW, P3X_FW, WM610_FC550_FW, WM610_FW | FPV feed in P3X |
-| [[m0801\|Firmware m0801]] | [[WM240 Core Board]] |  |  |
+| [[m0801\|Firmware m0801]] | [[WM230 Main Core Processor board]], [[WM240 Core Board]] |  |  |
 | [[m0802\|Firmware m0802]] | [[WM220 Core Board A]] [[WM004 Main Processing Core Board]] |  | Collision avoidance and sensory support for intelligent flight |
 | [[m0803\|Firmware m0803]] | [[WM220 Core Board A]] |  |  |
 | [[m0804\|Firmware m0804]] | [[WM220 Core Board A]] |  |  |
