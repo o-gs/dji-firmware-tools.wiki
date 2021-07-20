@@ -35,6 +35,7 @@ There are multiple versions of the board.
 | 102 | 1 | | SMD Resistors |  |
 | 2m0 | 2 | | SMD Resistors |  |
 | CD | 1 | |  |  |
+| CON | 1 | | MSD-DB05M-10P, MISTA Pitch 2.5mm 10Pin connector |  |
 
 # Programming
 
