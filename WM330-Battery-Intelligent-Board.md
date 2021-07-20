@@ -10,9 +10,7 @@
 
 # Function
 
-TODO - verify
-
-DJI Intelligent Flight Battery for Mavic is a 3830mAh, 11.4V LiPo-3s battery, supporting up to 27 minutes of flight time. The battery also has built-in sensors and bright LEDs that let you know the status and remaining power. It contains automatic discharge feature to avoid swelling (fully charged LiPo cells release hydrogen), and Permanent Failure feature which disables the battery in case of damage or unexpected behavior of cells.
+DJI Intelligent Flight Battery for Phantom 4 is a 5870mAh, 15.2V LiPo-4s battery, supporting up to 28 minutes of flight time. The battery also has built-in sensors and bright LEDs that let you know the status and remaining power. It contains automatic discharge feature to avoid swelling (fully charged LiPo cells release hydrogen), and Permanent Failure feature which disables the battery in case of damage or unexpected behavior of cells.
 
 The battery management system chip (TI BQ30Z55) is queried for data by a small micro-controller (TI MSP430) through a [Smart Battery System protocol](https://en.wikipedia.org/wiki/Smart_Battery_System). That micro-controller sends updates to the FC in regard to current battery status.
 
@@ -24,15 +22,17 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| P01690.06 |  |
+| P01438.06 |  |
 
 # Parts
 
-## Version P01690.06 components
+## Version P01438.06 components
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| CON | 1 | | MSD-DB01F-10P, MISTA 10A pitch 2.5mm 10 pin connector | [description](http://www.mista-connector.com/pd.jsp?id=9) |
+| MSP430G2755 | 1 |  | Texas Instruments MSP430 MCU is used to control the battery and external interfaces. | [description](http://www.ti.com/microcontrollers/msp430-ultra-low-power-mcus/overview.html) [datasheet](http://www.ti.com/lit/ds/symlink/msp430g2755.pdf) |
+| BQ30Z55 | 1 |  | Integrated 2-Series, 3-Series, and 4-Series Li-Ion or Li-Polymer Cell Battery Pack Manager and Protection | [applc.note](http://www.ti.com/lit/ug/sluu516/sluu516.pdf) |
+| 10-slab EXT PWR | 1 | | MSD-DB01F-10P, MISTA 10A pitch 2.5mm 10 pin connector | [description](http://www.mista-connector.com/pd.jsp?id=9) |
 
 # Programming
 
@@ -55,7 +55,16 @@ Here is the connector pinout:
 
 | Pin | Function |
 | --- | --- |
-| 1 | unkn? |
+| 1 | UART_RX/UART_TX? |
+| 2 | GND |
+| 3 | GND |
+| 4 | PACK+ |
+| 5 | PACK+ |
+| 6 | PACK+ |
+| 7 | PACK+ |
+| 8 | GND |
+| 9 | GND |
+| 10 | UART_TX/UART_RX? |
 
 # Service interfaces
 
@@ -67,7 +76,13 @@ The following service pads exist on this board:
 
 # Board view
 
-TODO
+Top of a P01438.06 board:
+
+[![WM330 Battery Intelligent board v6 top](WM330-photos/WM330-Battery-Intellig-boardv6b-top-mq.jpg)](WM330-photos/WM330-Battery-Intellig-boardv6b-top.png)
+
+Bottom of the P01438.06 board:
+
+[![WM330 Battery Intelligent board v6 bottom](WM330-photos/WM330-Battery-Intellig-boardv6b-btm-mq.jpg)](WM330-photos/WM330-Battery-Intellig-boardv6b-btm.png)
 
 # Schematics
 
