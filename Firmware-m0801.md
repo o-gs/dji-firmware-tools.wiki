@@ -50,6 +50,8 @@ This part is based on [OP-TEE OS](https://optee.readthedocs.io/en/latest/general
 
 Encryption algorithms are hardware-accelerated using [CryptoCell 310 SDK library](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v12.2.0/lib_cryptocell.html) provided by Nordic Semiconductor.
 
+The Normal part sends commands to Trusted Part using Secure Monitor Calls. Besides generic OP-TEE commands, the firmware also defines few custom commands.
+
 # Flashing
 
 TODO
