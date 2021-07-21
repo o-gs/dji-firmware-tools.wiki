@@ -24,11 +24,11 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| PP001970.02 |  |
 
 # Parts
 
-## Version PP000062.05 components
+## Version PP001970.02 components
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
@@ -59,7 +59,13 @@ The following service pads exist on this board:
 
 # Board view
 
-TODO
+Top of a PP001970.02 board:
+
+[![WM160 Battery Intelligent board v2 top](WM160-photos/WM160-Battery-Intellig-boardv2a-top-mq.jpg)](WM160-photos/WM160-Battery-Intellig-boardv2a-top.png)
+
+Bottom of the PP001970.02 board:
+
+[![WM160 Battery Intelligent board v2 bottom](WM160-photos/WM160-Battery-Intellig-boardv2a-btm-mq.jpg)](WM160-photos/WM160-Battery-Intellig-boardv2a-btm.png)
 
 # Schematics
 
