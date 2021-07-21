@@ -52,7 +52,7 @@ Encryption algorithms are hardware-accelerated using [CryptoCell 310 SDK library
 
 The Normal part sends commands to Trusted Part using Secure Monitor Calls. Besides generic SMC commands from OP-TEE, the DJI firmware also defines few custom commands.
 
-Trusted Applications running within the TrustZone are in standard TA format, but wrapped with `IMaH` header and encrypted. The application loading function decrypts the TA file automatically before execution.
+[Trusted Applications](https://optee.readthedocs.io/en/latest/architecture/trusted_applications.html) running within the TrustZone are in standard TA format, but wrapped with `IMaH` header and encrypted. The application loading function decrypts the TA file automatically before execution.
 
 # Flashing
 
