@@ -18,7 +18,7 @@ Note that within WM220 and WM100, the m0801 module identifier is used to store s
 
 # Purpose
 
-The module contains programming of a SoC which handles image sensor and video encoding, but also flight control. Additionally, it uses TrustZone to (semi)securely store cryptographic keys, and is the component which controls firmware update process on the drone.
+The module contains programming of a SoC which handles image sensor and video encoding, but also flight control. Additionally, it uses TrustZone to (semi)securely store cryptographic keys, and is the component which controls firmware update process of the drone.
 
 # Versions
 
