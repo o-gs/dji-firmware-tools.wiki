@@ -59,6 +59,10 @@ Several versions of the module are known.
 | V5' | 1 |  |  |  |
 | LM965 | 1 |  | Barely readable |  |
 | 1D011H TI 758 | 1 |  |Barely readable   |  |
+| 50-pin FPC CON | 2 |  | Flexible Printed Circuit Connectors, first for rear sensors, second for GPS |  |
+| 24-pin FPC CON | 2 |  | Flexible Printed Circuit Connectors, for two down-facing cameras |  |
+| 40-pin FPC CON | 2 |  | Flexible Printed Circuit Connectors, first for gimbal with camera, second for SD-card, USB, bottom lights and IR sensor |  |
+| 34-pin FPC CON | 1 |  | Flexible Printed Circuit Connector, for ESC and power board |  |
 
 # Programming
 
@@ -71,7 +75,13 @@ Several versions of the module are known.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| 50-pin FPC CON | Inter-board connection to rear sensors module |  |
+| 50-pin FPC CON | Inter-board connection to GPS Module board |  |
+| 24-pin FPC CON | Connection to rear down-facing camera |  |
+| 24-pin FPC CON | Connection to front down-facing camera |  |
+| 40-pin FPC CON | Inter-board connection to gimbal with camera |  |
+| 40-pin FPC CON | Inter-board connection to bottom board with SD-card, USB, bottom lights and IR sensor |  |
+| 34-pin FPC CON | Inter-board connection to ESC and power board |  |
 
 # Service interfaces
 
