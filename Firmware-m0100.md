@@ -279,6 +279,22 @@ Specific service pads can be found on the page for specific [target board](#targ
 A typical boot sequence which can be seen on the U0 interface is as follows:
 
 ```
+---------------------------------------------
+    Cortex Boot-Up Success
+
+Cortex freq: 504000000
+ARM    freq: 17600000
+DDR    freq: 396000000
+Core   freq: 216000000
+iDSP   freq: 264000000
+AXI    freq: 168000000
+AHB    freq: 108000000
+APB    freq: 54000000
+UART   freq: 1846153
+SD0    freq: 24000000
+SD1    freq: 24000000
+---------------------------------------------
+...
 Start WDT timer OK.
 Magic: 0x87651234 0x4 0x789aedcf
 System WARM boot.
@@ -294,6 +310,7 @@ Detecting done ......
 [00000822][CA9_0] start to check media
 [00000829][CA9_0] AmbaSD_InitCard - SD_CARD OK
 ```
+The "Cortex Boot-Up Success" table is often repeated a few times - this is normal.
 
 Transmission configuration is 115200 8N1.
 
