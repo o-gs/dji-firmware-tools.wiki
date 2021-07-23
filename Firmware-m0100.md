@@ -193,7 +193,7 @@ Ambarella `sys` component shell log can be enabled by creating an empty file "0x
 [00000116][CA9_0] [DJI_UST] DjiUstModeDialSet: Start setting, id=33.
 [00000116][CA9_0] [DJI_UST] DjiUstModeDialSet: End setting, id=33.
 [00000116][CA9_0] AmbaPref Load done
-[...]
+...
 *****************************************************************
 *                                                               *
 *                        AmbaShell ;)                           *
@@ -273,6 +273,8 @@ Note that this is `sys` component log - it shows RTOS boot, not Linux boot.
 ## Debug serial interface U0
 
 The serial interface can be used to access the Ambarella `sys` component shell.
+
+Specific service pads can be found on the page for specific [target board](#target).
 
 A typical boot sequence which can be seen on the U0 interface is as follows:
 
