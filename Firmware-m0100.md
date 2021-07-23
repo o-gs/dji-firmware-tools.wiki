@@ -18,7 +18,7 @@ The module programs application part of Ambarella A9SE firmware. Location of thi
 
 # Purpose
 
-The Ambarella firmware does RAW image processing and then encoding of the video and photos to be saved on the SD card. On lower tier platforms, this firmware contains a secondary processing pipeline which prepares low-bandwidth video stream to be sent to the remote controller for FPV functionality (ie in P3C).
+The Ambarella firmware does RAW image processing and then encoding of the video and photos to be saved on the SD card. On lower tier platforms, this firmware contains a secondary processing pipeline which prepares low-bandwidth video stream to be sent to the remote controller for FPV functionality (ie. in P3C).
 
 # Versions
 
@@ -106,14 +106,14 @@ The unencrypted firmware is an Ambarella firmware container, and it contains sev
 * ```lnx``` - Linux Kernel - Linux boot partition containing the kernel. The Linux is used to boot the second ARM core.
 * ```rfs``` - Linux Root FS - Contains a disk image in UBI FS partition format. [Unsorted Block Image File System](https://en.wikipedia.org/wiki/UBIFS) is specifically designed for NAND flash memory, and can be mounted using NAND simulation. 
 
-Examples for each of these partiton, and their creation method, is included in Ambarella SDK.
+Examples for each of these partitions, and their creation method, is included in Ambarella SDK.
 
 # OS and Libraries
 
 Different partitons of the Ambarella firmware are based on different OSes and technologies:
-* ```lnx```, ```rfs``` - These partitions make up the Linux part of the firmware. In most cameras based on Ambarella A9, it is used to control the internal LCD display, switch options and show preview. It is a simple Linux distribution provided within Ambarella SDK.
-* ```sys``` - The ARM binary within this image uses [ThreadX RTOS](https://en.wikipedia.org/wiki/ThreadX). It is responsible of writing data to SD card, it also controls firmware updates in case a new firmware is found on the card during startup.
-* ```dsp_fw``` - The DSP binary format is not known in detail.
+* `lnx`, `rfs` - These partitions make up the Linux part of the firmware. In most cameras based on Ambarella A9, it is used to control the internal LCD display, switch options and show preview. It is a simple Linux distribution provided within Ambarella SDK.
+* `sys` - The ARM binary within this image uses [ThreadX RTOS](https://en.wikipedia.org/wiki/ThreadX). It is responsible of writing data to SD card, it also controls firmware updates in case a new firmware is found on the card during startup.
+* `dsp_fw` - The DSP binary format is not known in detail.
 
 # Flashing
 
@@ -121,13 +121,13 @@ Since this firmware is used on many various products, some of the flashing metho
 
 ## By official package in camera
 
-This method requires the current ```sys``` partition firmware be in working order, as it will be responsible on performing the update.
+This method requires the current `sys` partition firmware be in working order, as it will be responsible on performing the update.
 
 See [[Flashing firmware via SD-card by official package in camera|Flashing-firmware-via-SD-card#by-official-package-in-camera]] for details.
 
 ## By firmware module in camera
 
-This method requires the current ```sys``` partition firmware be in working order, as it will be responsible on performing the update. It also works properly only if the new firmware is unencrypted.
+This method requires the current `sys` partition firmware be in working order, as it will be responsible on performing the update. It also works properly only if the new firmware is unencrypted.
 
 See [[Flashing firmware via SD-card by firmware module in camera|Flashing-firmware-via-SD-card#by-firmware-module-in-camera]] for details.
 
@@ -152,8 +152,49 @@ The SD-card connected to Ambarella chip has several uses:
 * can [[update firmware of the whole drone or separate modules|Flashing-firmware-via-SD-card]]
 * stores camera related logs (firmware update log and camera shell log)
 
-Ambarella ```sys``` component shell log can be enabled by creating an empty file "0x40003000.dji" on the sd-card root. The result will be creation of "CameraLogCur.log" in the hidden ```MISC``` folder, which will look similar to the log shown below:
-<pre>*****************************************************************
+Ambarella `sys` component shell log can be enabled by creating an empty file "0x40003000.dji" on the sd-card root. The result will be creation of "CameraLogCur.log" in the hidden `MISC` folder, which will look similar to the log shown below:
+
+```
+[00000002][CA9_0] [Version 1.0.11824], Oct 16 2015, 14:06:35
+
+[00000002][CA9_0] ----------------AmbaDSP_TotalUsedNonCachedMem = 513MB
+[00000002][CA9_0] ----------------AmbDSP_UserCameraModeBufSize = 174MB
+[00000002][CA9_0] [DJI firmware version] v01.30.5036
+
+[00000002][CA9_0] ********** Wake Up REASON **********
+[00000002][CA9_0] Wake-Up by Alarm.
+[00000002][CA9_0] ************************************
+[00000002][CA9_0] *********** RESET REASON ***********
+[00000002][CA9_0] 0: Power off reset.
+[00000002][CA9_0] 1: Power off reset.
+[00000002][CA9_0] 2: Power off reset.
+[00000002][CA9_0] 3: Power off reset.
+[00000002][CA9_0] 4: Power off reset.
+[00000002][CA9_0] ************************************
+[00000011][CA9_0] ROM (0): initialized
+[00000012][CA9_0] ROM (1): initialized
+[00000022][CA9_0] current RetryCnt :5
+[00000023][CA9_0] [DJI_LED] DjiLedInit: Led init Start.
+[00000023][CA9_0] [DJI_LED] DjiLedInit: Led init OK.
+[00000023][CA9_0] [DJI_MIS] DjiMiscInit: Misc init start.
+[00000023][CA9_0] [DJI_MIS] DjiMiscInit: Misc init OK.
+[00000023][CA9_0] [DJI_MIS] DjiRTCInit: RTC init start.
+[00000061][CA9_0] [DjiRTCInit] current time:2014.01.01 - 00:00:00 
+[00000061][CA9_0] [DJI_MIS] DjiRTCInit: RTC init OK.
+[00000061][CA9_0] [DJI_UST] DjiUstInit: User setting init start.
+[00000081][CA9_0] [DJI_UST] DjiUstInit: User setting init OK.
+[00000082][CA9_0] Amba NFTL Init Lock 'NFTL_ID_STORAGE'
+[00000116][CA9_0] DjiOpModeInit: OpMode value(7) unsupport, set to capture mode.
+[00000116][CA9_0] [DJI_UST] DjiUstOpModeSet: Setting value(0).
+[00000116][CA9_0] [DJI_UST] DjiUstOpModeSet: Start setting, id=29.
+[00000116][CA9_0] [DJI_CMM] DjiCmmOpModeSwitchInner: Operation mode(0) is not actually switched.
+[00000116][CA9_0] [DJI_UST] DjiUstOpModeSet: End setting, id=29.
+[00000116][CA9_0] [DJI_UST] DjiUstModeDialSet: Setting value(1).
+[00000116][CA9_0] [DJI_UST] DjiUstModeDialSet: Start setting, id=33.
+[00000116][CA9_0] [DJI_UST] DjiUstModeDialSet: End setting, id=33.
+[00000116][CA9_0] AmbaPref Load done
+[...]
+*****************************************************************
 *                                                               *
 *                        AmbaShell ;)                           *
 *                                                               *
@@ -224,15 +265,19 @@ a:\> [00000013][CA9_0] DRAM Clk 396000000
 [00010740][CA9_0] DjiSysBootUpTaskEntry[L530]: [DJI system boot up] Done.
 
 [00010740][CA9_0] DjiBoardCheckInit[L1532]: Dji Board Check Init Begin
-[00010742][CA9_0] DjiMsgPktAssemble[L856]: DjiMsgPktAssemble: Invalid SOF! SOF[0x00]</pre>
+[00010742][CA9_0] DjiMsgPktAssemble[L856]: DjiMsgPktAssemble: Invalid SOF! SOF[0x00]
+```
+
+Note that this is `sys` component log - it shows RTOS boot, not Linux boot.
 
 ## Debug serial interface U0
 
-The serial interface can be used to access the Ambarella ```sys``` component shell.
+The serial interface can be used to access the Ambarella `sys` component shell.
 
 A typical boot sequence which can be seen on the U0 interface is as follows:
 
-<pre>Start WDT timer OK.
+```
+Start WDT timer OK.
 Magic: 0x87651234 0x4 0x789aedcf
 System WARM boot.
 Detecting done ......
@@ -246,7 +291,7 @@ Detecting done ......
 [00000803][CA9_0] SDCalcClk for SD card initiation:: Actual Clk = 140625, pCLK = 128
 [00000822][CA9_0] start to check media
 [00000829][CA9_0] AmbaSD_InitCard - SD_CARD OK
-</pre>
+```
 
 Transmission configuration is 115200 8N1.
 
