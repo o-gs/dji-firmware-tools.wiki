@@ -24,7 +24,7 @@ The known variants have only minor differences.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| 30-pin CON | 1 | 13.9x2.6mm | Hirose DF56C-30S-0.3V; 30-pin straight SMT connector, pitch 0.3mm, for micro-coaxial cable | [description](https://www.hirose.com/product/p/CL0662-5616-0-51) |
 
 # Programming
 
