@@ -34,6 +34,10 @@ The `bootarea.img` has the bootloader encrypted with `TBIE` key. Like the whole 
 
 Boot partitions (`normal.img`, `recovery.img`) are encrypted with `TBIE` key, and have `IM*H` format as well.
 
+### Keys derivation
+
+Encryption keys, like in all DJI products, are identified by four-byte character code, comprising of English letters. Production keys have the letters in upper case. Most of the keys is derived within TrustZone, using CryptoCell algorithms, from several input character arrays, including: master key, public part of `PRAK` RSA key, and a string containing short description of the key. Not all of the information required to derive a key is included in the `TZOS` binary available within boot partitions.
+
 # OS and Libraries
 
 Since WM230, the software is divided into normal part and trusted part. Normal part runs directly on the ARM CPU, while trusted part is executed within hardware-accelerated [ARM TrustZone](https://developer.arm.com/ip-products/security-ip/trustzone).
@@ -52,7 +56,7 @@ Encryption algorithms are hardware-accelerated using [CryptoCell 310 SDK library
 
 The Normal part sends commands to Trusted Part using Secure Monitor Calls. Besides generic SMC commands from OP-TEE, the DJI firmware also defines few custom commands.
 
-[Trusted Applications](https://optee.readthedocs.io/en/latest/architecture/trusted_applications.html) running within the TrustZone are in standard TA format, but wrapped with `IMaH` header and encrypted. The application loading function decrypts the TA file automatically before execution.
+[Trusted Applications](https://optee.readthedocs.io/en/latest/architecture/trusted_applications.html) running within the TrustZone are in standard TA format, but wrapped with `IM*H` header and encrypted. The application loading function decrypts the TA file automatically before execution.
 
 # Flashing
 
