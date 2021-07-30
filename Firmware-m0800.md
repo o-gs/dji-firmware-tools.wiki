@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -83,6 +84,10 @@ Map of the flash memory in oldest product, FC200 camera from P2V:
 | 0be0000 | Old filesystem | Part of old, damaged UbiFS filesystem |
 | 1280000 | Root Filesystem | ubifs-partition.ubi; Linux Root Filesystem, using UbiFS; contains kernel modules, tools and applications |
 | 7f00000 | End of flash | also end of Root Filesystem partition |
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

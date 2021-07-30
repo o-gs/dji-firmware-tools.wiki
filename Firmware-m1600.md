@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -32,6 +33,10 @@ All the published versions are without encryption.
 The unencrypted firmware is very short, as the Cypress chip it programs contains only a very simple 8051 like micro-controller.
 
 It contains a UTF-16 string `EX-USB_FX2` marking the Cypress SDK used.
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

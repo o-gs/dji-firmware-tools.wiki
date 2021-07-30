@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -52,6 +53,10 @@ There are multiple versions, usually encrypted.
 The unencrypted firmware in most platforms has 64-byte header, mostly filled with zeros. The header starts with `7F 00`, then contains 32-bit firmware version marking, followed by release number (an integer which increases with each firmware release).
 
 After the header, code part starts. That code is loaded at constant offset by a bootloader which resides in ROM programmed during chip production.
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

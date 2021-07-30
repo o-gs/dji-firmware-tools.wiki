@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -32,6 +33,10 @@ There are multiple versions, always unencrypted.
 # Structure
 
 The module contains the FPGA [bitstream](https://en.wikipedia.org/wiki/Bitstream) in a format proprietary to Altera FPGAs.
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

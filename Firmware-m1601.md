@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -33,6 +34,10 @@ There are multiple versions, always unencrypted.
 All the published versions are without encryption.
 
 The unencrypted firmware is a Cypress format firmware package. This can be verified by magic value of "CY" at the beginning of firmware file.
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

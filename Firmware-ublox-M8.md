@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -31,6 +32,10 @@ All P3X and P3S drones were produced with v2.01 firmware.
 # Structure
 
 The firmware is uncompressed and unencrypted. It starts with a header recognized by "UBX" magic value which contains parameters for the Flash Firmware Update Tool.
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

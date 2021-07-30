@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -29,6 +30,10 @@ TODO
 The firmware comes in a Myriad 2 specific container, with magic FourCC identifier `MA2x`. Within other Myriad 2 firmware packages, such files typically have `mvcmd` extension. They are generated using `moviConvert` tool from _Myriad Development Kit_.
 
 While typically `mvcmd` files are plaintext code and data, for DJI firmwares the content is encrypted.
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

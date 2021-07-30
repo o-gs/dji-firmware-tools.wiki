@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -35,6 +36,10 @@ All the known firmwares are encrypted, using the standard Dji Container encrypti
 The unencrypted firmware is a memory image of ARM binary. During startup, it is being loaded into memory at address 0x20000000 and executed by a first stage loader. Such memory images are usually prepared by first linking the file with all libraries, and then using ```objcopy -O binary``` to get the final file without ELF header. The ELF header can be re-created if the address and boundaries of sections are known.
 
 The binary was most likely generated using [IAR Embedded Workbench](https://www.iar.com/iar-embedded-workbench/#!?architecture=Arm).
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

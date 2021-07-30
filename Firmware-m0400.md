@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -85,6 +86,10 @@ The unencrypted firmware is a memory image of ARM binary. During startup, it is 
 
 Base address is:
 - 0x08008000 in P3X and P3S
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

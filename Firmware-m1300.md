@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -78,6 +79,10 @@ mtdparts</pre>
 ## RockChip firmware
 
 The module is a container with `RKFW` magic fourcc in header. After [extracrtion](https://github.com/neo-technologies/rkflashtool/), standard Android update files are revealed: `loader.bin`, `boot.img` for initial booting, and `system.img`, `recovery.img`, `misc.img` Android partitions for OS startup.
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

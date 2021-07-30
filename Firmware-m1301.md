@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -52,6 +53,10 @@ The files included in firmware update are written in appropriate places of the 1
 | 0580000 | Kernel | uImage; the Linux Kernel normally used for booting |
 | 09c0000 | Root Filesystem | ubifs-partition.ubi; Linux Root Filesystem, using UbiFS; contains kernel modules, tools and applications |
 | 7f00000 | End of flash | also end of Root Filesystem partition |
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

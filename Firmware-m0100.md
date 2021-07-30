@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -107,6 +108,10 @@ The unencrypted firmware is an Ambarella firmware container, and it contains sev
 * ```rfs``` - Linux Root FS - Contains a disk image in UBI FS partition format. [Unsorted Block Image File System](https://en.wikipedia.org/wiki/UBIFS) is specifically designed for NAND flash memory, and can be mounted using NAND simulation. 
 
 Examples for each of these partitions, and their creation method, is included in Ambarella SDK.
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

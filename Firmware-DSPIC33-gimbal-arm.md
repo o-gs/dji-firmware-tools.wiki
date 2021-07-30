@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -26,6 +27,10 @@ There is no information about versions of the firmware.
 # Structure
 
 No analysis of the firmware content were performed.
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 

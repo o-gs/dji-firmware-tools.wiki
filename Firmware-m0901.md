@@ -3,6 +3,7 @@
 [Purpose](#purpose)  
 [Versions](#versions)  
 [Structure](#structure)  
+[Boot process](#boot-process)  
 [OS and Libraries](#os-and-libraries)  
 [Flashing](#flashing)  
 [Interfaces](#interfaces)  
@@ -34,6 +35,10 @@ Decrypted firmware is a JAR file, which when unzipped reveals typical Android bo
 The `bootarea.img` has the bootloader encrypted with either `IAEK` key. Like the whole firmware file, it has `IM*H` format, though within the bootloader that part is preceded by a chunk of unencrypted code; the balance of unencrypted-vs-encrypted part changes between platforms - the newer the drone, the less plain code there is.
 
 Boot partitions (`normal.img`, `recovery.img`) have `IM*H` format as well, and are encrypted with the same key as 2nd stage bootloader.
+
+# Boot process
+
+No analysis of the booting procedure were performed.
 
 # OS and Libraries
 
