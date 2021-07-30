@@ -41,7 +41,7 @@ Encryption keys, like in all DJI products, are identified by four-byte character
 
 # Boot process
 
-After reset signal pulls to zero, control is given to embedded bootrom. The bootrom contains code to read `IM*H` images and includes encryption keys required to decrypt the bootloader. After bootloader is decrypted to memory, bootrom jumps to it with execution.
+After reset signal pulls to zero, control is given to embedded bootrom. The bootrom is programmed by DJI. It contains code to read `IM*H` images and includes encryption keys required to decrypt the bootloader. After bootloader is decrypted to memory, bootrom jumps to it with execution.
 
 The bootloader behaves in similar manner to Android bootloader, with added `IM*H` format and TrustZone support. The bootloader selects boot of either `normal.img` or `recovery.img`, then decrypts the proper file and loads `KERN` Linux kernel on Normal side, and `TZOS` OP-TEE binary on Trusted side.
 
