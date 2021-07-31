@@ -38,13 +38,35 @@ Boot partitions (`normal.img`, `recovery.img`) have `IM*H` format as well, and a
 
 # Boot process
 
-No analysis of the booting procedure were performed.
+The process differs slightly between platforms. The specific process for WM220 will be described:
+
+After reset signal goes down, embedded bootrom starts execution. Based on partition status bits, bootrom loads to RAM either `bootarea0` or `bootarea1` from eMMC.
+These partitions have public part of `PRAK` RSA-2048 key near their beginnings; bootrom computes SHA256 hash of that public key, and compares its value with one
+stored in EFUSE area. EFUSE area stores various configuration values embedded within the chip, so that they are separated from eMMC content. If SHA256 verification
+of `bootarea` passes, then bootrom jumps to it with execution.
+
+The code within `bootarea` store a modified version of [U-boot bootloader](https://en.wikipedia.org/wiki/Das_U-Boot). Besides being able to load Linux kernel, this
+modification is also capable of verifying and decrypting `IM*H` and `PL*I` images.
+
+U-Boot reads the `PRAK` key which was stored in front of it, and uses it to verify [RSA signatures](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) within several
+`IM*H` images. It will load Partition table `PL*I` image, then `OTP` keys from the EFUSES and `Env` partition and all of its variables.
+
+Behind bootloader, the `bootarea` partition stores two additional `IM*H` images. The image named `key` is loaded first; it stores `IAEK` encryption key. Within firmware
+update, development version of the key is placed there, also called `RIEK`; but on actual product, the key is different. Then the bootloader reads the second of two images,
+named `tl420`. That second image contains code and data part used for programming a DSP.
+
+Finally, U-Boot identifies the boot image and kernel parameters, based on environment variables and EFUSE values. It loads either `normal`, `recovery` or `factory_out`
+partition, provisioning `TZOS` chunk to TrustZone, and loading `KERN` chunk for Linux Kernel startup. It then executes the kernel.
+
+Linux kernel boots, loading kernel modules and mounting file systems. Then user spece services are started.
 
 # OS and Libraries
 
-The firmware is based on Android, though it is cut down and heavily modified version. 2nd stage bootloader is designed to support `IM*H` images, and boot images are supplied in form of such encrypted files. Part of the bootloader is also supplied as `IM*H` image. How much of it is encrypted changes between platforms.
+The firmware is based on Android, though it is cut down and heavily modified version. Bootloader is designed to support `IM*H` images, and boot images are
+ supplied in form of such encrypted files. Part of the bootloader is also supplied as `IM*H` image. How much of it is encrypted changes between platforms.
 
-The platform does not support TrustZone, so keys used are directly accessible; though they are not stored in plain form.
+While the platform supports TrustZone, encryption algorithms are implemented in software, so encryption keys are handled there directly.
+This means the keys used are accessible; though they are not stored in plain form.
 
 User space has the graphical interface part removed, and works like simple Linux distribution. There are several DJI-made native executables and libraries available within the file system. Some of them are running as services, performing designed functions of the module.
 
