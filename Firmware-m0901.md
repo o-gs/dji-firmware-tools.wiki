@@ -30,11 +30,11 @@ TODO
 
 The `IM*H` module within FW update package is always encrypted, with AES, using platform-specific `PUEK` (in WM220, WM100) or `UFIE` (in WM240) key.
 
-Decrypted firmware is a JAR file, which when unzipped reveals typical Android boot images (`normal.img`, `recovery.img`), and a 2nd stage bootloader (`bootarea.img`). It also contains new content for system and/or vendor partitions, either as individual files (in WM220) or as [sparse filesystem images](https://forum.xda-developers.com/t/dev-sdat2img-1-1-img2sdat-1-7-o-unpack-re-pack-android-dat-files.2978952/) (in WM240).
+Decrypted firmware is a JAR file, which when unzipped reveals typical Android boot images (`normal.img`, `recovery.img`), and a bootloader (`bootarea.img`). It also contains new content for system and/or vendor partitions, either as individual files (in WM220) or as [sparse filesystem images](https://forum.xda-developers.com/t/dev-sdat2img-1-1-img2sdat-1-7-o-unpack-re-pack-android-dat-files.2978952/) (in WM240).
 
 The `bootarea.img` has the bootloader encrypted with either `IAEK` key. Like the whole firmware file, it has `IM*H` format, though within the bootloader that part is preceded by a chunk of unencrypted code; the balance of unencrypted-vs-encrypted part changes between platforms - the newer the drone, the less plain code there is.
 
-Boot partitions (`normal.img`, `recovery.img`) have `IM*H` format as well, and are encrypted with the same key as 2nd stage bootloader.
+Boot partitions (`normal.img`, `recovery.img`) have `IM*H` format as well, and are encrypted with the same key as bootloader.
 
 # Boot process
 
