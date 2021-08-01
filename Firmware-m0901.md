@@ -32,7 +32,7 @@ The `IM*H` module within FW update package is always encrypted, with AES, using 
 
 Decrypted firmware is a JAR file, which when unzipped reveals typical Android boot images (`normal.img`, `recovery.img`), and a bootloader (`bootarea.img`). It also contains new content for system and/or vendor partitions, either as individual files (in WM220) or as [sparse filesystem images](https://forum.xda-developers.com/t/dev-sdat2img-1-1-img2sdat-1-7-o-unpack-re-pack-android-dat-files.2978952/) (in WM240).
 
-The `bootarea.img` has the bootloader stored in plaintext form; it takes over 0x20000 bytes, and is always padded to 0x1000. After that code, there are 3 additional images which, like the whole firmware file, are stored in `IM*H` format (though the first one has `PL*I' magic value instead). The bootloader contains support of `IM*H` decryption, and uses `IAEK` key to unsign images.
+The `bootarea.img` has the bootloader stored in plaintext form; it takes over 0x20000 bytes, and is always padded to 0x1000. After that code, there are 3 additional images which, like the whole firmware file, are stored in `IM*H` format (though the first one has `PL*I` magic value instead). The bootloader contains support of `IM*H` decryption, and uses `IAEK` key to unsign images.
 
 Boot partitions (`normal.img`, `recovery.img`) have `IM*H` format as well, and are encrypted with `IAEK` key as well.
 
