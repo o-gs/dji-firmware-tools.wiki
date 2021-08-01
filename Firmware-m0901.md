@@ -32,9 +32,9 @@ The `IM*H` module within FW update package is always encrypted, with AES, using 
 
 Decrypted firmware is a JAR file, which when unzipped reveals typical Android boot images (`normal.img`, `recovery.img`), and a bootloader (`bootarea.img`). It also contains new content for system and/or vendor partitions, either as individual files (in WM220) or as [sparse filesystem images](https://forum.xda-developers.com/t/dev-sdat2img-1-1-img2sdat-1-7-o-unpack-re-pack-android-dat-files.2978952/) (in WM240).
 
-The `bootarea.img` has the bootloader encrypted with `IAEK` key. Like the whole firmware file, it has `IM*H` format, though within the bootloader that part is preceded by a chunk of unencrypted code, containing support of `IM*H` decryption.
+The `bootarea.img` has the bootloader stored in plaintext form; it takes over 0x20000 bytes, and is always padded to 0x1000. After that code, there are 3 additional images which, like the whole firmware file, are stored in `IM*H` format (though the first one has `PL*I' magic value instead). The bootloader contains support of `IM*H` decryption, and uses `IAEK` key to unsign images.
 
-Boot partitions (`normal.img`, `recovery.img`) have `IM*H` format as well, and are encrypted with the same key as bootloader.
+Boot partitions (`normal.img`, `recovery.img`) have `IM*H` format as well, and are encrypted with `IAEK` key as well.
 
 # Boot process
 
@@ -45,15 +45,11 @@ These partitions have public part of `PRAK` RSA-2048 key near their beginnings; 
 
 The code within `bootarea` store a modified version of [U-boot bootloader](https://en.wikipedia.org/wiki/Das_U-Boot). Besides being able to load Linux kernel, this modification is also capable of verifying and decrypting `IM*H` and `PL*I` images.
 
-U-Boot reads the `PRAK` key which was stored in front of it, and uses it to verify [RSA signatures](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) within several
-`IM*H` images. It will load Partition table `PL*I` image, then `OTP` keys from the EFUSES and `Env` partition and all of its variables.
+U-Boot reads the `PRAK` key which was stored in front of it, and uses it to verify [RSA signatures](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) within several `IM*H` images. It will load Partition table `PL*I` image, then `OTP` keys from the EFUSES and `Env` partition and all of its variables.
 
-Behind bootloader, the `bootarea` partition stores two additional `IM*H` images. The image named `key` is loaded first; it stores `IAEK` encryption key. Within firmware
-update, development version of the key is placed there, also called `RIEK`; but on actual product, the key is different. Then the bootloader reads the second of two images,
-named `tl420`. That second image contains code and data part used for programming a DSP.
+Behind bootloader, the `bootarea` partition stores two additional `IM*H` images. The image named `key` is loaded first; it stores `IAEK` encryption key. Within firmware update, development version of the key is placed there, also called `RIEK`; but on actual product, the key is different. Then the bootloader reads the second of two images, named `tl420`. That second image contains code and data part used for programming a DSP.
 
-Finally, U-Boot identifies the boot image and kernel parameters, based on environment variables and EFUSE values. It loads either `normal`, `recovery` or `factory_out`
-partition, provisioning `TZOS` chunk to TrustZone, and loading `KERN` chunk for Linux Kernel startup. It then executes the kernel.
+Finally, U-Boot identifies the boot image and kernel parameters, based on environment variables and EFUSE values. It loads either `normal`, `recovery` or `factory_out` partition, provisioning `TZOS` chunk to TrustZone, and loading `KERN` chunk for Linux Kernel startup. It then executes the kernel.
 
 Linux kernel boots, loading kernel modules and mounting file systems. Then user spece services are started.
 
