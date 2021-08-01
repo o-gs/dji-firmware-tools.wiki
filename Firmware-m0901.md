@@ -32,7 +32,7 @@ The `IM*H` module within FW update package is always encrypted, with AES, using 
 
 Decrypted firmware is a JAR file, which when unzipped reveals typical Android boot images (`normal.img`, `recovery.img`), and a bootloader (`bootarea.img`). It also contains new content for system and/or vendor partitions, either as individual files (in WM220) or as [sparse filesystem images](https://forum.xda-developers.com/t/dev-sdat2img-1-1-img2sdat-1-7-o-unpack-re-pack-android-dat-files.2978952/) (in WM240).
 
-The `bootarea.img` has the bootloader encrypted with either `IAEK` key. Like the whole firmware file, it has `IM*H` format, though within the bootloader that part is preceded by a chunk of unencrypted code; the balance of unencrypted-vs-encrypted part changes between platforms - the newer the drone, the less plain code there is.
+The `bootarea.img` has the bootloader encrypted with `IAEK` key. Like the whole firmware file, it has `IM*H` format, though within the bootloader that part is preceded by a chunk of unencrypted code, containing support of `IM*H` decryption.
 
 Boot partitions (`normal.img`, `recovery.img`) have `IM*H` format as well, and are encrypted with the same key as bootloader.
 
@@ -41,12 +41,9 @@ Boot partitions (`normal.img`, `recovery.img`) have `IM*H` format as well, and a
 The process differs slightly between platforms. The specific process for WM220 will be described:
 
 After reset signal goes down, embedded bootrom starts execution. Based on partition status bits, bootrom loads to RAM either `bootarea0` or `bootarea1` from eMMC.
-These partitions have public part of `PRAK` RSA-2048 key near their beginnings; bootrom computes SHA256 hash of that public key, and compares its value with one
-stored in EFUSE area. EFUSE area stores various configuration values embedded within the chip, so that they are separated from eMMC content. If SHA256 verification
-of `bootarea` passes, then bootrom jumps to it with execution.
+These partitions have public part of `PRAK` RSA-2048 key near their beginnings; bootrom computes SHA256 hash of that public key, and compares its value with one stored in EFUSE area. EFUSE area stores various configuration values embedded within the chip, so that they are separated from eMMC content. If SHA256 verification of `bootarea` passes, then bootrom jumps to it with execution.
 
-The code within `bootarea` store a modified version of [U-boot bootloader](https://en.wikipedia.org/wiki/Das_U-Boot). Besides being able to load Linux kernel, this
-modification is also capable of verifying and decrypting `IM*H` and `PL*I` images.
+The code within `bootarea` store a modified version of [U-boot bootloader](https://en.wikipedia.org/wiki/Das_U-Boot). Besides being able to load Linux kernel, this modification is also capable of verifying and decrypting `IM*H` and `PL*I` images.
 
 U-Boot reads the `PRAK` key which was stored in front of it, and uses it to verify [RSA signatures](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) within several
 `IM*H` images. It will load Partition table `PL*I` image, then `OTP` keys from the EFUSES and `Env` partition and all of its variables.
