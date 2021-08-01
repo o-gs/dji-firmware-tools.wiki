@@ -40,7 +40,7 @@ Boot partitions (`normal.img`, `recovery.img`) have `IM*H` format as well, and a
 
 The process differs slightly between platforms. The specific process for WM220 will be described:
 
-After reset signal goes down, embedded bootrom starts execution. Based on partition status bits, bootrom loads to RAM either `bootarea0` or `bootarea1` from eMMC.
+After reset signal goes down, embedded bootrom starts execution. Its code is prepared by Leadcore and not specific to DJI, but some aspects of it are still configurable, by other means. Based on partition status bits, bootrom loads to RAM either `bootarea0` or `bootarea1` from eMMC.
 These partitions have public part of `PRAK` RSA-2048 key near their beginnings; bootrom computes SHA256 hash of that public key, and compares its value with one stored in EFUSE area. EFUSE area stores various configuration values embedded within the chip, so that they are separated from eMMC content. If SHA256 verification of `bootarea` passes, then bootrom jumps to it with execution.
 
 The code within `bootarea` store a modified version of [U-boot bootloader](https://en.wikipedia.org/wiki/Das_U-Boot). Besides being able to load Linux kernel, this modification is also capable of verifying and decrypting `IM*H` and `PL*I` images.
