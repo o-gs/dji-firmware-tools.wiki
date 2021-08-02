@@ -13,9 +13,10 @@
 The firmware programs SoC which handles video encoding and flight control. Location of this chip:
 - in WM230, H3 Eagle SoC is on [[WM230 Main Core Processor board]]
 - in WM240, H3 Eagle SoC is on [[WM240 Core Board]]
+- in WM245, H3 Eagle SoC is on [[WM245 Core Board]]
 - in other products, the location is unknown
 
-Note that within WM220 and WM100, the m0801 module identifier is used to store something different - there's [[m0901|Firmware m0901]] instead. So the information on this page does not apply to these platforms.
+Note that within WM100, WM220, WM330 and WM620, the m0801 module identifier is used to store something different - there's [[m0901|Firmware m0901]] instead. So the information on this page does not apply to these platforms.
 
 # Purpose
 
@@ -51,7 +52,7 @@ Standard Linux kernel boot proceeds on the Normal side, loading kernel modules, 
 
 # OS and Libraries
 
-Since WM230, the software is divided into normal side and trusted side. Normal side runs directly on the ARM CPU, while trusted side is executed within hardware-accelerated [ARM TrustZone](https://developer.arm.com/ip-products/security-ip/trustzone).
+The software is divided into normal side and trusted side. Normal side runs directly on the ARM CPU, while trusted side is executed within hardware-accelerated [ARM TrustZone](https://developer.arm.com/ip-products/security-ip/trustzone).
 
 ### Normal side
 
