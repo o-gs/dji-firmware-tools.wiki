@@ -14,9 +14,10 @@ The firmware programs SoC with LTE modem, which handles radio communication (Ocu
 - in WM220, LC1860C SoC is on [[WM220 Core Board A]]
 - in WM100, LC1860C SoC is on [[WM100 Main Processing Core Board]]
 - in WM240, LC1860C SoC is on [[WM240 Core Board]]
+- in WM245, LC1860C SoC is on [[WM245 Core Board]]
 - in other products, the location is unknown
 
-This module flips its number between platforms. On WM220 and WM100 it's m0801, while on later platforms, it's m0901. The inconsistency happened because [[m0801|Firmware m0801]] was used for different SoC (custom ASIC) in WM230, and then WM240 included both of these chips - so naming from WM230 was retained.
+This module flips its number between platforms. On WM100, WM220, WM330 and WM620 it's m0801, while on later platforms, it's m0901. The inconsistency happened because [[m0801|Firmware m0801]] was used for different SoC (custom ASIC) in WM230, and then WM240 included both of these chips - so naming from WM230 was retained.
 
 # Purpose
 
@@ -28,7 +29,7 @@ TODO
 
 # Structure
 
-The `IM*H` module within FW update package is always encrypted, with AES, using platform-specific `PUEK` (in WM220, WM100) or `UFIE` (in WM240) key.
+The `IM*H` module within FW update package is always encrypted, with AES, using platform-specific `PUEK` (in WM100, WM220, WM330, WM620) or `UFIE` (in WM240, WM245, WM246) key.
 
 Decrypted firmware is a JAR file, which when unzipped reveals typical Android boot images (`normal.img`, `recovery.img`), and a bootloader (`bootarea.img`). It also contains new content for system and/or vendor partitions, either as individual files (in WM220) or as [sparse filesystem images](https://forum.xda-developers.com/t/dev-sdat2img-1-1-img2sdat-1-7-o-unpack-re-pack-android-dat-files.2978952/) (in WM240).
 
