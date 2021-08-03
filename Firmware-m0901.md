@@ -48,7 +48,7 @@ The code within `bootarea` store a modified version of [U-boot bootloader](https
 
 U-Boot reads the `PRAK` key which was stored in front of it, and uses it to verify [RSA signatures](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) within several `IM*H` images. It will load Partition table `PL*I` image, then `OTP` keys from the EFUSES and `Env` partition and all of its variables.
 
-Behind bootloader, the `bootarea` partition stores two additional `IM*H` images. The image named `key` is loaded first; it stores `IAEK` encryption key. Within firmware update, development version of the key is placed there, also called `RIEK`; but on actual product, the key is different. Then the bootloader reads the second of two images, named `tl420`. That second image contains code and data part used for programming a DSP.
+Located after bootloader, the `bootarea` partition stores two additional `IM*H` images. The image named `key` is loaded first; it stores `IAEK` encryption key. Within firmware update, development version of the key is placed there, also called `RIEK`; but on actual product, the key is different. Then the bootloader reads the second of two images, named `tl420`. That second image contains code and data part used for programming a DSP.
 
 Finally, U-Boot identifies the boot image and kernel parameters, based on environment variables and EFUSE values. It loads either `normal`, `recovery` or `factory_out` partition, provisioning `TZOS` chunk to TrustZone, and loading `KERN` chunk for Linux Kernel startup. It then executes the kernel.
 
