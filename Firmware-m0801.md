@@ -34,7 +34,7 @@ Decrypted firmware is a JAR file, which when unzipped reveals typical Android bo
 
 The `bootarea.img` has the bootloader encrypted with `TBIE` key. Like the whole firmware file, it has `IM*H` format, though within the binary image that part is preceded by a little chunk of unencrypted data, usually public part of `PRAK` RSA key.
 
-Boot partitions (`normal.img`, `recovery.img`) are encrypted with `TBIE` key, and have `IM*H` format as well.
+Boot partitions (`normal.img`, `recovery.img`) are encrypted with `TBIE` key, and have `IM*H` format as well. They contain Linux kernel and ramdisk RootFS for normal side startup, but also TrustZone OS image for trusted side startup. They also include Android [Device Tree blobs](https://source.android.com/devices/architecture/dto) which are passed to kernel in order to identify available hardware.
 
 ### Keys derivation
 
