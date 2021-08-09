@@ -27,6 +27,16 @@ There are multiple versions of the board.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | J1 EXT PWR | 1 | 4-slab | External connector of the battery, likely MISTA |  |
+| U1 | 4 |  |  | MOSFET |
+| U2 | 1 |  |  |  |
+| U3 | 1 |  |  |  |
+| RT | 1 |  |  | thermistor |
+| D1 | 1 |  |  |  |
+| C1 | 1 |  |  |  |
+| C3 | 1 |  |  |  |
+| R1 | 1 |  |  |  |
+| R2 | 1 |  |  |  |
+| R7 | 1 |  |  |  |
 
 # Programming
 
