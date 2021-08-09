@@ -26,7 +26,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  | |  |  |
+| J1 EXT PWR | 1 | 4-slab | External connector of the battery, likely MISTA |  |
 
 # Programming
 
@@ -40,7 +40,18 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| 4-slab J1 EXT PWR | External connector of the battery; provides power input and output, and status interface. |
+
+## External connector of the battery
+
+Here is the connector pinout:
+
+| Pin | Function |
+| --- | --- |
+| 1 | PACK+ |
+| 2 | unknown data |
+| 3 | GND |
+| 4 | unknown data |
 
 # Service interfaces
 
