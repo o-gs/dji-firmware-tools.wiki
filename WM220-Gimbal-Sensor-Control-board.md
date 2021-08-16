@@ -33,10 +33,10 @@ Only one version of the module is known.
 | W1A 56 | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | AEUG | 1 |  |  |  |
 | AEKF | 1 | SOT23-8 | MAX3051EKA+T 1Mbps, Low-Supply-Current CAN Transceiver | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
-| 34-pin FPC CON | 1 | 8.7x2.2mm | LANRUISI 2x17pin male connector, 0.4 mm pitch; Flexible Printed Circuit Connector, for core board |  |
-| 24-pin FPC CON | 1 | 6.7x2.2mm | LANRUISI 2x12pin male connector, 0.4 mm pitch; Flexible Printed Circuit Connector, for core board |  |
-| 34-pin FPC CON | 1 | 9.4x2.2mm | LANRUISI 2x17pin female connector, 0.4 mm pitch; Flexible Printed Circuit Connector |  |
-| 24-pin FPC CON | 2 |  | 2x12pin female connector, 0.4 mm pitch; Flexible Printed Circuit Connector |  |
+| 34-pin FPC CON | 1 | 34-pin 8.7x2.2 | LANRUISI 2x17pin male connector, 0.4 mm pitch; Flexible Printed Circuit Connector, for core board |  |
+| 24-pin FPC CON | 1 | 24-pin 6.7x2.2 | LANRUISI 2x12pin male connector, 0.4 mm pitch; Flexible Printed Circuit Connector, for core board |  |
+| 34-pin FPC CON | 1 | 34-pin 9.4x2.2 | LANRUISI 2x17pin female connector, 0.4 mm pitch; Flexible Printed Circuit Connector |  |
+| 24-pin FPC CON | 2 | 24-pin | 2x12pin female connector, 0.4 mm pitch; Flexible Printed Circuit Connector |  |
 
 # Programming
 
