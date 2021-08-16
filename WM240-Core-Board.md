@@ -61,7 +61,7 @@ Several versions of the module are known.
 | 1D011H TI 758 | 1 |  |Barely readable   |  |
 | 50-pin FPC L/R CON "F" | 2 | 50-pin 12.6x2.2 | LANRUISI 2x25pin female connector, 0.4 mm pitch; "F" written on back; Flexible Printed Circuit Connectors, first for rear sensors, second for GPS |  |
 | 24-pin FPC TOP M/R CON | 2 | 24-pin | Flexible Printed Circuit Connectors, for two down-facing cameras |  |
-| 40-pin FPC RIGHT BTM CON | 1 | 40-pin | Flexible Printed Circuit Connectors, for gimbal with camera |  |
+| 40-pin FPC RIGHT BTM CON | 1 | 40-pin | Flexible Printed Circuit Connector, for gimbal with camera |  |
 | 40-pin FPC MID BTM CON | 1 | 40-pin 10.6x2.2 | LANRUISI 2x20pin female connector, 0.4 mm pitch; Flexible Printed Circuit Connectors, for SD-card, USB, bottom lights and IR sensor |  |
 | 34-pin FPC BTM RIGHT CON "8x F" | 1 | 34-pin 9.4x2.2 | LANRUISI 2x17pin female connector, 0.4 mm pitch; "8x" written on top, "F" on back; Flexible Printed Circuit Connector, for ESC and power board |  |
 
