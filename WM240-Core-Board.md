@@ -59,11 +59,11 @@ Several versions of the module are known.
 | V5' | 1 |  |  |  |
 | LM965 | 1 |  | Barely readable |  |
 | 1D011H TI 758 | 1 |  |Barely readable   |  |
-| 50-pin FPC CON "F" | 2 | 12.6x2.2mm | LANRUISI 2x25pin female connector, 0.4 mm pitch; "F" written on back; Flexible Printed Circuit Connectors, first for rear sensors, second for GPS |  |
-| 24-pin FPC CON | 2 |  | Flexible Printed Circuit Connectors, for two down-facing cameras |  |
-| 40-pin FPC CON | 1 |  | Flexible Printed Circuit Connectors, for gimbal with camera |  |
-| 40-pin FPC CON | 1 | 10.6x2.2mm | LANRUISI 2x20pin female connector, 0.4 mm pitch; Flexible Printed Circuit Connectors, for SD-card, USB, bottom lights and IR sensor |  |
-| 34-pin FPC CON "8x F" | 1 | 9.4x2.2mm | LANRUISI 2x17pin female connector, 0.4 mm pitch; "8x" written on top, "F" on back; Flexible Printed Circuit Connector, for ESC and power board |  |
+| 50-pin FPC L/R CON "F" | 2 | 12.6x2.2mm | LANRUISI 2x25pin female connector, 0.4 mm pitch; "F" written on back; Flexible Printed Circuit Connectors, first for rear sensors, second for GPS |  |
+| 24-pin FPC TOP M/R CON | 2 | 24-pin | Flexible Printed Circuit Connectors, for two down-facing cameras |  |
+| 40-pin FPC RIGHT BTM CON | 1 | 40-pin | Flexible Printed Circuit Connectors, for gimbal with camera |  |
+| 40-pin FPC MID BTM CON | 1 | 10.6x2.2mm | LANRUISI 2x20pin female connector, 0.4 mm pitch; Flexible Printed Circuit Connectors, for SD-card, USB, bottom lights and IR sensor |  |
+| 34-pin FPC BTM RIGHT CON "8x F" | 1 | 34-pin 9.4x2.2mm | LANRUISI 2x17pin female connector, 0.4 mm pitch; "8x" written on top, "F" on back; Flexible Printed Circuit Connector, for ESC and power board |  |
 
 # Programming
 
@@ -76,13 +76,13 @@ Several versions of the module are known.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 50-pin FPC CON | Inter-board connection to rear sensors module |  |
-| 50-pin FPC CON | Inter-board connection to GPS Module board |  |
-| 24-pin FPC CON | Connection to rear down-facing camera |  |
-| 24-pin FPC CON | Connection to front down-facing camera |  |
-| 40-pin FPC CON | Inter-board connection to gimbal with camera |  |
-| 40-pin FPC CON | Inter-board connection to bottom board with SD-card, USB, bottom lights and IR sensor |  |
-| 34-pin FPC CON | Inter-board connection to ESC and power board |  |
+| 50-pin FPC L CON | Inter-board connection to rear sensors module |  |
+| 50-pin FPC R CON | Inter-board connection to GPS Module board |  |
+| 24-pin FPC TOP M CON | Connection to rear down-facing camera |  |
+| 24-pin FPC TOP R CON | Connection to front down-facing camera |  |
+| 40-pin FPC RIGHT BTM CON | Inter-board connection to gimbal with camera |  |
+| 40-pin FPC MID BTM CON | Inter-board connection to bottom board with SD-card, USB, bottom lights and IR sensor |  |
+| 34-pin FPC BTM RIGHT CON | Inter-board connection to ESC and power board |  |
 
 # Service interfaces
 
