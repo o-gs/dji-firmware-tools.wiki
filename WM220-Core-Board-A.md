@@ -54,6 +54,9 @@ Several versions of the module are known.
 | SEC 625 B213 KMFJ20005A S4CK6A9SC | 1 | BGA221 | Samsung KMFJ20005A-B213 Embedded Multi-Chip Package: LPDDR3 and NAND eMMC |  |
 | LCMXO2 1200HC 4MG1320 A6011RO2 0L24C33934011 | 1 |  | Lattice MachXO2, Flexible Interface Bridging FPGA | [description](https://www.latticesemi.com/Products/FPGAandCPLD/MachXO2) [datasheet](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MachXO23/FPGA-DS-02032-2-4-MachXO3-Family-Data-Sheet.ashx?document_id=50121) |
 | N20 027 SC057B | 1 |  | Quartz oscillator |  |
+| 34-pin FPC CON | 1 | 9.4x2.2mm | LANRUISI 2x17pin connector, 0.4 mm pitch; Flexible Printed Circuit Connectors, for gimbal with camera |  |
+| 30-pin FPC CON | 1 | 8.6x2.2mm | LANRUISI 2x15pin connector, 0.4 mm pitch; Flexible Printed Circuit Connectors |  |
+| 24-pin FPC CON | 1 | 7.4x2.2mm | LANRUISI 2x12pin connector, 0.4 mm pitch; Flexible Printed Circuit Connectors, for gimbal with camera |  |
 
 # Programming
 
