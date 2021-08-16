@@ -59,10 +59,10 @@ Several versions of the module are known.
 | V5' | 1 |  |  |  |
 | LM965 | 1 |  | Barely readable |  |
 | 1D011H TI 758 | 1 |  |Barely readable   |  |
-| 50-pin FPC CON | 2 |  | Flexible Printed Circuit Connectors, first for rear sensors, second for GPS |  |
+| 50-pin FPC CON "F" | 2 |  | LANRUISI 2x25pin connector, 0.4 mm pitch; "F" written on back; Flexible Printed Circuit Connectors, first for rear sensors, second for GPS |  |
 | 24-pin FPC CON | 2 |  | Flexible Printed Circuit Connectors, for two down-facing cameras |  |
 | 40-pin FPC CON | 2 |  | Flexible Printed Circuit Connectors, first for gimbal with camera, second for SD-card, USB, bottom lights and IR sensor |  |
-| 34-pin FPC CON "8x F" | 1 |  | LANRUISI 2x17pin connector, 0.4 mm pitch; "8x" written on top, "F" on bottom; Flexible Printed Circuit Connector, for ESC and power board |  |
+| 34-pin FPC CON "8x F" | 1 |  | LANRUISI 2x17pin connector, 0.4 mm pitch; "8x" written on top, "F" on back; Flexible Printed Circuit Connector, for ESC and power board |  |
 
 # Programming
 
