@@ -118,7 +118,7 @@ This is a very reliable method of fixing a board with damaged firmware. Requires
 
 ## By chip maker method
 
-Texas Instruments maintains an extensive Wiki with information about ways of [Writing Image to NAND Flash](http://processors.wiki.ti.com/index.php/Writing_Kernel_Image_to_NAND_Flash) for their processors.
+Texas Instruments maintained an extensive Wiki with information about ways of [Writing Image to NAND Flash](https://web.archive.org/web/20200615014317/https://processors.wiki.ti.com/index.php/Writing_Kernel_Image_to_NAND_Flash) for their processors.
 
 What they propose as primary method is to update the firmware via Ethernet controller by using U-Boot boot loader functionalities. The wiki also discusses flashing the U-Boot itself, and contains links to descriptions of other flashing methods.
 
