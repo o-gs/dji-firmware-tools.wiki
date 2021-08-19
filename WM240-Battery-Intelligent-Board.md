@@ -35,8 +35,8 @@ There are multiple versions of the board.
 | 102 | 1 | | SMD Resistors |  |
 | 2m0 | 2 | | SMD Resistors |  |
 | CD | 1 | |  |  |
-| 10-slab EXT PWR CON | 1 | | MSD-DB05F-10P, MISTA Pitch 2.5mm 10 slab connector | [description](http://www.mista-connector.com/pd.jsp?id=8) |
-| 5-pin BAL CON | 1 | | Molex 53261-7005 PicoBlade 5 pin connector | [description](https://www.molex.com/molex/products/part-detail/pcb_headers/0532617005) |
+| 10-slab EXT PWR CON | 1 | | MSD-DB05F-10P, MISTA pitch 2.5mm 10 slab connector | [description](http://www.mista-connector.com/pd.jsp?id=8) |
+| 5-pin BAL CON | 1 | | Molex 53261-7005 PicoBlade pitch 1.25mm 5 pin connector | [description](https://www.molex.com/molex/products/part-detail/pcb_headers/0532617005) |
 | 8-pin IFC FFC CON | 1 | | FFC 8 pin connector |  |
 
 # Programming
