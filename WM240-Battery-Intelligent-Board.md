@@ -35,7 +35,9 @@ There are multiple versions of the board.
 | 102 | 1 | | SMD Resistors |  |
 | 2m0 | 2 | | SMD Resistors |  |
 | CD | 1 | |  |  |
-| CON | 1 | | MSD-DB05F-10P, MISTA Pitch 2.5mm 10Pin connector | [description](http://www.mista-connector.com/pd.jsp?id=8) |
+| 10-slab EXT PWR CON | 1 | | MSD-DB05F-10P, MISTA Pitch 2.5mm 10 slab connector | [description](http://www.mista-connector.com/pd.jsp?id=8) |
+| 5-pin BAL CON | 1 | | Molex 53261-7005 PicoBlade 5 pin connector | [description](https://www.molex.com/molex/products/part-detail/pcb_headers/0532617005) |
+| 8-pin IFC FFC CON | 1 | | FFC 8 pin connector |  |
 
 # Programming
 
@@ -49,7 +51,9 @@ Connectors on the board are:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| 10-slab EXT PWR | External connector of the battery; provides power input and output, and serial interface. |
+| 10-slab EXT PWR CON | External connector of the battery; provides power input and output, and serial interface. |
+| 5-pin BAL CON | Cells balancing connector. |
+| 8-pin IFC FFC CON | Interface connector, for charge level LEDs and power button. |
 
 ## External connector of the battery
 
@@ -61,12 +65,39 @@ Here is the connector pinout:
 | 2 | PACK+ |
 | 3 | PACK+ |
 | 4 | PACK+ |
-| 5 | sda/scl? |
-| 6 | scl/sda? |
+| 5 | SDA |
+| 6 | SCL |
 | 7 | GND |
 | 8 | GND |
 | 9 | GND |
 | 10 | GND |
+
+## Cells balancing connector
+
+Here is the connector pinout:
+
+| Pin | Function |
+| --- | --- |
+| 1 | GND |
+| 2 | CELL1 |
+| 3 | CELL2 |
+| 4 | CELL3 |
+| 5 | CELL4 |
+
+## Interface connector
+
+Here is the connector pinout:
+
+| Pin | Function |
+| --- | --- |
+| 1 |  |
+| 2 |  |
+| 3 |  |
+| 4 |  |
+| 5 |  |
+| 6 |  |
+| 7 |  |
+| 8 |  |
 
 # Service interfaces
 
