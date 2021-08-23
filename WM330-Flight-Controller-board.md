@@ -34,6 +34,7 @@ The known variants are listed below.
 | MP66 | 2 | QFN-24 | [Inertial measurement unit](https://en.wikipedia.org/wiki/Inertial_measurement_unit); MPU-6600 QFN Accelerometer gyroscope sensor | [mp65 description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6500/) |
 | STM32F427? | 1 |  | ARM Cortex-M4 core with DSP and FPU, 2 Mbytes Flash, 180 MHz CPU, ART Accelerator, Chrom-ART Accelerator, FMC with SDRAM | [description](http://www.st.com/en/microcontrollers/stm32f427ii.html) |
 | MEAS M????? 5607?? | 1 | QFN-8 | MS5607 barometer/pressure sensor |  |
+| PA 6EA | 1 | 3x3 UDFN/WSON | Mini Linear Regultor; part used is DI&nbsp;AP7361ADJ, but it could also be TI&nbsp;TPS7A16 | [DI&nbsp;datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI&nbsp;description](http://www.ti.com/product/TPS7A16) |
 
 # Programming
 
