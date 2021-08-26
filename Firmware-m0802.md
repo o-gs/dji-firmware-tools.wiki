@@ -29,17 +29,25 @@ TODO
 
 The firmware comes in a Myriad 2 specific container, with magic FourCC identifier `MA2x`. Within other Myriad 2 firmware packages, such files typically have `mvcmd` extension. They are generated using `moviConvert` tool from _Myriad Development Kit_.
 
-While typically `mvcmd` files are plaintext code and data, for DJI firmwares the content is encrypted.
+Typically `mvcmd` files are plaintext code and data, generated from ELF file compiled with the Myriad toolchain, with RSA signature. But there is possibility to also encrypt the data with AES when running `moviConvert`. DJI firmwares have the content encrypted and signed. Keys to be used are provided to `moviConvert` as parameters; the same tool also has capability to generate new keys.
 
 # Boot process
 
-No analysis of the booting procedure were performed.
+After reset signal pulls to zero, control is given to embedded bootrom. The bootrom is made by Movidius. It contains code to read `MA2x` application image, verify its signature and decrypt it if needed. Keys used for that are not a part of bootrom. Application image is acquired from serial flash chip and decrypted to memory. The flash chip stores `MA2x` image directly. Then bootrom jumps to it with execution.
+
+No further analysis of the booting procedure were performed.
 
 # OS and Libraries
 
 The DJI firmware does not seem to use any of high level frameworks prepared by Movidius, it goes with bare metal programming instead.
 
 # Flashing
+
+Since the chip uses bootrom provided by Movidius, their flashing methods apply.
+
+The firmware is stored on serial flash, so the flash chip can also be reflashed without involvement of Myriad 2 chip.
+
+It's also possible to run custom firmware without flashing it, by uploading the `MA2x` file with `moviUsbBoot` tool from _Myriad Development Kit_.
 
 TODO
 
