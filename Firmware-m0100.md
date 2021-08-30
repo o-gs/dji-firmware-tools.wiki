@@ -10,12 +10,13 @@
 
 # Target
 
-The module programs application part of Ambarella A9SE firmware. Location of this chip:
-- in [WM610](Abbreviations#WM610), it is on [[WM610 X5 Camera Hi Res Encoder Gimbal Control board]]
-- in [P3X](Abbreviations#P3X) and [P3S](Abbreviations#P3S), it is on [[WM320 Gimbal top board]]
-- in [P3C](Abbreviations#P3C) and [P3XW](Abbreviations#P3XW), it is on [[WM321 Camera encoder board]]
-- in [WM330](Abbreviations#WM330), it is on [[WM330 Camera Encoder board]]
+The module programs application part of Ambarella firmware. Location of this chip:
+- in [WM610](Abbreviations#WM610), Ambarella A9SE is on [[WM610 X5 Camera Hi Res Encoder Gimbal Control board]]
+- in [P3X](Abbreviations#P3X) and [P3S](Abbreviations#P3S), Ambarella A9SE is on [[WM320 Gimbal top board]]
+- in [P3C](Abbreviations#P3C) and [P3XW](Abbreviations#P3XW), Ambarella A9SE is on [[WM321 Camera encoder board]]
+- in [WM330](Abbreviations#WM330), Ambarella A9SE is on [[WM330 Camera Encoder board]]
 - in OSMO, the location is unknown
+- in [WM160](Abbreviations#WM160), Ambarella H22 is on [[WM160 Main Processing Core Board]]
 
 # Purpose
 
