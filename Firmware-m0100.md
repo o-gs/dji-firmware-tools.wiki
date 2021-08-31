@@ -108,7 +108,7 @@ The unencrypted firmware is an Ambarella firmware container, and it contains sev
 * ```lnx``` - Linux Kernel - Linux boot partition containing the kernel. The Linux is used to boot the second ARM core.
 * ```rfs``` - Linux Root FS - Contains a disk image in UBI FS partition format. [Unsorted Block Image File System](https://en.wikipedia.org/wiki/UBIFS) is specifically designed for NAND flash memory, and can be mounted using NAND simulation. 
 
-Examples for each of these partitions, and their creation method, is included in Ambarella SDK.
+Examples for each of these partitions, and their creation method, is included in _Ambarella SDK_.
 
 # Boot process
 
@@ -117,13 +117,13 @@ No analysis of the booting procedure were performed.
 # OS and Libraries
 
 Different partitons of the Ambarella firmware are based on different OSes and technologies:
-* `lnx`, `rfs` - These partitions make up the Linux part of the firmware. In most cameras based on Ambarella A9, it is used to control the internal LCD display, switch options and show preview. It is a simple Linux distribution provided within Ambarella SDK.
+* `lnx`, `rfs` - These partitions make up the Linux part of the firmware. In most cameras based on Ambarella A9, it is used to control the internal LCD display, switch options and show preview. It is a simple Linux distribution provided within _Ambarella SDK_.
 * `sys` - The ARM binary within this image uses [ThreadX RTOS](https://en.wikipedia.org/wiki/ThreadX). It is responsible of writing data to SD card, it also controls firmware updates in case a new firmware is found on the card during startup.
 * `dsp_fw` - The DSP binary format is not known in detail.
 
 # Flashing
 
-Since this firmware is used on many various products, some of the flashing methods may not be listed here.
+Since this firmware is used on many different products, some of the flashing methods may not be listed here.
 
 ## By official package in camera
 
@@ -139,11 +139,11 @@ See [[Flashing firmware via SD-card by firmware module in camera|Flashing-firmwa
 
 ## By USB boot
 
-Within "Ambarella A7L System Hardware" specification document, there is a description of boot methods in chapter "Power-On Configuration". One of the boot methods is "USB boot". This method is selected by setting bit pair ```VD1_OUT[10,16]``` to 0x0, from its original value 0x2 which indicates NAND boot.
+Within _"Ambarella A7L System Hardware"_ specification document, there is a description of boot methods in chapter _"Power-On Configuration"_. One of the boot methods is "USB boot". This method is selected by setting bit pair ```VD1_OUT[10,16]``` to 0x0, from its original value 0x2 which indicates NAND boot.
 
 It is speculated that Ambarella A9 contains equivalent boot method, and the input which allows boot from USB is exposed as one of service pads.
 
-A drive image required to boot Ambarella chip from USB can be generated using "Ambarella SDK".
+A drive image required to boot Ambarella chip from USB can be generated using _Ambarella SDK_.
 
 ## By chip maker method
 
