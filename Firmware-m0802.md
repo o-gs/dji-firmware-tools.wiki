@@ -39,7 +39,7 @@ No further analysis of the booting procedure were performed.
 
 # OS and Libraries
 
-The DJI firmware does not seem to use any of high level frameworks prepared by Movidius, it goes with bare metal programming instead.
+The DJI firmware does not seem to use any of high level frameworks prepared by Movidius. It goes with bare metal programming instead, being compiled and linked using tools available in _Myriad Development Kit_. These contain both clang-based compiler (`moviCompile`) and gcc-based cross-compile toolchain; it is unsure which one was used by DJI.
 
 # Flashing
 
