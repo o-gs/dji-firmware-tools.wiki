@@ -40,7 +40,7 @@ Several versions of the module are known.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| MA2100A | [[m0802\|Firmware m0802]] | Flight control and intelligent flight functions. |
+| 25LC640 + MA2100A | [[m0802\|Firmware m0802]] | Flight control and intelligent flight functions. |
 
 # External interfaces
 
