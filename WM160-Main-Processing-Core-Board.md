@@ -24,13 +24,14 @@ Each version of the board has capability of soldering two RF last stage amplifie
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| MIMXRT1061 DVL6A 0N00X CTAB1912K | 1 | LFBGA196 | i.MX RT1060 Crossover Processor with Arm Cortex-M7 core | [description](https://www.nxp.com/part/MIMXRT1061DVL6A) |
+| MIMXRT1061 DVL6A 0N00X CTAB1912K | 1 | LFBGA196 | i.MX RT1060 Crossover Processor with Arm Cortex-M7 core; used as Flight Controller, also controls gimbal and battery | [description](https://www.nxp.com/part/MIMXRT1061DVL6A) |
 | winbond 25Q16JVX0 1918 | 1 |  | 16M-bit Serial Flash Memory with uniform 4KB sectors and Dual/Quad SPI | [description](https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/index.html?__locale=en&partNo=W25Q16JV) [datasheet](https://www.winbond.com/resource-files/w25q16jv%20spi%20revh%2004082019%20plus.pdf) |
-| Ambarella H22-A0-RH A1907 S7Y69-2NX 1R1 H22A35 | 1 | BGA |  Ambarella H22 SoC for consumer applications; integrates image sensor pipeline (ISP), H.265 (HEVC) and H.264 (AVC) encoders, and a Quad core ARM Cortex-A53 CPU | [description](https://3vpstm1hc6e52739x31131p2-wpengine.netdna-ssl.com/wp-content/uploads/H22-Product-Brief.pdf) |
-| Atheros AR1021X-CL3D FK915KXL 1915 Taiwan | 1 | QFN | IEEE 802.11a/b/g/n 2.4 to 5.8GHz 2T2R WiFi SoC with internal PA and LNA | [related spec](https://datasheetspdf.com/pdf-file/1250040/NATER/AR1021X-ITM-UB20-S15PXX0000NV2/1) |
-| BQ 25700A TI .938 A2E1 | 1 | PWQFN-N32 | BQ25700A, SMBus 1-4 cell NVDC Buck-Boost battery charge controller with system power monitor and processor | [description](https://www.ti.com/product/BQ25700A) [datasheet](https://www.ti.com/lit/ds/symlink/bq25700a.pdf) |
-| ACTIVE 8846QM C71R1 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
-| Toshiba 1923KLE ZN4481 CHINA TC58NVG1S3H BAI6 | 1 | 67-ball BGA | NAND Flash Memory, 2GBit, 2Kb page, 128Kb block |  |
+| Ambarella H22-A0-RH A1907 S7Y69-2NX 1R1 H22A35 | 1 | BGA |  Ambarella H22 SoC for consumer applications; integrates image sensor pipeline (ISP), H.265 (HEVC) and H.264 (AVC) encoders, and a Quad core ARM Cortex-A53 CPU; drives image sensor and SD-card, capturing image data and encoding for both SD-card storage and wifi transmission through AR1021X | [description](https://3vpstm1hc6e52739x31131p2-wpengine.netdna-ssl.com/wp-content/uploads/H22-Product-Brief.pdf) |
+| Toshiba 1923KLE ZN4481 CHINA TC58NVG1S3H BAI6 | 1 | 67-ball BGA | NAND Flash Memory, 2GBit, 2Kb page, 128Kb block; stores programming of Ambarella H22 |  |
+| winbond W631GU6MB-11 6843DN000002 919HCA TWN | 2 | BGA | DDR Memory; used as RAM for Ambarella H22 |  |
+| Atheros AR1021X-CL3D FK915KXL 1915 Taiwan | 1 | QFN | IEEE 802.11a/b/g/n 2.4 to 5.8GHz 2T2R WiFi SoC with internal PA and LNA;  | [related spec](https://datasheetspdf.com/pdf-file/1250040/NATER/AR1021X-ITM-UB20-S15PXX0000NV2/1) |
+[description](https://www.ti.com/product/BQ25700A) [datasheet](https://www.ti.com/lit/ds/symlink/bq25700a.pdf) |
+| ACTIVE 8846QM C71R1 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors; supplies stabilized power to all chips on the board | [description](https://www.qorvo.com/products/p/ACT8846) |
 | 213 GAA | 1 |  |  |  |
 | 790 CAZ | 1 | 8-pin DFN-44 |  |  |
 | .17 | 1 | 4-pin DFN-22 |  |  |
@@ -41,8 +42,8 @@ Each version of the board has capability of soldering two RF last stage amplifie
 | BN40.0 D916 | 1 |  | Quartz Oscillator for AR1021 |  |
 | T240 MdBD | 1 |  | Quartz Oscillator |  |
 | 2R2 | 1 |  | Inductor for Buck Converter |  |
-| SN 1708031 TI 8B8 A0HF | 1 | QFN | OPT3101 ToF-based long-range proximity and distance sensor analog front end | [description](https://www.ti.com/product/OPT3101) |
-| BQ24259 TI 7A8 AD1R | 1 | QFN | bq24259 I2C Controlled 2A Single Cell USB Charger | [datasheet](https://www.ti.com/lit/ds/symlink/bq24259.pdf) |
+| SN 1708031 TI 8B8 A0HF | 1 | QFN | OPT3101 ToF-based long-range proximity and distance sensor analog front end; drives infrared LED and phototransistor, providing Time of Flight altitude estimation | [description](https://www.ti.com/product/OPT3101) |
+| BQ 25700A TI .938 A2E1 | 1 | PWQFN-N32 | BQ25700A, SMBus 1-4 cell NVDC Buck-Boost battery charge controller with system power monitor and processor |
 
 # Programming
 
