@@ -21,6 +21,8 @@ Only one version of the module is known.
 | PP001363.02 | The first version. |
 | PP001363.03 |  |
 
+Size of the board, measured at envelope (outermost points), is 32.0 x 33.9 mm.
+
 # Parts
 
 | Marking               | Amt. | Pkg. | Function | Specification |
