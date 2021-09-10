@@ -20,6 +20,8 @@ Several versions of the module are known.
 | --------------------- | ---------------------- |
 | P02965.08 | The first version. |
 
+Size of the board, measured at envelope (outermost points), is 118.0 x 51.8 mm.
+
 # Parts
 
 | Marking               | Amt. | Pkg. | Function | Specification |
