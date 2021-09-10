@@ -21,6 +21,8 @@ Several versions of the module are known.
 | P03067.03 | The first version. |
 | P03067.04 |  |
 
+Size of the board, measured at envelope (outermost points), is 112.6 x 49.2 mm.
+
 # Parts
 
 | Marking               | Amt. | Pkg. | Function | Specification |
