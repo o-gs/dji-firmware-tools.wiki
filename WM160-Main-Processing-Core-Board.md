@@ -20,6 +20,8 @@ Each version of the board has capability of soldering two RF last stage amplifie
 | --------------------- | ---------------------- |
 | PP001324.05 | The first version. |
 
+Size of the board, measured at envelope (outermost points), is 77.8 x 37.7 mm.
+
 # Parts
 
 | Marking               | Amt. | Pkg. | Function | Specification |
