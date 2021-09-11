@@ -25,7 +25,7 @@ Size of the board, measured at envelope (outermost points), is 77.8 x 37.7 mm.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | MIMXRT1064 | 1 | LFBGA196 | | |
-| Ambarella H22-A0-RH A2021 SB64Y-2N2 1N1 H22A55 | 1 | BGA |  Ambarella H22 SoC for consumer applications; integrates image sensor pipeline (ISP), H.265 (HEVC) and H.264 (AVC) encoders, and a Quad core ARM Cortex-A53 CPU; drives image sensor and SD-card, capturing image data and encoding for both SD-card storage and wifi transmission through AR1021X | [description](https://3vpstm1hc6e52739x31131p2-wpengine.netdna-ssl.com/wp-content/uploads/H22-Product-Brief.pdf) |
+| Ambarella H22-A0-RH A2021 SB64Y-2N2 1N1 H22A55 | 1 | BGA |  Ambarella H22 SoC for consumer applications; integrates image sensor pipeline (ISP), H.265 (HEVC) and H.264 (AVC) encoders, and a Quad core ARM Cortex-A53 CPU; drives image sensor and SD-card, capturing image data and encoding for both SD-card storage and Ocusync transmission through S1 chip | [description](https://3vpstm1hc6e52739x31131p2-wpengine.netdna-ssl.com/wp-content/uploads/H22-Product-Brief.pdf) |
 
 # Programming
 
