@@ -44,7 +44,7 @@ Encryption keys, like in all DJI products, are identified by four-byte character
 
 After reset signal pulls to zero, control is given to embedded bootrom. The bootrom is programmed by DJI. It contains code to derive key for [RPMB](https://en.wikipedia.org/wiki/Replay_Protected_Memory_Block) partition on the MMC, as well as code to read `IM*H` images and derive encryption keys required to decrypt the bootloader. After bootloader is decrypted to memory, bootrom jumps to it with execution.
 
-The bootloader behaves in similar manner to Android bootloader, with added `IM*H` format and TrustZone support. The bootloader selects boot of either `normal.img` or `recovery.img`, then decrypts the proper file and loads `KERN` Linux kernel on Normal side, and `TZOS` OP-TEE binary on Trusted side. Device tree `DTBx` is selected based on board version and provided to the kernel.
+The bootloader behaves in similar manner to Android bootloader, with added `IM*H` format and TrustZone support. The bootloader selects boot of either `normal.img` or `recovery.img`, then decrypts the proper file and loads `KERN` Linux kernel on Normal side, and `TZOS` OP-TEE binary on Trusted side. [Device tree](https://en.wikipedia.org/wiki/Devicetree) `DTBx` is selected based on board version and provided to the kernel.
 
 Trusted side boots and awaits SMC commands.
 
