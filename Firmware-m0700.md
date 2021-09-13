@@ -65,19 +65,19 @@ Connecting to the Wifi interface exposed by the device enables TCP connectivity 
 
 Known services available in unmodified products are listed below:
 
-### Ethernet on [[WM301 Wifi Repeater board]]
+#### Ethernet on [[WM301 Wifi Repeater board]]
 
 The Wifi chip is available at IP address 192.168.1.2. Exposed ports:
 
 * SSH at port 22, login credentials are `root:19881209`,
 
-### Ethernet on [[WM301 Wifi Transceiver board]]
+#### Ethernet on [[WM301 Wifi Transceiver board]]
 
 The Wifi chip is available at IP address 192.168.1.1. Exposed ports:
 
 * SSH at port 22, login credentials are `root:19881209`,
 
-### Ethernet on [[WM321 Gimbal top board]]
+#### Ethernet on [[WM321 Gimbal top board]]
 
 The Wifi chip is available at IP address 192.168.1.2. Exposed ports:
 
