@@ -26,13 +26,13 @@ Several versions of the board are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| Atheros AR9342 | 1 |  |  |  |
 
 # Programming
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO | similar to [[m0700\|Firmware m0700]] | Repeats Wi-fi access point with live feed from the drone.  |
+| AR9342 | similar to [[m0700\|Firmware m0700]] | Repeats Wi-fi access point with live feed from the drone.  |
 
 # External interfaces
 
@@ -46,7 +46,9 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO  |  |
+| UART_RX  | UART console of AR9342, receive line |
+| UART_TX  | UART console of AR9342, transmit line |
+| GND  | Ground |
 
 # Board view
 
