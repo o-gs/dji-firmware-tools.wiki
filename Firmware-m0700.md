@@ -90,3 +90,5 @@ The Wifi chip is available at IP address 192.168.1.2. Exposed ports:
 The serial interface can be used to access shell on the OpenWRT Linux. It allows both input and output. Service pads which allow access to it are named as follows:
 
 * in WM301 Wifi Repeater board, the names are UART_RX, UART_TX and GND.
+
+Transmission configuration is 115200 8N1. It uses 3.3V logic.
