@@ -11,6 +11,7 @@
 # Target
 
 The module programs a Wi-Fi controller chip. Location of this chip:
+- in FC200 camera, it is on [[FC200 Wifi board]]
 - in WM301 Wifi air module, it is on [[WM301 Wifi Transceiver board]]
 - in WM301 repeater on RC, it is on [[WM301 Wifi Repeater board]]
 - in P3C, it is on [[WM321 Gimbal top board]]
