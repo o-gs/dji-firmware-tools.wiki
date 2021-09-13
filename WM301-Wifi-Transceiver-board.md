@@ -24,13 +24,13 @@ Several versions of the board are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO |  |  |  |  |
+| Atheros AR9342 | 1 |  | AR9003 family, Highly-Integrated and Feature-Rich IEEE 802.11n 2x2 2.4/5 GHz Premium SoC for Advanced WLAN Platforms | [similar datasheet](https://www.alldatasheet.com/datasheet-pdf/pdf/1132434/ETC2/AR9344.html) |
 
 # Programming
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO | similar to [[m0700\|Firmware m0700]] | Allows Wi-fi clients to connect and sends them live feed.  |
+| AR9342 | similar to [[m0700\|Firmware m0700]] | Allows Wi-fi clients to connect and sends them live feed.  |
 
 # External interfaces
 
@@ -44,7 +44,9 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO  |  |
+| UART_RX  | UART console of AR9342, receive line |
+| UART_TX  | UART console of AR9342, transmit line |
+| GND  | Ground |
 
 # Board view
 
