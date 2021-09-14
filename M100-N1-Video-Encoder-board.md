@@ -24,10 +24,11 @@ Known versions of the board are listed below. Additionally, the board is very si
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| ADV7610 66C2-P =5116 |  |  | barely readable |  |
-| TI DM368ZCED ? 570 |  |  |  |  |
-| ISSI 1519 IS43DR160408 ??SDRLI K003 |  |  |  |  |
-| Micron ???? ???? |  |  | NAND; barely readable |  |
+| ADV7650 66C2-P =5116 |  |  | Analog Devices chip; barely readable |  |
+| TI DM368ZCED ? 570 |  |  | Media Processor |  |
+| ISSI 1519 IS43DR160408 ??SDRLI K003 |  |  | RAM |  |
+| Micron ???? NW3?? |  |  | NAND; barely readable, NW362 or NW351 |  |
+| C ?? ?? | 1 |  | Atmel AT88/ATSHA204 |  |
 
 # Programming
 
