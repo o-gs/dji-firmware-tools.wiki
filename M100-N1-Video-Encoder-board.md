@@ -29,6 +29,7 @@ Known versions of the board are listed below. Additionally, the board is very si
 | ISSI 1519 IS43DR160408 ??SDRLI K003 |  |  | RAM |  |
 | Micron ???? NW3?? |  |  | NAND; barely readable, NW362 or NW351 |  |
 | C ?? ?? | 1 |  | Atmel AT88/ATSHA204 |  |
+| PA 6LB/67A | 1 |  |  |  |
 
 # Programming
 
