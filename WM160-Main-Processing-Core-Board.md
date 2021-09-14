@@ -32,7 +32,6 @@ Size of the board, measured at envelope (outermost points), is 77.8 x 37.7 mm.
 | Toshiba 1923KLE ZN4481 CHINA TC58NVG1S3H BAI6 | 1 | 67-ball BGA | NAND Flash Memory, 2GBit, 2Kb page, 128Kb block; stores programming of Ambarella H22 |  |
 | winbond W631GU6MB-11 6843DN000002 919HCA TWN | 2 | BGA | DDR Memory; used as RAM for Ambarella H22 |  |
 | Atheros AR1021X-CL3D FK915KXL 1915 Taiwan | 1 | QFN | IEEE 802.11a/b/g/n 2.4 to 5.8GHz 2T2R WiFi SoC with internal PA and LNA;  | [related spec](https://datasheetspdf.com/pdf-file/1250040/NATER/AR1021X-ITM-UB20-S15PXX0000NV2/1) |
-[description](https://www.ti.com/product/BQ25700A) [datasheet](https://www.ti.com/lit/ds/symlink/bq25700a.pdf) |
 | ACTIVE 8846QM C71R1 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors; supplies stabilized power to all chips on the board | [description](https://www.qorvo.com/products/p/ACT8846) |
 | 213 GAA | 1 |  |  |  |
 | 790 CAZ | 1 | 8-pin DFN-44 |  |  |
@@ -45,7 +44,9 @@ Size of the board, measured at envelope (outermost points), is 77.8 x 37.7 mm.
 | T240 MdBD | 1 |  | Quartz Oscillator |  |
 | 2R2 | 1 |  | Inductor for Buck Converter |  |
 | SN 1708031 TI 8B8 A0HF | 1 | QFN | OPT3101 ToF-based long-range proximity and distance sensor analog front end; drives infrared LED and phototransistor, providing Time of Flight altitude estimation | [description](https://www.ti.com/product/OPT3101) |
-| BQ 25700A TI .938 A2E1 | 1 | PWQFN-N32 | BQ25700A, SMBus 1-4 cell NVDC Buck-Boost battery charge controller with system power monitor and processor |
+| BQ 25700A TI .938 A2E1 | 1 | PWQFN-N32 | BQ25700A, SMBus 1-4 cell NVDC Buck-Boost battery charge controller with system power monitor and processor | [description](https://www.ti.com/product/BQ25700A) [datasheet](https://www.ti.com/lit/ds/symlink/bq25700a.pdf) |
+| 40-pin FPC CON | 1 | 40-pin 10.6x2.2 | LANRUISI 2x20pin female connector, 0.4 mm pitch; Flexible Printed Circuit Connector |  |
+| 34-pin FPC CON | 1 | 34-pin 9.4x2.2 | LANRUISI 2x17pin female connector, 0.4 mm pitch; Flexible Printed Circuit Connector |  |
 
 # Programming
 
