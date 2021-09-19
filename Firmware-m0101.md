@@ -94,9 +94,9 @@ TODO
 
 # Boot process
 
-When the chip goes out of reset, embedded bootrom is executed. The bootrom is delivered by Ambarella, and has no DJI-made modifications.
+When the chip goes out of reset, embedded bootrom is executed. The bootrom is delivered by Ambarella, and has no DJI-made modifications. It does print messages to U0 interface during execution.
 
-The bootrom detects RAM and NAND chips, then loads and executes bootloader, which is based on Ambarella SDK but customized by DJI.
+The bootrom detects RAM and NAND chips, then loads bootloader binary from the NAND to RAM. The bootloader, is based on Ambarella SDK but customized by DJI. The bootrom code then jumps with execution to the bootloader.
 
 The bootloader provisions CPUs with proper startup partitions.
 
