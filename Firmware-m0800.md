@@ -87,7 +87,19 @@ Map of the flash memory in oldest product, FC200 camera from P2V:
 
 # Boot process
 
-No analysis of the booting procedure were performed.
+After reset signal pulls to zero, control is given to embedded bootrom (referred to as _ROM Boot Loader_ in TI docs). The bootrom decides of boot method based on BTSEL[2:0] pins configuration. By default, these pins are pulled down, triggering NAND Boot. In NAND Boot mode, bootrom copies a _User Boot Loader_ from NAND flash to ARM internal RAM, and transfers control to that user-defined bootloader. The bootrom also makes sure to update boot status (PASS/FAIL) in MISC register bits 8 and 9 in _System control module_.
+
+The details and list of possible selections for boot process are available within _TMS320DM365 Digital Media System-on-Chip (DMSoC)_ document, provided by TI as `sprs457e.pdf`.
+
+The bootloader used by DJI is [U-Boot](https://en.wikipedia.org/wiki/Das_U-Boot) (actually, that is the default bootloader proposed by TI in their DaVinci Linux). The bootloader loads primary kernel from NAND to memory, verifies it, and executes with hard-coded parameters (custom boot parameters area is clean, so u-boot goes with defaults). In case primary kernel fails verification, a secondary kernel is loaded instead.
+
+The Linux kernel then starts booting. Besides normal operations, it also initializes some additional kernel mode drivers - in particular, there is AT88/ATSHA204 module compiled into the kernel, which reads and decrypts hidden partition stored on the NAND. If the decrypted data in incorrect, initialization of that module may end in infinite loop.
+
+Next, Linux kernel mounts the Roof Filesystem, and continues with the boot. It uses [UbiFS](https://en.wikipedia.org/wiki/UBIFS) filesystem, allowing to utilize error check capabilities of the NAND chip. Some non-standard kernel modules are loaded from the root filesystem as well, in particular one for Cypress chip. Probing the Cypress module does not require connection to the actual chip.
+
+When kernel startup is done, console-based user space is initialized. The video transcoding application is loaded automatically, and starts retrieving video from Ambarella and transferring it over USB to Cypress chip. If connection to Cypress cannot be established after a few retries, some boards will trigger reset.
+
+If everything succeeds, the transcoding application continues to run, periodically displaying statistics of video data transferred on the serial console.
 
 # OS and Libraries
 
