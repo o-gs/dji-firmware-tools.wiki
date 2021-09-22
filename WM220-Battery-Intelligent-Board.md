@@ -65,7 +65,7 @@ Here is the connector pinout:
 
 | Pin | Function |
 | --- | --- |
-| 1 | UART_?X (data) |
+| 1 | RXD (UART receive) |
 | 2 | PACK- (GND) |
 | 3 | PACK- (GND) |
 | 4 | PACK+ (12.92V) |
@@ -74,7 +74,7 @@ Here is the connector pinout:
 | 7 | PACK+ (12.92V) |
 | 8 | PACK- (GND) |
 | 9 | PACK- (GND) |
-| 10 | UART_?X (data) |
+| 10 | TXD (UART transmit) |
 
 # Service interfaces
 
