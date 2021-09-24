@@ -46,7 +46,7 @@ Several versions of the module are known.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| TODO |  |  |
+| H6 E1E | [[m0801\|Firmware m0801]] |  |
 
 # External interfaces
 
