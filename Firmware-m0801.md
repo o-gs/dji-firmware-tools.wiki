@@ -14,6 +14,8 @@ The firmware programs SoC which handles video encoding and flight control. Locat
 - in WM230, H3 Eagle SoC is on [[WM230 Main Core Processor board]]
 - in WM240, H3 Eagle SoC is on [[WM240 Core Board]]
 - in WM245, H3 Eagle SoC is on [[WM245 Core Board]]
+- in WM231, H6 E1E SoC is on [[WM231 Main Core Processor board]]
+- in WM232, H6 E1E SoC is on [[WM232 Main Core Processor board]]
 - in other products, the location is unknown
 
 Note that within WM100, WM220, WM330 and WM620, the m0801 module identifier is used to store something different - there's [[m0901|Firmware m0901]] instead. So the information on this page does not apply to these platforms.
