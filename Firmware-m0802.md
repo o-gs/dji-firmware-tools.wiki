@@ -59,7 +59,7 @@ The firmware is stored on serial flash, so the flash chip can also be reflashed 
 
 It's also possible to run custom firmware without flashing it, by uploading the `MA2x` file with `moviUsbBoot` tool from _Myriad Development Kit_.
 
-Using USB Device Boot requires changing values of BOOT0..BOOT4 service pads.
+Using USB Device Boot requires proper pulling of BOOT0..BOOT4 service pads.
 
 TODO
 
