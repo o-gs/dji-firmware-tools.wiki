@@ -33,14 +33,14 @@ Typically `mvcmd` files are plaintext code and data, generated from ELF file com
 
 # Boot process
 
-On rising edge of the reset signal, boot pins (BOOT_CONTROL, WAKEUP and BOOT0..BOOT4) are sampled. Then, after reset signal pulls to zero, control is given to embedded bootrom. The bootrom is made by Movidius. It contains code to read `MA2x` application image, verify its signature and decrypt it if needed. Keys used for that are not a part of bootrom. The bootrom acts accordingly to the stored boot pins configuration.
+On rising edge of the reset signal, boot pins (BOOT_CONTROL, WAKEUP and BOOT0..BOOT4) are sampled. Then, after reset signal pulls to zero, control is given to embedded bootrom. The bootrom is made by Movidius. It contains code to read `MA2x` application image, verify its signature and decrypt it if needed. Keys used for that are not a part of bootrom. The bootrom acts accordingly to the previously stored boot pins configuration.
 
 | BOOT0..BOOT4 | Boot mode |
 | --- | --- |
 | 01000 | USBD - USB Device Boot |
 | 01100 | DEBUG_HALT - Doesn’t boot from any interface |
-| 11100 | SPIME_24b - Onboard fash memory in fast boot mode |
-| 00110 | SPIM_24b - Onboard fash memory in slower boot confg |
+| 11100 | SPIME_24b - Onboard flash memory in fast boot mode |
+| 00110 | SPIM_24b - Onboard flash memory in slower boot config |
 | 10110 | SPIS - Boot from external AP connected to the SPI Slave interface |
 
 DJI devices are configured for SPI flash memory boot, so application image is acquired from the serial flash chip and decrypted to memory. The flash chip stores `MA2x` image directly. After all sections of the image are loaded and verified, bootrom jumps with execution to the application.
