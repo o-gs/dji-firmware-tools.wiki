@@ -41,7 +41,7 @@ On rising edge of the reset signal, boot pins (BOOT_CONTROL, WAKEUP and BOOT0..B
 | 01100 | DEBUG_HALT - Doesn’t boot from any interface |
 | 11100 | SPIME_24b - Onboard flash memory in fast boot mode |
 | 00110 | SPIM_24b - Onboard flash memory in slower boot config |
-| 10110 | SPIS - Boot from external AP connected to the SPI Slave interface |
+| 10110 | SPIS - Boot from external Applications Processor connected to the SPI Slave interface |
 
 DJI devices are configured for SPI flash memory boot, so application image is acquired from the serial flash chip and decrypted to memory. The flash chip stores `MA2x` image directly. After all sections of the image are loaded and verified, bootrom jumps with execution to the application.
 
