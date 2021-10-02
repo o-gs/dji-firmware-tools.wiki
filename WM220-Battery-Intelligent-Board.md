@@ -30,7 +30,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| BQ30Z55 6CT G4 AQGF | 1 | TSSOP-30 | Li-Ion Battery Pack Manager; the specific chip was only made available by TI for a few customers, but it is very similar to BQ30Z554. Also, its spec can be found in various places (sluu852a.pdf). | [description](https://www.ti.com/product/BQ30Z554-R1) |
+| BQ30Z55 6CT G4 AQGF | 1 | TSSOP-30 | Integrated 2-Series, 3-Series, and 4-Series Li-Ion or Li-Polymer Cell Battery Pack Manager and Protection; the specific chip was only made available by TI for a few customers, but it is very similar to BQ30Z554. Also, its spec can be found in various places (sluu852a.pdf). | [description](https://www.ti.com/product/BQ30Z554-R1) [applc.note](http://www.ti.com/lit/ug/sluu516/sluu516.pdf) |
 | 1C530l Prm 1708 C1 9632 | 4 | | Nexperia N-channel 30V 1.55mOhm logic level MOSFET in LFPAK using NextPower technology | [description](https://www.nexperia.com/products/mosfets/power-mosfets/PSMN1R5-30YLC.html) |
 | MSP430 G2755 TI A66K CF0Q G4 | 1 |  | MSP430 ultra-low-power sensing and measurement MCU | [description](https://www.ti.com/microcontrollers/msp430-ultra-low-power-mcus/overview.html) |
 | WM9 71 | 2 | SOT23 |  |  |
