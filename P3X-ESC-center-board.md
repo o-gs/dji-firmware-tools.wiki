@@ -40,6 +40,11 @@ There are multiple versions of the board, divided into two major lines.
 | 54531 TI 56A | 2 |  | TPS54531 3.5V to 28V Input, 5A, 570kHz Step-Down Converter with Eco-mode; used to prepare 5V and 3V8 lines | [description](http://www.ti.com/product/TPS54531) |
 | 6524 GV5024 | 24 |  | ESC High Power MOSFET |  |
 | ATP | 4 | PDSO-G8 | OPA2374 Dual rail-to-rail I/O CMOS operational amplifier  | [description](http://www.ti.com/product/OPA2374) |
+| 3-pin USB con. | 1 |  | MB03B-GHS-TBT; JST GH series top entry connector, pitch 1.25mm, 3-pin | [description](https://www.jst.com/products/crimp-style-connectors-wire-to-board-type/gh-connector/) |
+| 8-pin Gimbal con. | 1 |  | MB08B-GHS-TBT; JST GH series top entry connector, pitch 1.25mm, 8-pin | [description](https://www.jst.com/products/crimp-style-connectors-wire-to-board-type/gh-connector/) |
+| 5-pin Compass con. | 1 |  | MB05B-GHS-TBT; JST GH series top entry connector, pitch 1.25mm, 5-pin | [description](https://www.jst.com/products/crimp-style-connectors-wire-to-board-type/gh-connector/) |
+| 10-pin OFDM con. | 1 |  | MB10B-GHS-TBT; JST GH series top entry connector, pitch 1.25mm, 10-pin | [description](https://www.jst.com/products/crimp-style-connectors-wire-to-board-type/gh-connector/) |
+| 5-pin GPS con. | 1 |  |  |  |
 
 ## Version P01012.09 components
 
