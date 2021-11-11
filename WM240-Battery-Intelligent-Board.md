@@ -88,16 +88,16 @@ Here is the connector pinout:
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 |  |
-| 2 |  |
-| 3 |  |
-| 4 |  |
-| 5 |  |
-| 6 |  |
-| 7 |  |
-| 8 |  |
+| Pin | Label | Function |
+| --- | --- | --- | 
+| 1 | GND | Ground |
+| 2 | B_I | Safety Switch In |
+| 3 | B_O | Safety Switch Out |
+| 4 | RL_0 | LED ctrl 0 |
+| 5 | RL_1 | LED ctrl 1 |
+| 6 | RL_2 | LED ctrl 2 |
+| 7 | KEY | Main Power button (pulled high by default) | 
+| 8 | GND | Ground |
 
 # Service interfaces
 
