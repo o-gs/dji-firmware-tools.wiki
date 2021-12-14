@@ -18,7 +18,8 @@ The known variants are listed below.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO | First version. |
+| P01390.07 | First version. |
+| P01390.08 |  |
 
 # Parts
 
