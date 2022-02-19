@@ -78,11 +78,11 @@ The following service pads exist on this board:
 
 Top of a P01438.06 board:
 
-[![WM330 Battery Intelligent board v6 top](WM330-photos/WM330-Battery-Intellig-boardv6b-top-mq.jpg)](WM330-photos/WM330-Battery-Intellig-boardv6b-top.png)
+[![WM330 Battery Intelligent board v6 A top](WM330-photos/WM330-Battery-Intellig-boardv6a-top-mq.jpg)](WM330-photos/WM330-Battery-Intellig-boardv6a-top.png)
 
 Bottom of the P01438.06 board:
 
-[![WM330 Battery Intelligent board v6 bottom](WM330-photos/WM330-Battery-Intellig-boardv6b-btm-mq.jpg)](WM330-photos/WM330-Battery-Intellig-boardv6b-btm.png)
+[![WM330 Battery Intelligent board v6 A bottom](WM330-photos/WM330-Battery-Intellig-boardv6a-btm-mq.jpg)](WM330-photos/WM330-Battery-Intellig-boardv6a-btm.png)
 
 # Schematics
 
