@@ -61,6 +61,14 @@ Bottom of the PP001363.02 board:
 
 [![WM160 ESC and Power board v2 A btm](WM160-photos/WM160-ESC-Power-boardv2a-btm-mq.jpg)](WM160-photos/WM160-ESC-Power-boardv2a-btm.png)
 
+Top of a clean PCB from PP001363.0x board:
+
+[![WM160 ESC and Power board v2 B top](WM160-photos/WM160-ESC-Power-boardv2b-top-mq.jpg)](WM160-photos/WM160-ESC-Power-boardv2b-top.png)
+
+Bottom of the clean PCB from PP001363.0x board:
+
+[![WM160 ESC and Power board v2 B btm](WM160-photos/WM160-ESC-Power-boardv2b-btm-mq.jpg)](WM160-photos/WM160-ESC-Power-boardv2b-btm.png)
+
 Top of a PP0013xx.0x board:
 
 [![WM160 ESC and Power board v1 A top](WM160-photos/WM160-ESC-Power-boardv1a-top-mq.jpg)](WM160-photos/WM160-ESC-Power-boardv1a-top.png)

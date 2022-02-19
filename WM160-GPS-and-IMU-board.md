@@ -73,6 +73,14 @@ Bottom of the PP001325.05 board:
 
 [![GPS and IMU board v5 B btm](WM160-photos/WM160-GPS-IMU-boardv5b-btm-mq.jpg)](WM160-photos/WM160-GPS-IMU-boardv5b-btm.png)
 
+Top of a clean PCB from PP001325.0X board:
+
+[![GPS and IMU board v5 C top](WM160-photos/WM160-GPS-IMU-boardv5c-top-mq.jpg)](WM160-photos/WM160-GPS-IMU-boardv5c-top.png)
+
+Bottom of the clean PCB from PP001325.0X board:
+
+[![GPS and IMU board v5 C btm](WM160-photos/WM160-GPS-IMU-boardv5c-btm-mq.jpg)](WM160-photos/WM160-GPS-IMU-boardv5c-btm.png)
+
 # Schematics
 
 No schematics available.
