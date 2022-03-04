@@ -53,6 +53,8 @@ The DJI firmware does not seem to use any of high level frameworks prepared by M
 
 # Flashing
 
+# Manufacturer method
+
 Since the chip uses bootrom provided by Movidius, their flashing methods apply.
 
 The firmware is stored on serial flash, so the flash chip can also be reflashed without involvement of Myriad 2 chip.
@@ -62,6 +64,20 @@ It's also possible to run custom firmware without flashing it, by uploading the 
 Using USB Device Boot requires proper pulling of BOOT0..BOOT4 service pads.
 
 TODO
+
+# Flashing Tello through WiFi-capable bootloader
+
+The Tello drone has a bootloader which is capable of accepting firmware update through WiFi. To boot the drone into this bootloader:
+
+1. Without the battery, press and hold the power switch,
+2. Connect the USB charging cable,
+3. Insert the battery,
+4. When the green LED turn off, release the power switch,
+5. The LED will turn into a pulsing red light, indicating bootloader mode.
+
+The drone may also enter bootloader mode by itself, if application firmware fails verification during boot.
+
+Note that only some old versions of the Tello mobile app can talk to the bootloader. Prepare a phone with such old version, like 1.1.1.
 
 # Interfaces
 
