@@ -53,7 +53,7 @@ The DJI firmware does not seem to use any of high level frameworks prepared by M
 
 # Flashing
 
-# Manufacturer method
+## Flashing using chip manufacturer method
 
 Since the chip uses bootrom provided by Movidius, their flashing methods apply.
 
@@ -65,7 +65,7 @@ Using USB Device Boot requires proper pulling of BOOT0..BOOT4 service pads.
 
 TODO
 
-# Flashing Tello through WiFi-capable bootloader
+## Flashing Tello through WiFi-capable bootloader
 
 The Tello drone has a bootloader which is capable of accepting firmware update through WiFi. To boot the drone into this bootloader:
 
