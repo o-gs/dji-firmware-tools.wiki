@@ -12,6 +12,8 @@
 
 The OFDM Receiver module is responsible for pairing with RC and communicating with it. The name comes from [Orthogonal Frequency Division Multiplexing](https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing) - which is a way of transferring broadband data. It implements the Lightbridge technology, and is also a middleman between the gimbal and flight controller.
 
+The Lightbridge transmission system is based on WiMAX, but uses custom processing of digital signals.
+
 # Variants
 
 There are multiple versions of the board, with two major lines. The older OFDM boards implement Lightbridge via Altera FPGA chip, while later boards use Artosyn Custom Radio chips. Switching from multi-purpose chips to dedicated [ASICs](https://en.wikipedia.org/wiki/Application-specific_integrated_circuit) reduced cost and power consumption of the boards. The Custom Chip manufactured by Artosyn has a design which exactly matches the previously used FPGA bitstream, so both boards are compatible with GL300a/b/c Radio Controllers.
