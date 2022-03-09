@@ -5,6 +5,7 @@ Known boards of first DJI Phantom are listed below:
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[Center board\|P330D Center board]]                   | P1-04       | quadcopter body   | Phantom 1/FC40    |
 | [[FC40 Camera board]]                                  |             | camera            | Phantom FC40      |
+| [[SR6 RC Main board\|SR6 Main board]]                  |             | remote controller | Phantom 1 (all)   |
 
 ## Phantom 2 H3-xD
 Known boards of DJI Phantom 2 with H3-2D or H3-3D gimbal (P330Z) are listed below:
