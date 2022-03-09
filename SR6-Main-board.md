@@ -98,7 +98,7 @@ Top of a 2021-10-16 board:
 
 Bottom of the 2021-10-16 board:
 
-[![SR6 Main board v1 bottom](P3X-photos/P330-photos/SR6-Main-boardv1a-btm-mq.jpg)](P330-photos/SR6-Main-boardv1a-btm.png)
+[![SR6 Main board v1 bottom](P330-photos/SR6-Main-boardv1a-btm-mq.jpg)](P330-photos/SR6-Main-boardv1a-btm.png)
 
 # Schematics
 
