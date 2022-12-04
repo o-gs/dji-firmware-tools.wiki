@@ -184,6 +184,7 @@ Known boards of DJI Mavic Air 2 (WM231) are listed below:
 | [[GPS Module board\|WM231 GPS Module board]]           |             | quadcopter body   | Mavic Air 2 |
 | [[Main Core Processor board\|WM231 Main Core Processor board]] |     | quadcopter body   | Mavic Air 2 |
 | [[ESC Power board\|WM231 ESC Power board]]             |             | quadcopter body   | Mavic Air 2 |
+| [[Battery Intelligent board\|WM230 Battery Intelligent Board]] |     | battery           | Mavic Air 2/2s |
 
 ## Mavic Air 2s
 Known boards of DJI Mavic Air 2s (WM232) are listed below:
@@ -191,6 +192,7 @@ Known boards of DJI Mavic Air 2s (WM232) are listed below:
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[Main Core Processor board\|WM232 Main Core Processor board]] |     | quadcopter body   | Mavic Air 2s |
+| [[Battery Intelligent board\|WM230 Battery Intelligent Board]] |     | battery           | Mavic Air 2/2s |
 
 ## Mavic 2 Pro/Zoom
 Known boards of DJI Mavic 2 (WM240) are listed below:
