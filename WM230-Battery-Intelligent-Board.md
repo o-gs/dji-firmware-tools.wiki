@@ -12,7 +12,7 @@
 
 TODO
 
-DJI Intelligent Flight Battery for XXX is a 3850mAh, 15.4V LiPo-4s battery, supporting up to 31 minutes of flight time. The battery also has built-in sensors and LEDs which let you know the status and remaining power. It contains automatic discharge feature to avoid swelling (fully charged LiPo cells release hydrogen), and Permanent Failure feature which disables the battery in case of damage or unexpected behavior of cells.
+DJI Intelligent Flight Battery for Mavic Air is a 3375mAh, 11.55V LiPo-3s battery, supporting up to 21 minutes of flight time. The battery also has built-in sensors and LEDs which let you know the status and remaining power. It contains automatic discharge feature to avoid swelling (fully charged LiPo cells release hydrogen), and Permanent Failure feature which disables the battery in case of damage or unexpected behavior of cells.
 
 The battery management system chip (TI BQ9003) communicates with FC directly, through [Smart Battery System protocol](https://en.wikipedia.org/wiki/Smart_Battery_System), with some small modifications introduced by DJI.
 
@@ -24,7 +24,7 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-TODO |  |
+| P02571.09 |  |
 
 # Parts
 
@@ -59,7 +59,13 @@ The following service pads exist on this board:
 
 # Board view
 
-TODO
+Top of a P02571.09 board:
+
+[![WM230 Battery Intelligent board v9 A top](WM230-photos/WM230-Battery-Intellig-boardv9a-top-mq.jpg)](WM230-photos/WM230-Battery-Intellig-boardv9a-top.png)
+
+Bottom of the P02571.09 board:
+
+[![WM230 Battery Intelligent board v9 A bottom](WM230-photos/WM230-Battery-Intellig-boardv9a-btm-mq.jpg)](WM230-photos/WM230-Battery-Intellig-boardv9a-btm.png)
 
 # Schematics
 
