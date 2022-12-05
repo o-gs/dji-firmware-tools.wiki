@@ -32,12 +32,14 @@ There are multiple versions of the board:
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | u-blox NEO-6Q-0-0001  | 1 |  | stand-alone GPS receiver, 50 channels | [Datasheet](https://www.u-blox.com/sites/default/files/products/documents/NEO-6_DataSheet_(GPS.G6-HW-09005).pdf) |
+| INPAQ G173 | 1 |  | Ceramic patch antenna for GNSS band |  |
 
 ## Version P01100.0? components
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | Dji GPS-M2 v1.0 1409  | 1 |  | Rebranded u-blox NEO-M8N-0 GNSS receiver, 72 channels, up to 3 GNSS (GPS, Galileo, GLONASS, BeiDou).  | [Description](https://www.u-blox.com/en/product/neo-m8-series) [Datasheet](https://www.u-blox.com/sites/default/files/NEO-M8-FW3_DataSheet_%28UBX-15031086%29.pdf) |
+| INPAQ G173 | 1 |  | Ceramic patch antenna for GNSS band |  |
 
 # Programming
 

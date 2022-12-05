@@ -26,7 +26,7 @@ There are multiple versions of the board:
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO  | 1 |  |  |  |
+| DJI G116 | 1 |  | Ceramic patch antenna for GNSS band; likely rebranded INPAQ |  |
 
 # Programming
 

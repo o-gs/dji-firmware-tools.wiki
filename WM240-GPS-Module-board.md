@@ -29,7 +29,7 @@ There are multiple versions of the board:
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |
+| D G304 | 1 |  | Ceramic patch antenna for GNSS band; likely by INPAQ |  |
 
 # Programming
 

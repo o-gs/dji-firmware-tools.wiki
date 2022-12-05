@@ -26,7 +26,7 @@ There are multiple versions of the board:
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |
+| 119 | 1 |  | Ceramic patch antenna for GNSS band; likely by INPAQ |  |
 
 # Programming
 

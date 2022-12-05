@@ -34,6 +34,7 @@ There are multiple versions of the board:
 | NAP2002 X61926f | 1 |  | Quartz oscillator |  |
 | ?.ZQ | 1 |  |  |  |
 | In Yg | 1 |  |  |  |
+| ANT | 1 |  | Ceramic patch antenna for GNSS band |  |
 
 # Programming
 
