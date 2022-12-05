@@ -35,7 +35,7 @@ One version of the board is known.
 
 List of known components existing in each sector of the board is presented in the tables below.
 
-# SDR sectors
+## Parts in SDR sectors
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
@@ -46,7 +46,7 @@ List of known components existing in each sector of the board is presented in th
 | Kingston 2400640-002 A00G-A 2049 2011U3723.08 04EMCPQ4-NL3DM627 | 2 |  |  |  |
 
 
-# WIFI sectors
+## Parts in WIFI sectors
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
@@ -59,7 +59,7 @@ List of known components existing in each sector of the board is presented in th
 | 10011B TI 718 A0YZ | 2 |  |   |  |
 | TW 044 HGV | 2 |  | marking uncertain |  |
 
-# LB sectors
+## Parts in LB sectors
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
