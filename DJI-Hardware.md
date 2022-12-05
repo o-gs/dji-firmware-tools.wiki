@@ -238,7 +238,8 @@ Known boards of DJI Aeroscope Mobile (TP703) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
-| [[RF Protocols board\|TP703 RF Protocols board]]     |             | aeroscope   | Aeroscope Mobile |
+| [[Control and Interfaces board\|TP703 Control and Interfaces board]] | | aeroscope       | Aeroscope Mobile |
+| [[RF Protocols board\|TP703 RF Protocols board]]       |             | aeroscope         | Aeroscope Mobile |
 
 ## Mavic Mini
 Known boards of DJI Mavic Mini (WM160) are listed below:
