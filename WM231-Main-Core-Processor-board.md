@@ -28,7 +28,7 @@ Several versions of the module are known.
 | Q 4206 6Y59 | 1 |  |  |  |
 | L6 | 3 |  | diodes, IC protection? |  |
 | 3407. | 3 |  |  |  |
-| IE1000 N38M59.00 1949 | 1 |  |  |  |
+| IE1000 N38M59.00 1949 | 1 |  | 5.8GHz RF Amp (both PA and LNA) |  |
 | 82800 | 1 |  |  |  |
 | 1VE | 3 |  | barely visible |  |
 | 06035 | 1 |  |  |  |

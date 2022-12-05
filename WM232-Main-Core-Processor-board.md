@@ -38,7 +38,7 @@ Several versions of the module are known.
 | 1A w0d | 2 | 6-pin DFN-33 |  |  |
 | 4200 | 1 | 6-pin SOT |  |  |
 | R100 | 1 |  | SMD Resistor |  |
-| IE1000 N40G66.00 2044 | 2 |  |  |  |
+| IE1000 N40G66.00 2044 | 2 |  | 5.8GHz RF Amp (both PA and LNA) |  |
 | Micron 0XB77 D9WRB IRTI | 2 |  | Micron MT53E256M32D2DS-053 WT:B 8Gb LPDDR4-3733 | [description](https://www.micron.com/products/dram/lpdram/part-catalog/mt53e256m32d2ds-053-wt) |
 | ACTIVE 8846QM J02CHL | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
 

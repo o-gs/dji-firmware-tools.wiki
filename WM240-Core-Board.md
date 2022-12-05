@@ -36,7 +36,7 @@ Size of the board, measured at envelope (outermost points), is 118.0 x 51.8 mm.
 | JBO | 1 |  |  |  |
 | SKY 3330 | 2 |  |  |  |
 | 78X | 2 |  |  |  |
-| iE1000 D0 N1XV03.00 1810 TAIWAN | 2 |  |  |  |
+| iE1000 D0 N1XV03.00 1810 TAIWAN | 2 |  | 5.8GHz RF Amp (both PA and LNA) |  |
 | 2R2 | 1 |  | Inductor |  |
 | 2.2 | 3 |  | Inductor |  |
 | 5436 TI 6? A28 | 1 |  |  |  |

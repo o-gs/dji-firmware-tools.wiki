@@ -233,6 +233,13 @@ Known boards of DJI Goggles (P1GS) are listed below:
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[Main Board\|P1GS Main Board]]     |             | goggles   | Goggles Std |
 
+## DJI Aeroscope Mobile
+Known boards of DJI Aeroscope Mobile (TP703) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[RF Protocols board\|TP703 RF Protocols board]]     |             | aeroscope   | Aeroscope Mobile |
+
 ## Mavic Mini
 Known boards of DJI Mavic Mini (WM160) are listed below:
 
