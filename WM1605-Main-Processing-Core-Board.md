@@ -59,7 +59,13 @@ The following service pads exist on this board:
 
 # Board view
 
-TODO
+Top of a PP002206.02 board, FCC compliant version:
+
+[![WM1605 Main Processing Core board v2 A top](WM1605-photos/WM1605-Main-Processing-Core-boardv2a-top-mq.jpg)](WM1605-photos/WM1605-Main-Processing-Core-boardv2a-top.png)
+
+Bottom of the PP002206.02 board:
+
+[![WM1605 Main Processing Core board v2 A bottom](WM1605-photos/WM1605-Main-Processing-Core-boardv2a-btm-mq.jpg)](WM1605-photos/WM1605-Main-Processing-Core-boardv2a-btm.png)
 
 # Schematics
 
