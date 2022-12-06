@@ -263,3 +263,11 @@ Known boards of DJI Mini 2 (WM161) are listed below:
 | [[Camera sensor board\|WM161 Camera sensor board]]     |             | gimbal w/camera   | Mini 2 |
 | [[Gimbal roll/pitch motor driver board\|WM160 Gimbal Roll Pitch motor driver board]] | | gimbal w/camera   | Mini, Mini 2 |
 | [[Gimbal yaw motor driver board\|WM160 Gimbal Yaw motor driver board]] | | gimbal w/camera   | Mini, Mini 2 |
+
+## Mini SE
+Known boards of DJI Mini SE (WM1605) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Main Processing Core Board\|WM1605 Main Processing Core Board]] |   | quadcopter body   | Mini SE |
+
