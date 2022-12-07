@@ -271,3 +271,10 @@ Known boards of DJI Mini SE (WM1605) are listed below:
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
 | [[Main Processing Core Board\|WM1605 Main Processing Core Board]] |   | quadcopter body   | Mini SE |
 
+## Mini 3
+Known boards of DJI Mini 3 (WM162) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Main Processing Core Board\|WM162 Main Processing Core Board]] |   | quadcopter body   | Mini 3 |
+
