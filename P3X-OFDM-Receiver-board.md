@@ -250,5 +250,76 @@ Bottom of the P01007.14 board:
 
 # Schematics
 
+## Functional diagram
+
+```mermaid
+flowchart LR
+    Ribbon-Gimbal((ribbon<br/>to<br/>Gimbal))
+    Ribbon-Center((ribbon<br/>to ESC<br/>Center))
+    Ribbon-Gimbal== video<br/>over<br/>USB ===USB-Deserializer
+    Ribbon-Gimbal-- CAN<br/>DUML ---OFDM-CAN-trx
+    Ribbon-Center-- UART<br/>DUML ---Lightbridge-MCU
+    subgraph OFDM Receiver board
+    USB-Deserializer[Cypress<br/>FX2LP USB<br/>deserializer]
+    Data-Scrambler[Altera FPGA<br/>or Artosyn ASIC<br/>data encoder/<br/>scrambler]
+    Lightbridge-MCU[Lightbridge<br/>MCU]
+    Serial-Flash[Serial<br/>flash]
+    OFDM-CAN-trx[CAN<br/>tx/rx]
+    WiMAX-Transceiver[WiMAX<br/>double<br/>transceiver]
+    Lightbridge-MCU-- tx config<br/>and DUML ---Data-Scrambler
+    Lightbridge-MCU-- radio config<br/>via SPI ---WiMAX-Transceiver
+    OFDM-CAN-trx---Lightbridge-MCU
+    Serial-Flash-- FW<br/>update ---Lightbridge-MCU
+    Serial-Flash-- bitstream ---Data-Scrambler
+    USB-Deserializer===Data-Scrambler
+    Data-Scrambler===WiMAX-Transceiver
+    WiMAX-Transceiver===RF-Tx-Amp-A[RF power<br/>out amp]
+    WiMAX-Transceiver---RF-Rx-Amp-A[RF LNA<br/>inp amp]
+    WiMAX-Transceiver===RF-Tx-Amp-B[RF power<br/>out amp]
+    WiMAX-Transceiver---RF-Rx-Amp-B[RF LNA<br/>inp amp]
+    RF-Switch-A[RF<br/>switch]
+    RF-Switch-B[RF<br/>switch]
+    RF-Tx-Amp-A===RF-Switch-A
+    RF-Rx-Amp-A---RF-Switch-A
+    RF-Tx-Amp-B===RF-Switch-B
+    RF-Rx-Amp-B---RF-Switch-B
+    end
+    Antenna-A1((Ant))
+    Antenna-A2((Ant))
+    Antenna-B1((Ant))
+    Antenna-B2((Ant))
+    RF-Switch-A---Antenna-A1
+    RF-Switch-A---Antenna-A2
+    RF-Switch-B---Antenna-B1
+    RF-Switch-B---Antenna-B2
+```
+
+Thick lines present propagation of video data. The live video feed comes from [[Gimbal top board|WM320 Gimbal top board]]
+through ribbon cable. It is wrapped with USB packets, so first the USB deserializer handles it
+and prepares input data for the FPGA. The FPGA, during power-on initialization, loaded a bitstream
+from Serial Flash, and became a digital data encoder for the Lightbridge protocol. It prepares the
+video data and telemetry to be sent through radio channel, and supplies it to WiMAX Transceiver,
+from where the modulated signal is amplified and sent toward antennas.
+
+The antennas can also receive DUML packets from the RC, in which case the input RF signal is amplified
+through LNA, received through WiMAX transciever, and provided to the FPGA for error correction and
+unscrambling. The DUML packets are provided to the Lightbridge Main Controller Unit, and from there
+routed either to Flight Controller on [[ESC center board|P3X ESC center board]] or to Gimbal.
+
+The MCU micro-controller is responsible for configuring the transmission by sending SPI commands to
+the WiMAX transciever, and setting logic signals on some configuration lines of the FPGA. In case
+of firmware update, the MCU accepts not only its own firmware, but also flashes the chip containing
+FPGA bitstream. Surprisingly, it does not update the firmware of the USB deserializer - that is
+routed through the Gimbal board and DaVinci chip, and reaches its destination through the USB link,
+the same one which transfers live video feed data.
+
+Two chips on the board have cheaper substitutes, used in later versions of the board:
+* WiMAX transceiver, instead of AD9363, can be much more noisy AR8003.
+* Altera FPGA can be replaced by ASIC which implements the exact same functionality, AR8001.
+ In such case, Serial flash is no longer in use, but it is left on the board to avoid the
+ need of further changes in software of the MCU.
+
+## Hardware schematics
+
 The following schematics were made by enthusiasts:
 * [Phantom 3 Pro Overview (simplified schematic) - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_overview/phantom_3_pro_overview.pdf)
