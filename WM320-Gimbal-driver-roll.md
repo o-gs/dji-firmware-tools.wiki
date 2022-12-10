@@ -139,5 +139,42 @@ Top of the P00953.05 board:
 
 # Schematics
 
+## Functional diagram
+
+```mermaid
+flowchart LR
+    Gimbal-FFC-cable(( ))-- FFC<br/>cable ---GDR-CAN-tx/rx[CAN<br/>tx/rx]
+    subgraph Gimbal driver roll
+    GDR-CAN-tx/rx[CAN<br/>tx/rx]---GDR-uC[uC<br/>DSPIC33]
+    subgraph BLDC IC / MOSFETs
+    GDR-motor-mosfet-pair-a
+    GDR-motor-mosfet-pair-b
+    GDR-motor-mosfet-pair-c
+    end
+    GDR-uC---GDR-motor-mosfet-pair-a
+    GDR-uC---GDR-motor-mosfet-pair-b
+    GDR-uC---GDR-motor-mosfet-pair-c
+    GDR-motor-mosfet-pair-a(N-MOS<br/>P-MOS)
+    GDR-motor-mosfet-pair-b(N-MOS<br/>P-MOS)
+    GDR-motor-mosfet-pair-c(N-MOS<br/>P-MOS)
+    GDR-uC---GDR-potentiometer
+    GDR-potentiometer(potentiometer)
+    end
+    GDR-brushless-motor((brushless<br/>motor))
+    GDR-potentiometer-. shaft<br/>position .-GDR-brushless-motor
+    GDR-motor-mosfet-pair-a---GDR-brushless-motor
+    GDR-motor-mosfet-pair-b---GDR-brushless-motor
+    GDR-motor-mosfet-pair-c---GDR-brushless-motor
+```
+
+The driver receives commands in form of CAN packets, and sends back momentary position and status.
+The packets are composed by the small micro-controller, which drives gates on pairs of MOS
+transistors providing proper phases for the motor. The MOS transistors can be either discrete
+parts, or closed within one dedicated chip with some additional protections and diagnosing
+capability - depending on version of the board. The micro-controller also receives feedback
+by reading a potentiometer which is attached to shaft of the motor.
+
+## Hardware schematics
+
 The following schematics were made by enthusiasts:
-* [Phantom 3 Pro Overview (simplified schematic) - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_overview/phantom_3_pro_overview.pdf)
+* [Phantom 3 Pro Overview (simplified schematic) - KiCad/PDF](https://github.com/o-gs/dji-hardware-schematics/blob/master/phantom_3_pro_overview/phantom_3_pro_overview.pdf)
