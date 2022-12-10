@@ -99,16 +99,19 @@ flowchart LR
     GDP-CAN-tx/rx[CAN<br/>tx/rx]---GDP-uC[uC<br/>DSPIC33]
     GDP-Xlat(quartz<br/>oscillator)---GDP-uC
     subgraph BLDC IC / MOSFETs
-    GDP-motor-mosfet-pair-a
-    GDP-motor-mosfet-pair-b
-    GDP-motor-mosfet-pair-c
+    GDP-motor-mosfet-pair-a(2x<br/>N-MOS)
+    GDP-motor-mosfet-pair-b(2x<br/>N-MOS)
+    GDP-motor-mosfet-pair-c(2x<br/>N-MOS)
+    GDP-half-bridge-driver-a[half-bridge<br/>driver]
+    GDP-half-bridge-driver-b[half-bridge<br/>driver]
+    GDP-half-bridge-driver-c[half-bridge<br/>driver]
+    GDP-half-bridge-driver-a---GDP-motor-mosfet-pair-a
+    GDP-half-bridge-driver-b---GDP-motor-mosfet-pair-b
+    GDP-half-bridge-driver-c---GDP-motor-mosfet-pair-c
     end
-    GDP-uC---GDP-motor-mosfet-pair-a
-    GDP-uC---GDP-motor-mosfet-pair-b
-    GDP-uC---GDP-motor-mosfet-pair-c
-    GDP-motor-mosfet-pair-a(N-MOS<br/>P-MOS)
-    GDP-motor-mosfet-pair-b(N-MOS<br/>P-MOS)
-    GDP-motor-mosfet-pair-c(N-MOS<br/>P-MOS)
+    GDP-uC---GDP-half-bridge-driver-a
+    GDP-uC---GDP-half-bridge-driver-b
+    GDP-uC---GDP-half-bridge-driver-c
     GDP-uC---GDP-potentiometer
     GDP-potentiometer(potentiometer)
     end
@@ -122,9 +125,9 @@ flowchart LR
 The driver receives commands in form of CAN packets, and sends back momentary position and status.
 The packets are composed by the small micro-controller, which drives gates on pairs of MOS
 transistors providing proper phases for the motor. The MOS transistors can be either discrete
-parts, or closed within one dedicated chip with some additional protections and diagnosing
-capability - depending on version of the board. The micro-controller also receives feedback
-by reading a potentiometer which is attached to shaft of the motor.
+parts with separate half-bridge drivers, or closed within one dedicated chip - depending on
+version of the board. The micro-controller also receives feedback by reading a potentiometer
+which is attached to shaft of the motor.
 
 ## Hardware schematics
 

@@ -240,16 +240,19 @@ flowchart LR
     GDY-CAN-tx/rx[CAN<br/>tx/rx]---GDY-uC[uC<br/>DSPIC33]
     GDY-Xlat(quartz<br/>oscillator)---GDY-uC
     subgraph BLDC MOSFETs
-    GDY-motor-mosfet-pair-a
-    GDY-motor-mosfet-pair-b
-    GDY-motor-mosfet-pair-c
+    GDY-motor-mosfet-pair-a(2x<br/>N-MOS)
+    GDY-motor-mosfet-pair-b(2x<br/>N-MOS)
+    GDY-motor-mosfet-pair-c(2x<br/>N-MOS)
+    GDY-half-bridge-driver-a[half-bridge<br/>driver]
+    GDY-half-bridge-driver-b[half-bridge<br/>driver]
+    GDY-half-bridge-driver-c[half-bridge<br/>driver]
+    GDY-half-bridge-driver-a---GDY-motor-mosfet-pair-a
+    GDY-half-bridge-driver-b---GDY-motor-mosfet-pair-b
+    GDY-half-bridge-driver-c---GDY-motor-mosfet-pair-c
     end
-    GDY-uC---GDY-motor-mosfet-pair-a
-    GDY-uC---GDY-motor-mosfet-pair-b
-    GDY-uC---GDY-motor-mosfet-pair-c
-    GDY-motor-mosfet-pair-a(N-MOS<br/>P-MOS)
-    GDY-motor-mosfet-pair-b(N-MOS<br/>P-MOS)
-    GDY-motor-mosfet-pair-c(N-MOS<br/>P-MOS)
+    GDY-uC---GDY-half-bridge-driver-a
+    GDY-uC---GDY-half-bridge-driver-b
+    GDY-uC---GDY-half-bridge-driver-c
     GDY-uC---GDY-rotary-position-sensor
     GDY-rotary-position-sensor(rotary<br/>position<br/>sensor)
     end
