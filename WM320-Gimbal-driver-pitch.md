@@ -29,11 +29,11 @@ Boards for P3X start from V3. Each pitch board variant has a corresponding [[rol
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | HV232Q 4CM ACVS G4  | 1 |  | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
-| AEKF | 1 | 8-pin SOT23 | Maxim MAX3051EKA-T CAN Transceiver | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
-| MPFA 3806 | 1 |  |  |  |
+| MPFA 3806 967 M | 1 |  |  |  |
 | ADEF 329  | 3 |  | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 | 3 |  | AON7804 30V Dual N-Channel MOSFET | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
 | DSPIC33 EP128 MC504 ? | 1 |  | digital signal controller; 70 MIPS core with integrated DSP and enhanced on-chip peripherals; motor control MCU | [description](http://www.microchip.com/wwwproducts/en/dsPIC33EP128MC504) |
+| T120 | 1 |  | Quartz oscillator, 12 MHz |  |
 | pot-3 | 1 |  | RDC506002A potentiometer; resistance 6 - 10 kOhm; used for sensing arm position | [description](https://web.archive.org/web/20160922083849/http://www.alps.com/prod/info/E/HTML/Sensor/Position/RDC50/RDC50_list.html) [datasheet](https://tech.alpsalpine.com/assets/products/catalog/rdc50.en.pdf) |
 
 ## Version P00954.05 components
@@ -43,6 +43,7 @@ Boards for P3X start from V3. Each pitch board variant has a corresponding [[rol
 | HV232Q 4CM  | 1 |  | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
 | DRV8313 571C AQKP | 1 |  | 2.5A Three Phase Brushless DC Motor Driver (PWM Ctrl) | [description](http://www.ti.com/product/DRV8313) |
 | T120 | 1 |  | Quartz oscillator, 12 MHz |  |
+| pot-3 | 1 |  | RDC506002A potentiometer; resistance 6 - 10 kOhm; used for sensing arm position | [description](https://web.archive.org/web/20160922083849/http://www.alps.com/prod/info/E/HTML/Sensor/Position/RDC50/RDC50_list.html) [datasheet](https://tech.alpsalpine.com/assets/products/catalog/rdc50.en.pdf) |
 
 # Programming
 
@@ -93,9 +94,10 @@ View on the P00954.05 clean PCB (without components):
 
 ```mermaid
 flowchart LR
-    Gimbal-FFC-cable(( ))-- FFC<br/>cable ---GDP-CAN-tx/rx[CAN<br/>tx/rx]
+    Gimbal-FFC-cable((FFC))-- CAN<br/>bus ---GDP-CAN-tx/rx[CAN<br/>tx/rx]
     subgraph Gimbal driver pitch
     GDP-CAN-tx/rx[CAN<br/>tx/rx]---GDP-uC[uC<br/>DSPIC33]
+    GDP-Xlat(quartz<br/>oscillator)---GDP-uC
     subgraph BLDC IC / MOSFETs
     GDP-motor-mosfet-pair-a
     GDP-motor-mosfet-pair-b
@@ -110,7 +112,7 @@ flowchart LR
     GDP-uC---GDP-potentiometer
     GDP-potentiometer(potentiometer)
     end
-    GDP-brushless-motor((brushless<br/>motor))
+    GDP-brushless-motor((pitch<br/>brushless<br/>motor))
     GDP-potentiometer-. shaft<br/>position .-GDP-brushless-motor
     GDP-motor-mosfet-pair-a---GDP-brushless-motor
     GDP-motor-mosfet-pair-b---GDP-brushless-motor

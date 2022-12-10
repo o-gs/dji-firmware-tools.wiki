@@ -30,9 +30,8 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | HV232Q 4CM ACVS G4  | 1 |  | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
-| AEKF | 1 | 8-pin SOT23 | Maxim MAX3051EKA-T CAN Transceiver | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
 | RC43 | 1 |  |  |  |
-| MPFA 3606 967 | 1 |  |  |  |
+| MPFA 3606 967 M | 1 |  |  |  |
 | T120 MeMo | 1 |  | Quartz oscillator, 12 MHz |  |
 | ADEF 044/ ADEE 817  | 3 |  | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |
 | 7804 GV5K18 | 3 |  | AON7804 30V Dual N-Channel MOSFET; motor control transistors | [datasheet](http://www.aosmd.com/pdfs/datasheet/aon7804.pdf) |
@@ -46,6 +45,7 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 | HV232Q 57D ABD5 G4 | 1 |  | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
 | DRV8313 571C AQKP | 1 |  | 2.5A Three Phase Brushless DC Motor Driver (PWM Ctrl) | [description](http://www.ti.com/product/DRV8313) |
 | T120 | 1 |  | Quartz oscillator, 12 MHz |  |
+| pot-3 | 1 |  | RDC506002A potentiometer; resistance 6 - 10 kOhm; used for sensing arm position | [description](https://web.archive.org/web/20160922083849/http://www.alps.com/prod/info/E/HTML/Sensor/Position/RDC50/RDC50_list.html) [datasheet](https://tech.alpsalpine.com/assets/products/catalog/rdc50.en.pdf) |
 
 # Programming
 
@@ -143,9 +143,10 @@ Top of the P00953.05 board:
 
 ```mermaid
 flowchart LR
-    Gimbal-FFC-cable(( ))-- FFC<br/>cable ---GDR-CAN-tx/rx[CAN<br/>tx/rx]
+    Gimbal-FFC-cable((FFC))-- CAN<br/>bus ---GDR-CAN-tx/rx[CAN<br/>tx/rx]
     subgraph Gimbal driver roll
     GDR-CAN-tx/rx[CAN<br/>tx/rx]---GDR-uC[uC<br/>DSPIC33]
+    GDR-Xlat(quartz<br/>oscillator)---GDR-uC
     subgraph BLDC IC / MOSFETs
     GDR-motor-mosfet-pair-a
     GDR-motor-mosfet-pair-b
@@ -160,7 +161,7 @@ flowchart LR
     GDR-uC---GDR-potentiometer
     GDR-potentiometer(potentiometer)
     end
-    GDR-brushless-motor((brushless<br/>motor))
+    GDR-brushless-motor((roll<br/>brushless<br/>motor))
     GDR-potentiometer-. shaft<br/>position .-GDR-brushless-motor
     GDR-motor-mosfet-pair-a---GDR-brushless-motor
     GDR-motor-mosfet-pair-b---GDR-brushless-motor

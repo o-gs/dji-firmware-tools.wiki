@@ -43,7 +43,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | MXIC MX30LF1G | 1 | 63-ball 11x9 VFBGA | 3V SLC 1GBit NAND Flash memory; only on 4K boards - stores programming for DM365 | [description](http://www.macronix.com/en-us/products/NAND-Flash/SLC-NAND-Flash/Pages/spec.aspx?p=MX30LF1G18AC) |
 | 4UF12 NW361 | 1 | 63-ball 11x9 VFBGA | Micron MT29F1G08ABAEAH4 NAND Flash, 1GBit; only on 4K boards - stores programming for DM365; is MX30LF1G replacement on some boards | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f1g08abaeah4-aitx) |
 | 5AAL2VU 26480CF | 1 | 24-lead 4x4 WQFN | TI LM26480QSQX-CF Dual High-Current Step-Down DC/DC and Dual Linear Regulators | [description](http://www.ti.com/product/LM26480-Q1) |
-| WE245 TI 56K A9GV | 1 | 26-lead 6.3x4.3 PVQFN-N24 | SN74AVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs | [description](http://www.ti.com/product/SN74AVC8T245) |
+| WE245 TI 56K A9GV | 1 | 26-lead 6.3x4.3 PVQFN-N24 | SN74AVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs; improves condition of signals transported through FFC | [description](http://www.ti.com/product/SN74AVC8T245) |
 | 316BCG M48845 | 1 | 8-pin 5x4.4 SOIC | MLX90316 Triaxis rotary position sensor; reads position of the magnet encoder ring on yaw motor shaft | [decription](https://www.melexis.com/en/product/MLX90316/Absolute-Rotary-Position-Sensor-IC) |
 | OFW | 2 | 10-lead 2x1.5 UQFN-4141 | TI TS3USB221A-Q1 480 Mbps 1:2 Multiplexer/Demultiplexer Switch | [description](http://www.ti.com/product/TS3USB221A-Q1) |
 | W1A 52 | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
@@ -226,6 +226,55 @@ Bottom of the 2.7K P01069.07 board:
 [![WM320 Gimbal top board v7 bottom](P3X-photos/WM320-Gimbal-top-boardv7c-btm-mq.jpg)](P3X-photos/WM320-Gimbal-top-boardv7c-btm.png)
 
 # Schematics
+
+## Functional diagram - gimbal control
+
+```mermaid
+flowchart LR
+    subgraph Gimbal top board
+    Gimbal-DUML(( ))
+    Gimbal-DUML-- DUML ---Gimbal-MCU
+    Gimbal-MCU---Gimbal-Xlat(quartz<br/>oscillator)
+    Gimbal-MCU[gimbal<br/>master<br/>control<br/>uC]-- CAN<br/>bus ---GDY-CAN-tx/rx[CAN<br/>tx/rx]
+    subgraph Gimbal driver yaw
+    GDY-CAN-tx/rx[CAN<br/>tx/rx]---GDY-uC[uC<br/>DSPIC33]
+    GDY-Xlat(quartz<br/>oscillator)---GDY-uC
+    subgraph BLDC MOSFETs
+    GDY-motor-mosfet-pair-a
+    GDY-motor-mosfet-pair-b
+    GDY-motor-mosfet-pair-c
+    end
+    GDY-uC---GDY-motor-mosfet-pair-a
+    GDY-uC---GDY-motor-mosfet-pair-b
+    GDY-uC---GDY-motor-mosfet-pair-c
+    GDY-motor-mosfet-pair-a(N-MOS<br/>P-MOS)
+    GDY-motor-mosfet-pair-b(N-MOS<br/>P-MOS)
+    GDY-motor-mosfet-pair-c(N-MOS<br/>P-MOS)
+    GDY-uC---GDY-rotary-position-sensor
+    GDY-rotary-position-sensor(rotary<br/>position<br/>sensor)
+    end
+    end
+    GDY-brushless-motor((yaw<br/>brushless<br/>motor))
+    GDY-rotary-position-sensor-. ring encoder<br/>position .-GDY-brushless-motor
+    GDY-motor-mosfet-pair-a---GDY-brushless-motor
+    GDY-motor-mosfet-pair-b---GDY-brushless-motor
+    GDY-motor-mosfet-pair-c---GDY-brushless-motor
+    Gimbal-FFC-cable((FFC))
+    Gimbal-MCU-- CAN<br/>bus ---Gimbal-FFC-cable
+```
+
+The gimbal master control micro-controller receives DUML packets from OFDM board (unsure if
+the packets are transported through CAN or UART). This is how control commands are sent to it,
+and the gimbal status is shared with FC. To stabilize the arms, master control receives feedback
+from all the arms and data from gimbal IMU. It then sends commands to each of the arms through CAN.
+
+The yaw driver receives commands in form of CAN packets, and sends back momentary position and
+status. The packets are composed by the small micro-controller, which drives gates on pairs of
+MOS transistors providing proper phases for the motor. The yaw driver micro-controller also
+receives feedback by reading a rotary position sensor bound with magnetic encoder on the shaft
+of the yaw arm motor. Note that this is the only arm driver which uses magnetic feedback.
+
+## Hardware schematics
 
 The following schematics were made by enthusiasts:
 * [Phantom 3 Pro Overview (simplified schematic) - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_overview/phantom_3_pro_overview.pdf)
