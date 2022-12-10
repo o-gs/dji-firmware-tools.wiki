@@ -30,7 +30,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | DM365ZCE30 4AAV0IW 570 GI | 1 | 338-ball 13x13 NFBGA / ZCE | TMS320DM365 Digital Media System-on-Chip; only on 4K boards | [description](http://www.ti.com/product/TMS320DM365) [datasheet](http://www.ti.com/lit/pdf/SPRS457) |
-| Elpida B8132B3PB-1D-F 14360R92100 | 1 | 168-ball 12×12 FBGA | Embedded LPDDR2 SDRAM for Ambarella | [description](https://www.micron.com/parts/dram/mobile-ddr2-sdram/edb8132b3pb-1d-f) |
+| Elpida B8132B3PB-1D-F 14360R92100 | 1 | 168-ball 12×12 FBGA | Embedded LPDDR2 SDRAM for Ambarella, 16M words x 32 bits x 8 banks x 2 ranks = 1GB, data rate 1066Mbps | [description](https://www.micron.com/parts/dram/mobile-ddr2-sdram/edb8132b3pb-1d-f) |
 | Ambarella A9-A1-RH A1501 X1501-AN1 1R1 A9S75 | 1 | BGA | Ultra HD 4K Camera SoC | [brief](https://www.ambarella.com/uploads/docs/A9-product-brief.pdf) |
 | ARM1 STM32 F407IGH6 HPADU VQ KOR HP 501 | 1 | 201-ball 10x10 UFBGA176+25 | ARM-based 32-bit MCU; for gimbal master control | [description](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577/LN11) |
 | ISSI 1511 IS43DR16640B-250BLI K083 8KN373000V1 CHN | 1 | 84-ball 8x12.5 TW-BGA | DDR2 SDRAM 64MB x16; used by DM365; only on 4K boards | [datasheet](https://www.issi.com/WW/pdf/43-46DR81280B-16640B.pdf) |
@@ -233,11 +233,17 @@ Bottom of the 2.7K P01069.07 board:
 flowchart LR
     subgraph Gimbal top board
     Gimbal-DUML(( ))
+    Gimbal-MCU[gimbal<br/>master<br/>control<br/>uC]
+    Gimbal-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
+    Gimbal-Xlat(quartz<br/>oscillator)
     Gimbal-DUML-- DUML ---Gimbal-MCU
-    Gimbal-MCU---Gimbal-Xlat(quartz<br/>oscillator)
-    Gimbal-MCU[gimbal<br/>master<br/>control<br/>uC]-- CAN<br/>bus ---GDY-CAN-tx/rx[CAN<br/>tx/rx]
+    Gimbal-Xlat---Gimbal-MCU
+    Gimbal-MCU-- CAN<br/>bus ---GDY-CAN-tx/rx
+    Gimbal-CryptoAuth---Gimbal-MCU
     subgraph Gimbal driver yaw
-    GDY-CAN-tx/rx[CAN<br/>tx/rx]---GDY-uC[uC<br/>DSPIC33]
+    GDY-CAN-tx/rx[CAN<br/>tx/rx]
+    GDY-uC[uC<br/>DSPIC33]
+    GDY-CAN-tx/rx---GDY-uC
     GDY-Xlat(quartz<br/>oscillator)---GDY-uC
     subgraph BLDC MOSFETs
     GDY-motor-mosfet-pair-a(2x<br/>N-MOS)
@@ -271,17 +277,70 @@ the packets are transported through CAN or UART). This is how control commands a
 and the gimbal status is shared with FC. To stabilize the arms, master control receives feedback
 from all the arms and data from gimbal IMU. It then sends commands to each of the arms through CAN.
 
+The gimbal master control uses external quartz oscillator for its clock signal, and has access
+to CryptoAuth chip, though doesn't use it in normal operation.
+
 The yaw driver receives commands in form of CAN packets, and sends back momentary position and
 status. The packets are composed by the small micro-controller, which drives gates on pairs of
 MOS transistors providing proper phases for the motor. The yaw driver micro-controller also
 receives feedback by reading a rotary position sensor bound with magnetic encoder on the shaft
 of the yaw arm motor. Note that this is the only arm driver which uses magnetic feedback.
 
+## Functional diagram - video pipeline
+
+```mermaid
+flowchart LR
+    Gimbal-FFC-cable((FFC))
+    Gimbal-FFC-cable===Signal-Conditioner
+    subgraph Gimbal top board
+    Gimbal-DUML(( ))
+    Signal-Conditioner[Video input<br/>transceiver/<br/>conditioner]
+    Ambarella-SoC[Ambarella A9<br/>Camera SoC<br/>2x ARM and DSP]
+    DaVinci-SoC[DM365 DaVinci<br/>Digital Media<br/>SoC]
+    Gimbal-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
+    Gimbal-USB-Switch[USB<br/>switch]
+    DaVinci-SoC== video<br/>stream<br/>over<br/>USB ===Gimbal-USB-Switch
+    DaVinci-SoC---DaVinci-Xlat(quartz<br/>oscillator)
+    DaVinci-SoC---DaVinci-RAM[DDR2<br/>SDRAM<br/>64MB]
+    DaVinci-SoC---DaVinci-FLASH[NAND<br/>Flash<br/>1Gbit]
+    Gimbal-CryptoAuth---DaVinci-SoC
+    Gimbal-DUML-- DUML ---Ambarella-SoC
+    Gimbal-DUML-- DUML ---DaVinci-SoC
+    Signal-Conditioner== image<br/>sensor<br/>data ===Ambarella-SoC
+    Ambarella-SoC---Gimbal-USB-Switch
+    Ambarella-SoC== low bit rate<br/>video stream ===DaVinci-SoC
+    Gimbal-CryptoAuth---Ambarella-SoC
+    Ambarella-SoC---Ambarella-Xlat(quartz<br/>oscillator)
+    Ambarella-SoC---Ambarella-RAM[LPDDR2<br/>SDRAM<br/>1GB]
+    Ambarella-SoC---Ambarella-FLASH[NAND<br/>Flash<br/>2Gbit]
+    Ambarella-SoC== high bit rate<br/>video & photo ===Ambarella-SD-Slot(SD-card slot)
+    end
+    Ribbon-OFDM((ribbon<br/>to OFDM))
+    Ambarella-SD-Card[SD-card]
+    Ambarella-SD-Slot---Ambarella-SD-Card
+    Gimbal-USB-Switch===Ribbon-OFDM
+```
+
+Thick lines present propagation of video data. The video comes from [[sensor board|WM320 Camera sensor board]]
+through Flex Film Cable. To push such high data rate through the cable without
+degradation, signal conditioner in required. Then the sensor data goes to Ambarella, which is
+the central SoC for video data processing. It applies proper filtering to the data, then
+generates two streams out of it - high bandwidth stream is H.274 compressed and written to
+SD-card (if recording), low bandwidth stream is sent to DaVinci for compression (in Ph3 Advanced
+this stream is also compressed by Ambarella, which limits the available processing power,
+making it impossible to compress 4K video in the high bandwidth stream). The compressed
+low bandwidth stream is transported to OFDM board over the USB protocol.
+
+Both Ambarella and DaVinci require external RAM and NAND chips, and quartz oscillators
+for clock signal generation. Both these chips have also access to CryptoAuth engine,
+which they can use to encrypt or decrypt their secret storage block, which contains
+encryption keys used by these SoCs.
+
 ## Hardware schematics
 
 The following schematics were made by enthusiasts:
-* [Phantom 3 Pro Overview (simplified schematic) - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_overview/phantom_3_pro_overview.pdf)
-* [Phantom 3 Pro Gimbal Top Board Schematic - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_gimbal_top_board/phantom_3_pro_gimbal_top_board.pdf)
+* [Phantom 3 Pro Overview (simplified schematic) - KiCad/PDF](https://github.com/o-gs/dji-hardware-schematics/blob/master/phantom_3_pro_overview/phantom_3_pro_overview.pdf)
+* [Phantom 3 Pro Gimbal Top Board Schematic - KiCad/PDF](https://github.com/o-gs/dji-hardware-schematics/blob/master/phantom_3_pro_gimbal_top_board/phantom_3_pro_gimbal_top_board.pdf)
 
 The following application examples closely match the on-board circuits:
 * [Powering the TMS320DM365 using the TPS650061](http://www.ti.com/analog/docs/litabsmultiplefilelist.tsp?literatureNumber=slva517&docCategoryId=1&familyId=689)
