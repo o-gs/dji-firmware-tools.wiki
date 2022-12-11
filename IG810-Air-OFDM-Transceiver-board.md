@@ -32,7 +32,7 @@ Known versions of the board are listed below. Additinally, the board is very sim
 | NI SI41??0 | 1 |  | Barely readable |  |
 | 25Q064A 13E40 60 CHN 51715J | 1 | 8-pin 4x5 SOP | Micron Serial NOR Flash Memory; 64Mb, 1.8V, Multiple I/O, 4KB Sector Erase | [datasheet](https://www.micron.com/~/media/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_64mb_1_8v_65nm.pdf) |
 | PA 5206 WSYJ | 1 |  | HF amp |  |
-| AD9363 BBCZ #1609 3427350.1 Singapore | 1 | 144-ball 10x10 CSP-BGA | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF transciever | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
+| AD9363 BBCZ #1609 3427350.1 Singapore | 1 | 144-ball 10x10 CSP-BGA | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF transceiver | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
 
 
 # Programming
@@ -41,7 +41,7 @@ Known versions of the board are listed below. Additinally, the board is very sim
 | --------------------- | ---------------------- | --------------- |
 | cy7c68013a | [[m1500\|Firmware m1500]] | Provides communication with camera module, including video transmission. |
 | Altera Cyclone 5 E + ATH542 | [[m1900\|Firmware m1900]] | Lightbridge FPGA air part; NAND flash memory stores the programming and the FPGA chip reads it during each startup. |
-| NXP LPC1549 |  | Lightbridge MCU; configures and drives FPGA and transciever. |
+| NXP LPC1549 |  | Lightbridge MCU; configures and drives FPGA and transceiver. |
 
 # External interfaces
 

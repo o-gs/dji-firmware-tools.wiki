@@ -31,7 +31,7 @@ Known versions of the board are listed below. Additinally, the board is very sim
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
 | DM3xx, IS43DR?, MX30LF1G/MT29F1G? | [[m0800\|Firmware m0800]] | Live feed video encoding. |
-| STM32F1xx | [[m0900\|Firmware m0900]] | Lightbridge MCU; configures and drives FPGA and transciever. |
+| STM32F1xx | [[m0900\|Firmware m0900]] | Lightbridge MCU; configures and drives FPGA and transceiver. |
 
 # External interfaces
 

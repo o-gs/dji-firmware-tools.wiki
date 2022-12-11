@@ -26,7 +26,7 @@ Only 2 variants were created for Phantom 2 gimbals; newer ones were designated f
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| HV232Q 4CM ACVS G4  | 1 |  | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
+| HV232Q 4CM ACVS G4  | 1 |  | 3.3V CAN transceiver | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
 | 3975 YMM | 1 |  |  |  |
 | R03? | 1 |  |  |  |
 | ADEE 275  | 3 |  | MP1907GQ QFN10; 100V, 2.5A, High Frequency Half-bridge Gate Driver | [description](https://www.monolithicpower.com/Products/Product-Detail/439/DC-DCPowerConversion/MOSFETDrivers/MP1907) |

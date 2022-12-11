@@ -10,7 +10,7 @@
 
 # Function
 
-The board contains WiFi transciever for direct communications between the drone and a mobile device.
+The board contains WiFi transceiver for direct communications between the drone and a mobile device.
 
 # Variants
 

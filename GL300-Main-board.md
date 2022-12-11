@@ -65,7 +65,7 @@ Variants of the board itself:
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| Artosyn AR8003 CAF202 1542 | 1 |  | RF transciever |  |
+| Artosyn AR8003 CAF202 1542 | 1 |  | RF transceiver |  |
 | Artosyn AR8001 549P501N | 1 |  | Video encoder |  |
 | NXP LPC1549JBD100 SCA352.1 30 ZSD15452A | 1 |  | Motion Control 32-bit Microcontroller based on ARM Cortex-M3 | [description](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc1500-cortex-m3/motion-control-32-bit-microcontroller-based-on-arm-cortex-m3:LPC1549) |
 | CYUSB2014-BZX C 1543 A 33 PHI CYP 635498 squareC | 1 |  | SuperSpeed USB Controller | [description](http://www.cypress.com/part/cyusb2014-bzxc) |

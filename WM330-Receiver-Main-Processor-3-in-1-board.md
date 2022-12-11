@@ -13,7 +13,7 @@
 The board merges together three modules:
 * Visual Positioning System - receiving and interpreting data from bottom camera and ultrasonic sonar for flight stabilization.
 * Intelligent Flight - using data from cameras for collision detection and object tracking.
-- OFDM transciever - receiving commands from Remote Controller, and transmitting telemetry data plus compressed video stream for FPV.
+- OFDM transceiver - receiving commands from Remote Controller, and transmitting telemetry data plus compressed video stream for FPV.
 
 # Variants
 
@@ -34,7 +34,7 @@ The known variants are listed below.
 | Lattice LCMXO3L-2100C-6BG256I | 1 |  | Lattice FPGA |  |
 | LPC1549 | 1 |  |  |  |
 | STM32F 103CBU6 GH24W 93 CHN 536 | 1 |  | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
-| Artosyn AR8003 CAK841 1603 | 1 |  | Lightbridge RF transciever |  |
+| Artosyn AR8003 CAK841 1603 | 1 |  | WiMAX RF transceiver |  |
 | Artosyn AR8001 612P6042 | 1 |  | Lightbridge Data encoder; contains custom digital circuit which replaced FPGA used in earlier Lightbridge implementations. The chip behaves in the same way as FPGA with [[m1900\|Firmware m1900]] did. |  |
 
 # Programming
@@ -43,7 +43,7 @@ The known variants are listed below.
 | --------------------- | ---------------------- | --------------- |
 | LC1860 |  |  |
 | Lattice LCMXO3L |  |  |
-| STM32F103 | [[m0900\|Firmware m0900]] | Lightbridge MCU; configures and drives AR8001 data encoder and AR8003 transciever. |
+| STM32F103 | [[m0900\|Firmware m0900]] | Lightbridge MCU; configures and drives AR8001 data encoder and AR8003 transceiver. |
 
 # External interfaces
 

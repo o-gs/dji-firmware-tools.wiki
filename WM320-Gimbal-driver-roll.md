@@ -29,7 +29,7 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| HV232Q 4CM ACVS G4  | 1 |  | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
+| HV232Q 4CM ACVS G4  | 1 |  | 3.3V CAN transceiver | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
 | RC43 | 1 |  |  |  |
 | MPFA 3606 967 M | 1 |  |  |  |
 | T120 MeMo | 1 |  | Quartz oscillator, 12 MHz |  |
@@ -42,7 +42,7 @@ Boards for P3X start from V3, as older versions were for P2V. Each roll board va
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| HV232Q 57D ABD5 G4 | 1 |  | 3.3V CAN transciever | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
+| HV232Q 57D ABD5 G4 | 1 |  | 3.3V CAN transceiver | [datasheet](http://www.ti.com/lit/gpn/sn65hvd231q) |
 | DRV8313 571C AQKP | 1 |  | 2.5A Three Phase Brushless DC Motor Driver (PWM Ctrl) | [description](http://www.ti.com/product/DRV8313) |
 | T120 | 1 |  | Quartz oscillator, 12 MHz |  |
 | pot-3 | 1 |  | RDC506002A potentiometer; resistance 6 - 10 kOhm; used for sensing arm position | [description](https://web.archive.org/web/20160922083849/http://www.alps.com/prod/info/E/HTML/Sensor/Position/RDC50/RDC50_list.html) [datasheet](https://tech.alpsalpine.com/assets/products/catalog/rdc50.en.pdf) |

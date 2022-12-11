@@ -10,7 +10,7 @@
 
 # Function
 
-The WiFi board contains transceiver which sends video data to a connected client device.
+The WiFi board contains [transceiver](https://en.wikipedia.org/wiki/Transceiver) which sends video data to a connected client device.
 
 # Variants
 

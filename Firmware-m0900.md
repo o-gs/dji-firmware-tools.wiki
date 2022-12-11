@@ -18,7 +18,7 @@ The firmware programs radio communication protocol (Lightbridge) main controller
 
 # Purpose
 
-The module contains programming which controls Lightbridge. It configures and drives both the FPGA array and WiMAX RF transceiver used for Lightbridge states encoding and transmission. The chip controls external components via SPI.
+The module contains programming which controls Lightbridge. It configures and drives both the FPGA array and [WiMAX](https://pl.wikipedia.org/wiki/WiMAX) RF [transceiver](https://en.wikipedia.org/wiki/Transceiver) used for Lightbridge states encoding and transmission. The chip controls external components via SPI.
 
 With the shift to OcuSync, the communication system stopped having a separate control system, radio system and encoder. One chip became responsible for all those functions. See [[m0907|Firmware m0907]] or [[m0901|Firmware m0901]] for details on that.
 

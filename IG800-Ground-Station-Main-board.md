@@ -10,7 +10,7 @@
 
 # Function
 
-The Ground Station Main board contains everything needed to recive and decode Lightbridge communication. There is RF transciever and video decoder on it.
+The Ground Station Main board contains everything needed to recive and decode Lightbridge communication. There is RF [transceiver](https://en.wikipedia.org/wiki/Transceiver) and video decoder on it.
 
 # Variants
 

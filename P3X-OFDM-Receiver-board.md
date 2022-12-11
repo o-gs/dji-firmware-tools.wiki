@@ -38,7 +38,7 @@ Full list of known components is presented in the table.
 | AEKF | 1 | 8-pin SOT23 | Maxim MAX3051EKA-T CAN Transceiver |  |
 | PA 5QA | 1 | 3x3 UDFN/WSON | Mini Linear Regultor; part used is DI&nbsp;AP7361ADJ, but it could also be TI&nbsp;TPS7A16 | [DI&nbsp;datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI&nbsp;description](http://www.ti.com/product/TPS7A16) |
 | 1755 ADJ #518 0220 | 1 | 16-lead 4x4 LFCSP-WQ | 1.2A Low-Vin, Adjustable-Vout LDO Linear Regulator | [description](http://www.analog.com/en/products/power-management/linear-regulators/adp1755.html) |
-| AD9363 BBCZ #1518 3144402.1 Singapore | 1 | 144-ball 10x10 CSP-BGA | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF transciever | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
+| AD9363 BBCZ #1518 3144402.1 Singapore | 1 | 144-ball 10x10 CSP-BGA | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF transceiver | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
 | VUBI TI 54 SI8F | 3 | 16-pin 3x3 QFN-4444 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter | [description](http://www.ti.com/product/TLV62130) |
 | 22003 KA1614 CL012 | 2 | 16-lead 3x3 QFN | Avago MGA-22003 2.3-2.7 GHz WiMAX and WiFi Power Amplifier | [description](https://www.broadcom.com/products/wireless/amplifiers/wifi/mga-22003) |
 | 9037 6620 | 2 | 8-lead 2x2 QFN-44 | TriQuint TQP3M9037 Ultra Low Noise, High Linearity LNA | [datasheet](http://www.qorvo.com/products/d/da005549) |
@@ -80,7 +80,7 @@ Full list of known components is presented in the table.
 | VS6 U | 1 |  |  |  |
 | CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 |  | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; Lightbridge deserializer; receives H.264 encoded video data stream from USB input and deserializes it for Lightbridge digital data scrambler | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 | PA 5206 WNSA | 2 |  |  |  |
-| Artosyn AR8003 CAK841 1603 | 1 |  | Lightbridge RF transciever; WiMAX 2T2R, frequencies 2.3G-2.6G or 3.3G-3.8G, modulations BPSK, QPSK, 16QAM, 64QAM adaptive |  |
+| Artosyn AR8003 CAK841 1603 | 1 |  | Lightbridge RF transceiver; WiMAX 2T2R, frequencies 2.3G-2.6G or 3.3G-3.8G, modulations BPSK, QPSK, 16QAM, 64QAM adaptive |  |
 | Artosyn AR8001 612P6042 | 1 |  | Lightbridge digital data scrambler; handles input and output data streams of the RF transceiver, implements digital processing previously handled by [[FPGA Bitstream\|Firmware m1900]] |  |
 
 # Programming
@@ -89,7 +89,7 @@ Full list of known components is presented in the table.
 | --------------------- | ---------------------- | --------------- |
 | cy7c68013a | [[m1500\|Firmware m1500]] | Provides communication with camera module, including video transmission. |
 | Altera Cyclone 5 E + ATH542 | [[m1900\|Firmware m1900]] | Lightbridge FPGA air part; NAND flash memory stores the programming and the FPGA chip reads it during each startup. |
-| STM32F103 | [[m0900\|Firmware m0900]] | Lightbridge MCU; configures and drives FPGA and transciever. |
+| STM32F103 | [[m0900\|Firmware m0900]] | Lightbridge MCU; configures and drives FPGA and transceiver. |
 
 # External interfaces
 
@@ -302,12 +302,12 @@ video data and telemetry to be sent through radio channel, and supplies it to Wi
 from where the modulated signal is amplified and sent toward antennas.
 
 The antennas can also receive DUML packets from the RC, in which case the input RF signal is amplified
-through LNA, received through WiMAX transciever, and provided to the FPGA for error correction and
+through LNA, received through WiMAX Transceiver, and provided to the FPGA for error correction and
 unscrambling. The DUML packets are provided to the Lightbridge Main Controller Unit, and from there
-routed either to Flight Controller on [[ESC center board|P3X ESC center board]] or to Gimbal.
+routed either to Flight Controller on [[ESC center board|P3X ESC center board]] or to [[Gimbal top board|WM320 Gimbal top board]].
 
 The MCU micro-controller is responsible for configuring the transmission by sending SPI commands to
-the WiMAX transciever, and setting logic signals on some configuration lines of the FPGA. In case
+the WiMAX Transceiver, and setting logic signals on some configuration lines of the FPGA. In case
 of firmware update, the MCU accepts not only its own firmware, but also flashes the chip containing
 FPGA bitstream. Surprisingly, it does not update the firmware of the USB deserializer - that is
 routed through the Gimbal board and DaVinci chip, and reaches its destination through the USB link,

@@ -10,7 +10,7 @@
 
 # Function
 
-The board stores most of computational power of the drone. It contains video encoder for both FPV and SD-card, but also video recognition for positioning (VPS) and gesture control. It also contains [transciever](https://en.wikipedia.org/wiki/Transceiver) and high-frequency components.
+The board stores most of computational power of the drone. It contains video encoder for both FPV and SD-card, but also video recognition for positioning (VPS) and gesture control. It also contains [transceiver](https://en.wikipedia.org/wiki/Transceiver) and high-frequency components.
 
 # Variants
 

@@ -10,7 +10,7 @@
 
 # Function
 
-The Control and Interfaces board drives the transcievers on [[RF Protocols board|TP703 RF Protocols board]], manages battery power, and contains connectors of external interfaces.
+The Control and Interfaces board drives the transceivers on [[RF Protocols board|TP703 RF Protocols board]], manages battery power, and contains connectors of external interfaces.
 
 # Variants
 

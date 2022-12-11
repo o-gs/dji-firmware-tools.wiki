@@ -24,7 +24,7 @@ Known variants of the board:
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| CYRF6936 | 1 |  | Transciever |  |
+| CYRF6936 | 1 |  | Transceiver |  |
 | Nuvoton MINI54ZAN | 1 |  | ARM Cortex™-M0 32-bit microcontroller | [datasheet](http://www.icbase.com/File/PDF/NUV/NUV00161201.pdf) |
 | HYDZ | 1 |  | Piezoelectronic Buzzer |  |
 
