@@ -294,15 +294,24 @@ flowchart LR
     Gimbal-FFC-cable===Signal-Conditioner
     subgraph Gimbal top board
     Gimbal-DUML(( ))
+    Gimbal-CAN-trx[CAN<br/>tx/rx]
+    subgraph Main video pipeline
     Signal-Conditioner[Video input<br/>transceiver/<br/>conditioner]
     Ambarella-SoC[Ambarella A9<br/>Camera SoC<br/>2x ARM and DSP]
+    Ambarella-SoC---Ambarella-Xlat(quartz<br/>oscillator)
+    Ambarella-SoC---Ambarella-RAM[LPDDR2<br/>SDRAM<br/>1GB]
+    Ambarella-SoC---Ambarella-FLASH[NAND<br/>Flash<br/>2Gbit]
+    Ambarella-SoC== high bit rate<br/>video & photo ===Ambarella-SD-Slot(SD-card slot)
+    end
+    subgraph Live feed pipeline
     DaVinci-SoC[DM365 DaVinci<br/>Digital Media<br/>SoC]
-    Gimbal-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
-    Gimbal-USB-Switch[USB<br/>switch]
-    DaVinci-SoC== video<br/>stream<br/>over<br/>USB ===Gimbal-USB-Switch
     DaVinci-SoC---DaVinci-Xlat(quartz<br/>oscillator)
     DaVinci-SoC---DaVinci-RAM[DDR2<br/>SDRAM<br/>64MB]
     DaVinci-SoC---DaVinci-FLASH[NAND<br/>Flash<br/>1Gbit]
+    end
+    Gimbal-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
+    Gimbal-USB-Switch[USB<br/>switch]
+    DaVinci-SoC== video<br/>stream<br/>over<br/>USB ===Gimbal-USB-Switch
     Gimbal-CryptoAuth---DaVinci-SoC
     Gimbal-DUML-- DUML ---Ambarella-SoC
     Gimbal-DUML-- DUML ---DaVinci-SoC
@@ -310,14 +319,11 @@ flowchart LR
     Ambarella-SoC---Gimbal-USB-Switch
     Ambarella-SoC== low bit rate<br/>video stream ===DaVinci-SoC
     Gimbal-CryptoAuth---Ambarella-SoC
-    Ambarella-SoC---Ambarella-Xlat(quartz<br/>oscillator)
-    Ambarella-SoC---Ambarella-RAM[LPDDR2<br/>SDRAM<br/>1GB]
-    Ambarella-SoC---Ambarella-FLASH[NAND<br/>Flash<br/>2Gbit]
-    Ambarella-SoC== high bit rate<br/>video & photo ===Ambarella-SD-Slot(SD-card slot)
     end
     Ribbon-OFDM((ribbon<br/>to OFDM))
     Ambarella-SD-Card[SD-card]
     Ambarella-SD-Slot---Ambarella-SD-Card
+    Gimbal-CAN-trx-- CAN<br/>DUML ---Ribbon-OFDM
     Gimbal-USB-Switch===Ribbon-OFDM
 ```
 

@@ -299,7 +299,7 @@ flowchart LR
 ```
 
 The diagram only contains one Electronic Speed Control circuit and one motor, to avoid duplication.
-Seme goes for the bi-color LED. The ribbon to Gimbal is also skipped, as it contains no control
+Same goes for the bi-color LED. The ribbon to Gimbal is also skipped, as it contains no control
 signals, and the diagram does not include power delivery.
 
 The Flight Controller contains a list of internal parameters which are used within the flight
