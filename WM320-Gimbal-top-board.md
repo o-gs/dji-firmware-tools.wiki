@@ -246,9 +246,9 @@ flowchart LR
     GDY-CAN-tx/rx---GDY-uC
     GDY-Xlat(quartz<br/>oscillator)---GDY-uC
     subgraph BLDC MOSFETs
-    GDY-motor-mosfet-pair-a(2x<br/>N-MOS)
-    GDY-motor-mosfet-pair-b(2x<br/>N-MOS)
-    GDY-motor-mosfet-pair-c(2x<br/>N-MOS)
+    GDY-motor-mosfet-pair-a(2x<br/>n-MOS)
+    GDY-motor-mosfet-pair-b(2x<br/>n-MOS)
+    GDY-motor-mosfet-pair-c(2x<br/>n-MOS)
     GDY-half-bridge-driver-a[half-bridge<br/>driver]
     GDY-half-bridge-driver-b[half-bridge<br/>driver]
     GDY-half-bridge-driver-c[half-bridge<br/>driver]

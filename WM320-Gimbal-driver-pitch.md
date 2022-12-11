@@ -99,9 +99,9 @@ flowchart LR
     GDP-CAN-tx/rx[CAN<br/>tx/rx]---GDP-uC[uC<br/>DSPIC33]
     GDP-Xlat(quartz<br/>oscillator)---GDP-uC
     subgraph BLDC IC / MOSFETs
-    GDP-motor-mosfet-pair-a(2x<br/>N-MOS)
-    GDP-motor-mosfet-pair-b(2x<br/>N-MOS)
-    GDP-motor-mosfet-pair-c(2x<br/>N-MOS)
+    GDP-motor-mosfet-pair-a(2x<br/>n-MOS)
+    GDP-motor-mosfet-pair-b(2x<br/>n-MOS)
+    GDP-motor-mosfet-pair-c(2x<br/>n-MOS)
     GDP-half-bridge-driver-a[half-bridge<br/>driver]
     GDP-half-bridge-driver-b[half-bridge<br/>driver]
     GDP-half-bridge-driver-c[half-bridge<br/>driver]

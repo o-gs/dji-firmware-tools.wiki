@@ -30,7 +30,7 @@ There are multiple versions of the board, divided into two major lines.
 | --------------------- | ----:| ---- | -------- | ------------- |
 | WE 7443551920 D5604 | 1 |  | WE-HCI SMD Flat Wire High Current Inductor | [datasheet](https://katalog.we-online.de/pbs/datasheet/7443551920.pdf) |
 | 54AXVTT G4 DRV8301 | 4 |  | 3-Phase Brushless Motor Pre-Driver with Dual Current Sense Amps and Buck Converter | [description](http://www.ti.com/product/DRV8301) |
-| AON 6504 GA5P1P | 6x4 |  | 30V N-Channel AlphaMOS | [datasheet](www.aosmd.com/pdfs/datasheet/AON6504.pdf) |
+| AON 6504 GA5P1P | 6x4 |  | 30V 85A N-Channel AlphaMOS | [datasheet](http://www.aosmd.com/pdfs/datasheet/AON6504.pdf) |
 | Dji IESC2000 CB58APCVT 980 | 4 |  | Electronic Speed Control MCU; rebranded S320 980 F28027FPTT CB49CKR0T; TMS320F28027F Piccolo Microcontroller with InstaSPIN-FOC | [description](http://www.ti.com/product/TMS320F28027F) |
 | 585379 357 XY 434 | 1 |  | 8-legged chip; two transistors for LM25116? |  |
 | S2AJ3 LM25116 32 / 56A3F7U LM25116 MH | 1 |  | LM25116 6-42V Wide Vin, Current Mode Synchronous Buck Controller; used to prepare 12V line | [description](http://www.ti.com/product/LM25116) |
@@ -254,6 +254,64 @@ Top of an unknown board, but with real IESC2000 chip marking:
 [![P3X unknownn ESC center board with real chip marking top](P3X-photos/P3X-ESC-center-boardvX-real-chip-marking1-mq.jpg)](P3X-photos/P3X-ESC-center-boardvX-real-chip-marking1.png)
 
 # Schematics
+
+## Functional diagram
+
+```mermaid
+flowchart LR
+    Ribbon-OFDM((ribbon<br/>to<br/>OFDM))
+    FC-USB-Socket((USB<br/>socket<br/>to FC))
+    Ribbon-GPS((ribbon<br/>to GPS))
+    Ribbon-API((ribbon<br/>to API))
+    Ribbon-Compass((ribbon<br/>to<br/>compass))
+    Ribbon-OFDM-- UART<br/>DUML ---FC
+    Ribbon-GPS---FC
+    Ribbon-API---FC
+    Ribbon-Compass---FC
+    FC-USB-Socket-- USB-to-TTL<br/>DUML ---FC
+    subgraph ESC Center board
+    subgraph FC Daughterboard
+    FC[STM32F<br/>flight<br/>controller]
+    end
+    FC-- UART<br/>+PWM ---ESC-uC0
+    FC-- LED<br/>control<br/>GPIO ---ESC-LED-BJT-pair-0
+    ESC-LED-BJT-pair-0(LED control<br/>2x NPN BJT)
+    subgraph ESC0
+    ESC-uC0[TMS320F<br/>Piccolo 32-Bit uC<br/>motor control]
+    ESC-Driver0[DRV8301<br/>3-Ph Motor Drv<br/>PWM Ctrl w/ SPI]
+    ESC-MOSFET-pair-YW0[2x 85A<br/>n-MOS]
+    ESC-MOSFET-pair-RD0[2x 85A<br/>n-MOS]
+    ESC-MOSFET-pair-BK0[2x 85A<br/>n-MOS]
+    ESC-uC0---ESC-Driver0
+    ESC-Driver0---ESC-MOSFET-pair-YW0
+    ESC-Driver0---ESC-MOSFET-pair-RD0
+    ESC-Driver0---ESC-MOSFET-pair-BK0
+    end
+    end
+    subgraph Aircraft arm 1
+    Quad-LED1(bi-color<br>LED)
+    Quad-Motor1((Motor<br/>M1))
+    end
+    ESC-MOSFET-pair-YW0---Quad-Motor1
+    ESC-MOSFET-pair-RD0---Quad-Motor1
+    ESC-MOSFET-pair-BK0---Quad-Motor1
+    ESC-LED-BJT-pair-0---Quad-LED1
+```
+
+The diagram only contains one Electronic Speed Control circuit and one motor, to avoid duplication.
+Seme goes for the bi-color LED. The ribbon to Gimbal is also skipped, as it contains no control
+signals, and the diagram does not include power delivery.
+
+The Flight Controller contains a list of internal parameters which are used within the flight
+control algorithms and other routines. These values can be changed by DUML packets, there
+are also packets to change current state of flight and control the flight.
+
+ESC circuits are initialized and configured via shared UART, but momentary throttle
+value is provided to each ESC by separate PWM lines. If any of the ESC micro-controllers
+does not pass handshake to the FC within a second after power-on, it will start to
+beep through the motors.
+
+## Hardware schematics
 
 The following schematics were made by enthusiasts:
 * [Phantom 3 Pro Overview (simplified schematic) - KiCad/PDF](https://github.com/mefistotelis/dji-hardware-schematics/blob/master/phantom_3_pro_overview/phantom_3_pro_overview.pdf)

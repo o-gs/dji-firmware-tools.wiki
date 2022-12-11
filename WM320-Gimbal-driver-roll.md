@@ -148,9 +148,9 @@ flowchart LR
     GDR-CAN-tx/rx[CAN<br/>tx/rx]---GDR-uC[uC<br/>DSPIC33]
     GDR-Xlat(quartz<br/>oscillator)---GDR-uC
     subgraph BLDC IC / MOSFETs
-    GDR-motor-mosfet-pair-a(2x<br/>N-MOS)
-    GDR-motor-mosfet-pair-b(2x<br/>N-MOS)
-    GDR-motor-mosfet-pair-c(2x<br/>N-MOS)
+    GDR-motor-mosfet-pair-a(2x<br/>n-MOS)
+    GDR-motor-mosfet-pair-b(2x<br/>n-MOS)
+    GDR-motor-mosfet-pair-c(2x<br/>n-MOS)
     GDR-half-bridge-driver-a[half-bridge<br/>driver]
     GDR-half-bridge-driver-b[half-bridge<br/>driver]
     GDR-half-bridge-driver-c[half-bridge<br/>driver]
