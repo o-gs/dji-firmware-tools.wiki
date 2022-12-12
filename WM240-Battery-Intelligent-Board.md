@@ -59,45 +59,45 @@ Connectors on the board are:
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | PACK+ |
-| 2 | PACK+ |
-| 3 | PACK+ |
-| 4 | PACK+ |
-| 5 | SDA |
-| 6 | SCL |
-| 7 | GND |
-| 8 | GND |
-| 9 | GND |
-| 10 | GND |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1   | PACK+   | +15.4V from battery cells |
+| 2   | PACK+   |  |
+| 3   | PACK+   |  |
+| 4   | PACK+   |  |
+| 5   | SDA     | SMBus data line |
+| 6   | SCL     | SMBus clock line |
+| 7   | GND     | Ground for both the PACK+ and the SMBus |
+| 8   | GND     |  |
+| 9   | GND     |  |
+| 10  | GND     |  |
 
 ## Cells balancing connector
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | GND |
-| 2 | CELL1 |
-| 3 | CELL2 |
-| 4 | CELL3 |
-| 5 | CELL4 |
+| Pin | Label  | Function |
+| --- | ------ | -------- |
+| 1   | GND    |  |
+| 2   | CELL1  |  |
+| 3   | CELL2  |  |
+| 4   | CELL3  |  |
+| 5   | CELL4  |  |
 
 ## Interface connector
 
 Here is the connector pinout:
 
-| Pin | Label | Function |
-| --- | --- | --- | 
-| 1 | GND | Ground |
-| 2 | B_I | Safety Switch In |
-| 3 | B_O | Safety Switch Out |
-| 4 | RL_0 | LED ctrl 0 |
-| 5 | RL_1 | LED ctrl 1 |
-| 6 | RL_2 | LED ctrl 2 |
-| 7 | KEY | Main Power button (pulled high by default) | 
-| 8 | GND | Ground |
+| Pin | Label  | Function |
+| --- | ------ | --- |
+| 1   | GND    | Ground |
+| 2   | B_I    | Safety Switch In |
+| 3   | B_O    | Safety Switch Out |
+| 4   | RL_0   | LED ctrl 0 |
+| 5   | RL_1   | LED ctrl 1 |
+| 6   | RL_2   | LED ctrl 2 |
+| 7   | KEY    | Main Power button (pulled high by default) |
+| 8   | GND    | Ground |
 
 # Service interfaces
 

@@ -90,23 +90,23 @@ Connectors on the board are:
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1-4 | 12V |
-| 5-8 | GND |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1-4 | 12V     | Power supply to Gimbal |
+| 5-8 | GND     | Ground for the Gimbal power |
 
 ## Ribbon cable connector to OFDM module
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | USB_D- |
-| 2 | USB_D+ |
-| 3 | GND |
-| 4 | USB_SELECT |
-| 5 | CANL |
-| 6 | CANH |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1   | USB_D-  | USB for transmission of live feed video, data+ |
+| 2   | USB_D+  | USB for transmission of live feed video, data- |
+| 3   | GND | Ground for the accompanying links |
+| 4   | USB_SELECT | Allows OFDM to select which chip on the Gimbal is connected to USB lines; in practice, unused |
+| 5   | CANL    | DUML packets over CAN interface |
+| 6   | CANH    | DUML packets over CAN interface |
 
 # Service interfaces
 

@@ -53,24 +53,24 @@ Connectors on the board are:
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | VCC |
-| 2 | ICE_DAT |
-| 3 | ICE_CLK |
-| 4 | !RESET |
-| 5 | GND |
-| 6 | GND |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1   | VCC |  |
+| 2   | ICE_DAT |  |
+| 3   | ICE_CLK |  |
+| 4   | !RESET |  |
+| 5   | GND |  |
+| 6   | GND |  |
 
 ## Auxiliary GPIO connector
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | P2.3 |
-| 2 | GND |
-| 3 | P2.4 |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1   | P2.3 |  |
+| 2   | GND |  |
+| 3   | P2.4 |  |
 
 # Service interfaces
 

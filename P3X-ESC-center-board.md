@@ -84,90 +84,90 @@ Connectors on the board are:
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1-4 | GND |
-| 5-8 | 12V |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1-4 | GND     | Ground for the Gimbal power |
+| 5-8 | 12V     | Power supply to Gimbal |
 
 ## Compass ribbon cable connector
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | SCL3 |
-| 2 | GND |
-| 3 | HDRDY |
-| 4 | 3V6 |
-| 5 | SDA3 |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1   | SCL3    |  |
+| 2   | GND     |  |
+| 3   | HDRDY   |  |
+| 4   | 3V6     |  |
+| 5   | SDA3    |  |
 
 ## OFDM Module ribbon cable connector
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1,2 | GND |
-| 3,4 | 5V |
-| 5 | TX1 |
-| 6 | RX1 |
-| 7 | GND |
-| 8 | TX6 |
-| 9 | RX6 |
-| 10 | 5V |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1,2 | GND     |  |
+| 3,4 | 5V      |  |
+| 5   | TX1     |  |
+| 6   | RX1     |  |
+| 7   | GND     |  |
+| 8   | TX6     |  |
+| 9   | RX6     |  |
+| 10  | 5V      |  |
 
 ## FC daughterboard solder pads
 
 Here is the 20-pin side pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | PWM2 |
-| 2 | GND |
-| 3 | USB DP |
-| 4 | USB DM |
-| 5 | M12_R |
-| 6 | GND |
-| 7 | U3_RX |
-| 8 | U3_TX |
-| 9 | GND |
-| 10 | PWM1 |
-| 11 | GND |
-| 12 | SCL3 |
-| 13 | SDA3 |
-| 14 | HDRDY |
-| 15 | GND |
-| 16 | TX6 |
-| 17 | RX6 |
-| 18 | GND |
-| 19 | TX1 |
-| 20 | RX1 |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1   | PWM2    | Motor 2 Pulse Width Modulation throttle line |
+| 2   | GND     |  |
+| 3   | USB DP  |  |
+| 4   | USB DM  |  |
+| 5   | M12_R   |  |
+| 6   | GND     |  |
+| 7   | U3_RX   |  |
+| 8   | U3_TX   |  |
+| 9   | GND     |  |
+| 10  | PWM1    | Motor 1 Pulse Width Modulation throttle line |
+| 11  | GND     |  |
+| 12  | SCL3    |  |
+| 13  | SDA3    |  |
+| 14  | HDRDY   |  |
+| 15  | GND     |  |
+| 16  | TX6     |  |
+| 17  | RX6     |  |
+| 18  | GND     |  |
+| 19  | TX1     |  |
+| 20  | RX1     |  |
 
 And the 21-pin side pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | M12_G |
-| 2 | U7_TX |
-| 3 | U7_RX |
-| 4 | GND |
-| 5 | PWM4 |
-| 6 | GND |
-| 7 | U8_RX |
-| 8 | U8_TX |
-| 9 | INT |
-| 10 | 3V6 |
-| 11 | GND |
-| 12 | BATT |
-| 13 | GND |
-| 14 | 5V |
-| 15 | M34_G |
-| 16 | M34_R |
-| 17 | PWM3 |
-| 18 | GND |
-| 19 | U4_TX |
-| 20 | U4_RX |
-| 21 | GND |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1   | M12_G   |  |
+| 2   | U7_TX   |  |
+| 3   | U7_RX   |  |
+| 4   | GND     |  |
+| 5   | PWM4    | Motor 4 Pulse Width Modulation throttle line |
+| 6   | GND     |  |
+| 7   | U8_RX   |  |
+| 8   | U8_TX   |  |
+| 9   | INT     |  |
+| 10  | 3V6     |  |
+| 11  | GND     |  |
+| 12  | BATT    |  |
+| 13  | GND     |  |
+| 14  | 5V      |  |
+| 15  | M34_G   |  |
+| 16  | M34_R   |  |
+| 17  | PWM3    | Motor 3 Pulse Width Modulation throttle line |
+| 18  | GND     |  |
+| 19  | U4_TX   |  |
+| 20  | U4_RX   |  |
+| 21  | GND     |  |
 
 # Service interfaces
 

@@ -56,12 +56,12 @@ Connectors on the board are:
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | PACK+ |
-| 2 | unknown data |
-| 3 | GND |
-| 4 | unknown data |
+| Pin | Marking | Function |
+| --- | ------- | -------- |
+| 1   | PACK+ | +3.8V from battery cells |
+| 2   |  | unknown data |
+| 3   | GND | Ground for PACK+ and the other related interfaces |
+| 4   |  | unknown data |
 
 # Service interfaces
 

@@ -63,18 +63,18 @@ Connectors on the board are:
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | RXD (UART receive) |
-| 2 | PACK- (GND) |
-| 3 | PACK- (GND) |
-| 4 | PACK+ (12.92V) |
-| 5 | PACK+ (12.92V) |
-| 6 | PACK+ (12.92V) |
-| 7 | PACK+ (12.92V) |
-| 8 | PACK- (GND) |
-| 9 | PACK- (GND) |
-| 10 | TXD (UART transmit) |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1   | RXD     | UART receive |
+| 2   | PACK-   | Ground reference for PACK+ |
+| 3   | PACK-   |  |
+| 4   | PACK+   | +12.92V from battery cells |
+| 5   | PACK+   |  |
+| 6   | PACK+   |  |
+| 7   | PACK+   |  |
+| 8   | PACK-   |  |
+| 9   | PACK-   |  |
+| 10  | TXD     | UART transmit |
 
 # Service interfaces
 

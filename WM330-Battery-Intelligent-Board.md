@@ -53,18 +53,18 @@ Connectors on the board are:
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | UART_RX/UART_TX? |
-| 2 | GND |
-| 3 | GND |
-| 4 | PACK+ |
-| 5 | PACK+ |
-| 6 | PACK+ |
-| 7 | PACK+ |
-| 8 | GND |
-| 9 | GND |
-| 10 | UART_TX/UART_RX? |
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1   | UART_RX/UART_TX? |  |
+| 2   | GND     | Ground |
+| 3   | GND     |  |
+| 4   | PACK+   | +15.2V from battery cells |
+| 5   | PACK+   |  |
+| 6   | PACK+   |  |
+| 7   | PACK+   |  |
+| 8   | GND     |  |
+| 9   | GND     |  |
+| 10  | UART_TX/UART_RX? |  |
 
 # Service interfaces
 

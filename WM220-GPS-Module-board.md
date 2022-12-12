@@ -49,14 +49,14 @@ Connector on the board is:
 
 Here is the connector pinout:
 
-| Pin | Function |
-| --- | --- |
-| 1 | SCA |
-| 2 | SCL |
-| 3 | TX |
-| 4 | RX |
-| 5 | GND |
-| 6 |+5V  |
+| Pin | Label  | Function |
+| --- | ------ | -------- |
+| 1   | SDA    | I2C data line |
+| 2   | SCL    | I2C clock line |
+| 3   | TX     | UART Transmit |
+| 4   | RX     | UART Receive |
+| 5   | GND    | Ground |
+| 6   | +5V    | Power to GPS board |
 
 # Service interfaces
 
