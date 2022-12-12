@@ -86,8 +86,8 @@ Here is the connector pinout:
 
 | Pin | Label   | Function |
 | --- | ------- | -------- |
-| 1-4 | GND     | Ground for the Gimbal power |
-| 5-8 | 12V     | Power supply to Gimbal |
+| 1-4 | GND     | Ground for the Gimbal power; see service pad FRONT GND |
+| 5-8 | 12V     | Power supply to Gimbal; see service pad FRONT 12V |
 
 ## Compass ribbon cable connector
 
@@ -122,16 +122,16 @@ Here is the 20-pin side pinout:
 
 | Pin | Label   | Function |
 | --- | ------- | -------- |
-| 1   | PWM2    | Motor 2 Pulse Width Modulation throttle line |
+| 1   | PWM2    | Motor 2 Pulse Width Modulation throttle line; see service pad Mx PWMx |
 | 2   | GND     |  |
 | 3   | USB DP  |  |
 | 4   | USB DM  |  |
-| 5   | M12_R   |  |
+| 5   | M12_R   | Motor 1&2 Red LED enable signal |
 | 6   | GND     |  |
 | 7   | U3_RX   |  |
 | 8   | U3_TX   |  |
 | 9   | GND     |  |
-| 10  | PWM1    | Motor 1 Pulse Width Modulation throttle line |
+| 10  | PWM1    | Motor 1 Pulse Width Modulation throttle line; see service pad Mx PWMx |
 | 11  | GND     |  |
 | 12  | SCL3    |  |
 | 13  | SDA3    |  |
@@ -147,11 +147,11 @@ And the 21-pin side pinout:
 
 | Pin | Label   | Function |
 | --- | ------- | -------- |
-| 1   | M12_G   |  |
+| 1   | M12_G   | Motor 1&2 Green LED enable signal |
 | 2   | U7_TX   |  |
 | 3   | U7_RX   |  |
 | 4   | GND     |  |
-| 5   | PWM4    | Motor 4 Pulse Width Modulation throttle line |
+| 5   | PWM4    | Motor 4 Pulse Width Modulation throttle line; see service pad Mx PWMx |
 | 6   | GND     |  |
 | 7   | U8_RX   |  |
 | 8   | U8_TX   |  |
@@ -161,9 +161,9 @@ And the 21-pin side pinout:
 | 12  | BATT    |  |
 | 13  | GND     |  |
 | 14  | 5V      |  |
-| 15  | M34_G   |  |
-| 16  | M34_R   |  |
-| 17  | PWM3    | Motor 3 Pulse Width Modulation throttle line |
+| 15  | M34_G   | Motor 3&4 Green LED enable signal |
+| 16  | M34_R   | Motor 3&4 Red LED enable signal |
+| 17  | PWM3    | Motor 3 Pulse Width Modulation throttle line; see service pad Mx PWMx |
 | 18  | GND     |  |
 | 19  | U4_TX   |  |
 | 20  | U4_RX   |  |
