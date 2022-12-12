@@ -88,19 +88,24 @@ The following service pads exist on this board:
 
 Top of a P01690.06 board:
 
-[![WM220 Battery Intelligent board v6 top](WM220-photos/WM220-Battery-Intellig-boardv6b-top-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6b-top.png)
+[![WM220 Battery Intelligent board v6 B top](WM220-photos/WM220-Battery-Intellig-boardv6b-top-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6b-top.png)
 
 Bottom of the P01690.06 board:
 
-[![WM220 Battery Intelligent board v6 bottom](WM220-photos/WM220-Battery-Intellig-boardv6b-btm-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6b-btm.png)
+[![WM220 Battery Intelligent board v6 B bottom](WM220-photos/WM220-Battery-Intellig-boardv6b-btm-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6b-btm.png)
 
 Top of another P01690.06 board:
 
-[![WM220 Battery Intelligent board v6 top](WM220-photos/WM220-Battery-Intellig-boardv6a-top-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6a-top.png)
+[![WM220 Battery Intelligent board v6 A top](WM220-photos/WM220-Battery-Intellig-boardv6a-top-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6a-top.png)
 
 Bottom of the P01690.06 board:
 
-[![WM220 Battery Intelligent board v6 bottom](WM220-photos/WM220-Battery-Intellig-boardv6a-btm-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6a-btm.png)
+[![WM220 Battery Intelligent board v6 A bottom](WM220-photos/WM220-Battery-Intellig-boardv6a-btm-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6a-btm.png)
+
+Top of a third P01690.06 board, with better visible copper connections:
+
+[![WM220 Battery Intelligent board v6 C top](WM220-photos/WM220-Battery-Intellig-boardv6c-top-mq.jpg)](WM220-photos/WM220-Battery-Intellig-boardv6c-top.png)
+
 
 # Schematics
 
@@ -156,7 +161,7 @@ Li-Po cells are connected in series, so that the voltage sums up.
 
 The Battery Management System chip is not designed to have any user interface, so that is
 handled by the additional micro-controller. The MCU communicates with BMS using the protocol
-describved in Smart Battery Specification, over SMBus interface. The charge level, as well
+described in Smart Battery Specification, over SMBus interface. The charge level, as well
 as errors retieved from the BMS, can be shown on attached line of four LEDs. The MCU can also
 read button state, and ask the BMS to start or shutdown the power delivery.
 

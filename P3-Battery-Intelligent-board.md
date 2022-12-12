@@ -134,7 +134,7 @@ Li-Po cells are connected in series, so that the voltage sums up.
 
 The Battery Management System chip is not designed to have any user interface, so that is
 handled by the additional micro-controller. The MCU communicates with BMS using the protocol
-describved in Smart Battery Specification, over SMBus interface. The charge level, as well
+described in Smart Battery Specification, over SMBus interface. The charge level, as well
 as errors retieved from the BMS, can be shown on attached line of four LEDs. The MCU can also
 read button state, and ask the BMS to start or shutdown the power delivery.
 
