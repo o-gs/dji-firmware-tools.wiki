@@ -151,7 +151,7 @@ flowchart LR
 ```
 
 Thick lines are the ones transferring high power. Feedback resistor for measuring current is
-inserted into negative line, while all the MOSFET switches are within positive line. The four
+inserted into negative line, while all the MOSFET switches are within positive line. The three
 Li-Po cells are connected in series, so that the voltage sums up.
 
 The Battery Management System chip is not designed to have any user interface, so that is
