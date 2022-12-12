@@ -88,7 +88,7 @@ flowchart LR
     direction LR
     BatteryMCU[MSP430 MCU<br/>Battery<br/>interface<br/>control]
     BatteryBMS[BQ30Z55 BMS<br/>Li-Po pack<br/>manager]
-    BattFeedbackR(0.03 Ohm<br/>feedback<br/>resistor)
+    BattFeedbackR(0.015 Ohm<br/>feedback<br/>resistor)
     BatteryButton(button)
     BatteryLEDs(LED line)
     BatteryMCU-- GPIO ---BatteryButton

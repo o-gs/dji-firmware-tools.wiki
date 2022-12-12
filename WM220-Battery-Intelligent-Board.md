@@ -104,4 +104,62 @@ Bottom of the P01690.06 board:
 
 # Schematics
 
+## Functional diagram
+
+```mermaid
+flowchart LR
+    Connector-BAT((batt<br/>connec<br/>tor))
+    subgraph Battery Intelligent board
+    direction LR
+    BatteryMCU[MSP430 MCU<br/>Battery<br/>interface<br/>control]
+    BatteryBMS[BQ30Z55 BMS<br/>Li-Po pack<br/>manager]
+    BattFeedbackR(0.02 Ohm<br/>feedback<br/>resistor)
+    BatteryButton(button)
+    BatteryLEDs(LED line)
+    BatteryMCU-- GPIO ---BatteryButton
+    BatteryMCU-- GPIO ---BatteryLEDs
+    EnablePackFET(MOSFET<br/>output<br/>control)
+    EnableChargeFET(MOSFET<br/>charge<br/>enable)
+    EnableDischargeFET(MOSFET<br/>internal<br/>discharge<br/>enable)
+    DischargeR(discharge<br/>resistor)
+    DischargeR---EnableDischargeFET
+    BatteryBMS-- DSG ---EnableDischargeFET
+    BatteryMCU-- SMBus ---BatteryBMS
+    BatteryBMS-- GPOD ---EnablePackFET
+    BatteryBMS-- CHG ---EnableChargeFET
+    end
+    subgraph Li-Po cells pack
+    direction TB
+    BatteryCell1(battery<br/>cell 1)
+    BatteryCell2(battery<br/>cell 2)
+    BatteryCell3(battery<br/>cell 3)
+    BatteryCell1===BatteryCell2
+    BatteryCell3===BatteryCell2
+    end
+    BattFeedbackR===BatteryCell1
+    BatteryBMS-- VSS ---BatteryCell1
+    BatteryBMS---BatteryCell2
+    BatteryBMS---BatteryCell3
+    Connector-BAT== PACK- ===BattFeedbackR
+    BatteryBMS-- SRn ---BattFeedbackR
+    EnableDischargeFET===BatteryCell3
+    EnablePackFET===EnableDischargeFET
+    EnableChargeFET===EnableDischargeFET
+    Connector-BAT== PACK+ ===EnablePackFET
+    Connector-BAT== PACK+ ===EnableChargeFET
+    Connector-BAT-- UART ---BatteryMCU
+```
+
+Thick lines are the ones transferring high power. Feedback resistor for measuring current is
+inserted into negative line, while all the MOSFET switches are within positive line. The four
+Li-Po cells are connected in series, so that the voltage sums up.
+
+The Battery Management System chip is not designed to have any user interface, so that is
+handled by the additional micro-controller. The MCU communicates with BMS using the protocol
+describved in Smart Battery Specification, over SMBus interface. The charge level, as well
+as errors retieved from the BMS, can be shown on attached line of four LEDs. The MCU can also
+read button state, and ask the BMS to start or shutdown the power delivery.
+
+## Hardware schematics
+
 No schematics available.
