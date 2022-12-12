@@ -109,6 +109,7 @@ flowchart LR
     BatteryCell2(battery<br/>cell 2)
     BatteryCell3(battery<br/>cell 3)
     BatteryCell4(battery<br/>cell 4)
+    BatteryTempSense(NTC<br/>thermistor)
     BatteryCell1===BatteryCell2
     BatteryCell3===BatteryCell2
     BatteryCell4===BatteryCell3
@@ -120,6 +121,7 @@ flowchart LR
     BatteryBMS---BatteryCell4
     Connector-BAT== PACK- ===BattFeedbackR
     BatteryBMS-- SRn ---BattFeedbackR
+    BatteryBMS-- TS ---BatteryTempSense
     EnableDischargeFET===BatteryCell4
     EnablePackFET===EnableDischargeFET
     EnableChargeFET===EnableDischargeFET
