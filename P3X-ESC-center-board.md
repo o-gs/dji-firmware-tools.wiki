@@ -259,7 +259,7 @@ Top of an unknown board, but with real IESC2000 chip marking:
 
 ```mermaid
 flowchart LR
-    Ribbon-OFDM((ribbon<br/>to<br/>OFDM))
+    Ribbon-OFDM((ribbon<br/>to OFDM<br/>and VPS))
     FC-USB-Socket((USB<br/>socket<br/>to FC))
     Ribbon-GPS((ribbon<br/>to GPS))
     Ribbon-API((ribbon<br/>to API))
