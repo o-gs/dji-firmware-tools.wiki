@@ -24,6 +24,7 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
+| DJI07 V12 20130929 |  |
 | DJI07 V13 20131028 |  |
 
 # Parts
@@ -62,13 +63,21 @@ The following service pads exist on this board:
 
 # Board view
 
-Top of a DJI07 V13 board:
+Top of a DJI07 V12 board:
 
-[![P330 Battery Intelligent board v1 A top](P330-photos/P330-Battery-Intellig-boardv13a-top-mq.jpg)](P330-photos/P330-Battery-Intellig-boardv13a-top.png)
+[![P330 Battery Intelligent board v12 A top](P330-photos/P330-Battery-Intellig-boardv12a-top-mq.jpg)](P330-photos/P330-Battery-Intellig-boardv12a-top.png)
+
+Bottom of the DJI07 V12 board:
+
+[![P330 Battery Intelligent board v12 A bottom](P330-photos/P330-Battery-Intellig-boardv12a-btm-mq.jpg)](P330-photos/P330-Battery-Intellig-boardv12a-btm.png)
+
+Top of another DJI07 V13 board:
+
+[![P330 Battery Intelligent board v13 A top](P330-photos/P330-Battery-Intellig-boardv13a-top-mq.jpg)](P330-photos/P330-Battery-Intellig-boardv13a-top.png)
 
 Bottom of the DJI07 V13 board:
 
-[![P330 Battery Intelligent board v1 A bottom](P330-photos/P330-Battery-Intellig-boardv13a-btm-mq.jpg)](P330-photos/P330-Battery-Intellig-boardv13a-btm.png)
+[![P330 Battery Intelligent board v13 A bottom](P330-photos/P330-Battery-Intellig-boardv13a-btm-mq.jpg)](P330-photos/P330-Battery-Intellig-boardv13a-btm.png)
 
 # Schematics
 
