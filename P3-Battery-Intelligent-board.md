@@ -10,7 +10,7 @@
 
 # Function
 
-DJI Intelligent Flight Battery for P3 is a 4480mAh, 15.2V LiPo4s battery, supporting up to 23 minutes of flight time. The battery also has built-in sensors and bright LEDs that let you know the status and remaining power. It contains automatic discharge feature to avoid swelling (fully charged LiPo cells release hydrogen), and Permanent Failure feature which disables the battery in case of damage or unexpected behavior of cells.
+DJI Intelligent Flight Battery for P3 is a 4480mAh, 15.2V LiPo4s HV battery, supporting up to 23 minutes of flight time. The battery also has built-in sensors and bright LEDs that let you know the status and remaining power. It contains automatic discharge feature to avoid swelling (fully charged LiPo cells release hydrogen), and Permanent Failure feature which disables the battery in case of damage or unexpected behavior of cells.
 
 The battery management system chip (TI BQ30Z55) is queried for data by a small micro-controller (TI MSP430) through a [Smart Battery System protocol](https://en.wikipedia.org/wiki/Smart_Battery_System). That micro-controller sends updates to the FC in regard to current battery status.
 
@@ -22,6 +22,7 @@ There are multiple versions of the board.
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
+| DJI01-ROF.PCB |  |
 | DJI0617 Rev 04 (2014-10-23) |  |
 
 # Parts
@@ -63,6 +64,14 @@ The following service pads exist on this board:
 | TODO |  |
 
 # Board view
+
+Top of a DJI01-ROF board:
+
+[![P3 Battery Intelligent board v1 A top](P3X-photos/P3-Battery-Intellig-boardv1a-top-mq.jpg)](P3X-photos/P3-Battery-Intellig-boardv1a-top.png)
+
+Bottom of the DJI01-ROF board:
+
+[![P3 Battery Intelligent board v1 A bottom](P3X-photos/P3-Battery-Intellig-boardv1a-btm-mq.jpg)](P3X-photos/P3-Battery-Intellig-boardv1a-btm.png)
 
 Top of a DJI0617_Rev_04 board:
 
