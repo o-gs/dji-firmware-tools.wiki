@@ -32,7 +32,21 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| BQ78350 | 1 |  |  | [description](https://www.ti.com/product/BQ78350) |
+| TI 62AVLRT G4 MSP430(TM) REV A G2755 | 1 |  |  |  |
+| BQ78350 TI 63K G4 D039 | 1 |  |  | [description](https://www.ti.com/product/BQ78350) |
+| BQ7693000 TI 63T G4 AV6K | 1 |  |  |  |
+| X1CV 33 | 3 |  |  |  |
+| X1FX 13 | 3 |  |  |  |
+| W9 | 6 |  |  |  |
+| WL | 1 |  |  |  |
+| 0 1L70S 1= | 1 |  |  |  |
+| 7002 / K72 80 | 3 |  |  |  |
+| AON 6240 BA6R1E | 1 |  |  |  |
+| R002 | 2 |  | 20mOhm SMD resistor; for current measurement |  |
+| 121 | 6 |  | 120Ohm SMD resistor |  |
+| 101 | 6 |  | 100Ohm SMD resistor |  |
+| 105 | 1 |  | 1MOhm SMD resistor |  |
+| 0 | 3 |  | SMD fuse |  |
 
 # Programming
 

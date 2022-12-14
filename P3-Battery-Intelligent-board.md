@@ -32,6 +32,9 @@ There are multiple versions of the board.
 | --------------------- | ----:| ---- | -------- | ------------- |
 | MSP430G2755 | 1 |  | Texas Instruments MSP430 MCU is used to control the battery and external interfaces. | [description](http://www.ti.com/microcontrollers/msp430-ultra-low-power-mcus/overview.html) [datasheet](http://www.ti.com/lit/ds/symlink/msp430g2755.pdf) |
 | BQ30Z55 | 1 | TSSOP-30 | Integrated 2-Series, 3-Series, and 4-Series Li-Ion or Li-Polymer Cell Battery Pack Manager and Protection; the specific chip was only made available by TI for a few customers, but it is very similar to BQ30Z554. Also, its spec can be found in various places (sluu852a.pdf). | [description](https://www.ti.com/product/BQ30Z554-R1) [applc.note](http://www.ti.com/lit/ug/sluu516/sluu516.pdf) |
+| CSD17576 TI 551 C2HK E4 | 4 | DNK8 5x6mm | 30V, N channel power MOSFET, 2.9mOhm, 100A; power enable transistors | [description](https://www.ti.com/product/CSD17576Q5B) |
+| 0 2EB1E 1= | 1 |  |  |  |
+| X16Y 16 | 6 | SOT-3 |  |  |
 
 # Programming
 
