@@ -29,11 +29,11 @@ There are multiple versions of the board.
 
 # Parts
 
-## Version DJI0617 Rev 04 components
+## Version DJI07 V13 components
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| BM3328 | 1 |  | 2-4 Cells Lithium Battery Gas Gauge Management and Protection IC |
+| BM3328 | 1 | LQFP-48 7x7mm | 2-4 Cells Lithium Battery Gas Gauge Management and Protection IC |
 | TPS1AH FDMS | 4 |  | N-channel power MOSFET; markings uncertain |
 
 # Programming
@@ -80,5 +80,54 @@ Bottom of the DJI07 V13 board:
 [![P330 Battery Intelligent board v13 A bottom](P330-photos/P330-Battery-Intellig-boardv13a-btm-mq.jpg)](P330-photos/P330-Battery-Intellig-boardv13a-btm.png)
 
 # Schematics
+
+## Functional diagram
+
+```mermaid
+flowchart LR
+    Connector-BAT((batt<br/>connec<br/>tor))
+    subgraph Battery Intelligent board
+    direction LR
+    BatteryBMS[BM3318 BMS<br/>Lithium pack<br/>manager]
+    BattFeedbackR(0.02 Ohm<br/>feedback<br/>resistor)
+    BatteryButton(button)
+    BatteryLEDs(LED line)
+    BatteryBMS---BatteryButton
+    BatteryBMS---BatteryLEDs
+    ChargeDischargeFET(MOSFET<br/>charge<br/>discharge<br/>control)
+    BattFeedbackR===ChargeDischargeFET
+    BatteryBMS---ChargeDischargeFET
+    end
+    subgraph Li-Po cells pack
+    direction TB
+    BatteryCell1(battery<br/>cell 1)
+    BatteryCell2(battery<br/>cell 2)
+    BatteryCell3(battery<br/>cell 3)
+    BatteryTempSense(thermistor)
+    BatteryCell1===BatteryCell2
+    BatteryCell3===BatteryCell2
+    end
+    ChargeDischargeFET===BatteryCell1
+    Connector-BAT== PACK- ===BattFeedbackR
+    BatteryBMS-- VSS ---BatteryCell1
+    BatteryBMS---BatteryCell2
+    BatteryBMS---BatteryCell3
+    BatteryBMS-- SR ---BattFeedbackR
+    BatteryBMS-- TS ---BatteryTempSense
+    Connector-BAT== PACK+ ===BatteryCell3
+    Connector-BAT-- SMBus ---BatteryBMS
+```
+
+Thick lines are the ones transferring high power. Feedback resistor for measuring current,
+as well as all MOSFET switchesm are inserted into negative line. The three
+Li-Po cells are connected in series, so that the voltage sums up.
+
+The Battery Management System chip communicates with FC using the protocol described in
+Smart Battery Specification, over SMBus interface. It is uncertain whether there are any
+DJI-specific extensions to the protocol. The charge level, as well as errors
+spotted by the BMS, can be shown on attached line of four LEDs. The BMS can also
+read button state, and based on that, start or shutdown the power delivery.
+
+## Hardware schematics
 
 No schematics available.
