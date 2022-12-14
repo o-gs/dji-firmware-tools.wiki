@@ -32,9 +32,9 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TI 62AVLRT G4 MSP430(TM) REV A G2755 | 1 |  |  |  |
-| BQ78350 TI 63K G4 D039 | 1 |  |  | [description](https://www.ti.com/product/BQ78350) |
-| BQ7693000 TI 63T G4 AV6K | 1 |  |  |  |
+| TI 62AVLRT G4 MSP430(TM) REV A G2755 | 1 |  | Texas Instruments MSP430 MCU is used to control the battery and external interfaces. | [description](http://www.ti.com/microcontrollers/msp430-ultra-low-power-mcus/overview.html) [datasheet](http://www.ti.com/lit/ds/symlink/msp430g2755.pdf) |
+| BQ78350 TI 63K G4 D039 | 1 |  | Companion CEDV Fuel Gauge Battery Management Controller for bq76940 | [description](https://www.ti.com/product/BQ78350) |
+| BQ7693000 TI 63T G4 AV6K | 1 |  | 6 to 10-Series Cell Li-Ion and Li-Phosphate Battery Monitor | [description](https://www.ti.com/product/BQ76930) |
 | X1CV 33 | 3 |  |  |  |
 | X1FX 13 | 3 |  |  |  |
 | W9 | 6 |  |  |  |
