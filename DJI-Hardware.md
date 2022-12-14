@@ -15,6 +15,7 @@ Known boards of DJI Phantom 2 with H3-2D or H3-3D gimbal (P330Z) are listed belo
 | [[Center board\|P330Z Center board]]                   | P2-25       | quadcopter body   | Phantom 2 (all)   |
 | [[ESC board\|P330 ESC green red board]]                | P2-05 P2-06 | quadcopter body   | Phantom 2 (all)   |
 | [[Receiver board\|P330 Receiver board]]                |             | quadcopter body   | Phantom 2 (all)   |
+| [[Battery Intelligent board\|P330 Battery Intelligent board]] |      | battery           | Phantom 2 (all)   |
 
 ## Phantom 2 Vision
 Known boards of DJI Phantom 2 Vision (PV330) are listed below:
@@ -28,6 +29,7 @@ Known boards of DJI Phantom 2 Vision (PV330) are listed below:
 | [[Camera Power board\|FC200 Power board]]              |             | camera | Phantom 2 Vision   |
 | [[Camera Live View Encoder board\|FC200 Live View Encoder board]] |  | camera | Phantom 2 Vision   |
 | [[Camera Wifi board\|FC200 Wifi board]]                |             | camera | Phantom 2 Vision   |
+| [[Battery Intelligent board\|P330 Battery Intelligent board]] |      | battery           | Phantom 2 (all)   |
 
 ## Phantom 2 Vision Plus
 Known boards of DJI Phantom 2 Vision Plus (PV331) are listed below:
@@ -43,6 +45,7 @@ Known boards of DJI Phantom 2 Vision Plus (PV331) are listed below:
 | [[Wifi Live Feed Encoder board\|WM301 Live View Encoder board]] |    | wi-fi module      | Phantom 2 VP      |
 | [[Wifi Transceiver board\|WM301 Wifi Transceiver board]] |           | wi-fi module      | Phantom 2 VP      |
 | [[RC Wifi Repeater board\|WM301 Wifi Repeater board]]  |             | repeater module   | Phantom 2 VP      |
+| [[Battery Intelligent board\|P330 Battery Intelligent board]] |      | battery           | Phantom 2 (all)   |
 
 ## Lightbridge
 Known boards of DJI Lightbridge (IG800) are listed below:
