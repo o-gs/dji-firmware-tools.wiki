@@ -55,6 +55,22 @@ Connectors on the board are:
 | PAD1/2 Soldering Pads | Temperature sensor connection |
 | 7-pin Balancer and UART con. | Contains connections for cells balancong, plus Rx and Tx wires for the serial communication interface connected to Flight Controller via ESC Center Board. |
 
+## 7-pin Balancer and UART connector
+
+Here is the connector pinout:
+
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1   | SCL     | incorrectly labelled UART communication RX/TX, 115200 8n1 |
+| 2   | SDA     | incorrectly labelled UART communication TX/RX |
+| 3   | B-      | Cells negative terminal |
+| 4   | B1      | Cells balancing 1 |
+| 5   | B2      | Cells balancing 2 |
+| 6   | B3      | Cells balancing 3 |
+| 7   | B+      | Cells positive terminal |
+
+Despite some misleading markings on some boards, the communication to FC is through UART, not I2C.
+
 # Service interfaces
 
 The following service pads exist on this board:
