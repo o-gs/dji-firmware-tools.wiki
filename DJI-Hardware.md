@@ -112,7 +112,7 @@ Known boards of DJI Phantom 3 Standard (P3C), SE and 4K (P34K) are listed below:
 | [[Battery Intelligent board\|P3 Battery Intelligent board]] | P3-12       | battery | Phantom 3 (all) |
 
 ## Phantom 4
-Known boards of DJI Phantom 4 (sometimes called Ph4 Standard) are listed below:
+Known boards of DJI Phantom 4 (WM330, sometimes called Ph4 Standard) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
@@ -131,7 +131,14 @@ Known boards of DJI Phantom 4 (sometimes called Ph4 Standard) are listed below:
 | [[RC Main board\|GL300 Main board]]                    | P4-18       | remote controller | Ph3 Pro/Adv, Ph4 |
 | [[RC Interface board\|GL300 Interface board]]          | P4-18       | remote controller | Ph3 Pro/Adv, Ph4 |
 | [[RC 5G8 RF board\|GL300 5G8 RF board]]                | P4-18       | remote controller | Ph3 Pro/Adv, Ph4 |
-| [[Battery Intelligent board\|WM330 Battery Intelligent Board]] |     | battery           | Ph3 Pro/Adv, Ph4 |
+| [[Battery Intelligent board\|WM330 Battery Intelligent Board]] |     | battery           | Ph4 Std/Pro/Adv |
+
+## Phantom 4 Pro
+Known boards of DJI Phantom 4 Pro (WM331) are listed below:
+
+| Board                                                  | Part number | Item              | Product           |
+| ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Battery Intelligent board\|WM330 Battery Intelligent Board]] |     | battery           | Ph4 Std/Pro/Adv |
 
 ## Inspire 1
 Known boards of DJI Inspire 1 (WM610) are listed below:
