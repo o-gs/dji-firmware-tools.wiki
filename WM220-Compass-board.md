@@ -10,7 +10,8 @@
 
 # Function
 
-The 3D Compass module provides orientation data to the Flight Controller. It is crucial for Course Lock (headless) mode, but also takes part in stabilization in other modes.
+The 3D Compass module provides orientation data to the Flight Controller of Dji Mavic.
+It is crucial for Course Lock (headless) mode, but also takes part in stabilization in other modes.
 
 # Variants
 

@@ -10,7 +10,7 @@
 
 # Function
 
-The Camera sensor board contains a 12MPx CMOS sensor.
+The Camera sensor board contains a 12MPx CMOS image sensor for the Dji Mavic.
 
 # Variants
 

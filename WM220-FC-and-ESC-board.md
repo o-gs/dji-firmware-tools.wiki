@@ -10,7 +10,10 @@
 
 # Function
 
-The board contains all four Electronic Speed Control circuits of the quadcopter. [[Flight controller|WM220 Flight Controller and IMU board]] is placed on a separate board, soldered at the top of the ESC board. This board also acts as a relay for connectors which link all other modules to the Flight Controller.
+The board contains all four [Electronic Speed Control](https://en.wikipedia.org/wiki/Electronic_speed_control)
+circuits of the quadcopter. [[Flight controller|WM220 Flight Controller and IMU board]] is placed
+on a separate board, soldered at the top of the ESC board. This board also acts as a relay for
+connectors which link all other modules to the Flight Controller.
 
 # Variants
 

@@ -10,7 +10,8 @@
 
 # Function
 
-The board contains gimbal controller and Camera Sensor interface. It is a hub for all signals going to and from the Gimbal and [[Camera Sensor|WM220 Camera Sensor board]].
+The board contains gimbal controller and Camera Sensor interface within Dji Mavic. It is a hub for
+all signals going to and from the Gimbal and [[Camera Sensor|WM220 Camera Sensor board]].
 
 # Variants
 
