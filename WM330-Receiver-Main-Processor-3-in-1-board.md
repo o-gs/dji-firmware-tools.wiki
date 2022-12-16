@@ -28,20 +28,21 @@ The known variants are listed below.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-|  Leadcore LC1860 | 1 |  | Leadcore InnoPower LC1860; 6x ARM Cortex-A7 MPcore |  |
-| SEC 637 B213 KMFJ20005A | 1 |  | Samsung KMFJ20005A-B213 533M; 4GB EMMC+4GB LPDDR3 |  |
-| Myriad 2 | 1 |  |  |  |
-| Lattice LCMXO3L-2100C-6BG256I | 1 |  | Lattice FPGA |  |
-| LPC1549 | 1 |  |  |  |
+| Leadcore LC1860C T2C6 5015 011 TCW936.00 ARM | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
+| Leadcore LC1160 S2F2 2516 400 H9W607 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
+| SEC 625 B213 KMFJ20005A S4YK5A93C | 1 | BGA221 | Samsung KMFJ20005A-B213 Embedded Multi-Chip Package: 4GB EMMC + 4GB LPDDR3 |  |
+| Movidius MA2155 619-B1 782T | 1 | VF2BGA225 | Movidius Myriad VPU, 600MHz, PWM outputs; receives data from all cameras and allows machine vision for intelligent functions of the drone | [description](https://ark.intel.com/content/www/us/en/ark/products/204771/intel-movidius-myriad-2-vision-processing-unit-1gb.html) |
+| Lattice LCMXO3L-2100C-6BG256I | 1 |  | Lattice MachXO3LF FPGA with 2100 Look-Up Tables, 1.2 V supply, high speed grade | [datasheet](http://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MachXO23/FPGA-DS-02032-2-4-MachXO3-Family-Data-Sheet.ashx?document_id=50121) |
 | STM32F 103CBU6 GH24W 93 CHN 536 | 1 |  | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
-| Artosyn AR8003 CAK841 1603 | 1 |  | WiMAX RF transceiver |  |
-| Artosyn AR8001 612P6042 | 1 |  | Lightbridge Data encoder; contains custom digital circuit which replaced FPGA used in earlier Lightbridge implementations. The chip behaves in the same way as FPGA with [[m1900\|Firmware m1900]] did. |  |
+| Artosyn AR8003 CAA891 1536 | 1 |  | WiMAX RF transceiver |  |
+| Artosyn AR8001 550P1028 | 1 |  | Lightbridge Data encoder; contains custom digital circuit which replaced FPGA used in earlier Lightbridge implementations. The chip behaves in the same way as FPGA with [[m1900\|Firmware m1900]] did. |  |
+| SBC M59 | 1 |  |  |  |
 
 # Programming
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| LC1860 |  |  |
+| LC1860C |  |  |
 | Lattice LCMXO3L |  |  |
 | STM32F103 | [[m0900\|Firmware m0900]] | Lightbridge MCU; configures and drives AR8001 data encoder and AR8003 transceiver. |
 
@@ -68,19 +69,19 @@ The following service pads exist on this board:
 
 Top of a P01396.08 board:
 
-[![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-top-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-top.png)
+[![WM330 Camera Encoder board v8 A top](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-top-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-top.png)
 
 Bottom of the P01396.08 board:
 
-[![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-btm-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-btm.png)
+[![WM330 Camera Encoder board v8 A bottom](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-btm-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv8a-btm.png)
 
-Top of a TODO board:
+Top of a P01396.?? board:
 
-[![WM330 Camera Encoder board v1 A top](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-top-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-top.png)
+[![WM330 Camera Encoder board v? A top](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-top-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-top.png)
 
-Bottom of the TODO board:
+Bottom of the P01396.?? board:
 
-[![WM330 Camera Encoder board v1 A bottom](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-btm-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-btm.png)
+[![WM330 Camera Encoder board v? A bottom](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-btm-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-btm.png)
 
 # Schematics
 
