@@ -138,6 +138,7 @@ Known boards of DJI Phantom 4 Pro (WM331) are listed below:
 
 | Board                                                  | Part number | Item              | Product           |
 | ------------------------------------------------------ |:-----------:| ----------------- | ----------------- |
+| [[Camera Encoder board\|WM331 Camera Encoder board]]   |             | gimbal w/camera   | Phantom 4 Pro |
 | [[Gimbal Power and SD, aka PTZ board\|WM331 Gimbal Power and SD PTZ board]] |  | gimbal w/camera | Phantom 4 Pro |
 | [[Receiver Main Processor 3-in-1 board\|WM331 Receiver Main Processor 3-in-1 board]] |  | quadcopter body   | Phantom 4 Pro |
 | [[Battery Intelligent board\|WM330 Battery Intelligent Board]] |     | battery           | Ph4 Std/Pro/Adv |
