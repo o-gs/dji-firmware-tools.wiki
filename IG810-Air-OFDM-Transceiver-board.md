@@ -87,7 +87,7 @@ flowchart LR
     Interboard-Encoder-- CAN<br/>DUML ---OFDM-CAN-trx
     subgraph Air OFDM Transceiver board
     USB-Deserializer[Cypress<br/>FX2LP USB<br/>deserializer]
-    Data-Scrambler[Altera FPGA<br/>or Artosyn ASIC<br/>data encoder/<br/>scrambler]
+    Data-Scrambler[Altera FPGA<br/>data encoder/<br/>scrambler]
     Lightbridge-MCU[Lightbridge<br/>MCU]
     Serial-Flash[Serial<br/>flash]
     OFDM-CAN-trx[CAN<br/>tx/rx]
@@ -95,7 +95,6 @@ flowchart LR
     Lightbridge-MCU-- tx config<br/>and DUML ---Data-Scrambler
     Lightbridge-MCU-- radio config<br/>via SPI ---WiMAX-Transceiver
     OFDM-CAN-trx---Lightbridge-MCU
-    Serial-Flash-- FW<br/>update ---Lightbridge-MCU
     Serial-Flash-- bitstream ---Data-Scrambler
     USB-Deserializer===Data-Scrambler
     Data-Scrambler===WiMAX-Transceiver
@@ -119,10 +118,10 @@ flowchart LR
 Thick lines present propagation of video data. The live video feed and data packets (incl. telemetry)
 come from [[Video Encoder board|IG810 Video Encoder board]] through inter-board connector. Video is
 wrapped with USB packets, so first the USB deserializer handles it and prepares input data for the
-FPGA. The FPGA, during power-on initialization, loaded a bitstream from Serial Flash, and became a
-digital data encoder for the Lightbridge protocol. It prepares the video data and telemetry to be
-sent through radio channel, and supplies it to WiMAX Transceiver, from where the modulated signal
-is amplified and sent toward antennas.
+FPGA. The FPGA, during power-on initialization, loaded a [bitstream](https://en.wikipedia.org/wiki/Bitstream)
+from Serial Flash, and became a digital data encoder for the Lightbridge protocol. It prepares the
+video data and telemetry to be sent through radio channel, and supplies it to WiMAX Transceiver,
+from where the modulated signal is amplified and sent toward antennas.
 
 The antennas can also receive DUML packets from the RC, in which case the input RF signal is amplified
 through LNA, received through WiMAX Transceiver, and provided to the FPGA for error correction and
