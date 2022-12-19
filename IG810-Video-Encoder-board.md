@@ -32,6 +32,7 @@ Several versions of the board are known. Additinally, the board is very similar 
 | 51511 TI 5316? AJNT | 1 | QFN-8888 | Texas Instruments chip |  |
 | PA 5TD/6LB | 2 |  |  |  |
 | C ?? ?? | 1 |  | Atmel AT88/ATSHA204 |  |
+| AEKF | 2 | 8-pin SOT23 | Maxim MAX3051EKA-T CAN Transceiver |  |
 
 # Programming
 
