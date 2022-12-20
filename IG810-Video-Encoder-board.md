@@ -83,33 +83,25 @@ flowchart LR
     HDMI-cable((HDMI<br/>cable))
     AV-cable((AV<br/>cable))
     HDMI-cable===HDMI-Decoder
-    Gimbal-cable-- DUML<br/>over CAN<br/>L/H lines ---Gimbal-CAN-trx
-    DBus-cable----CAN-Hub
+    Gimbal-cable-- DUML over CAN L/H lines ---Interboard-OFDM
+    DBus-cable------Interboard-OFDM
     AV-cable== analog<br/>A/V ===AV-Decoder
     Gimbal-cable== video stream<br/>over USB<br/>G-/G+ lines ====DaVinci-SoC
     subgraph Video Encoder board
     HDMI-Decoder[HDMI<br/>video<br/>decoder]
     AV-Decoder[video<br/>analog<br/>to digital<br/>converter]
-    Gimbal-CAN-trx[CAN<br/>tx/rx]
-    OFDM-CAN-trx[CAN<br/>tx/rx]
-    DBus-CAN-trx[CAN<br/>tx/rx]
     Gimbal-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
     DaVinci-SoC[DM365 SoC<br/>video feed<br/>encoder]
     DaVinci-SoC---DaVinci-Xlat(quartz<br/>oscillator)
     DaVinci-SoC---DaVinci-RAM[DDR3<br/>SDRAM<br/>512MB]
     DaVinci-SoC---DaVinci-FLASH[NAND<br/>Flash]
-    CAN-Hub[hub?<br/>DM365 UARTs?<br/>uncertain]
     HDMI-Decoder===DaVinci-SoC
     HDMI-Decoder---HDMI-Xlat(quartz<br/>oscillator)
     AV-Decoder===DaVinci-SoC
     AV-Decoder---AV-Xlat(quartz<br/>oscillator)
     Gimbal-CryptoAuth---DaVinci-SoC
-    Gimbal-CAN-trx---CAN-Hub
-    DBus-CAN-trx---CAN-Hub
-    CAN-Hub---OFDM-CAN-trx
     end
     Interboard-OFDM((inter-<br/>board conn<br/>to OFDM))
-    OFDM-CAN-trx-- CAN<br/>DUML ---Interboard-OFDM
     DaVinci-SoC== encoded<br/>video stream<br/>over USB ====Interboard-OFDM
 ```
 
@@ -118,8 +110,10 @@ or wrapped with USB packets from gimbal cable. The DM365 receives the video and 
 stream with bitrate suitable for radio transmission. Video is wrapped with USB packets again, and sent to
 [[Air OFDM Transceiver board|IG810 Air OFDM Transceiver board]].
 
-Telemetry and C&C packets in DUML format are exchanged through two sources - from FC, and from Gimbal.
-Both are provided to the [[Air OFDM Transceiver board|IG810 Air OFDM Transceiver board]], also over CAN.
+Telemetry and C&C packets in DUML format are exchanged with the Gimbal. The control also goes to FC, in form
+of D-Bus serial communication (which is DJI-rebranded S-Bus).
+
+DUML packets from gimbal are provided to the [[Air OFDM Transceiver board|IG810 Air OFDM Transceiver board]] over CAN.
 
 ## Hardware schematics
 
