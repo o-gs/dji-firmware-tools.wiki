@@ -33,8 +33,7 @@ Known versions of the board are listed below. Additinally, the board is very sim
 | 25Q064A 13E40 60 CHN 51715J | 1 | 8-pin 4x5 SOP | Micron Serial NOR Flash Memory; 64Mb, 1.8V, Multiple I/O, 4KB Sector Erase | [datasheet](https://www.micron.com/~/media/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_64mb_1_8v_65nm.pdf) |
 | PA 5206 WSYJ | 1 |  | HF amp |  |
 | AD9363 BBCZ #1609 3427350.1 Singapore | 1 | 144-ball 10x10 CSP-BGA | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF transceiver | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
-| AEKF | 1 | 8-pin SOT23 | Maxim MAX3051EKA-T CAN Transceiver |  |
-
+| AEKF | 1 | 8-pin SOT23 | Maxim MAX3051EKA+T 1Mbps, Low-Supply-Current CAN Transceiver | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
 
 # Programming
 

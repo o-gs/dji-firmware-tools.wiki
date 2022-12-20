@@ -32,8 +32,8 @@ Only one version of the module is known.
 | N24.0 R11 SC067A | 1 |  |  |  |
 | T120 PwA9 | 1 | 4-lead SMD 3225 | Quartz oscillator, 12MHz |  |
 | W1A 56 | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
-| AEUG | 1 |  |  |  |
-| AEKF | 1 | SOT23-8 | MAX3051EKA+T 1Mbps, Low-Supply-Current CAN Transceiver | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
+| AEUG | 1 | 8-pin SOT23 | Buck converter |  |
+| AEKF | 1 | 8-pin SOT23 | Maxim MAX3051EKA+T 1Mbps, Low-Supply-Current CAN Transceiver | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
 | 34-pin FPC CON | 1 | 34-pin 8.7x2.2 | LANRUISI 2x17pin male connector, 0.4 mm pitch; Flexible Printed Circuit Connector, for core board |  |
 | 24-pin FPC CON | 1 | 24-pin 6.7x2.2 | LANRUISI 2x12pin male connector, 0.4 mm pitch; Flexible Printed Circuit Connector, for core board |  |
 | 34-pin FPC CON | 1 | 34-pin 9.4x2.2 | LANRUISI 2x17pin female connector, 0.4 mm pitch; Flexible Printed Circuit Connector |  |

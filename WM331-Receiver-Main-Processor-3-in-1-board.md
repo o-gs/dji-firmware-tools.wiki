@@ -54,6 +54,7 @@ The known variants are listed below.
 | DJI R101 751?995T | 1 |  |  |  |
 | 2.2 | 4 |  | SMD inductor, 2.2nH |  |
 | 1R0 | 1 |  | SMD inductor |  |
+| A??? | 6 | 8-pin SOT23 | Buck converter |  |
 
 # Programming
 

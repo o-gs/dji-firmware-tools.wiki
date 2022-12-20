@@ -37,7 +37,7 @@ There are multiple versions of the board.
 | 2Fx | 2 |  |  |  |
 | AEUF | 1 | 8-pin SOT-23 | MAX6370KA+ Pin-Selectable Watchdog Timer | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX6369-MAX6374.pdf) |
 | OFW | 2 | 10-lead 2x1.5 UQFN-4141 | TI TS3USB221A-Q1 480 Mbps 1:2 Multiplexer/Demultiplexer Switch | [description](http://www.ti.com/product/TS3USB221A-Q1) |
-| AEKF | 2 | 5-pin SOT-23 | MAX3051EKA+T IC TXRX CAN 1MBPS |  |
+| AEKF | 2 | 8-pin SOT-23 | Maxim MAX3051EKA+T IC TXRX CAN 1MBPS | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
 | T120 MhNK | 2 | 4-lead SMD 3225 | Quartz oscillator, 12 MHz |  |
 | T400 UaB0 | 1 | 4-lead SMD 3225 | Quartz oscillator, 40 MHz |  |
 | 316BCG M48845 | 1 | 8-pin 5x4.4 SOIC | MLX90316 Triaxis rotary position sensor; reads position of the magnet encoder ring on yaw motor shaft | [decription](https://www.melexis.com/en/product/MLX90316/Absolute-Rotary-Position-Sensor-IC) |

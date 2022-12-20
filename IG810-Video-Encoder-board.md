@@ -30,9 +30,9 @@ Several versions of the board are known. Additinally, the board is very similar 
 | 2JE12 NW362 6TTH | 1 |  | Micron MT29F?G? NAND |  |
 | ADV7650 66CZ-P #1507 3032805.1 CHINA | 1 |  | Analog Devices HDMI decoder chip |  |
 | 51511 TI 5316? AJNT | 1 | QFN-8888 | Texas Instruments TVP5151 Ultralow-Power NTSC/PAL/SECAM Video Decoder; 9-Bit Analog-to-Digital Converter | [description](https://www.ti.com/product/TVP5151) |
-| PA 5TD/6LB | 2 |  |  |  |
+| PA 5TD/6LB | 2 | 3x3 UDFN/WSON | Mini Linear Regultor; part used is DI&nbsp;AP7361ADJ, but it could also be TI&nbsp;TPS7A16 | [DI&nbsp;datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI&nbsp;description](http://www.ti.com/product/TPS7A16) |
 | C ?? ?? | 1 |  | Atmel AT88/ATSHA204 |  |
-| AEKF | 2 | 8-pin SOT23 | Maxim MAX3051EKA-T CAN Transceiver |  |
+| A??? | 6 | 8-pin SOT23 | Buck converter |  |
 
 # Programming
 
