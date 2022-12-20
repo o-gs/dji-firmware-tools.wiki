@@ -24,12 +24,13 @@ Known versions of the board are listed below. Additionally, the board is very si
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| ADV76?0 66C2-P =5116 |  |  | Analog Devices chip; barely readable, ADV7650 or ADV7610 |  |
-| TI DM368ZCED ? 570 |  |  | Media Processor |  |
+| ADV7650 66C2-P #5116 | 1 |  | Analog Devices HDMI decoder chip |  |
+| TI DM368ZCED ? 570 | 1 |  | Media Processor |  |
 | ISSI 1519 IS43DR160408 ??SDRLI K003 |  |  | RAM |  |
 | Micron ???? NW3?? |  |  | NAND; barely readable, NW362 or NW351 |  |
 | C ?? ?? | 1 |  | Atmel AT88/ATSHA204 |  |
-| PA 6LB/67A | 1 |  |  |  |
+| 5151? TI ????? | 1 | QFN-8888 | Texas Instruments TVP5151 Ultralow-Power NTSC/PAL/SECAM Video Decoder; 9-Bit Analog-to-Digital Converter | [description](https://www.ti.com/product/TVP5151) |
+| PA 6LB/67A | 1 | 3x3 UDFN/WSON | Mini Linear Regultor; part used is DI&nbsp;AP7361ADJ, but it could also be TI&nbsp;TPS7A16 | [DI&nbsp;datasheet](https://www.diodes.com/assets/Datasheets/AP7361.pdf) [TI&nbsp;description](http://www.ti.com/product/TPS7A16) |
 
 # Programming
 
