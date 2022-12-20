@@ -83,10 +83,10 @@ flowchart LR
     HDMI-cable((HDMI<br/>cable))
     AV-cable((AV<br/>cable))
     HDMI-cable===HDMI-Decoder
-    Gimbal-cable-- DUML over CAN L/H lines ---Interboard-OFDM
-    DBus-cable------Interboard-OFDM
+    Gimbal-cable-- DUML over CAN,<br/>L/H lines ---CAN-passthrough
+    DBus-cable----DBus-passthrough
     AV-cable== analog<br/>A/V ===AV-Decoder
-    Gimbal-cable== video stream<br/>over USB<br/>G-/G+ lines ====DaVinci-SoC
+    Gimbal-cable== video stream<br/>over USB,<br/>G-/G+ lines ====DaVinci-SoC
     subgraph Video Encoder board
     HDMI-Decoder[HDMI<br/>video<br/>decoder]
     AV-Decoder[video<br/>analog<br/>to digital<br/>converter]
@@ -100,9 +100,13 @@ flowchart LR
     AV-Decoder===DaVinci-SoC
     AV-Decoder---AV-Xlat(quartz<br/>oscillator)
     Gimbal-CryptoAuth---DaVinci-SoC
+    CAN-passthrough(( ))
+    DBus-passthrough(( ))
     end
     Interboard-OFDM((inter-<br/>board conn<br/>to OFDM))
     DaVinci-SoC== encoded<br/>video stream<br/>over USB ====Interboard-OFDM
+    CAN-passthrough-- DUML over CAN ----Interboard-OFDM
+    DBus-passthrough----Interboard-OFDM
 ```
 
 Thick lines present propagation of video data. The live video feed can be acquired from HDMI, analog A/V,
