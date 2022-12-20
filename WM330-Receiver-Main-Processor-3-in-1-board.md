@@ -37,6 +37,7 @@ The known variants are listed below.
 | Artosyn AR8003 CAA891 1536 | 1 |  | WiMAX RF transceiver |  |
 | Artosyn AR8001 550P1028 | 1 |  | Lightbridge Data encoder; contains custom digital circuit which replaced FPGA used in earlier Lightbridge implementations. The chip behaves in the same way as FPGA with [[m1900\|Firmware m1900]] did. |  |
 | SBC M59 | 1 |  |  |  |
+| AE?? | 6 | 8-pin SOT23 | Buck converter |  |
 
 # Programming
 
@@ -84,5 +85,61 @@ Bottom of the P01396.?? board:
 [![WM330 Camera Encoder board v? A bottom](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-btm-mq.jpg)](WM330-photos/WM330-Receiver-Main-Processor-3-in-1-boardv9a-btm.png)
 
 # Schematics
+
+## Functional diagram - OFDM trasceiver
+
+```mermaid
+flowchart LR
+    subgraph Receiver Main Processor 3-in-1 board
+    USB-Deserializer[USB<br/>deserializer?<br/>which chip??]
+    Data-Scrambler[Artosyn ASIC<br/>data encoder/<br/>scrambler]
+    Lightbridge-MCU[Lightbridge<br/>MCU]
+    Serial-Flash[Serial<br/>flash?]
+    WiMAX-Transceiver[WiMAX<br/>double<br/>transceiver]
+    Lightbridge-MCU-- tx config<br/>and DUML ---Data-Scrambler
+    Lightbridge-MCU-- radio config<br/>via SPI ---WiMAX-Transceiver
+    Serial-Flash-- FW<br/>update ---Lightbridge-MCU
+    Serial-Flash-- bitstream ---Data-Scrambler
+    USB-Deserializer===Data-Scrambler
+    Data-Scrambler===WiMAX-Transceiver
+    WiMAX-Transceiver===RF-Tx-Amp-A[RF power<br/>out amp]
+    WiMAX-Transceiver---RF-Rx-Amp-A[RF LNA<br/>inp amp]
+    WiMAX-Transceiver===RF-Tx-Amp-B[RF power<br/>out amp]
+    WiMAX-Transceiver---RF-Rx-Amp-B[RF LNA<br/>inp amp]
+    RF-Switch-A[RF<br/>switch]
+    RF-Switch-B[RF<br/>switch]
+    RF-Tx-Amp-A===RF-Switch-A
+    RF-Rx-Amp-A---RF-Switch-A
+    RF-Tx-Amp-B===RF-Switch-B
+    RF-Rx-Amp-B---RF-Switch-B
+    end
+    Antenna-A1((Ant))
+    Antenna-A2((Ant))
+    Antenna-B1((Ant))
+    Antenna-B2((Ant))
+    RF-Switch-A---Antenna-A1
+    RF-Switch-A---Antenna-A2
+    RF-Switch-B---Antenna-B1
+    RF-Switch-B---Antenna-B2
+```
+
+Thick lines present propagation of video data. The live video feed comes from
+[[Camera Encoder board|WM330 Camera Encoder board]] through Flex Film Cable.
+It is uncertain which chip acts as deserializer. But the deserializer handles it
+and prepares input data for the ASIC encoder for the Lightbridge protocol.
+That encoder contains DJI IP with synthesis the digital part of Lightbridge protocol.
+The encoder prepares video data and telemetry to be sent through radio channel, and
+supplies it to WiMAX Transceiver, from where the modulated signal is amplified and
+sent toward antennas.
+
+The antennas can also receive DUML packets from the RC, in which case the input RF signal is amplified
+through LNA, received through WiMAX Transceiver, and provided to the ASIC encoder for error correction and
+unscrambling. The DUML packets are provided to the Lightbridge Main Controller Unit, and from there
+routed either to other modules of the drone.
+
+The MCU micro-controller is responsible for configuring the transmission by sending SPI commands to
+the WiMAX Transceiver, and setting logic signals on some configuration lines of the ASIC encoder.
+
+## Hardware schematics
 
 No schematics available.

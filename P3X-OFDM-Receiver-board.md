@@ -258,7 +258,7 @@ flowchart LR
     Ribbon-Center((ribbon<br/>to ESC<br/>Center))
     Ribbon-Gimbal== video<br/>over<br/>USB ===USB-Deserializer
     Ribbon-Gimbal-- CAN<br/>DUML ---OFDM-CAN-trx
-    Ribbon-Center-- UART<br/>DUML ---Lightbridge-MCU
+    Ribbon-Center-- UART<br/>DUML ----Lightbridge-MCU
     subgraph OFDM Receiver board
     USB-Deserializer[Cypress<br/>FX2LP USB<br/>deserializer]
     Data-Scrambler[Altera FPGA<br/>or Artosyn ASIC<br/>data encoder/<br/>scrambler]
