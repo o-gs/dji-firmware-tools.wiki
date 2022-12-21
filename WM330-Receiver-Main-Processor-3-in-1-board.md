@@ -146,6 +146,10 @@ the WiMAX Transceiver, and setting logic signals on some configuration lines of 
 flowchart LR
     FFC-Encoder((FFC to<br/>Encoder))
     FFC-Encoder====Processing-SoC
+    FFC-Sensors-Down((FFC<br/>to Down<br/>Sensors))
+    FFC-Sensors-Forward((FFC to<br/>Forward<br/>Sensors))
+    FFC-Sensors-Down---Movidius-SoC
+    FFC-Sensors-Forward---Movidius-SoC
     subgraph Receiver Main Processor 3-in-1 board
     Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
     Inteligent-FPGA[LCMXO3L FPGA<br/>2100 LUT]
@@ -159,6 +163,8 @@ flowchart LR
     Processing-SoC---Processing-RAM-EMMC[4GB eMMC<br/>4GB lpDDR3]
     Processing-Xlat(quartz<br/>oscillator)---Processing-SoC
     end
+    FFC-Flight-Control((FFC<br/>to Flight<br/>Control))
+    Processing-SoC----FFC-Flight-Control
 ```
 
 ## Hardware schematics
