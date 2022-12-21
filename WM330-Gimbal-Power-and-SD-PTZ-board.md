@@ -25,7 +25,8 @@ The known variants are listed below.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| VS8/V56? | 2 | SOT-23 |  |  |
+| NS S????? ?????? | 1 |  | National Semiconductor; barely readable |  |
 
 # Programming
 

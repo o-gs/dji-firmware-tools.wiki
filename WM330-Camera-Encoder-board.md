@@ -85,27 +85,25 @@ Bottom of the P01390.?? board:
 
 ```mermaid
 flowchart LR
-    Gimbal-FFC-cable((FFC<br/>Gimbal))
+    Gimbal-FFC-cable((FFC to<br/>Gimbal))
     Gimbal-FFC-cable===Signal-Conditioner
+    Gimbal-FFC-cable-- UART<br/>DUML ---Ambarella-SoC
     subgraph Camera Encoder board
-    Gimbal-DUML(( ))
     Signal-Conditioner[Video input<br/>transceiver/<br/>conditioner]
     Ambarella-SoC[Ambarella A9<br/>Camera SoC<br/>2x ARM and DSP]
-    Ambarella-SoC---Ambarella-Xlat(quartz<br/>oscillator)
+    Ambarella-Xlat(quartz<br/>oscillator)---Ambarella-SoC
     Ambarella-SoC---Ambarella-RAM[LPDDR2<br/>SDRAM<br/>1GB]
     Ambarella-SoC---Ambarella-FLASH[NAND<br/>Flash<br/>2Gbit]
-    Gimbal-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
-    Gimbal-USB-Switch[USB<br/>switch]
-    Gimbal-DUML-- DUML ---Ambarella-SoC
+    Encoder-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
     Signal-Conditioner== image<br/>sensor<br/>data ===Ambarella-SoC
-    Ambarella-SoC---Gimbal-USB-Switch
-    Gimbal-CryptoAuth---Ambarella-SoC
+    Encoder-CryptoAuth---Ambarella-SoC
     end
-    Ambarella-SD-Slot(SD-card slot)
-    FFC-3in1((FFC<br/>3-in-1))
+    Interboard-SD-Pwr((inter-<br/>board conn<br/>to SD&Pwr))
+    FFC-3in1((FFC to<br/>3-in-1))
     Ambarella-SoC-- UART<br/>DUML ---FFC-3in1
     Ambarella-SoC== low bit rate<br/>video stream ====FFC-3in1
-    Ambarella-SoC== high bit rate<br/>video & photo ====Ambarella-SD-Slot
+    Ambarella-SoC== high bit rate<br/>video & photo ====Interboard-SD-Pwr
+    Ambarella-SoC-- usb ----Interboard-SD-Pwr
 ```
 
 Thick lines present propagation of video data. The video comes from [[sensor board|WM330 Camera sensor board]]
