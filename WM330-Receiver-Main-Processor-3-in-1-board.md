@@ -140,6 +140,23 @@ Controller Unit, and from there routed to other modules of the drone.
 The MCU micro-controller is responsible for configuring the transmission by sending SPI commands to
 the WiMAX Transceiver, and setting logic signals on some configuration lines of the ASIC encoder.
 
+## Functional diagram - Intelligent functions
+
+```mermaid
+flowchart LR
+    FFC-Encoder((FFC to<br/>Encoder))
+    FFC-Encoder====Processing-SoC
+    subgraph Receiver Main Processor 3-in-1 board
+    Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
+    Processing-SoC---Inteligent-FPGA[LCMXO3L FPGA<br/>2100 LUT]
+    Movidius-SoC[MA2155 SoC<br/>Myriad VPU]
+    Processing-PMU[LC1160 PMU<br/>for Leadcore]
+    Movidius-SoC---Processing-SoC
+    Processing-PMU---Processing-SoC
+    Processing-SoC---Processing-RAM-EMMC[4GB eMMC<br/>4GB lpDDR3]
+    end
+```
+
 ## Hardware schematics
 
 No schematics available.
