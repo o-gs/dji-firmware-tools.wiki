@@ -94,12 +94,9 @@ flowchart LR
     USB-Deserializer[USB<br/>deserializer?<br/>which chip??]
     Data-Scrambler[Artosyn ASIC<br/>data encoder/<br/>scrambler]
     Lightbridge-MCU[Lightbridge<br/>MCU]
-    Serial-Flash[Serial<br/>flash?]
     WiMAX-Transceiver[WiMAX<br/>double<br/>transceiver]
     Lightbridge-MCU-- tx config<br/>and DUML ---Data-Scrambler
     Lightbridge-MCU-- radio config<br/>via SPI ---WiMAX-Transceiver
-    Serial-Flash-- FW<br/>update ---Lightbridge-MCU
-    Serial-Flash-- bitstream ---Data-Scrambler
     USB-Deserializer===Data-Scrambler
     Data-Scrambler===WiMAX-Transceiver
     WiMAX-Transceiver===RF-Tx-Amp-A[RF power<br/>out amp]
