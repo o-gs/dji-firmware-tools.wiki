@@ -111,8 +111,8 @@ through Flex Film Cable. To push such high data rate through the cable without
 degradation, signal conditioner in required. Then the sensor data goes to Ambarella, which is
 the central SoC for video data processing. It applies proper filtering to the data, then
 generates two streams out of it - high bandwidth stream is H.274 compressed and written to
-SD-card (if recording), low bandwidth stream is sent to [[Receiver Main Processor 3-in-1 board|WM330 Receiver Main Processor 3 in 1 board]]
-over the USB protocol.
+SD-card (if recording) on [[Gimbal Power and SD board|WM330 Gimbal Power and SD PTZ board]],
+low bandwidth stream is sent to [[Receiver Main Processor 3-in-1 board|WM330 Receiver Main Processor 3 in 1 board]].
 
 Ambarella requires external RAM and NAND chips, and quartz oscillator
 for clock signal generation. The SoC also has access to CryptoAuth engine,
