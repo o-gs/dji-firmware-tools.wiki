@@ -43,8 +43,9 @@ The known variants are listed below.
 
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
-| LC1860C |  |  |
-| Lattice LCMXO3L |  |  |
+| LC1860C | m0801, but see [[m0901\|Firmware m0901]] | Intelligent flight and obstacle avoidance. The module identifier is m0801, but in later platforms was renamed to m0901. |
+| MA2155 | [[m0802\|Firmware m0802]] | Collision avoidance and sensory support for intelligent flight functions. |
+| LCMXO3L | [[m0803\|Firmware m0803]] | Real-time digital processing for intelligent flight functions. |
 | STM32F103 | [[m0900\|Firmware m0900]] | Lightbridge MCU; configures and drives AR8001 data encoder and AR8003 transceiver. |
 
 # External interfaces
@@ -90,14 +91,16 @@ Bottom of the P01396.?? board:
 
 ```mermaid
 flowchart LR
+    FFC-Encoder((FFC to<br/>Encoder))
+    FFC-Encoder===Processing-SoC
     subgraph Receiver Main Processor 3-in-1 board
-    USB-Deserializer[USB<br/>deserializer?<br/>which chip??]
+    Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
     Data-Scrambler[Artosyn ASIC<br/>data encoder/<br/>scrambler]
     Lightbridge-MCU[Lightbridge<br/>MCU]
     WiMAX-Transceiver[WiMAX<br/>double<br/>transceiver]
     Lightbridge-MCU-- tx config<br/>and DUML ---Data-Scrambler
     Lightbridge-MCU-- radio config<br/>via SPI ---WiMAX-Transceiver
-    USB-Deserializer===Data-Scrambler
+    Processing-SoC===Data-Scrambler
     Data-Scrambler===WiMAX-Transceiver
     WiMAX-Transceiver===RF-Tx-Amp-A[RF power<br/>out amp]
     WiMAX-Transceiver---RF-Rx-Amp-A[RF LNA<br/>inp amp]
@@ -129,10 +132,10 @@ The encoder prepares video data and telemetry to be sent through radio channel, 
 supplies it to WiMAX Transceiver, from where the modulated signal is amplified and
 sent toward antennas.
 
-The antennas can also receive DUML packets from the RC, in which case the input RF signal is amplified
-through LNA, received through WiMAX Transceiver, and provided to the ASIC encoder for error correction and
-unscrambling. The DUML packets are provided to the Lightbridge Main Controller Unit, and from there
-routed either to other modules of the drone.
+The antennas can also receive DUML packets from the RC, in which case the input RF signal is
+amplified through LNA, received through WiMAX Transceiver, and provided to the ASIC encoder
+for error correction and unscrambling. The DUML packets are provided to the Lightbridge Main
+Controller Unit, and from there routed to other modules of the drone.
 
 The MCU micro-controller is responsible for configuring the transmission by sending SPI commands to
 the WiMAX Transceiver, and setting logic signals on some configuration lines of the ASIC encoder.
