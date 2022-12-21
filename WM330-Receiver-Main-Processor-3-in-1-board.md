@@ -148,12 +148,16 @@ flowchart LR
     FFC-Encoder====Processing-SoC
     subgraph Receiver Main Processor 3-in-1 board
     Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
-    Processing-SoC---Inteligent-FPGA[LCMXO3L FPGA<br/>2100 LUT]
+    Inteligent-FPGA[LCMXO3L FPGA<br/>2100 LUT]
+    Inteligent-Xlat(quartz<br/>oscillator)---Inteligent-FPGA
+    Processing-SoC---Inteligent-FPGA
     Movidius-SoC[MA2155 SoC<br/>Myriad VPU]
+    Movidius-SoC---Movidius-Xlat(quartz<br/>oscillator)
     Processing-PMU[LC1160 PMU<br/>for Leadcore]
     Movidius-SoC---Processing-SoC
     Processing-PMU---Processing-SoC
     Processing-SoC---Processing-RAM-EMMC[4GB eMMC<br/>4GB lpDDR3]
+    Processing-Xlat(quartz<br/>oscillator)---Processing-SoC
     end
 ```
 
