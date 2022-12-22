@@ -32,7 +32,7 @@ Full list of known components is presented in the table.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| STM32F 103CBU6 GH24W 93 CHN 516 | 1 | 48-lead 7x7 UFQFPN | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
+| STM32F 103CBU6 GH24W 93 CHN 516 | 1 | 48-lead 7x7 UFQFPN | Mainstream Performance line, ARM Cortex-M3 MCU with 128Kbytes Flash, 72MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
 | ATH520 64DM Y | 1 | 8-pin | SPI Serial EPPROM integrated chip; FPGA bitstream storage |  |
 | 25Q064A 13E40 60 CHN 51712S | 1 | 8-pin 4x5 SOP | Micron Serial NOR Flash Memory; 64Mb, 1.8V, Multiple I/O, 4KB Sector Erase | [datasheet](https://www.micron.com/~/media/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_64mb_1_8v_65nm.pdf) |
 | AEKF | 1 | 8-pin SOT23 | Maxim MAX3051EKA+T 1Mbps, Low-Supply-Current CAN Transceiver | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
@@ -40,15 +40,15 @@ Full list of known components is presented in the table.
 | 1755 ADJ #518 0220 | 1 | 16-lead 4x4 LFCSP-WQ | 1.2A Low-Vin, Adjustable-Vout LDO Linear Regulator | [description](http://www.analog.com/en/products/power-management/linear-regulators/adp1755.html) |
 | AD9363 BBCZ #1518 3144402.1 Singapore | 1 | 144-ball 10x10 CSP-BGA | Analog Devices Agile Radio frequency (RF) 2x2 transceiver with integrated 12-bit DACs and ADCs; Lightbridge RF transceiver | [description](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) |
 | VUBI TI 54 SI8F | 3 | 16-pin 3x3 QFN-4444 | Texas Instruments TLV62130RGTR 3V to 17V 3A Step-Down Converter | [description](http://www.ti.com/product/TLV62130) |
-| 22003 KA1614 CL012 | 2 | 16-lead 3x3 QFN | Avago MGA-22003 2.3-2.7 GHz WiMAX and WiFi Power Amplifier | [description](https://www.broadcom.com/products/wireless/amplifiers/wifi/mga-22003) |
+| 22003 KA1614 CL012 | 2 | 16-lead 3x3 QFN | Avago MGA-22003 2.3-2.7GHz WiMAX and WiFi Power Amplifier | [description](https://www.broadcom.com/products/wireless/amplifiers/wifi/mga-22003) |
 | 9037 6620 | 2 | 8-lead 2x2 QFN-44 | TriQuint TQP3M9037 Ultra Low Noise, High Linearity LNA | [datasheet](http://www.qorvo.com/products/d/da005549) |
-| S 20 | 4 | 6-lead 1.5x1.5 QFN-33 | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
+| S 20 | 4 | 6-lead 1.5x1.5 QFN-33 | SKY13320-374LF: 0.1-6.0GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
 | 302AMIL 59400M 1519 | 1 |  |  |  |
 | AC | 1 |  | diode? |  |
 | TK2S 519 | 1 |  | Quartz oscillator? |  |
-| T120 MeLS | 1 |  | Quartz oscillator, 12 MHz |  |
-| 24.000 53 Rite | 1 |  | Quartz oscillator, 24 MHz |  |
-| Altera Cyclone V 5CEFA4U19I7 | 1 | 484-ball UFBGA | FPGA; Cyclone V E model 5CEA4, temp. range -40 to 100 deg C; Lightbridge digital data scrambler; handles input and output data streams of the RF transceiver | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
+| T120 MeLS | 1 |  | Quartz oscillator, 12MHz |  |
+| 24.000 53 Rite | 1 |  | Quartz oscillator, 24MHz |  |
+| Altera Cyclone V 5CEFA4U19I7 | 1 | 484-ball UFBGA | FPGA; Cyclone V E model 5CEA4, temp. range -40 to 100degC; Lightbridge digital data scrambler; handles input and output data streams of the RF transceiver | [description](https://www.altera.com/products/fpga/cyclone-series/cyclone-v/overview.html) |
 | CY7C68013A-56 LTXC 1531 B 04 CYP squareC | 1 | 56-lead 8x8 QFN | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; Lightbridge deserializer; receives H.264 encoded video data stream from USB input and deserializes it for Lightbridge digital data scrambler | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 
 ## Version P01007.08 components
@@ -65,23 +65,23 @@ Full list of known components is presented in the table.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| STM32F 103CBU6 GH24W 93 CHN 536 | 1 |  | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
+| STM32F 103CBU6 GH24W 93 CHN 536 | 1 |  | Mainstream Performance line, ARM Cortex-M3 MCU with 128Kbytes Flash, 72MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
 | ATH542 64DM Y A3GXAA | 1 | 8-pin | SPI Serial EPPROM integrated chip; FPGA bitstream storage |  |
 | AEKF | 1 | 8-pin SOT23 | MAX3051EKA+T 1Mbps, Low-Supply-Current CAN Transceiver | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
 | K7K CN | 1 |  |  |  |
 | PA 6DA | 1 |  | Step-Down Converter? |  |
-| Xlat 20.000 605E | 1 |  | quartz oscillator, 20 MHz |  |
+| Xlat 20.000 605E | 1 |  | quartz oscillator, 20MHz |  |
 | M9Y9975 46.5.8 | 1 |  | quartz oscillator? |  |
-| S 20 | 4 |  | SKY13320-374LF: 0.1-6.0 GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
-| Xlat 24.000 68 | 1 |  | quartz oscillator, 24 MHz |  |
-| Xlat T120 Px25 | 1 |  | quartz oscillator, 12 MHz |  |
+| S 20 | 4 |  | SKY13320-374LF: 0.1-6.0GHz GaAs SPDT Switch | [description](http://www.skyworksinc.com/Product/613/SKY13320-374LF) |
+| Xlat 24.000 68 | 1 |  | quartz oscillator, 24MHz |  |
+| Xlat T120 Px25 | 1 |  | quartz oscillator, 12MHz |  |
 | IAEU6 | 2 |  | Step-Down Converter |  |
 | 53 625 | 1 |  |  |  |
 | VS6 U | 1 |  |  |  |
 | CY7C68013A-56 LTXC 1531 B 04 TWN CYP 626064 squareC | 1 |  | EZ-USB FX2LP USB Microcontroller High-Speed USB Peripheral Controller; Lightbridge deserializer; receives H.264 encoded video data stream from USB input and deserializes it for Lightbridge digital data scrambler | [description](http://www.cypress.com/documentation/datasheets/cy7c68013a-cy7c68014a-cy7c68015a-cy7c68016a-ez-usb-fx2lp-usb) |
 | PA 5206 WNSA | 2 |  |  |  |
 | Artosyn AR8003 CAK841 1603 | 1 |  | Lightbridge RF transceiver; WiMAX 2T2R, frequencies 2.3G-2.6G or 3.3G-3.8G, modulations BPSK, QPSK, 16QAM, 64QAM adaptive |  |
-| Artosyn AR8001 612P6042 | 1 |  | Lightbridge digital data scrambler; handles input and output data streams of the RF transceiver, implements digital processing previously handled by [[FPGA Bitstream\|Firmware m1900]] |  |
+| Artosyn AR8001 612P6042 | 1 |  | Lightbridge digital data encoder/scrambler; handles input and output data streams of the RF transceiver, implements digital processing previously handled by [[FPGA Bitstream\|Firmware m1900]] |  |
 
 # Programming
 
@@ -297,7 +297,7 @@ flowchart LR
 Thick lines present propagation of video data. The live video feed comes from [[Gimbal top board|WM320 Gimbal top board]]
 through ribbon cable. It is wrapped with USB packets, so first the USB deserializer handles it
 and prepares input data for the FPGA. The FPGA, during power-on initialization, loaded a bitstream
-from Serial Flash, and became a digital data encoder for the Lightbridge protocol. It prepares the
+from Serial Flash, and became a digital data scrambler for the Lightbridge protocol. It prepares the
 video data and telemetry to be sent through radio channel, and supplies it to WiMAX Transceiver,
 from where the modulated signal is amplified and sent toward antennas.
 

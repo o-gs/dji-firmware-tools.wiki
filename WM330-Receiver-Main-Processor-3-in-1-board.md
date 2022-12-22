@@ -35,7 +35,7 @@ The known variants are listed below.
 | Lattice LCMXO3L-2100C-6BG256I | 1 |  | Lattice MachXO3LF FPGA with 2100 Look-Up Tables, 1.2 V supply, high speed grade | [datasheet](http://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MachXO23/FPGA-DS-02032-2-4-MachXO3-Family-Data-Sheet.ashx?document_id=50121) |
 | STM32F 103CBU6 GH24W 93 CHN 536 | 1 |  | Mainstream Performance line, ARM Cortex-M3 MCU with 128 Kbytes Flash, 72 MHz CPU, motor control, USB and CAN; Lightbridge MCU | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103cb.html) |
 | Artosyn AR8003 CAA891 1536 | 1 |  | WiMAX RF transceiver |  |
-| Artosyn AR8001 550P1028 | 1 |  | Lightbridge Data encoder; contains custom digital circuit which replaced FPGA used in earlier Lightbridge implementations. The chip behaves in the same way as FPGA with [[m1900\|Firmware m1900]] did. |  |
+| Artosyn AR8001 550P1028 | 1 |  | Lightbridge digital data encoder/scrambler; contains custom digital circuit which replaced FPGA used in earlier Lightbridge implementations. The chip behaves in the same way as FPGA with [[m1900\|Firmware m1900]] did. |  |
 | SBC M59 | 1 |  |  |  |
 | AE?? | 6 | 8-pin SOT23 | Buck converter |  |
 
@@ -125,20 +125,19 @@ flowchart LR
 
 Thick lines present propagation of video data. The live video feed comes from
 [[Camera Encoder board|WM330 Camera Encoder board]] through Flex Film Cable.
-It is uncertain which chip acts as deserializer. But the deserializer handles it
-and prepares input data for the ASIC encoder for the Lightbridge protocol.
-That encoder contains DJI IP with synthesis the digital part of Lightbridge protocol.
-The encoder prepares video data and telemetry to be sent through radio channel, and
-supplies it to WiMAX Transceiver, from where the modulated signal is amplified and
-sent toward antennas.
+The Leadcore SoC (LC1860C) processes it and prepares input data for the ASIC scrambler for the
+Lightbridge protocol (AR8001). That scrambler contains DJI IP with synthesis the digital part
+of Lightbridge protocol. The scrambler prepares video data and telemetry to be sent through radio
+channel, and supplies it to WiMAX Transceiver (AR8003), from where the modulated signal is
+amplified and sent toward antennas.
 
 The antennas can also receive DUML packets from the RC, in which case the input RF signal is
-amplified through LNA, received through WiMAX Transceiver, and provided to the ASIC encoder
+amplified through LNA, received through WiMAX Transceiver, and provided to the ASIC scrambler
 for error correction and unscrambling. The DUML packets are provided to the Lightbridge Main
 Controller Unit, and from there routed to other modules of the drone.
 
 The MCU micro-controller is responsible for configuring the transmission by sending SPI commands to
-the WiMAX Transceiver, and setting logic signals on some configuration lines of the ASIC encoder.
+the WiMAX Transceiver, and setting logic signals on some configuration lines of the ASIC scrambler.
 
 ## Functional diagram - Intelligent functions
 

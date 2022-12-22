@@ -35,6 +35,7 @@ Several versions of the module are known.
 | T120 PF9U | 1 |  | Quartz oscillator |  |
 | SV4 ED / S34 | 4 |  |  |  |
 | 1C w7o | 4 | DFN-8 | MOSFET power transistor; one for each motor |  |
+| BARO | 1 | 10-pad HLGA-10L 2x2mm | Dual full-scale, 1260hPa and 4060hPa, absolute digital output barometer; type recognized by look only | [description](https://www.st.com/en/mems-and-sensors/ilps22qs.html) |
 
 # Programming
 
