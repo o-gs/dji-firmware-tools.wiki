@@ -156,8 +156,12 @@ flowchart LR
     FFC-Encoder====Processing-SoC
     FFC-Sensors-Down((FFC<br/>to Down<br/>Sensors))
     FFC-Sensors-Forward((FFC to<br/>Forward<br/>Sensors))
+    FFC-Sensors-LSide((FFC<br/>to L Side<br/>Sensors))
+    FFC-Sensors-RSide((FFC<br/>to R Side<br/>Sensors))
     FFC-Sensors-Down---Movidius-SoC
     FFC-Sensors-Forward---Movidius-SoC
+    FFC-Sensors-LSide---Movidius-SoC
+    FFC-Sensors-RSide---Movidius-SoC
     subgraph Receiver Main Processor 3-in-1 board
     Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
     Inteligent-FPGA[LCMXO3L FPGA<br/>2100 LUT]
