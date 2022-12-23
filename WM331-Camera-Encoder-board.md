@@ -27,13 +27,12 @@ The known variants are listed below.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | Ambarella H1-A1-RH ??312 NE??????J 1N? H1S75 | 1 | BGA | Ultra HD 4K Camera SoC |  |
-| 7XLID NQ283 YCD6 | 1 | | Micron NQ283 |  |
+| 7XLID NQ283 YCD6 | 1 | | Micron NQ283 NAND |  |
 | AFVJ 611 | 1 | |  |  |
 | WE245 TI 56K A9GV | 1 | 26-lead 6.3x4.3 PVQFN-N24 | SN74AVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs | [description](http://www.ti.com/product/SN74AVC8T245) |
 | ?NA | 1 | |  |  |
 | trig FAD | 1 | |  |  |
-| 8B847 B9SR2 2YKU | 1 | | Micron B9SR2 |  |
-| 8CB21 D9SR2 2PYS | 1 | | Micron D9SR2 |  |
+| 8CB21 D9SRZ 2PYS / 8B847 B9SR2 2YKU | 2 | | Micron MT52L256M32D1PF-107 WT:B; 8Gb lpDDR3-1866; RAM for Ambarella | [description](https://www.micron.com/products/dram/lpdram/part-catalog/mt52l256m32d1pf-107-wt) |
 | LZ | 1 | |  |  |
 
 # Programming
@@ -81,8 +80,8 @@ flowchart LR
     Signal-Conditioner[Video input<br/>transceiver/<br/>conditioner]
     Ambarella-SoC[Ambarella A9<br/>Camera SoC<br/>2x ARM and DSP]
     Ambarella-Xlat(quartz<br/>oscillator)---Ambarella-SoC
-    Ambarella-SoC---Ambarella-RAM[LPDDR2<br/>SDRAM<br/>1GB]
-    Ambarella-SoC---Ambarella-FLASH[NAND<br/>Flash<br/>2Gbit]
+    Ambarella-SoC---Ambarella-RAM[lpDDR2<br/>SDRAM<br/>2GB]
+    Ambarella-SoC---Ambarella-FLASH[NAND<br/>Flash]
     Encoder-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
     Signal-Conditioner== image<br/>sensor<br/>data ===Ambarella-SoC
     Encoder-CryptoAuth---Ambarella-SoC
