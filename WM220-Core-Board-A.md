@@ -115,9 +115,11 @@ Bottom of the P01817.08 board:
 
 ```mermaid
 flowchart LR
+    Wifi-FFC-cable((FFC to<br/>Wifi))
     Gimbal-FFC-cable((FFC to<br/>Gimbal))
     Gimbal-FFC-cable===Signal-Conditioner
     Gimbal-FFC-cable-- UART<br/>DUML ---Ambarella-SoC
+    Processing-SoC------Wifi-FFC-cable
     subgraph Core Board A
     Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
     Encoder-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
