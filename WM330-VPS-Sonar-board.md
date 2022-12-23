@@ -24,7 +24,11 @@ The known variants are listed below.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| TODO | 1 |  |  |  |
+| AR4 | 2 |  |  |  |
+| BR4 | 2 |  | Philips BSR33 Si PNP transistor; Uce 80V, Ic 1A |  |
+| 3PEAK TP2274 KAEh | 1 |  | TP2274 - 36V, 7MHz Bandwidth, RRO Quad Op‐amps | [description](http://www.3peakic.com.cn/product/productDetail/en/1/35/139) |
+| M058ZDN 524AD 2521B033 | 1 |  | Nuvoton M051 Series MCU with ARM Cortex-M0 core | [description](http://www.nuvoton.com/hq/products/microcontrollers/arm-cortex-m0-mcus/m051-base-series/m058zdn/) |
+| T120 MfNA | 1 |  | Quartz oscillator, 12MHz |  |
 
 # Programming
 
