@@ -144,7 +144,6 @@ flowchart LR
     TOF-Driver[M058ZDN uC<br/>ToF driver<br/>ARM Cortex-M0]
     TOF-Driver-Xlat(quartz<br/>oscillator)
     TOF-Comparator[Comparator]
-    VPS-MCU-Xlat(quartz<br/>oscillator)---VPS-MCU
     VPS-Accel-Gyro[MPU-6050<br/>accelerometer<br/>gyroscope]
     VPS-Camera[camera<br/>sensor]
     TOF-Spk((SPK))
@@ -158,6 +157,7 @@ flowchart LR
     TOF-Driver---TOF-Comparator
     TOF-Driver---TOF-Out-Switch
     TOF-Driver-Xlat---TOF-Driver
+    TOF-Driver-Xlat---VPS-MCU
     VPS-MCU---TOF-Driver
     VPS-MCU---VPS-Accel-Gyro
     VPS-MCU------VPS-Camera
