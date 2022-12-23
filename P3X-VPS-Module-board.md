@@ -34,7 +34,7 @@ The known variants have only minor differences.
 | 3PEAK TP2274 KAEh | 1 |  | TP2274 - 36V, 7MHz Bandwidth, RRO Quad Op‐amps | [description](http://www.3peakic.com.cn/product/productDetail/en/1/35/139) |
 | M058ZDN 524AD 2521B033 | 1 |  | Nuvoton M051 Series MCU with ARM Cortex-M0 core | [description](http://www.nuvoton.com/hq/products/microcontrollers/arm-cortex-m0-mcus/m051-base-series/m058zdn/) |
 | ARM2 STM32F 407IGHb 78AEF VQ PHI | 1 |  | High-performance foundation line, ARM Cortex-M4 core with DSP and FPU, 1 Mbyte Flash, 168 MHz CPU, ART Accelerator, Ethernet, FSMC | [description](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32-high-performance-mcus/stm32f4-series/stm32f407-417/stm32f407ig.html) |
-| T120 MfNA | 1 |  |  |  |
+| T120 MfNA | 1 |  | Quartz oscillator, 12MHz |  |
 | INVENSENSE MPU-6050 D4F971L81 EL T530 E | 1 |  | TDK Six-Axis (Gyro + Accelerometer) MEMS MotionTracking Devices | [description](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/) |
 | CYY TYF 5327 | 1 |  |  |  |
 | W1A 55 | 1 |  | PMST3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |

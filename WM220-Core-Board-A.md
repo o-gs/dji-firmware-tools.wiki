@@ -38,10 +38,12 @@ Several versions of the module are known.
 | 4YE12 NQ283 | 1 | 63-ball 11x9 VFBGA | Micron MT29F2G08ABAEAH4 NAND Flash; stores programming for A9S75; is MX30LF2G replacement on some boards | [description](https://www.micron.com/parts/nand-flash/mass-storage/mt29f2g08abaeah4-it) |
 | Movidius MA2100A 546-A2 300T | 1 |  |  |  |
 | 78B | 2 |  |  |  |
-| 3PEAK TP2274 QKFp | 1 |  |  |  |
-| MO58ZDN S13AD 2508802S-ZZ ARM / M058ZDN 622AD 26196075-ZZ ARM | 1 |  |  |  |
-| GL850H 0MA0111 5179161 | 1 | 64-Pin LQFP | Genesys Logic GL850, USB 2.0 4-port HUB Controller | [description](https://web.archive.org/web/20040604102707/http://www.genesyslogic.com/econtents/product02.asp?minicidx=5&lastcidx=11&SN=56) |
+| AR4 | 2 |  |  |  |
+| BR4 | 2 |  | Philips BSR33 Si PNP transistor; Uce 80V, Ic 1A |  |
+| 3PEAK TP2274 QKFp | 1 |  | TP2274 - 36V, 7MHz Bandwidth, RRO Quad Op‐amps | [description](http://www.3peakic.com.cn/product/productDetail/en/1/35/139) |
+| M058ZDN S13AD 2508802S-ZZ ARM / M058ZDN 622AD 26196075-ZZ ARM | 1 |  | Nuvoton M051 Series MCU with ARM Cortex-M0 core | [description](http://www.nuvoton.com/hq/products/microcontrollers/arm-cortex-m0-mcus/m051-base-series/m058zdn/) |
 | T120 PuHS | 2 |  | Quartz oscillator, 12MHz |  |
+| GL850H 0MA0111 5179161 | 1 | 64-Pin LQFP | Genesys Logic GL850, USB 2.0 4-port HUB Controller | [description](https://web.archive.org/web/20040604102707/http://www.genesyslogic.com/econtents/product02.asp?minicidx=5&lastcidx=11&SN=56) |
 | J1 F | 5 |  |  |  |
 | C3FGC | 2 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
 | LLTB | 1 |  |  |  |
@@ -50,8 +52,6 @@ Several versions of the module are known.
 | LN7B | 1 |  |  |  |
 | LLUB | 1 |  |  |  |
 | AEUG | 2 |  |  |  |
-| AR4 | 2 |  |  |  |
-| BR4 | 2 |  |  |  |
 | Leadcore LC1860C T2F21316 123 THA918.00 ARM | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
 | Leadcore LC1160 S2T2 5215 A00 H98308 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
 | SEC 625 B213 KMFJ20005A S4CK6A9SC | 1 | BGA221 | Samsung KMFJ20005A-B213 Embedded Multi-Chip Package: LPDDR3 and NAND eMMC |  |
