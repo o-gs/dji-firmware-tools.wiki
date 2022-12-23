@@ -54,7 +54,7 @@ Several versions of the module are known.
 | AEUG | 2 |  |  |  |
 | Leadcore LC1860C T2F21316 123 THA918.00 ARM | 1 |  | Quad-core 1.5GHz ARM Cortex-A7 SoC with Mali-T628 GPU and LTE Cat 4 baseband modem |  |
 | Leadcore LC1160 S2T2 5215 A00 H98308 | 1 |  | Power Management Unit and Audio codec, which meets LC1860 requirements |  |
-| SEC 625 B213 KMFJ20005A S4CK6A9SC | 1 | BGA221 | Samsung KMFJ20005A-B213 Embedded Multi-Chip Package: LPDDR3 and NAND eMMC |  |
+| SEC 625 B213 KMFJ20005A S4CK6A9SC | 1 | BGA221 | Samsung KMFJ20005A-B213 Embedded Multi-Chip Package: 4GB eMMC + 4GB lpDDR3 |  |
 | LCMXO2 1200HC 4MG1320 A6011RO2 0L24C33934011 | 1 |  | Lattice MachXO2, Flexible Interface Bridging FPGA | [description](https://www.latticesemi.com/Products/FPGAandCPLD/MachXO2) [datasheet](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MachXO23/FPGA-DS-02032-2-4-MachXO3-Family-Data-Sheet.ashx?document_id=50121) |
 | N20 027 SC057B | 1 |  | Quartz oscillator |  |
 | 34-pin FPC CON | 1 | 34-pin 9.4x2.2 | LANRUISI 2x17pin female connector, 0.4 mm pitch; Flexible Printed Circuit Connectors, for gimbal with camera |  |
@@ -110,5 +110,124 @@ Bottom of the P01817.08 board:
 [![WM220 Encoder VPS and Tcx board v8 B bottom](WM220-photos/WM220-Encoder-VPS-and-Tcx-boardv8b-btm-mq.jpg)](WM220-photos/WM220-Encoder-VPS-and-Tcx-boardv8b-btm.png)
 
 # Schematics
+
+## Functional diagram - Video feed transmission
+
+```mermaid
+flowchart LR
+    Gimbal-FFC-cable((FFC to<br/>Gimbal))
+    Gimbal-FFC-cable===Signal-Conditioner
+    Gimbal-FFC-cable-- UART<br/>DUML ---Ambarella-SoC
+    subgraph Core Board A
+    Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
+    Encoder-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
+    subgraph Camera Encoder block
+    Signal-Conditioner[Video input<br/>transceiver/<br/>conditioner]
+    Ambarella-SoC[Ambarella A9<br/>Camera SoC<br/>2x ARM and DSP]
+    Ambarella-Xlat(quartz<br/>oscillator)---Ambarella-SoC
+    Ambarella-SoC---Ambarella-RAM[lpDDR2<br/>SDRAM<br/>2GB]
+    Ambarella-FLASH[NAND<br/>Flash]---Ambarella-SoC
+    Signal-Conditioner== image<br/>sensor<br/>data ===Ambarella-SoC
+    Ambarella-SoC== high bit rate<br/>video & photo ===Ambarella-SD-Slot(SD-card slot)
+    end
+    Ambarella-SoC---Encoder-CryptoAuth
+    Encoder-CryptoAuth---Processing-SoC
+    Ambarella-SoC-- UART<br/>DUML ---Processing-SoC
+    Ambarella-SoC== low bit rate<br/>video stream ====Processing-SoC
+    Processing-SoC===LTE-Transceiver
+    Ambarella-SD-Card[SD-card]
+    Ambarella-SD-Slot---Ambarella-SD-Card
+    subgraph Occusync transceiver block
+    LTE-Transceiver[IRIS411<br/>LTE Cat 4<br/>transceiver]
+    LTE-Transceiver===RF-Tx-Amp-A[RF power<br/>out amp]
+    LTE-Transceiver---RF-Rx-Amp-A[RF LNA<br/>inp amp]
+    LTE-Transceiver===RF-Tx-Amp-B[RF power<br/>out amp]
+    LTE-Transceiver---RF-Rx-Amp-B[RF LNA<br/>inp amp]
+    RF-Switch-A[RF<br/>switch]
+    RF-Switch-B[RF<br/>switch]
+    RF-Tx-Amp-A===RF-Switch-A
+    RF-Rx-Amp-A---RF-Switch-A
+    RF-Tx-Amp-B===RF-Switch-B
+    RF-Rx-Amp-B---RF-Switch-B
+    end
+    end
+    Antenna-A1((Ant))
+    Antenna-A2((Ant))
+    Antenna-B1((Ant))
+    Antenna-B2((Ant))
+    RF-Switch-A---Antenna-A1
+    RF-Switch-A---Antenna-A2
+    RF-Switch-B---Antenna-B1
+    RF-Switch-B---Antenna-B2
+```
+
+Thick lines present propagation of video data. The video comes from [[sensor board|WM220 Camera sensor board]]
+through Flex Film Cable. To push such high data rate through the cable without
+degradation, signal conditioner in required. Then the sensor data goes to Ambarella, which is
+the central SoC for main camera video data processing. It applies proper filtering to the data, then
+generates two streams out of it - high bandwidth stream is H.274 compressed and written to
+SD-card (if recording), low bandwidth stream is sent to LC1860C for applying intelligent functions and
+radio transmission to the RC.
+
+The antennas can also receive DUML packets from the RC, in which case the input RF signal is
+amplified through LNA and received through LTE Transceiver. The DUML packets are provided to
+the LC1860C SoC, and from there routed to other modules of the drone.
+
+Ambarella requires external RAM and NAND chips, and quartz oscillator
+for clock signal generation. The SoC also has access to CryptoAuth engine,
+which it can use to encrypt or decrypt a secret storage block, which contains
+encryption keys. All the same goes for LC1860C, but that will be shown in detail on the
+diagram focused on intelligent functions.
+
+## Functional diagram - Intelligent functions
+
+```mermaid
+flowchart LR
+    FFC-Sensors-Down((FFC<br/>to Down<br/>Cameras))
+    FFC-Sensors-Forward((FFC to<br/>Forward<br/>Cameras))
+    FFC-Sensors-Down---Movidius-SoC
+    FFC-Sensors-Forward---Movidius-SoC
+    subgraph Core Board A
+    Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
+    Inteligent-FPGA[LCMXO2 FPGA<br/>1280 LUT]
+    Inteligent-FPGA---Inteligent-Xlat(quartz<br/>oscillator)
+    Processing-SoC----Inteligent-FPGA
+    Movidius-SoC[MA2100A SoC<br/>Myriad VPU]
+    Movidius-SoC---Movidius-Xlat(quartz<br/>oscillator)
+    Processing-PMU[LC1160 PMU<br/>for Leadcore]
+    Movidius-SoC----Processing-SoC
+    Processing-PMU---Processing-SoC
+    Processing-SoC---Processing-RAM-EMMC[4GB eMMC<br/>4GB lpDDR3]
+    Processing-Xlat(quartz<br/>oscillator)---Processing-SoC
+    subgraph Camera Encoder block
+    Ambarella-SoC[Ambarella A9<br/>Camera SoC<br/>2x ARM and DSP]
+    end
+    Encoder-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
+    Ambarella-SoC---Encoder-CryptoAuth
+    Ambarella-SoC== low bit rate<br/>video stream ====Processing-SoC
+    Encoder-CryptoAuth---Processing-SoC
+    Processing-SoC----TOF-Driver
+    subgraph Ultrasonic Sonar block
+    TOF-Driver[M058ZDN uC<br/>ToF driver<br/>ARM Cortex-M0]
+    TOF-Driver-Xlat(quartz<br/>oscillator)
+    TOF-Comparator[Comparator]
+    TOF-Spk((SPK))
+    TOF-Mic((MIC))
+    TOF-Out-Switch(Output<br/>switches)
+    TOF-Inp-Amp[Input<br/>amps]
+    TOF-Out-Switch---TOF-Spk
+    TOF-Comparator---TOF-Inp-Amp
+    TOF-Comparator---TOF-Out-Switch
+    TOF-Inp-Amp---TOF-Mic
+    TOF-Driver---TOF-Comparator
+    TOF-Driver---TOF-Out-Switch
+    TOF-Driver-Xlat---TOF-Driver
+    end
+    end
+    FFC-Flight-Control((FFC<br/>to Flight<br/>Control))
+    Processing-SoC--------FFC-Flight-Control
+```
+
+## Hardware schematics
 
 No schematics available.
