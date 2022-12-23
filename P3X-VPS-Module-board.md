@@ -29,7 +29,7 @@ The known variants have only minor differences.
 | --------------------- | ----:| ---- | -------- | ------------- |
 | KJE C6 | 2 |  |  |  |
 | LFW 55 | 2 |  |  |  |
-| BR4 | 4 |  |  |  |
+| BR4 | 4 |  | Philips BSR33 Si PNP transistor; Uce 80V, Ic 1A |  |
 | C65 | 1 |  |  |  |
 | 3PEAK TP2274 KAEh | 1 |  | TP2274 - 36V, 7MHz Bandwidth, RRO Quad Op‐amps | [description](http://www.3peakic.com.cn/product/productDetail/en/1/35/139) |
 | M058ZDN 524AD 2521B033 | 1 |  | Nuvoton M051 Series MCU with ARM Cortex-M0 core | [description](http://www.nuvoton.com/hq/products/microcontrollers/arm-cortex-m0-mcus/m051-base-series/m058zdn/) |
@@ -132,5 +132,38 @@ Bottom of the T3 green coated board:
 [![P3X VPS Module board T3 A bottom](P3X-photos/P3X-VPS-Module-boardt3a-btm-mq.jpg)](P3X-photos/P3X-VPS-Module-boardt3a-btm.png)
 
 # Schematics
+
+## Functional diagram
+
+```mermaid
+flowchart LR
+    Ribbon-ESC((Ribbon<br/>to ESC<br/>Center))
+    Ribbon-ESC-- UART<br/>DUML ----VPS-MCU
+    subgraph VPS Module
+    VPS-MCU[STM32F407<br/>VPS MCU]
+    TOF-Driver[M058ZDN uC<br/>ToF driver<br/>ARM Cortex-M0]
+    TOF-Driver-Xlat(quartz<br/>oscillator)
+    TOF-Comparator[Comparator]
+    VPS-MCU-Xlat(quartz<br/>oscillator)---VPS-MCU
+    VPS-Accel-Gyro[MPU-6050<br/>accelerometer<br/>gyroscope]
+    VPS-Camera[camera<br/>sensor]
+    TOF-Spk((SPK))
+    TOF-Mic((MIC))
+    TOF-Out-Switch(Output<br/>switches)
+    TOF-Inp-Amp[Input<br/>amps]
+    TOF-Out-Switch---TOF-Spk
+    TOF-Comparator---TOF-Inp-Amp
+    TOF-Comparator---TOF-Out-Switch
+    TOF-Inp-Amp---TOF-Mic
+    TOF-Driver---TOF-Comparator
+    TOF-Driver---TOF-Out-Switch
+    TOF-Driver-Xlat---TOF-Driver
+    VPS-MCU---TOF-Driver
+    VPS-MCU---VPS-Accel-Gyro
+    VPS-MCU------VPS-Camera
+    end
+```
+
+## Hardware schematics
 
 No schematics available.
