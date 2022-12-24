@@ -110,4 +110,93 @@ Bottom of the P02960.01 board:
 
 # Schematics
 
+## Functional diagram - Video feed transmission
+
+```mermaid
+flowchart LR
+    Gimbal-FFC-cable((FFC to<br/>Gimbal))
+    Gimbal-FFC-cable== image<br/>sensor<br/>data ====Processing-SoC
+    subgraph Core Board A
+    Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
+    Encoder-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
+    Processing-SoC== high bit rate<br/>video & photo ===Ambarella-SD-Slot(SD-card slot)
+    Encoder-CryptoAuth---Processing-SoC
+    Processing-SoC== low bit rate<br/>video stream ===Wifi-Transceiver
+    Processing-SoC-- DUML<br/>packets ---Wifi-Transceiver
+    Ambarella-SD-Card[SD-card]
+    Ambarella-SD-Slot---Ambarella-SD-Card
+    subgraph Wifi transceiver block
+    Wifi-Transceiver[AR1021X<br/>802.11A/N<br/>dual-band<br/>WiFi Module]
+    Wifi-Transceiver===RF-Frontend-A[SKY85809<br/>WLAN RF<br/>front-end]
+    Wifi-Transceiver===RF-Frontend-B[SKY85809<br/>WLAN RF<br/>front-end]
+    end
+    end
+    Antenna-A1((Ant))
+    Antenna-B1((Ant))
+    RF-Frontend-A---Antenna-A1
+    RF-Frontend-B---Antenna-B1
+```
+
+Thick lines present propagation of video data. The video comes from [[sensor board|WM100 Camera sensor board]]
+through Flex Film Cable. The sensor data goes to LC1860C, which is the central SoC for main
+camera video data processing. It applies proper filtering to the data, then
+generates two streams out of it - high bandwidth stream is H.274 compressed and written to
+SD-card (if recording), low bandwidth stream is sent to AR1021X Wifi chip for radio transmission
+to the RC.
+
+The antennas can also receive DUML packets from the RC, in which case the input RF signal is
+amplified through RF frontend and received through AR1021X. The DUML packets are then routed
+to other modules of the drone.
+
+## Functional diagram - Intelligent functions
+
+```mermaid
+flowchart LR
+    FFC-Sensors-Down((FFC<br/>to Down<br/>Cameras))
+    FFC-Sensors-Forward((FFC to<br/>Forward<br/>Cameras))
+    FFC-Sensors-Down---Movidius-SoC
+    FFC-Sensors-Forward---Movidius-SoC
+    subgraph Core Board A
+    Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
+    Inteligent-FPGA[LCMXO2 FPGA<br/>1280 LUT]
+    Inteligent-FPGA---Inteligent-Xlat(quartz<br/>oscillator)
+    Processing-SoC----Inteligent-FPGA
+    Movidius-SoC[MA2100A SoC<br/>Myriad VPU]
+    Movidius-SoC---Movidius-Xlat(quartz<br/>oscillator)
+    Processing-PMU[LC1160 PMU<br/>for Leadcore]
+    Movidius-SoC----Processing-SoC
+    Processing-PMU---Processing-SoC
+    Processing-SoC---Processing-RAM-EMMC[4GB eMMC<br/>4GB lpDDR3]
+    Processing-Xlat(quartz<br/>oscillator)---Processing-SoC
+    subgraph Camera Encoder block
+    Ambarella-SoC[Ambarella A9<br/>Camera SoC<br/>2x ARM and DSP]
+    end
+    Encoder-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
+    Ambarella-SoC---Encoder-CryptoAuth
+    Ambarella-SoC== low bit rate<br/>video stream ====Processing-SoC
+    Encoder-CryptoAuth---Processing-SoC
+    Processing-SoC----TOF-Driver
+    subgraph Ultrasonic Sonar block
+    TOF-Driver[M058ZDN uC<br/>ToF driver<br/>ARM Cortex-M0]
+    TOF-Driver-Xlat(quartz<br/>oscillator)
+    TOF-Comparator[Comparator]
+    TOF-Spk((SPK))
+    TOF-Mic((MIC))
+    TOF-Out-Switch(Output<br/>switches)
+    TOF-Inp-Amp[Input<br/>amps]
+    TOF-Out-Switch---TOF-Spk
+    TOF-Comparator---TOF-Inp-Amp
+    TOF-Comparator---TOF-Out-Switch
+    TOF-Inp-Amp---TOF-Mic
+    TOF-Driver---TOF-Comparator
+    TOF-Driver---TOF-Out-Switch
+    TOF-Driver-Xlat---TOF-Driver
+    end
+    end
+    FFC-Flight-Control((FFC<br/>to Flight<br/>Control))
+    Processing-SoC--------FFC-Flight-Control
+```
+
+## Hardware schematics
+
 No schematics available.
