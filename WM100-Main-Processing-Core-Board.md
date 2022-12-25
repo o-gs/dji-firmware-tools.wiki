@@ -25,9 +25,9 @@ Several versions of the module are known.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| B025700 TI 718 A3Y2 | 1 |  |  |  |
-| BGTAE FDMC 6679AZ | 1 |  |  |  |
-| 17578 TI 72E ME4E | 4 |  |  |  |
+| BQ25700 TI 718 A3Y2 | 1 | PWQFN-N32 | BQ25700A, SMBus 1-4 cell NVDC Buck-Boost battery charge controller with system power monitor and processor | [description](https://www.ti.com/product/BQ25700A) [datasheet](https://www.ti.com/lit/ds/symlink/bq25700a.pdf) |
+| BGTAE FDMC 6679AZ | 2 |  | ON Semiconductor FDMC6679AZ P-Channel MOSFET, 51A, 30V, PowerTrench 8-Pin MLP | [datasheet](https://www.onsemi.com/pdf/datasheet/fdmc6679az-d.pdf) |
+| 17578 TI 72E ME4E | 4 |  | CSD17578Q3A 30V N-Channel NexFET Power MOSFETs | [datasheet](https://www.ti.com/lit/ds/symlink/csd17578q3a.pdf) |
 | SKY85809 708TV 1708 MY | 1 | QFN 4x3 | WLAN RF front-end module; provides functionality of a power amplifier, filtering, power detector, transmit/receive (T/R) switch, diplexer, and associated matching | [description](https://www.skyworksinc.com/en/Products/Front-end-Modules/SKY85809-11) |
 | Atheros AR1021X-CL3D FK70334K 1703 Taiwan | 1 |  | Long Range 802.11A/N USB WiFi Module; dual-band 2.45 and 5.8 GHz, 2x2 MMIO |  |
 | R010 | 1 |  | Current sense resistor |  |
@@ -63,10 +63,11 @@ Several versions of the module are known.
 | ZZ | 8 |  |  |  |
 | H141 | 1 |  |  |  |
 | K7K E4 | 1 |  |  |  |
-| C708 | 1 |  |  |  |
+| C708 | 1 | 10-pad HLGA-10L 2x2mm | Dual full-scale, 1260hPa and 4060hPa, absolute digital output barometer; type recognized by look only | [description](https://www.st.com/en/mems-and-sensors/ilps22qs.html) |
 | 1R0 | 1 |  | Inductor for Switching Regulator |  |
 | ATO G38 246 | 1 |  |  |  |
 | X1 | 1 |  |  |  |
+| QUALCOMM SMB1357 027 E704LYN ME90403 G2 | 1 | 30-pad WLP | Programmable single-cell Lithium-ion/polymer battery charger with Qualcomm QC2.0 support | [description](https://www.qualcomm.com/products/technology/processors/smb1356-7-8-9) |
 
 # Programming
 
@@ -156,27 +157,57 @@ flowchart LR
     TOF-FFC-cable((FFC to<br/>Forward<br/>VPS IR))
     Gimbal-FFC-cable== image<br/>sensor<br/>data =====Processing-SoC
     FFC-Sensors-Down((FFC<br/>to Down<br/>Camera))
-    FFC-Sensors-Forward((FFC to<br/>Forward<br/>Cameras))
     FFC-Sensors-Down---Movidius-SoC
-    FFC-Sensors-Forward---Movidius-SoC
     subgraph Main Processing Core Board
     Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
     Inteligent-FPGA[LCMXO2 FPGA<br/>1280 LUT]
     Inteligent-FPGA---Inteligent-Xlat(quartz<br/>oscillator)
     Processing-SoC---Inteligent-FPGA
-    Movidius-SoC[MA2100A SoC<br/>Myriad VPU]
+    Movidius-SoC[MA2155 SoC<br/>Myriad VPU]
     Movidius-SoC---Movidius-Xlat(quartz<br/>oscillator)
-    Processing-PMU[LC1160 PMU<br/>for Leadcore]
-    Movidius-SoC----Processing-SoC
-    Processing-PMU---Processing-SoC
+    Movidius-SoC---USB-Hub
+    USB-Hub---Processing-SoC
+    USB-Hub[GL850<br/>USB Hub]
     Processing-SoC---Processing-RAM-EMMC[4GB eMMC<br/>4GB lpDDR3]
-    Processing-Xlat(quartz<br/>oscillator)---Processing-SoC
+    Processing-Xlat(quartz<br/>oscillator)
+    Processing-SoC---Processing-Xlat
     Encoder-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
     Encoder-CryptoAuth---Processing-SoC
     Flight-Control-uC[ATSAME70<br/>Flight<br/>Control]
-    Processing-SoC---Flight-Control-uC
+    USB-Hub---Flight-Control-uC
+    Encoder-CryptoAuth---Flight-Control-uC
     end
     Processing-SoC-----TOF-FFC-cable
+```
+
+## Functional diagram - Charging and gimbal
+
+```mermaid
+flowchart LR
+    Gimbal-FFC-cable((FFC to<br/>Gimbal))
+    USB-back((USB<br/>at back))
+    Battery-Socket((Battery<br/>socket))
+    Gimbal-Driver-Roll---Gimbal-FFC-cable
+    Gimbal-Driver-Pitch---Gimbal-FFC-cable
+    USB-back---QC-charger
+    Bat-Charge-Control---Battery-Socket
+    subgraph Main Processing Core Board
+    Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
+    QC-charger[SMB1357<br/>QC2.0<br/>charger]
+    QC-charger----Bat-Charge-Control[BQ25700<br/>battery<br/>charge<br/>controller]
+    Gimbal-MCU[STM32F303<br/>gimbal<br/>control]
+    Gimbal-Driver-Roll[MPS1711<br/>roll driver]
+    Gimbal-Driver-Pitch[MPS1711<br/>pitch driver]
+    Processing-PMU[LC1160 PMU<br/>for Leadcore]
+    Processing-PMU---Bat-Charge-Control
+    Encoder-CryptoAuth---Gimbal-MCU
+    Gimbal-MCU---Gimbal-Driver-Roll
+    Gimbal-MCU---Gimbal-Driver-Pitch
+    Processing-PMU---Processing-SoC
+    Encoder-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
+    Encoder-CryptoAuth---Processing-SoC
+    Gimbal-MCU---Processing-SoC
+    end
 ```
 
 ## Hardware schematics
