@@ -78,6 +78,14 @@ Bottom of the P03067.04 board:
 
 [![WM230 Main Core Processor board v4 A bottom](WM230-photos/WM230-Main-Core-Processor-boardv4a-btm-mq.jpg)](WM230-photos/WM230-Main-Core-Processor-boardv4a-btm.png)
 
+Top of another P03067.04 board:
+
+[![WM230 Main Core Processor board v4 B top](WM230-photos/WM230-Main-Core-Processor-boardv4b-top-mq.jpg)](WM230-photos/WM230-Main-Core-Processor-boardv4b-top.png)
+
+Bottom of the P03067.04 board:
+
+[![WM230 Main Core Processor board v4 B bottom](WM230-photos/WM230-Main-Core-Processor-boardv4b-btm-mq.jpg)](WM230-photos/WM230-Main-Core-Processor-boardv4b-btm.png)
+
 # Schematics
 
 No schematics available.
