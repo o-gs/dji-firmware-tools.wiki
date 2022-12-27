@@ -172,7 +172,7 @@ but it also runs Flight Controller internally, within ARM TrustZone.
 flowchart LR
     Gimbal-FFC-cable((FFC to<br/>Gimbal))
     USB-back((USB<br/>at back))
-    Battery-Socket((Battery<br/>socket))
+    FFC-ESC-Power((FFC to<br/>ESC and<br/>Power))
     Gimbal-Driver-Yaw---Gimbal-FFC-cable
     Gimbal-Driver-Roll---Gimbal-FFC-cable
     Gimbal-Driver-Pitch---Gimbal-FFC-cable
@@ -190,7 +190,7 @@ flowchart LR
     Processing-PMU---Processing-SoC
     Gimbal-MCU---Processing-SoC
     end
-    Processing-PMU----Battery-Socket
+    Processing-PMU----FFC-ESC-Power
 ```
 
 Surprisingly, the uC which in few previous platforms acted as Flight Controller,
