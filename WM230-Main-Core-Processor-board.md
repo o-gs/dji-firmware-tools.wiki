@@ -193,6 +193,13 @@ flowchart LR
     Processing-PMU----Battery-Socket
 ```
 
+Surprisingly, the uC which in few previous platforms acted as Flight Controller,
+now has been demoted to Gimbal control, in place of previously used STM32. The
+FC is now a part of H3 Eagle.
+
+The PMU chip seem to be a modification of one of TIs chips, adjusted for the
+special requirements which DJI had due to introduction of H3 Eagle.
+
 ## Hardware schematics
 
 No schematics available.
