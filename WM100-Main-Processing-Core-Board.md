@@ -10,7 +10,9 @@
 
 # Function
 
-The board contains all processing units of Spark. It contains Flight Controller, but also sensors processing and VPS, plus the main video and FPV pipeline, gimbal driver and arm motor drivers, and radio transceiver too.
+The board contains all processing units of Spark. It contains Flight Controller, but also
+sensors processing and VPS, plus the main video and FPV pipeline, gimbal driver and
+arm motor drivers, and radio transceiver too.
 
 # Variants
 
@@ -76,6 +78,8 @@ Several versions of the module are known.
 | ATSAME70Q21 | [[m0305\|Firmware m0305]], [[m0306\|Firmware m0306]] | Flight controller (MC) programming, loader(05) and application(06). |
 | LC1860C | m0801, but see [[m0901\|Firmware m0901]] | Radio communication and control of intelligent flight functions. The module identifier is m0801, but in later platforms was renamed to m0901. |
 | MA2100A | [[m0802\|Firmware m0802]] | Collision avoidance and sensory support for intelligent flight functions. |
+| STM32F303 | [[m0400\|Firmware m0400]] | Gimbal master control; provides gimbal arm micro-controllers with proper signals to ensure stabilization and responsiveness to user commands. |
+| AR1021X |  |  |
 
 # External interfaces
 
@@ -143,7 +147,8 @@ through Flex Film Cable. The sensor data goes to LC1860C, which is the central S
 camera video data processing. It applies proper filtering to the data, then
 generates two streams out of it - high bandwidth stream is H.274 compressed and written to
 SD-card (if recording), low bandwidth stream is sent to AR1021X Wifi chip for radio transmission
-to the RC.
+to the RC.The Radio Frequency channels include front-ends capable of both 2.4GHz and 5GHz transmission,
+allowing switching between these bands.
 
 The antennas can also receive DUML packets from the RC, in which case the input RF signal is
 amplified through RF frontend and received through AR1021X. The DUML packets are then routed
