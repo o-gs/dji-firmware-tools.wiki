@@ -30,7 +30,7 @@ Size of the board, measured at envelope (outermost points), is 112.6 x 49.2 mm.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| H3 V10R02 1736 T04F69.00A-1 | 1 | FBGA | "Eagle", Custom ASIC based [Imagination Technologies](https://en.wikipedia.org/wiki/Imagination_Technologies) IP, Cortex-A7 CPU, PowerVR e5500 encoder, TrustZone |  |
+| H3 V10R02 1736 T04F69.00A-1 | 1 | FBGA | H3 "Eagle", Custom ASIC based [Imagination Technologies](https://en.wikipedia.org/wiki/Imagination_Technologies) IP, Cortex-A7 CPU, PowerVR e5500 encoder, TrustZone |  |
 | DRV8313 TI 781 AHQP G4 | 3 |  | 2.5A Three Phase Brushless DC Motor Driver (PWM Ctrl) | [description](http://www.ti.com/product/DRV8313) |
 | SKhynix H5AN4G6NAFR UHC 740A NWMFU730XH1 | 2 |  | 4Gb CMOS Double Data Rate IV (DDR4-2400) Synchronous DRAM | [datasheet](https://cdn.datasheetspdf.com/pdf-down/H/5/A/H5AN4G4NAFR-xxC-HynixSemiconductor.pdf) |
 | 85743-11 614653S4 1725 MX Sky | 2 |  | Front-End Module, 5.5 to 5.925 GHz, 32 dB, WLAN, 24-Pin, LGA, 802.11ax  | [description](https://store.skyworksinc.com/products/detail/sky8574311-skyworks/605024/) |
@@ -103,11 +103,11 @@ flowchart LR
     Gimbal-FFC-cable== image<br/>sensor<br/>data ====Processing-SoC
     subgraph Main Core Processor board
     Processing-SoC[H3 Eagle SoC<br/>Cortex-A7<br/>PowerVR e5500<br/>FC within TZ]
-    Processing-SoC== high bit rate<br/>video & photo ===Ambarella-SD-Slot(SD-card slot)
+    Processing-SoC== high bit rate<br/>video & photo ===Media-SD-Slot(SD-card slot)
     Processing-SoC== low bit rate<br/>video stream ===Wifi-Transceiver
     Processing-SoC-- DUML<br/>packets ---Wifi-Transceiver
-    Ambarella-SD-Card[SD-card]
-    Ambarella-SD-Slot---Ambarella-SD-Card
+    Media-SD-Card[SD-card]
+    Media-SD-Slot---Media-SD-Card
     subgraph Wifi transceiver block
     Wifi-Transceiver[AR1021X<br/>802.11A/N<br/>dual-band<br/>WiFi Module]
     Wifi-Transceiver===RF-Frontend-A1[SKY85331-11<br/>WLAN 2.4GHz<br/>front-end]

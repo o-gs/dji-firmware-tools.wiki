@@ -36,7 +36,7 @@ There are multiple versions of the board.
 | SKY 3348 | 2 |  |  |  |
 | 2Fx | 2 |  |  |  |
 | AEUF | 1 | 8-pin SOT-23 | Buck converter |  |
-| OFW | 2 | 10-lead 2x1.5 UQFN-4141 | TI TS3USB221A-Q1 480 Mbps 1:2 Multiplexer/Demultiplexer Switch | [description](http://www.ti.com/product/TS3USB221A-Q1) |
+| OFW | 2 | 10-lead 2x1.5 UQFN-4141 | TI TS3USB221A-Q1 480 Mbps 1:2 USB Multiplexer/Demultiplexer Switch | [description](http://www.ti.com/product/TS3USB221A-Q1) [datasheet](https://www.ti.com/lit/ds/symlink/ts3usb221a-q1.pdf) |
 | AEKF | 2 | 8-pin SOT-23 | Maxim MAX3051EKA+T IC TXRX CAN 1MBPS | [datasheet](https://datasheets.maximintegrated.com/en/ds/MAX3051.pdf) |
 | T120 MhNK | 2 | 4-lead SMD 3225 | Quartz oscillator, 12 MHz |  |
 | T400 UaB0 | 1 | 4-lead SMD 3225 | Quartz oscillator, 40 MHz |  |

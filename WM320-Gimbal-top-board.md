@@ -45,7 +45,7 @@ There are multiple versions of the board. For each version, there are two sub-va
 | 5AAL2VU 26480CF | 1 | 24-lead 4x4 WQFN | TI LM26480QSQX-CF Dual High-Current Step-Down DC/DC and Dual Linear Regulators | [description](http://www.ti.com/product/LM26480-Q1) |
 | WE245 TI 56K A9GV | 1 | 26-lead 6.3x4.3 PVQFN-N24 | SN74AVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs; improves condition of signals transported through FFC | [description](http://www.ti.com/product/SN74AVC8T245) |
 | 316BCG M48845 | 1 | 8-pin 5x4.4 SOIC | MLX90316 Triaxis rotary position sensor; reads position of the magnet encoder ring on yaw motor shaft | [decription](https://www.melexis.com/en/product/MLX90316/Absolute-Rotary-Position-Sensor-IC) |
-| OFW | 2 | 10-lead 2x1.5 UQFN-4141 | TI TS3USB221A-Q1 480 Mbps 1:2 Multiplexer/Demultiplexer Switch | [description](http://www.ti.com/product/TS3USB221A-Q1) |
+| OFW | 2 | 10-lead 2x1.5 UQFN-4141 | TI TS3USB221A-Q1 480 Mbps 1:2 USB Multiplexer/Demultiplexer Switch | [description](http://www.ti.com/product/TS3USB221A-Q1) [datasheet](https://www.ti.com/lit/ds/symlink/ts3usb221a-q1.pdf) |
 | W1A 52 | 1 | 3-pin SOT-23 | PMBT3904 NPN switching transistor | [description](https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/switching-transistors-single-double/PMBT3904.html) |
 | 25R6 | 1 | 3-pin SOT-23 |  |  |
 | R18 | 1 | 5-pin SOT-25 | Low Dropout Linear Voltage regulator; produced by several manufacturers, ie. UTC UR132, ON NCP585 | [UTC&nbsp;description](http://utc-ic.com/2011/0902/UR132.html) [ON&nbsp;description](http://www.onsemi.com/PowerSolutions/product.do?id=NCP585) |

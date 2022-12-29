@@ -33,7 +33,7 @@ The known variants are listed below.
 | Movidius MA2155 651-B1 133T | 1 | VF2BGA225 | Movidius Myriad VPU, 600MHz, PWM outputs; receives data from all cameras and allows machine vision for intelligent functions of the drone | [description](https://ark.intel.com/content/www/us/en/ark/products/204771/intel-movidius-myriad-2-vision-processing-unit-1gb.html) |
 | Lattice LE-2100E 5MG256C-A646VV22 PHIL 1647 DL54C3944?017 | 1 |  | Lattice MachXO3LF FPGA with 2100 Look-Up Tables, 1.2V supply, high speed grade | [datasheet](http://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MachXO23/FPGA-DS-02032-2-4-MachXO3-Family-Data-Sheet.ashx?document_id=50121) |
 | 44641B BCL0TN 1703 | 1 |  |  |  |
-| 65408-11 3033D34.1 1703 MX | 2 |  |  |  |
+| 85408-11 3033D34.1 1703 MX | 2 |  | SKY85408-11 High-Power (+23dBm) 5GHz Ultra-Linear WLAN Power Amplifier with Integrated Power Detector | [description](https://www.skyworksinc.com/Products/Amplifiers/SKY85408-11) [datasheet](https://www.skyworksinc.com/-/media/B6247D7B6F84425692F8E6CE27D58A60.pdf) |
 | SKY85809 64055 1640 MY | 2 |  |  |  |
 | SKY 5404 | 2 |  |  |  |
 | 78Y | 2 |  |  |  |
