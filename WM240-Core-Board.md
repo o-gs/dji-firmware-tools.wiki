@@ -35,21 +35,20 @@ Size of the board, measured at envelope (outermost points), is 118.0 x 51.8 mm.
 | ACP ACPD4GD31D3 EDEG977KC | 1 | 169-ball FBGA | ACP IRIS411 LTE Cat 4 Transceiver, with I/Q samples and control messages exchanged on a DigRF v4 serial interface; acts as RF front-end for LC1860C | [description](https://web.archive.org/web/20170430232639/http://www.newacp.ch/products/4g-mobile-broadband-transceivers) |
 | JBO | 1 | 10-pad UQFN-4141 | TI TS5A23157RSER Dual 10Ohm SPDT Analog Switch | [datasheet](https://www.ti.com/lit/ds/symlink/ts5a23157.pdf) |
 | SKY 3330 | 2 | QFN-12L  2x2| SKY13330 Single-Pole, Double-Throw (SPDT) RF switch | [description](https://www.skyworksinc.com/en/Products/switches/SKY13330-397LF) [datasheet](https://www.skyworksinc.com/-/media/SkyWorks/Documents/Products/601-700/SKY13330_397LF_201407E.pdf) |
-| 78X / 78N | 2 |  |  |  |
-| iE1000 D0 N1XV03.00 1810 TAIWAN | 2 |  | 5.8GHz RF Amp (both PA and LNA) |  |
+| 78X / 78N | 2 |  | RF part |  |
+| iE1000 D0 N1XV03.00 1810 TAIWAN | 2 |  | 5.8GHz RF Front-End (both PA and LNA) |  |
 | 85408-11 3033D34.1 1703 MX | 2 |  | SKY85408-11 High-Power (+23dBm) 5GHz Ultra-Linear WLAN Power Amplifier with Integrated Power Detector | [description](https://www.skyworksinc.com/Products/Amplifiers/SKY85408-11) [datasheet](https://www.skyworksinc.com/-/media/B6247D7B6F84425692F8E6CE27D58A60.pdf) |
 | S 70 | 1 | 6-pin MLPD-6L | SKY HF SPDT or DPDT Switch; exact model unknown |  |
+| 70I | 2 | 8-pin UQFN |  |  |
 | 2R2 | 1 |  | Inductor |  |
 | 2.2 | 3 |  | Inductor |  |
-| 5436 TI 6? A28 | 1 |  |  |  |
 | FTRA 6024 M007001 8113J | 1 | QFN-8888 |  |  |
 | TI 84C0D31 LP8754k2C2 | 1 |  | Multiphase 6-Core Step-Down Converter | [description](https://www.ti.com/product/LP8754) |
 | NK8J JDG / NXAI JDG | 2 |  |  |  |
 | AFBJ | 1 |  |  |  |
 | K7K C3 | 1 |  |  |  |
-| B 70 | 1 |  |  |  |
 | ADJRJA | 1 |  |  |  |
-| CES | 2 |  |  |  |
+| CES / CE5 | 2 |  |  |  |
 | LF-2100E 5MG256C A817VV05 PHIL 1819 DL54C4920301A9 | 1 | 256-ball csfBGA | Lattice LCMXO3L-2100E-5MG256C MachXO3LF FPGA with 2100 Look-Up Tables, 1.2 V supply, slow speed grade | [datasheet](http://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MachXO23/FPGA-DS-02032-2-4-MachXO3-Family-Data-Sheet.ashx?document_id=50121) |
 | XDPV 1C | 1 |  |  |  |
 | 2555 TI 60 | 1 |  |  |  |
@@ -59,6 +58,8 @@ Size of the board, measured at envelope (outermost points), is 118.0 x 51.8 mm.
 | 974 QK | 1 |  |  | Barely readable |
 | AN320 D 81 | 1 |  | Quartz oscillator in radio section |  |
 | EAWA | 1 |  |  |  |
+| ATQ J08 356 | 1 |  |  |  |
+| 1206 36K AEB6 | 1 |  | Markings uncertain |  |
 | CN5 | 1 |  |  |  |
 | V5' | 1 |  |  |  |
 | LM965 | 1 |  | Barely readable |  |
@@ -107,5 +108,63 @@ Bottom of the P02965.08 board:
 [![WM240 Encoder VPS and Tcx board v8 A bottom](WM240-photos/WM240-Encoder-VPS-and-Tcx-boardv8a-btm-mq.jpg)](WM240-photos/WM240-Encoder-VPS-and-Tcx-boardv8a-btm.png)
 
 # Schematics
+
+## Functional diagram - Video feed and RF transmission
+
+```mermaid
+flowchart LR
+    Gimbal-FFC-cable((FFC to<br/>Gimbal))
+    Gimbal-FFC-cable== image<br/>sensor<br/>data ====Processing-SoC
+    subgraph Core Board A
+    Occusync-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
+    subgraph Camera Encoder block
+    Processing-SoC[H3 Eagle SoC<br/>Cortex-A7<br/>PowerVR e5500<br/>FC within TZ]
+    Processing-SoC== high bit rate<br/>video & photo ===Media-SD-Slot(SD-card slot)
+    end
+    Processing-SoC-- UART<br/>DUML ---Occusync-SoC
+    Processing-SoC== low bit rate<br/>video stream ====Occusync-SoC
+    Occusync-SoC===LTE-Transceiver
+    Media-SD-Card[SD-card]
+    Media-SD-Slot---Media-SD-Card
+    subgraph Occusync transceiver block
+    LTE-Transceiver[IRIS411<br/>LTE Cat 4<br/>transceiver]
+    LTE-Transceiver===RF-Front-End-A[iE1000<br/>2.4+5GHz RF<br/>Front-End]
+    LTE-Transceiver===RF-Front-End-B[iE1000<br/>2.4+5GHz RF<br/>Front-End]
+    RF-Front-End-A===RF-Tx-Amp-A[SKY85408-11<br/>5GHz power<br/>out amp]
+    RF-Front-End-B===RF-Tx-Amp-B[FTRA 8024<br/>unkn amp]
+    RF-Switch-A[RF<br/>splitters<br/>switches]
+    RF-Switch-B[RF<br/>splitters<br/>switches]
+    RF-Front-End-A===RF-Switch-A
+    RF-Tx-Amp-A===RF-Switch-A
+    RF-Tx-Amp-B===RF-Switch-B
+    RF-Front-End-B---RF-Switch-B
+    end
+    end
+    Antenna-A1((Ant))
+    Antenna-B1((Ant))
+    RF-Switch-A---Antenna-A1
+    RF-Switch-B---Antenna-B1
+```
+
+Thick lines present propagation of video data. The video comes from [[sensor board|WM240 Camera sensor board]]
+through Flex Film Cable. The sensor data goes to H3 "Eagle", which is the central SoC for
+video data processing from all cameras. For the main camera, it applies proper filtering to
+the data, then generates two streams out of it - high bandwidth stream is H.265/H.264/MPEG-4
+compressed and written to SD-card (if recording), low bandwidth stream is sent to LC1860C for
+compression and radio transmission to the RC.
+
+The antennas can also receive DUML packets from the RC, in which case the input RF signal is
+amplified through LNA and received through LTE Transceiver. The DUML packets are provided to
+the LC1860C SoC, and from there routed to other modules of the drone.
+
+Both H3 "Eagle" and LC1860C require external RAM and NAND/eMMC chips, and quartz oscillator
+for clock signal generation. That will be shown in detail on the diagram focused on
+intelligent functions.
+
+## Functional diagram - Intelligent functions
+
+TODO
+
+## Hardware schematics
 
 No schematics available.

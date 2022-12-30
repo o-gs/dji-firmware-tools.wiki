@@ -25,7 +25,7 @@ Several versions of the module are known.
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
 | ACTIVE 8846QM CK092 | 1 |  | Active-Semi Advanced PMIC for Multi-Core Application Processors | [description](https://www.qorvo.com/products/p/ACT8846) |
-| Q 4206 6Y59 | 1 |  |  |  |
+| Q 4206 6Y59 | 1 | QFN 3x3 | Qorvo QPF4206, 2412-2484MHz front end module designed for 802.11ax | [description](https://www.qorvo.com/products/p/QPF4206) |
 | L6 | 3 |  | diodes, IC protection? |  |
 | 3407. | 3 |  |  |  |
 | IE1000 N38M59.00 1949 | 1 |  | 5.8GHz RF Amp (both PA and LNA) |  |
