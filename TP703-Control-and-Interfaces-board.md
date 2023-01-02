@@ -22,9 +22,7 @@ One version of the board is known.
 
 # Parts
 
-List of known components existing in each sector of the board is presented in the tables below.
-
-## Parts in SDR sectors
+List of known components existing on the board is presented in the table below.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |

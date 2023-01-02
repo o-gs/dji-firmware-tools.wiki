@@ -96,7 +96,7 @@ Bottom of the P02144.07 board:
 
 # Schematics
 
-## Functional diagram - OFDM trasceiver
+## Functional diagram - OFDM transceiver
 
 ```mermaid
 flowchart LR

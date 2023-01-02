@@ -146,7 +146,7 @@ flowchart LR
     RF-Switch-B---Antenna-B1
 ```
 
-Thick lines present propagation of video data. The video comes from [[sensor board|WM240 Camera sensor board]]
+Thick lines present propagation of video data. The video comes from [[sensor board|WM240 Pro Camera sensor board]]
 through Flex Film Cable. The sensor data goes to H3 "Eagle", which is the central SoC for
 video data processing from all cameras. For the main camera, it applies proper filtering to
 the data, then generates two streams out of it - high bandwidth stream is H.265/H.264/MPEG-4
@@ -163,7 +163,52 @@ intelligent functions.
 
 ## Functional diagram - Intelligent functions
 
-TODO
+```mermaid
+flowchart LR
+    FFC-Sensors-Down((FFC<br/>to Down<br/>Cameras))
+    FFC-Sensors-Forward((FFC to<br/>Forward<br/>Cameras))
+    FFC-Sensors-Down---Movidius-SoC
+    FFC-Sensors-Forward---Movidius-SoC
+    subgraph Core Board A
+    Processing-SoC[LC1860C SoC<br/>Quad-core<br/>ARM Cortex-A7]
+    Inteligent-FPGA[LCMXO2 FPGA<br/>1280 LUT]
+    Inteligent-FPGA---Inteligent-Xlat(quartz<br/>oscillator)
+    Processing-SoC----Inteligent-FPGA
+    Movidius-SoC[MA2100A SoC<br/>Myriad VPU]
+    Movidius-SoC---Movidius-Xlat(quartz<br/>oscillator)
+    Processing-PMU[LC1160 PMU<br/>for Leadcore]
+    Movidius-SoC----Processing-SoC
+    Processing-PMU---Processing-SoC
+    Processing-SoC---Processing-RAM-EMMC[4GB eMMC<br/>4GB lpDDR3]
+    Processing-Xlat(quartz<br/>oscillator)---Processing-SoC
+    subgraph Camera Encoder block
+    Ambarella-SoC[Ambarella A9<br/>Camera SoC<br/>2x ARM and DSP]
+    end
+    Encoder-CryptoAuth[ATSHA204<br/>Crypto<br/>Auth]
+    Ambarella-SoC---Encoder-CryptoAuth
+    Ambarella-SoC== low bit rate<br/>video stream ====Processing-SoC
+    Encoder-CryptoAuth---Processing-SoC
+    Processing-SoC----TOF-Driver
+    subgraph Ultrasonic Sonar block
+    TOF-Driver[M058ZDN uC<br/>ToF driver<br/>ARM Cortex-M0]
+    TOF-Driver-Xlat(quartz<br/>oscillator)
+    TOF-Comparator[Comparator]
+    TOF-Spk((SPK))
+    TOF-Mic((MIC))
+    TOF-Out-Switch(Output<br/>switches)
+    TOF-Inp-Amp[Input<br/>amps]
+    TOF-Out-Switch---TOF-Spk
+    TOF-Comparator---TOF-Inp-Amp
+    TOF-Comparator---TOF-Out-Switch
+    TOF-Inp-Amp---TOF-Mic
+    TOF-Driver---TOF-Comparator
+    TOF-Driver---TOF-Out-Switch
+    TOF-Driver-Xlat---TOF-Driver
+    end
+    end
+    FFC-Flight-Control((FFC<br/>to Flight<br/>Control))
+    Processing-SoC--------FFC-Flight-Control
+```
 
 ## Hardware schematics
 

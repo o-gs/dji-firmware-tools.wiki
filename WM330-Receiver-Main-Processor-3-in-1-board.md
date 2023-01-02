@@ -87,7 +87,7 @@ Bottom of the P01396.?? board:
 
 # Schematics
 
-## Functional diagram - OFDM trasceiver
+## Functional diagram - OFDM transceiver
 
 ```mermaid
 flowchart LR
