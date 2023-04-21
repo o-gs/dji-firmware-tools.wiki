@@ -166,7 +166,8 @@ Known boards of DJI Mavic (WM220) are listed below:
 | [[FC and ESC board\|WM220 FC and ESC board]]           |             | quadcopter body | Mavic Pro |
 | [[Core Board A\|WM220 Core Board A]]                   |             | quadcopter body | Mavic Pro |
 | [[Flight Controller and IMU board\|WM220 Flight Controller and IMU board]]|  | quadcopter body | Mavic Pro |
-| [[Gimbal & Sensor Control board\|WM220 Gimbal Sensor Control board]] |             | gimbal w/camera | Mavic Pro |
+| [[Gimbal & Sensor Control board\|WM220 Gimbal Sensor Control board]]|        | gimbal w/camera | Mavic Pro |
+| [[Gimbal Pitch Motor board\|WM220 Gimbal Pitch Motor board]] |       | gimbal w/camera | Mavic Pro |
 | [[Camera sensor board\|WM220 Camera sensor board]]     |             | gimbal w/camera | Mavic Pro |
 | [[Battery Intelligent board\|WM220 Battery Intelligent Board]] |     | battery           | Mavic Pro |
 | [[RC Main board\|GL200 Main board]]                    |             | remote controller | Mavic Pro |
