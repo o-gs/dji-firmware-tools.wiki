@@ -16,7 +16,7 @@ When a platform supports several types of batteries, or firmware for both BMS an
 
 Location of target chip:
 - in P3X, P3S, P3C and P3XW, the target MSP430 uC is on [[P3 Battery Intelligent board]]
-- in WM240, the target MSP430 uC is on [[WM220 Battery Intelligent Board]]
+- in WM220, the target MSP430 uC is on [[WM220 Battery Intelligent Board]]
 - in WM610, the target MSP430 uC is on [[WM610_TB47 Battery Intelligent board]]
 - in WM240, the target BQ9003 BMS is on [[WM240 Battery Intelligent Board]]
 - in other products, it is also within case containing battery cells
@@ -101,7 +101,19 @@ Each Lithium-Polymer battery cell is connected to an ADC which reads voltage dur
 
 ## Serial interface to FC
 
-The battery communicates with the Flight Controller via serial interface. In P3X and P3S, it is connected to [[ESC Center Board|P3X ESC center board]]. The transmission parameters are 115200 8N1, and the messages are sent as binary packets.
+The batteries which include additional uC separate from BMS, the battery communicates with the Flight Controller via serial interface. The transmission parameters are 115200 8N1, and the messages are sent as binary packets, similar to DUML.
+
+Specific products which work this way:
+- P2, where the battery is connected to [[P330Z Center board]]
+- P3X, P3S, P3C and P3XW, where battery is connected to [[ESC Center Board|P3X ESC center board]]
+- WM610
+- WM220
+
+## SMBus interface
+
+The batteries which contain the BMS without additional uC, are communicating with the Flight Controller using the SMBus protocol. The messages are in large part SBS packets, though with some minor DJI-specific extensions.
+
+
 
 ## Temperature sensor interface
 
