@@ -107,7 +107,7 @@ Specific products which work this way:
 - P2, where the battery is connected to [[P330Z Center board]]
 - P3X, P3S, P3C and P3XW, where battery is connected to [[ESC Center Board|P3X ESC center board]]
 - WM610
-- WM220
+- WM220, where the battery is connected to [[FC and ESC board|WM220 FC and ESC board]]
 
 ## SMBus interface
 
