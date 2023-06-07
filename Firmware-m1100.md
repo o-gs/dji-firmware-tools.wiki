@@ -111,9 +111,9 @@ Specific products which work this way:
 
 ## SMBus interface
 
-The batteries which contain the BMS without additional uC, are communicating with the Flight Controller using the SMBus protocol. The messages are in large part SBS packets, though with some minor DJI-specific extensions.
+The batteries which contain the BMS without additional uC, are communicating with the Flight Controller using the SMBus protocol. The messages are in large part [SBS packets](http://sbs-forum.org/specs/), though with some minor DJI-specific extensions.
 
-
+Batteries which do contain additional uC are using the [SBS comms over SMBus](http://sbs-forum.org/specs/) as well, just internally - this is the mode of communication between the BMS and the uC. But the SMBus signal is not available on the battery connector in such cases, and access to it requires soldering to test pads inside the battery.
 
 ## Temperature sensor interface
 
