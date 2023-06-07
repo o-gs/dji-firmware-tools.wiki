@@ -77,7 +77,7 @@ No analysis of the booting procedure were performed.
 
 # OS and Libraries
 
-Different software is used within MBS chip and the additional uC.
+Different software is used within BMS chip and the additional uC.
 
 ### OS and Libs in BMS firmware
 
