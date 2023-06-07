@@ -97,7 +97,7 @@ The connections to other components are listed below.
 
 ## Li-Po Cells interface
 
-Each Lithium-Polymer battery cell is connected to an ADC which reads voltage during operation, and provides balancing capabilities when the battery is being charged. There is also a current sensing ADC.
+Each Lithium-Polymer battery cell is connected to an ADC which reads voltage during operation, and provides balancing capabilities when the battery is being charged. There is also a current sensing ADC. All these converters are part of Battery Management System chip.
 
 ## Serial interface to FC
 
