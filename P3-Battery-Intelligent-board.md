@@ -94,6 +94,10 @@ The following service pads exist on this board:
 | GND | Ground reference for the I2C communication |
 | SMBD | I2C data line for SMBus communication with BMS chip |
 | SMBC | I2C clock line for SMBus communication with BMS chip |
+| NTC1 |  |
+| Pres |  |
+| VCC |  |
+| TEST |  |
 
 # Board view
 
