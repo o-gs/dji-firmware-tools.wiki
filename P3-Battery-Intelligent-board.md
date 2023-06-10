@@ -53,7 +53,7 @@ Connectors on the board are:
 | P+/- High Current Soldering Pads | Power output wires of the battery |
 | B+/- High Current Soldering Pads | Battery cells connection |
 | PAD1/2 Soldering Pads | Temperature sensor connection |
-| 7-pin Balancer and UART con. | Contains connections for cells balancong, plus Rx and Tx wires for the serial communication interface connected to Flight Controller via ESC Center Board. |
+| 7-pin Balancer and UART con. | Contains connections for cells balancing, plus Rx and Tx wires for the serial communication interface connected to Flight Controller via ESC Center Board. |
 
 ## 7-pin Balancer and UART connector
 
@@ -73,11 +73,27 @@ Despite some misleading markings on some boards, the communication to FC is thro
 
 # Service interfaces
 
+## Service pads on DJI0617_Rev_04 board
+
 The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| TODO |  |
+| SCL | UART line from the 7-pin Balancer and UART con. |
+| SDA | UART line from the 7-pin Balancer and UART con. |
+| B1+ | Cells balancing line from the 7-pin Balancer and UART con. |
+| B4+ | Cells balancing line from the 7-pin Balancer and UART con. |
+| BD |  |
+| SW |  |
+| PAD1 |  |
+| PAD2 |  |
+| B+ |  |
+| B- |  |
+| P+ |  |
+| P- |  |
+| GND | Ground reference for the I2C communication |
+| SMBD | I2C data line for SMBus communication with BMS chip |
+| SMBC | I2C clock line for SMBus communication with BMS chip |
 
 # Board view
 
