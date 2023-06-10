@@ -85,16 +85,11 @@ The following service pads exist on this board:
 | B4+ | Cells balancing line from the [7-pin Balancer and UART con.](#7-pin-balancer-and-uart-connector) |
 | BD |  |
 | SW |  |
-| PAD1 |  |
-| PAD2 |  |
-| B+ |  |
-| B- |  |
-| P+ |  |
-| P- |  |
 | GND | Ground reference for the I2C communication |
 | SMBD | I2C data line for SMBus communication with BMS chip |
 | SMBC | I2C clock line for SMBus communication with BMS chip |
 | NTC1 |  |
+| RES |  |
 | Pres |  |
 | VCC |  |
 | TEST |  |
