@@ -79,8 +79,8 @@ The following service pads exist on this board:
 
 | Marking               | Overview |
 | --------------------- | ---------------------- |
-| SCL | UART line from the [7-pin Balancer and UART con.](#7-pin-balancer-and-uart-connector) |
-| SDA | UART line from the [7-pin Balancer and UART con.](#7-pin-balancer-and-uart-connector) |
+| SCL | UART line (yes, really) from the [7-pin Balancer and UART con.](#7-pin-balancer-and-uart-connector) |
+| SDA | UART line (yes, really) from the [7-pin Balancer and UART con.](#7-pin-balancer-and-uart-connector) |
 | B1+ | Cells balancing line from the [7-pin Balancer and UART con.](#7-pin-balancer-and-uart-connector) |
 | B4+ | Cells balancing line from the [7-pin Balancer and UART con.](#7-pin-balancer-and-uart-connector) |
 | BD |  |
