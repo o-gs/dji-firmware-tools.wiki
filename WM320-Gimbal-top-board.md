@@ -60,6 +60,8 @@ There are multiple versions of the board. For each version, there are two sub-va
 | T240 Me6P | 2 | 4-lead SMD 3225 | Quartz oscillator, 24 MHz |  |
 | C3GEC | 1 | 4-lead 7x1.5 SMD | plastic covered metal case with quartz oscillator; Seiko Epson MC-146 series or its knock-off, exact model unknown | [description](https://www5.epsondevice.com/en/products/crystal_unit/mc146.html) |
 | CON 1-35 2-34 | 2 | SMD |  Omron XF2B-3545-31A; [Flat Flex Cable](https://en.wikipedia.org/wiki/Flexible_flat_cable) [ZIF](https://en.wikipedia.org/wiki/Zero_insertion_force) Connector | [datasheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-xf2b.pdf) |
+| none/CENTER | 1 | 8-pin 1.25mm con. | GH series connector from JST, BM08B-GHS-TBT; see [External Interfaces](#external-interfaces) listing for details |  |
+| none/OFDM | 1 | 6-pin 1.25mm con. | GH series connector from JST, BM06B-GHS-TBT; see [External Interfaces](#external-interfaces) listing for details |  |
 
 # Programming
 
