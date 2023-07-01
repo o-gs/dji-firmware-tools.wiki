@@ -56,7 +56,7 @@ There are multiple versions of the board.
 | Chips | Firmware | Description |
 | --------------------- | ---------------------- | --------------- |
 | BQ30Z55 |  | Battery control chip; it has firmware, but that is not publicly available. |
-| MSP430 |  | Small micro-controller which queries the BQ30Z55 for battery status and sends the information to Flight Controller. |
+| MSP430 | [[m1100\|Firmware m1100]] | Small micro-controller which queries the BQ30Z55 for battery status and sends the information to Flight Controller. |
 
 # External interfaces
 
