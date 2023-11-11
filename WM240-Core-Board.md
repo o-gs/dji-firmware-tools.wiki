@@ -42,7 +42,7 @@ Size of the board, measured at envelope (outermost points), is 118.0 x 51.8 mm.
 | 70I | 2 | 8-pin UQFN |  |  |
 | 2R2 | 1 |  | Inductor |  |
 | 2.2 | 3 |  | Inductor |  |
-| FTRA 6024 M007001 8113J | 1 | QFN-8888 |  |  |
+| ETRA 8024 M007001 8113J | 1 | QFN-8888 |  |  |
 | TI 84C0D31 LP8754k2C2 | 1 |  | Multiphase 6-Core Step-Down Converter | [description](https://www.ti.com/product/LP8754) |
 | NK8J JDG / NXAI JDG | 2 |  |  |  |
 | AFBJ | 1 |  |  |  |
@@ -131,7 +131,7 @@ flowchart LR
     LTE-Transceiver===RF-Front-End-A[iE1000<br/>2.4+5GHz RF<br/>Front-End]
     LTE-Transceiver===RF-Front-End-B[iE1000<br/>2.4+5GHz RF<br/>Front-End]
     RF-Front-End-A===RF-Tx-Amp-A[SKY85408-11<br/>5GHz power<br/>out amp]
-    RF-Front-End-B===RF-Tx-Amp-B[FTRA 8024<br/>unkn amp]
+    RF-Front-End-B===RF-Tx-Amp-B[ETRA 8024<br/>unkn amp]
     RF-Switch-A[RF<br/>splitters<br/>switches]
     RF-Switch-B[RF<br/>splitters<br/>switches]
     RF-Front-End-A===RF-Switch-A
