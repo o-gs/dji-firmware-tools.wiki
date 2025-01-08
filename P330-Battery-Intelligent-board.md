@@ -15,8 +15,10 @@ DJI Intelligent Flight Battery for P2 is a 5600mAh, 11.1V LiPo 3S battery, suppo
 the status and remaining power.
 
 The battery management system chip communicates with Naza Flight Controller using
-[SMBus](https://en.wikipedia.org/wiki/System_Management_Bus) protocol, which in turn is
-deviced from [I2C](https://en.wikipedia.org/wiki/I%C2%B2C).
+[Smart Battery System protocol](https://en.wikipedia.org/wiki/Smart_Battery_System) protocol,
+specifically SBS Data V1.1 protocol.
+
+The SBS protocol defines battery-related commands to be transferred over [SMBus](https://en.wikipedia.org/wiki/System_Management_Bus), which in turn is deviced from [I2C](https://en.wikipedia.org/wiki/I%C2%B2C).
 
 # Variants
 
@@ -33,7 +35,7 @@ There are multiple versions of the board.
 
 | Marking               | Amt. | Pkg. | Function | Specification |
 | --------------------- | ----:| ---- | -------- | ------------- |
-| BM3328 | 1 | LQFP-48 7x7mm | 2-4 Cells Lithium Battery Gas Gauge Management and Protection IC |
+| BM3328 | 1 | LQFP-48 7x7mm | BMTPow BM3328, 2-4 Cells Lithium Battery Gas Gauge Management and Protection IC | [datasheet](https://www.rcgroups.com/forums/showthread.php?2085480-Freeing-the-Phantom-2-Vision-from-Proprietary-Smart-Battery/page8#117) |
 | TPS1AH FDMS | 4 |  | N-channel power MOSFET; markings uncertain |
 
 # Programming
@@ -52,6 +54,20 @@ Connectors on the board are:
 | B- High Current Soldering Pads | Battery cells connection |
 | TS Soldering Pads | Temperature sensor connection |
 | 6-pin Balancer and comms con. | Contains connections for cells balancing, plus wires for the communication interface connected to Naza FC. |
+
+## 6-pin Balancer and comms connector
+
+Here is the connector pinout:
+
+| Pin | Label   | Function |
+| --- | ------- | -------- |
+| 1   | ?     |  |
+| 2   | ?     |  |
+| 3   | ?     |  |
+| 4   | ?     |  |
+| 5   | ?     |  |
+| 6   | ?     |  |
+
 
 # Service interfaces
 

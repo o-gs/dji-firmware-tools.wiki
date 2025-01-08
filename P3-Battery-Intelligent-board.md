@@ -90,7 +90,7 @@ The following service pads exist on this board:
 | SMBC | I2C clock line for SMBus communication with BMS chip |
 | NTC1 |  |
 | RES |  |
-| Pres |  |
+| Pres | BMS input pin - Host system present |
 | VCC |  |
 | TEST |  |
 
